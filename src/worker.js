@@ -46,7 +46,7 @@ const WORKSPACE_FIELDS={
  brands:["id","name","contact","value","deadline","status","deliverables","notes","industry","website","social","pic","phone","email","campaign","goal","collaboration_type","compensation_type","barter","rate_card","rate_notes","dp","paid","post_date","brief_must","brief_avoid","brief_text","brief_pdf_id","brief_pdf_name","brief_pdf_size","brief_pdf_cloud","brief_pdf_date","references","files","final_links","deliverables_checklist","deadline_checks","updated_at"]
 };
 const WORKSPACE_NESTED={
- script:{id:90,type:40,text:6000},
+ script:{id:90,type:40,delivery:2,text:6000},
  shots:{id:90,text:1600,angle:350,scriptId:90,checked:"boolean",media:"media"},
  checklist:{id:90,text:1600,checked:"boolean",phase:80,description:4000,deadline:10,media:"media"},
  deadline_checks:{id:90,text:1600,checked:"boolean"},
@@ -69,7 +69,8 @@ function workspaceRows(raw,kind){
    seen.add(id);const item={id};
    for(const [key,max] of Object.entries(shape)){
      if(key==="id")continue;
-     if(max==="media")item[key]=normalizeReferenceList(r[key]);
+     if(kind==="script"&&key==="delivery")item[key]=["VO","TH"].includes(r[key])?r[key]:"";
+     else if(max==="media")item[key]=normalizeReferenceList(r[key]);
      else if(max==="boolean")item[key]=r[key]===true;
      else item[key]=typeof r[key]==="string"?r[key].slice(0,max):"";
    }
