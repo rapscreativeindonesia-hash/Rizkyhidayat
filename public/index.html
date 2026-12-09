@@ -1014,9 +1014,15 @@ body.rh-modal-locked{position:fixed!important;width:100%!important;left:0;right:
 .rh-custom-select{display:flex;flex-direction:column;gap:6px;width:100%;min-width:0}
 .rh-custom-select>select,.rh-custom-select>[data-custom-entry]{width:100%;min-width:0;max-width:100%;box-sizing:border-box}
 .rh-custom-select>[data-custom-entry][hidden]{display:none!important}
-.rh-schedule-pair{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:9px;min-width:0;align-items:end}
-.rh-schedule-pair>.field{min-width:0;margin:0}
-.rh-schedule-pair input[type=time]{min-width:0;max-width:100%;color-scheme:dark;height:44px}
+/* Bound both native date and time pickers to the exact same 43px tile. */
+#modal-layer .rh-editor-form .rh-schedule-pair{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:8px;min-width:0;max-width:100%;width:100%;box-sizing:border-box;align-items:start}
+#modal-layer .rh-editor-form .rh-schedule-pair>.field{display:flex;flex-direction:column;min-width:0!important;max-width:100%!important;width:100%!important;grid-column:auto;box-sizing:border-box;margin:0;gap:4px}
+#modal-layer .rh-editor-form .rh-schedule-label{display:block;min-width:0;min-height:16px;line-height:16px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#modal-layer .rh-schedule-pair .rh-date-shell{height:43px;min-height:43px;max-height:43px}
+#modal-layer .rh-time-shell .rh-date-visual{padding:0 9px;gap:5px}
+#modal-layer .rh-time-shell .rh-date-native{color-scheme:dark}
+#modal-layer .rh-time-shell .rh-date-icon{flex:0 0 15px;width:15px;height:15px}
+@media(max-width:360px){#modal-layer .rh-editor-form .rh-schedule-pair{grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:6px}#modal-layer .rh-schedule-pair .rh-date-visual{padding:0 7px;font-size:12px}}
 .rh-archive-toolbar{align-items:center}.rh-archive-toolbar .rh-archive-button{display:inline-flex;align-items:center;gap:6px;font-size:12px;padding:6px 10px;min-height:32px}
 .rh-archive-tag{color:#f2cba5!important}.rh-push-button{display:inline-flex;align-items:center;gap:5px;font-size:11px;padding:6px 9px;white-space:nowrap}.rh-push-button svg{flex-shrink:0}
 @media(max-width:580px){.rh-schedule-pair{grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:7px}.rh-push-button{padding:6px}.rh-push-button span{font-size:10px}}
@@ -1691,16 +1697,21 @@ function rhDateControl(name,value,scope,label){
  const attr=scope==="content"?'data-content-field="'+txt(name)+'"':'name="'+txt(name)+'"';
  return '<span class="rh-date-shell"><span class="rh-date-visual" aria-hidden="true"><span class="rh-date-text">'+txt(rhDateDisplay(value))+'</span><svg class="rh-date-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4M17 3v4M3 10h18"/></svg></span><input class="rh-date-native" type="date" '+attr+' value="'+txt(value||"")+'" aria-label="'+txt(label||name)+'"></span>';
 }
+function rhTimeDisplay(value){return /^(?:[01]\d|2[0-3]):[0-5]\d$/.test(value||"")?value:"Pilih jam";}
+function rhTimeControl(name,value,scope,label){
+ const attr=scope==="content"?'data-content-field="'+txt(name)+'"':'name="'+txt(name)+'"';
+ return '<span class="rh-date-shell rh-time-shell"><span class="rh-date-visual" aria-hidden="true"><span class="rh-date-text">'+txt(rhTimeDisplay(value))+'</span><svg class="rh-date-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><input class="rh-date-native" type="time" '+attr+' value="'+txt(value||"")+'" aria-label="'+txt(label)+'" step="60"></span>';
+}
 function rhScheduleFields(label,dateField,timeField,date,time,scope){
- const attr=scope==="content"?'data-content-field="'+txt(timeField)+'"':'name="'+txt(timeField)+'"';
- return '<div class="rh-schedule-pair"><label class="field rh-date-field">Tanggal '+txt(label)+rhDateControl(dateField,date,scope,"Tanggal "+label)+'</label><label class="field">Jam '+txt(label)+' (WIB)<input type="time" '+attr+' value="'+txt(time||"")+'" aria-label="Jam '+txt(label)+' WIB"></label></div>';
+ const name=dateField==="date"?"Posting":"Shooting";
+ return '<div class="rh-schedule-pair"><label class="field rh-date-field"><span class="rh-schedule-label">Tanggal '+txt(name)+'</span>'+rhDateControl(dateField,date,scope,"Tanggal "+name)+'</label><label class="field rh-date-field"><span class="rh-schedule-label">Jam '+txt(name)+' (WIB)</span>'+rhTimeControl(timeField,time,scope,"Jam "+name+" WIB")+'</label></div>';
 }
 function rhUpdateDateVisual(input){
  const shell=input?.closest?.(".rh-date-shell"),value=shell?.querySelector(".rh-date-text");
- if(value)value.textContent=rhDateDisplay(input.value);
+ if(value)value.textContent=input.type==="time"?rhTimeDisplay(input.value):rhDateDisplay(input.value);
 }
 function rhSyncDateLabels(root){
- root?.querySelectorAll?.(".rh-date-shell input[type=date]").forEach(rhUpdateDateVisual);
+ root?.querySelectorAll?.(".rh-date-shell .rh-date-native").forEach(rhUpdateDateVisual);
 }
 function input(label,name,value,type,extra){
  if(type==="date")return '<label class="field rh-date-field">'+txt(label)+rhDateControl(name,value,"form",label)+'</label>';
