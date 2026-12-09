@@ -1283,6 +1283,32 @@ async function refreshTikTok(){
 function load(){for(const storage of [localStorage,sessionStorage]){try{const s=JSON.parse(storage.getItem(KEY));if(s&&Array.isArray(s.ideas)&&Array.isArray(s.brands)&&Array.isArray(s.assets))return s;}catch(e){}}return JSON.parse(JSON.stringify(initial));}
 var state=load(),page="dashboard",libTab="ideas",calendarOffset=0;
 var cloudAccess="checking",cloudSaveTimer=null,cloudBusy=false,cloudLastSaved=null;
+let cloudDirty=false,cloudEditVersion=0,cloudRenderPending=false,cloudRetryAt=0;
+function cloudNeedsUpload(local,remote){
+ if((Number(local.profile?.updated_at)||0)>(Number(remote.profile?.updated_at)||0))return true;
+ for(const group of ["ideas","assets","brands"]){
+  const rd=remote.deleted?.[group]||{},ld=local.deleted?.[group]||{};
+  for(const [id,at] of Object.entries(ld))if(Number(at)>(Number(rd[id])||0))return true;
+  const records=new Map((remote[group]||[]).map(x=>[x.id,x]));
+  for(const item of local[group]||[]){
+   const at=Number(item.updated_at)||0;
+   if(Object.prototype.hasOwnProperty.call(rd,item.id)&&at<=(Number(rd[item.id])||0))continue;
+   const other=records.get(item.id);
+   if(!other||at>(Number(other.updated_at)||0))return true;
+  }
+ }
+ return false;
+}
+function cloudRenderIfSafe(){
+ if(!cloudRenderPending)return;
+ if(document.getElementById("modal-layer")?.classList.contains("open")||document.querySelector(".tt-action-menu[open]"))return;
+ cloudRenderPending=false;render();
+}
+function cloudMerge(remote){
+ const old=JSON.stringify(state);
+ state=mergeClientWorkspace(state,remote);
+ if(JSON.stringify(state)!==old){writeLocal();cloudRenderPending=true;cloudRenderIfSafe();}
+}
 function ensureDeleted(doc){
  if(!doc.deleted||typeof doc.deleted!=="object")doc.deleted={};
  for(const k of ["ideas","assets","brands"])if(!doc.deleted[k]||typeof doc.deleted[k]!=="object")doc.deleted[k]={};
@@ -1299,7 +1325,7 @@ function mergeClientWorkspace(local,remote){
    for(const item of other[group]||[])if(item?.id)records.set(item.id,item);
    for(const item of src[group]||[]){
      if(!item?.id)continue;const prev=records.get(item.id);
-     if(!prev||(Number(item.updated_at)||0)>=(Number(prev.updated_at)||0))records.set(item.id,item);
+     if(!prev||(Number(item.updated_at)||0)>(Number(prev.updated_at)||0))records.set(item.id,item);
    }
    out[group]=[...records.values()].filter(x=>!Object.prototype.hasOwnProperty.call(del,x.id)||(Number(x.updated_at)||0)>(Number(del[x.id])||0));
    out.deleted[group]=del;
@@ -1330,50 +1356,56 @@ function notice(message,kind){
 function save(){
  ensureDeleted(state);
  if(!writeLocal())throw new Error("Browser menolak menyimpan data. Konten masih ada di formulir; salin dulu sebelum menutupnya.");
+ cloudDirty=true;cloudEditVersion++;
  if(cloudAccess==="ok"||cloudAccess==="saving")scheduleCloudSave();
- else notice(rhStorageTier==="session"?"Konten tersimpan sementara pada tab ini. Jangan tutup browser sebelum menyalin data.":"Konten tersimpan di perangkat ini.",rhStorageTier==="session"?"warn":"ok");
+ else notice(rhStorageTier==="session"?"Konten tersimpan sementara pada tab ini. Jangan tutup browser sebelum menyalin data.":"Konten tersimpan di perangkat ini; sinkronisasi cloud akan dicoba kembali.",rhStorageTier==="session"?"warn":"ok");
 }
 function scheduleCloudSave(){
- if(cloudAccess!=="ok"&&cloudAccess!=="saving")return;
- cloudAccess="saving";
+ if(!cloudDirty||cloudAccess==="checking"||cloudAccess==="local")return;
  clearTimeout(cloudSaveTimer);
  cloudSaveTimer=setTimeout(()=>{syncCloudWorkspace().catch(e=>console.error("Cloud sync failed",e));},450);
 }
-async function loadCloudWorkspace(){
+async function loadCloudWorkspace(force=false){
+ if(cloudBusy||(!force&&Date.now()<cloudRetryAt))return;
+ if(cloudDirty&&cloudAccess==="ok"){await syncCloudWorkspace();return;}
+ cloudBusy=true;
  try{
-   const r=await fetch("/api/workspace",{credentials:"same-origin",cache:"no-store"});
-   if(r.status===401){cloudAccess="local";if(page!=="dashboard")render();return;}
+   const url="/api/workspace"+(cloudLastSaved&&!cloudDirty?"?since="+encodeURIComponent(cloudLastSaved):"");
+   const r=await fetch(url,{credentials:"same-origin",cache:"no-store"});
+   if(r.status===401){cloudAccess="local";cloudRetryAt=Date.now()+30000;return;}
    if(!r.ok)throw new Error("Cloudflare "+r.status);
    const j=await r.json();
    if(!j.ok)throw new Error(j.error||"Cloudflare gagal membaca workspace");
-   cloudAccess="ok";cloudLastSaved=j.saved_at||null;
-   state=mergeClientWorkspace(state,j.workspace);
-   if(!writeLocal())notice("Data cloud terbaca, tetapi browser tidak bisa menyimpan salinan lokal.","warn");
-   render();
-   scheduleCloudSave(); // Migrate legacy local records to the server, preserving existing cloud records.
- }catch(e){
-   cloudAccess="local";console.warn("Workspace cloud unavailable:",e);
-   if(page!=="dashboard")render();
- }
+   cloudAccess="ok";cloudRetryAt=0;cloudLastSaved=j.saved_at||null;
+   if(!j.unchanged){
+    cloudDirty=cloudDirty||cloudNeedsUpload(state,j.workspace);
+    cloudMerge(j.workspace);
+    if(!writeLocal())notice("Data cloud terbaca, tetapi browser tidak bisa menyimpan salinan lokal.","warn");
+   }
+ }catch(e){cloudAccess="local";cloudRetryAt=Date.now()+10000;console.warn("Workspace cloud unavailable:",e);}
+ finally{cloudBusy=false;if(cloudDirty&&cloudAccess==="ok")scheduleCloudSave();cloudRenderIfSafe();}
 }
 async function syncCloudWorkspace(){
+ if(!cloudDirty)return;
  if(cloudBusy){scheduleCloudSave();return;}
  if(cloudAccess!=="ok"&&cloudAccess!=="saving")return;
- cloudBusy=true;cloudAccess="saving";
+ clearTimeout(cloudSaveTimer);cloudBusy=true;cloudAccess="saving";
+ const version=cloudEditVersion;
  try{
    const r=await fetch("/api/workspace",{method:"PUT",headers:{"content-type":"application/json"},credentials:"same-origin",body:JSON.stringify({workspace:state})});
-   if(r.status===401){cloudAccess="local";notice("Konten tersimpan di perangkat ini.","warn");return;}
+   if(r.status===401){cloudAccess="local";cloudRetryAt=Date.now()+30000;notice("Konten tersimpan di perangkat ini. Otorisasi cloud diperlukan.","warn");return;}
    const j=await r.json();
    if(!r.ok||!j.ok)throw new Error(j.error||"Server gagal menyimpan");
-   state=mergeClientWorkspace(state,j.workspace); // Do not discard local changes made during the request.
-   writeLocal();cloudLastSaved=j.saved_at;cloudAccess="ok";
-   notice("Konten berhasil tersimpan di Cloudflare.","ok");
- }catch(e){
-   cloudAccess="local";notice("Simpan cloud gagal. Salinan tetap ada di perangkat ini: "+e.message,"warn");
- }finally{
-   cloudBusy=false;
-   if(page!=="dashboard"&&!document.getElementById("modal-layer")?.classList.contains("open"))render();
- }
+   cloudMerge(j.workspace);
+   writeLocal();cloudLastSaved=j.saved_at;cloudAccess="ok";cloudRetryAt=0;
+   cloudDirty=cloudEditVersion!==version;
+   if(!cloudDirty)notice("Konten berhasil tersimpan di Cloudflare.","ok");
+ }catch(e){cloudAccess="local";cloudRetryAt=Date.now()+10000;notice("Simpan cloud gagal. Salinan tetap ada di perangkat ini: "+e.message,"warn");}
+ finally{cloudBusy=false;if(cloudDirty&&cloudAccess==="ok")scheduleCloudSave();cloudRenderIfSafe();}
+}
+async function cloudPoll(force=false){
+ if(document.visibilityState!=="visible")return;
+ cloudRenderIfSafe();await loadCloudWorkspace(force);
 }
 
 function esc(v){return String(v==null?"":v).replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];});}
@@ -2540,13 +2572,13 @@ musicImportInput?.addEventListener("change",async()=>{
 });
 cleanupLocalReferences();setInterval(cleanupLocalReferences,60000);
 setInterval(updateLiveIndicator,1000);
-// This checks the Cloudflare snapshot every 10 s; TikTok API refresh is handled by server cron every minute.
-setInterval(()=>{
- if(page==="dashboard"&&document.visibilityState==="visible")loadTikTok();
-},10000);
+// Active device polling; the server deduplicates TikTok refreshes across devices.
+setInterval(()=>{if(document.visibilityState==="visible")loadTikTok();},5000);
+setInterval(()=>{cloudPoll();},3000);
 document.addEventListener("visibilitychange",()=>{
- if(document.visibilityState==="visible"&&page==="dashboard")loadTikTok();
+ if(document.visibilityState==="visible"){loadTikTok();cloudPoll(true);}
 });
+window.addEventListener("online",()=>{cloudPoll(true);if(document.visibilityState==="visible")loadTikTok();});
 
 render();
 loadTikTok();

@@ -266,18 +266,26 @@ export class TikTokStore {
         const lastSuccess=Date.parse(latest?.synced_at||"")||0;
         const lastAttempt=Number(await s.get("last-sync-attempt")||0);
         const now=Date.now();
-        if(now-lastSuccess<55000||now-lastAttempt<55000)return json({queued:false,reason:"fresh_or_throttled"});
-        await s.put("last-sync-attempt",now);
-        if(!this.syncing){
-          this.syncing=this.performSync().catch(async error=>{
+        const active=url.searchParams.get("active")==="1";
+        const interval=active?4500:55000;
+        const lastError=await s.get("last-error");
+        const errorAt=Date.parse(lastError?.at||"")||0;
+        const errorDelay=/429|rate_limit/i.test(lastError?.message||"")?60000:30000;
+        const videoErrorAt=latest?.video_error?lastSuccess:0;
+        if(this.syncing){if(active)await this.syncing;return json({queued:false,reason:"in_progress"});}
+        if((!active&&now-lastSuccess<interval)||now-lastAttempt<interval||now-errorAt<errorDelay||now-videoErrorAt<(/429|rate_limit/i.test(latest?.video_error||"")?60000:30000))return json({queued:false,reason:"fresh_or_throttled"});
+        this.syncing=(async()=>{
+          await s.put("last-sync-attempt",now);
+          try{return await this.performSync();}catch(error){
             await s.put("last-error",{message:String(error?.message||error).slice(0,140),at:new Date().toISOString()});
-          }).finally(()=>{this.syncing=null;});
-          this.ctx.waitUntil(this.syncing);
-        }
+            return {ok:false};
+          }
+        })().finally(()=>{this.syncing=null;});
+        if(active)await this.syncing;else this.ctx.waitUntil(this.syncing);
         return json({queued:true});
       }
       if(path==="/internal/sync"&&req.method==="POST"){
-        if(this.syncing)return await this.syncing;
+        if(this.syncing){const result=await this.syncing;return result instanceof Response?result:json(result||{ok:false},result?.ok?200:502);}
         this.syncing=this.performSync().then(res=>json(res)).catch(async e=>{await s.put("last-error",{message:String(e.message||e).slice(0,140),at:new Date().toISOString()});return json({ok:false,error:String(e.message||e).slice(0,140)},502);}).finally(()=>{this.syncing=null;});
         return await this.syncing;
       }
@@ -403,8 +411,10 @@ export class TikTokStore {
       if(path==="/internal/push/subscription"&&req.method==="DELETE"){const body=await readBody(req);if(typeof body.endpoint==="string")await s.delete("schedule-push-sub:"+await pushHash(body.endpoint));return json({ok:true});}
       if(path==="/internal/push/tick"&&req.method==="POST"){if(!this.pushing)this.pushing=runSchedulePush(s).finally(()=>this.pushing=null);await this.pushing;return json({ok:true});}
       if(path==="/internal/workspace"&&req.method==="GET"){
+        const savedAt=await s.get("workspace-saved-at")||null;
+        if(savedAt&&url.searchParams.get("since")===savedAt)return json({ok:true,unchanged:true,saved_at:savedAt});
         const stored=await s.get("workspace");
-        return json({ok:true,workspace:normalizedWorkspace(stored),saved_at:await s.get("workspace-saved-at")||null});
+        return json({ok:true,workspace:normalizedWorkspace(stored),saved_at:savedAt});
       }
       if(path==="/internal/workspace"&&req.method==="PUT"){
         const len=Number(req.headers.get("content-length")||0);
@@ -413,13 +423,16 @@ export class TikTokStore {
         if(raw.length>900000)return json({error:"workspace_too_large"},413);
         let parsed;
         try{parsed=JSON.parse(raw);}catch{return json({error:"invalid_json"},400);}
-        const merged=mergeWorkspace(await s.get("workspace"),parsed?.workspace);
-        const serialized=JSON.stringify(merged);
-        if(serialized.length>900000)return json({error:"workspace_too_large"},413);
-        const savedAt=new Date().toISOString();
-        await s.put("workspace",merged);
-        await s.put("workspace-saved-at",savedAt);
-        return json({ok:true,workspace:merged,saved_at:savedAt});
+        return await s.transaction(async tx=>{
+          const merged=mergeWorkspace(await tx.get("workspace"),parsed?.workspace);
+          const serialized=JSON.stringify(merged);
+          if(serialized.length>900000)return json({error:"workspace_too_large"},413);
+          const prior=Date.parse(await tx.get("workspace-saved-at")||"")||0;
+          const savedAt=new Date(Math.max(Date.now(),prior+1)).toISOString();
+          await tx.put("workspace",merged);
+          await tx.put("workspace-saved-at",savedAt);
+          return json({ok:true,workspace:merged,saved_at:savedAt});
+        });
       }
       if(path==="/internal/status"){
         const acct=await s.get("account"),latest=await s.get("latest"),history=await s.get("history")||[],lastError=await s.get("last-error");
@@ -451,8 +464,10 @@ export class TikTokStore {
     if(snapshot.followers===null)throw Error("TikTok tidak memberi akses user.info.stats; periksa persetujuan scope");
     await s.put("latest",snapshot);
     const hist=await s.get("history")||[];
-    hist.push({at:snapshot.synced_at,followers:snapshot.followers,likes:snapshot.likes,video_count:snapshot.video_count,recent_views:videos.length?snapshot.recent_views:null});
-    const cutoff=Date.now()-180*24*3600*1000;await s.put("history",hist.filter(x=>new Date(x.at).getTime()>cutoff).slice(-740));
+    if(!hist.length||Date.now()-Date.parse(hist[hist.length-1].at)>=60000){
+      hist.push({at:snapshot.synced_at,followers:snapshot.followers,likes:snapshot.likes,video_count:snapshot.video_count,recent_views:videos.length?snapshot.recent_views:null});
+      const cutoff=Date.now()-180*24*3600*1000;await s.put("history",hist.filter(x=>new Date(x.at).getTime()>cutoff).slice(-740));
+    }
     await s.delete("last-error");
     return {ok:true,synced_at:snapshot.synced_at};
   }
@@ -548,16 +563,15 @@ export default {
     // Read-only TikTok profile snapshots are shared across the owner's devices.
     // Never expose the account's access/refresh tokens, raw video list or internal errors.
     if(path==="/api/tiktok/status"&&req.method==="GET"){
+      const owner=await isOwner(req,env);
+      if(owner)await proxy(env,"/internal/sync-if-stale?active=1",{method:"POST"}).catch(e=>console.error("active_sync_request_failed",String(e?.message||e)));
       const r=await proxy(env,"/internal/status");
       if(!r.ok)return json({error:"status_unavailable"},502);
       const data=await r.json();
-      // Stale snapshot: schedule at most one backend refresh per minute.
-      // Durable Object throttles concurrent visitors and cron invocations.
       const lastSync=Date.parse(data.latest?.synced_at||"")||0;
-      if(data.connected&&Date.now()-lastSync>=55000){
+      if(!owner&&data.connected&&Date.now()-lastSync>=55000){
         ctx.waitUntil(proxy(env,"/internal/sync-if-stale",{method:"POST"}).catch(e=>console.error("stale_sync_request_failed",String(e?.message||e))));
       }
-      const owner=await isOwner(req,env);
       if(owner)return json({...data,owner_session:true,read_only:false});
       const raw=data.latest;
       const publicLatest=raw?{
@@ -612,7 +626,8 @@ export default {
     }
     if(path==="/api/workspace"&&["GET","PUT"].includes(req.method)){
       if(!await isOwner(req,env))return json({error:"owner_authorization_required"},401);
-      const r=await proxy(env,"/internal/workspace",{
+      const since=url.searchParams.get("since");
+      const r=await proxy(env,"/internal/workspace"+(req.method==="GET"&&since?"?since="+encodeURIComponent(since):""),{
         method:req.method,
         headers:{"content-type":"application/json"},
         ...(req.method==="PUT"?{body:await req.text()}:{})
