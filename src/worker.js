@@ -1,3 +1,4 @@
+import { encryptWebPush, vapidAuthorization } from "./webpush.js";
 import { motivationDue } from "./motivation.js";
 
 const TIKTOK_AUTH = "https://www.tiktok.com/v2/auth/authorize/";
@@ -195,26 +196,33 @@ async function pushKey(storage){
 }
 async function pushHash(value){return b64(new Uint8Array(await crypto.subtle.digest("SHA-256",pushText.encode(value))));}
 function pushValidSub(sub){if(!sub||typeof sub.endpoint!=="string"||!pushEndpoint(sub.endpoint))return false;try{return pushDecode(sub.keys.p256dh).length===65&&pushDecode(sub.keys.auth).length===16;}catch{return false;}}
-async function pushDerive(secret,salt,info,length){const key=await crypto.subtle.importKey("raw",secret,"HKDF",false,["deriveBits"]);return new Uint8Array(await crypto.subtle.deriveBits({name:"HKDF",hash:"SHA-256",salt,info},key,length*8));}
+function pushStageError(stage,error){
+ const name=String(error?.name||"Error").replace(/[^A-Za-z0-9_]/g,"").slice(0,30);
+ const raw=String(error?.message||"");
+ let detail="";
+ if(/network connection lost|fetch failed|connection reset|socket hang up/i.test(raw))detail="network_connection_lost";
+ else if(/timeout|timed out|abort/i.test(raw))detail="timeout";
+ else if(/not supported|not implemented|unsupported/i.test(raw))detail="unsupported_operation";
+ else if(/key|curve|point|signature/i.test(raw))detail="invalid_key_or_signature";
+ else if(/redirect/i.test(raw))detail="unexpected_redirect";
+ else if(/limit|quota|too many/i.test(raw))detail="runtime_limit";
+ return {status:0,reason:stage+"_"+(detail||name)};
+}
 async function sendSchedulePush(key,subscription,payload,subject){
- const ua=pushDecode(subscription.keys.p256dh),auth=pushDecode(subscription.keys.auth);
- const uaKey=await crypto.subtle.importKey("raw",ua,{name:"ECDH",namedCurve:"P-256"},false,[]);
- const pair=await crypto.subtle.generateKey({name:"ECDH",namedCurve:"P-256"},true,["deriveBits"]);
- const pub=new Uint8Array(await crypto.subtle.exportKey("raw",pair.publicKey));
- const shared=new Uint8Array(await crypto.subtle.deriveBits({name:"ECDH",public:uaKey},pair.privateKey,256));
- const ikm=await pushDerive(shared,auth,pushConcat(pushText.encode("WebPush: info\0"),ua,pub),32);
- const salt=crypto.getRandomValues(new Uint8Array(16));
- const cek=await pushDerive(ikm,salt,pushText.encode("Content-Encoding: aes128gcm\0"),16);
- const iv=await pushDerive(ikm,salt,pushText.encode("Content-Encoding: nonce\0"),12);
- const aes=await crypto.subtle.importKey("raw",cek,"AES-GCM",false,["encrypt"]);
- const encrypted=new Uint8Array(await crypto.subtle.encrypt({name:"AES-GCM",iv,tagLength:128},aes,pushConcat(pushText.encode(JSON.stringify(payload)),new Uint8Array([2]))));
- const header=new Uint8Array(21);header.set(salt);new DataView(header.buffer).setUint32(16,4096);header[20]=pub.length;
- const unsigned=b64(pushText.encode(JSON.stringify({typ:"JWT",alg:"ES256"})))+"."+b64(pushText.encode(JSON.stringify({aud:new URL(subscription.endpoint).origin,exp:Math.floor(Date.now()/1000)+12*3600,sub:subject})));
- const signKey=await crypto.subtle.importKey("jwk",key.privateJwk,{name:"ECDSA",namedCurve:"P-256"},false,["sign"]);
- const sig=b64(new Uint8Array(await crypto.subtle.sign({name:"ECDSA",hash:"SHA-256"},signKey,pushText.encode(unsigned))));
- const response=await fetch(subscription.endpoint,{method:"POST",redirect:"error",headers:{Authorization:"vapid t="+unsigned+"."+sig+", k="+key.publicKey,"Content-Encoding":"aes128gcm","Content-Type":"application/octet-stream",TTL:String(Math.max(60,Math.min(3600,Number(payload.ttl)||3600))),Urgency:"high"},body:pushConcat(header,pub,encrypted)});
+ let encrypted,authorization;
+ try{encrypted=encryptWebPush(subscription,{title:payload.title,body:payload.body,tag:payload.tag});}
+ catch(e){const result=pushStageError("encryption",e);console.warn("push_stage",result.reason);return result;}
+ try{authorization=vapidAuthorization(key,subscription.endpoint,subject);}
+ catch(e){const result=pushStageError("vapid",e);console.warn("push_stage",result.reason);return result;}
+ let response;
+ try{
+  response=await fetch(subscription.endpoint,{method:"POST",redirect:"manual",signal:AbortSignal.timeout(15000),headers:{Authorization:authorization,"Content-Encoding":"aes128gcm","Content-Type":"application/octet-stream",TTL:String(Math.max(60,Math.min(3600,Number(payload.ttl)||3600))),Urgency:"high"},body:new Uint8Array(encrypted)});
+ }catch(e){const result=pushStageError("connection",e);console.warn("push_stage",result.reason);return result;}
  let reason="";
- if(!response.ok){try{const err=await response.json();const code=err.reason||err.error?.status||err.error?.code||err.code||"";if(typeof code==="string"&&/^[A-Za-z0-9_. -]{1,100}$/.test(code))reason=code;}catch{}}
+ if(!response.ok){
+  try{const err=await response.json();const code=err.reason||err.error?.status||err.error?.code||err.code||"";if(typeof code==="string"&&/^[A-Za-z0-9_. -]{1,100}$/.test(code))reason=code;}catch{}
+ }
+ if(response.status>=300&&response.status<400&&!reason)reason="unexpected_redirect";
  return {status:response.status,reason};
 }
 function safePushResult(result){return {status:Number(result?.status)||0,reason:String(result?.reason||"").slice(0,100),at:new Date().toISOString()};}

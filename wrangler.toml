@@ -1,6 +1,7 @@
 name = "ikoyyypersonalbrand"
 main = "./src/worker.js"
 compatibility_date = "2026-11-24"
+compatibility_flags = ["nodejs_compat"]
 workers_dev = true
 keep_vars = true
 

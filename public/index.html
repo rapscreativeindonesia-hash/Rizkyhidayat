@@ -2571,7 +2571,7 @@ async function rhTestPush(){
   await rhPushAPI("subscription","POST",{subscription:sub.toJSON()});
   const result=await rhPushAPI("test","POST",{endpoint:sub.endpoint});
   if(result.expired){await sub.unsubscribe();rhPushEnabled=false;rhPushPaint();throw Error("Langganan perangkat sudah kedaluwarsa. Aktifkan kembali notifikasi.");}
-  if(!result.accepted)throw Error("Layanan push menolak pengiriman: HTTP "+result.status+(result.reason?" · "+result.reason:"")+".");
+  if(!result.accepted)throw Error(result.status===0?"Pengiriman belum mencapai layanan push: "+(result.reason||"unknown_error")+".":"Layanan push menolak pengiriman: HTTP "+result.status+(result.reason?" · "+result.reason:"")+".");
   close();notice("Tes diterima layanan push (HTTP "+result.status+"). Cek banner atau Pusat Notifikasi.","ok");
  }catch(e){alert(e.message);}finally{rhPushBusy=false;}
 }
