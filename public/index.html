@@ -1226,6 +1226,11 @@ body.rh-modal-locked{position:fixed!important;width:100%!important;left:0;right:
 .music-widget .rh-music-signature{display:block;width:77%;height:77%;object-fit:contain;object-position:center;filter:brightness(0) invert(1) drop-shadow(0 1px 2px #0008);user-select:none;pointer-events:none}
 @media(prefers-reduced-motion:reduce){.music-widget .rh-wave-band,.music-widget .rh-wave-ribbon,.music-widget.is-playing .music-disc{animation:none}}
 
+/* Icon-only notification control, keep active state visible. */
+.tt-profile-header .rh-push-button{position:relative;display:inline-grid;place-items:center;flex:0 0 34px;width:34px;height:34px;min-width:34px;min-height:34px;padding:0;gap:0;border-radius:10px}
+.rh-push-button #rh-push-label[hidden]{display:none!important}
+.rh-push-button[aria-pressed="true"]{color:#c0e2ef;border-color:#6e9baa;background:#254352}
+.rh-push-button[aria-pressed="true"]::after{content:"";position:absolute;width:6px;height:6px;right:5px;top:5px;border-radius:50%;background:#a5d9be;box-shadow:0 0 0 2px #254352}
 </style>
 </head>
 <body>
@@ -1576,7 +1581,7 @@ function dashboard(){
  const oauthInfo=oauthErr&&oauthErr!=="connected"?'<div class="tt-disclaimer">'+txt(errorMessages[oauthErr]||"Terjadi kendala otorisasi.")+'</div>':"";
  return '<div class="tt-dashboard tt-fade"><section class="tt-panel" aria-label="TikTok Performance Center">'+
  '<div class="tt-profile-row tt-profile-header"><div class="tt-identity">'+pic+'<div class="tt-profile-copy"><h3>'+txt(username)+'</h3><a class="tt-profile-link" href="https://www.tiktok.com/@ikyhdyat" target="_blank" rel="noopener noreferrer">tiktok.com/@ikyhdyat</a></div></div>'+ 
- '<div class="tt-head-right"><button type="button" class="button rh-push-button" data-action="enable-schedule-push" aria-label="Aktifkan atau nonaktifkan notifikasi jadwal" title="Motivasi 6 kali sehari · Shooting H-15 jam · Posting H-5 jam dan H-10 menit"><svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="1.7" fill="none" aria-hidden="true"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9M10 21h4"/></svg><span id="rh-push-label">Notifikasi</span></button><time class="tt-date" datetime="'+today()+'">'+new Date().toLocaleDateString("id-ID",{timeZone:"Asia/Jakarta",weekday:"long",day:"numeric",month:"short",year:"numeric"})+'</time><div class="tt-actions">'+actionMenu+'</div></div></div>'+ 
+ '<div class="tt-head-right"><button type="button" class="button rh-push-button" data-action="enable-schedule-push" aria-pressed="false" aria-label="Aktifkan notifikasi jadwal" title="Motivasi 6 kali sehari · Shooting H-15 jam · Posting H-5 jam dan H-10 menit"><svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="1.7" fill="none" aria-hidden="true"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9M10 21h4"/></svg><span id="rh-push-label" hidden>Notifikasi</span></button><time class="tt-date" datetime="'+today()+'">'+new Date().toLocaleDateString("id-ID",{timeZone:"Asia/Jakarta",weekday:"long",day:"numeric",month:"short",year:"numeric"})+'</time><div class="tt-actions">'+actionMenu+'</div></div></div>'+ 
  '<div class="tt-metrics">'+
  '<div class="tt-metric"><div class="tt-metric-label">Followers</div><div class="tt-metric-value">'+follower+'</div><div class="tt-metric-note">'+(allZero?'Belum ada data valid':connected?'Statistik akun':'Belum tersedia')+'</div></div>'+
  '<div class="tt-metric"><div class="tt-metric-label">Total Likes</div><div class="tt-metric-value">'+likes+'</div><div class="tt-metric-note">'+(allZero?'Belum ada data valid':'Statistik akun TikTok')+'</div></div>'+
@@ -2528,7 +2533,7 @@ function initMusic(){
 }
 
 let rhPushReg=null,rhPushEnabled=false,rhPushBusy=false;
-function rhPushPaint(){const el=document.getElementById("rh-push-label");if(el)el.textContent=rhPushEnabled?"Notifikasi aktif":"Notifikasi";}
+function rhPushPaint(){const el=document.getElementById("rh-push-label");if(!el)return;el.textContent=rhPushEnabled?"Notifikasi aktif":"Notifikasi";const button=el.closest("button");if(button){button.setAttribute("aria-pressed",String(rhPushEnabled));button.setAttribute("aria-label",rhPushEnabled?"Notifikasi aktif — nonaktifkan":"Aktifkan notifikasi");button.title=(rhPushEnabled?"Notifikasi aktif":"Notifikasi belum aktif")+" · Motivasi 6 kali sehari · Shooting H-15 jam · Posting H-5 jam dan H-10 menit";}}
 async function rhInitPush(){
  if(!("serviceWorker" in navigator)||!("PushManager" in window)||!("Notification" in window))return;
  try{await navigator.serviceWorker.register("/sw.js",{scope:"/"});rhPushReg=await navigator.serviceWorker.ready;const sub=await rhPushReg.pushManager.getSubscription();if(sub&&Notification.permission==="granted"){await rhPushAPI("subscription","POST",{subscription:sub.toJSON()});rhPushEnabled=true;}rhPushPaint();}catch(e){console.warn("Notifikasi belum siap",e);}
