@@ -1246,17 +1246,28 @@ function rhScheduleDone(item,kind){
  if(kind==="Posting")return !!item.published_url||saved?.checked===true;
  return !!(item.shots?.length&&item.shots.every(x=>x.checked===true))||saved?.checked===true||rhScheduleDone(item,"Posting");
 }
+function rhScheduleArchived(item,kind,now=Date.now()){
+ if(item.workspace_kind==="idea"&&!item.brand_id)return false;
+ const shooting=kind==="Shooting";
+ const at=rhScheduleTime(shooting?item.shoot_date:item.date,shooting?item.shoot_time:item.post_time,true);
+ return Number.isFinite(at)&&now>at;
+}
+function rhArchiveEntries(item,now=Date.now()){
+ return ["Shooting","Posting"].filter(kind=>rhScheduleArchived(item,kind,now));
+}
 function rhArchiveReason(item,now=Date.now()){
  if(item.workspace_kind==="idea"&&!item.brand_id)return "";
  const post=rhScheduleTime(item.date,item.post_time,true);
- if(Number.isFinite(post)&&now>post)return rhScheduleDone(item,"Posting")?"Posting selesai":"Jadwal posting lewat";
  const shoot=rhScheduleTime(item.shoot_date,item.shoot_time,true);
- if(Number.isFinite(shoot)&&now>shoot&&!rhScheduleDone(item,"Shooting"))return "Jadwal shooting lewat";
+ // Archive a complete content record only when every scheduled phase has passed.
+ if((Number.isFinite(post)&&now<=post)||(Number.isFinite(shoot)&&now<=shoot))return "";
+ if(Number.isFinite(post))return rhScheduleDone(item,"Posting")?"Posting selesai":"Jadwal posting lewat";
+ if(Number.isFinite(shoot))return rhScheduleDone(item,"Shooting")?"Shooting selesai":"Jadwal shooting lewat";
  return "";
 }
 
 let rhArchiveOpen=false;
-function rhArchivedContent(){return state.ideas.filter(x=>workspaceKind(x)!=="idea"&&rhArchiveReason(x));}
+function rhArchivedContent(){return state.ideas.filter(x=>workspaceKind(x)!=="idea"&&rhArchiveEntries(x).length);}
 function rhScheduleLabel(date,time){return fmt(date)+(time?" · "+time+" WIB":"");}
 
 function deadlineKey(label,date){return label+"|"+date;}
@@ -1267,7 +1278,7 @@ function workspaceEvents(){
   if(!/^\d{4}-\d{2}-\d{2}$/.test(date||""))return;
   const key=deadlineKey(label,date),saved=(item.deadline_checks||[]).find(x=>x.id===key);
   const defaultDone=action==="edit-brand"?item.status==="Selesai":label.endsWith("Posting")?!!item.published_url:label.endsWith("Shooting")&&item.shots?.length>0&&item.shots.every(x=>x.checked===true);
-  events.push({id:item.id,date,time,archived:action==="edit-content"&&!!rhArchiveReason(item),type,label,title:item.title||item.name||"Tanpa judul",platform:item.platform||"",action,key,checked:saved?saved.checked===true:!!defaultDone});
+  events.push({id:item.id,date,time,archived:action==="edit-content"&&rhScheduleArchived(item,label.endsWith("Shooting")?"Shooting":"Posting"),type,label,title:item.title||item.name||"Tanpa judul",platform:item.platform||"",action,key,checked:saved?saved.checked===true:!!defaultDone});
  }
  for(const item of state.ideas){
   const kind=workspaceKind(item),label=kind==="idea"?"Ide":kind==="collaboration"?"Collaboration":"Content",action=kind==="idea"?"edit-idea":"edit-content";
@@ -1361,18 +1372,18 @@ function assetCard(x){return '<div class="panel"><div class="itemtop"><h3>'+txt(
 function ideas(){return '<div class="toolbar"><div class="buttons">'+btn("Ide Konten","tab-ideas",libTab==="ideas"?"primary":"")+btn("Library Aset","tab-assets",libTab==="assets"?"primary":"")+'</div>'+btn(libTab==="ideas"?"+ Tambah Ide":"+ Tambah Aset",libTab==="ideas"?"new-idea":"new-asset","primary")+'</div>'+
 (libTab==="ideas"?'<div class="grid cols3">'+(ownIdeas().length?ownIdeas().map(ideaCard).join(""):'<div style="grid-column:1/-1">'+empty("Belum ada ide. Klik Tambah Ide untuk membuat ide pertama, melengkapi hook, dan menjadwalkannya.")+'</div>')+'</div>':'<div class="grid cols3">'+(state.assets.length?state.assets.map(assetCard).join(""):'<div style="grid-column:1/-1">'+empty("Library masih kosong. Simpan link referensi, folder footage, atau file produksi agar mudah ditemukan.")+'</div>')+'</div>');}
 function calendarDayDetails(date){
- const events=workspaceEvents().filter(x=>x.date===date);
+ const events=workspaceEvents().filter(x=>x.date===date&&!x.archived);
  const rows=events.map(x=>{
   const item=(x.action==="edit-brand"?state.brands:state.ideas).find(v=>v.id===x.id)||{};
   const progress=x.action==="edit-brand"?{done:(item.deliverables_checklist||[]).filter(v=>v.checked).length,total:(item.deliverables_checklist||[]).length}:rhContentCompletion(item);
-  return '<article class="rh-calendar-detail-card"><strong>'+txt(x.title)+'</strong><p>'+txt(x.label)+(x.time?' · '+txt(x.time)+' WIB':"")+(x.archived?' · Arsip':"")+(x.platform?' · '+txt(x.platform):"")+'</p><p>'+txt(x.checked?"Selesai":date<today()?"Terlambat":"Belum selesai")+(progress.total?" · Checklist "+progress.done+"/"+progress.total:"")+'</p>'+(x.description?'<p>'+txt(x.description)+'</p>':"")+(item.hook?'<p>Hook: '+txt(item.hook)+'</p>':"")+(item.notes?'<p>'+txt(item.notes)+'</p>':"")+'<div class="buttons">'+btn("Buka detail",x.action,"primary",'data-id="'+txt(x.id)+'"')+btn(x.checked?"Batalkan selesai":"Tandai selesai","calendar-deadline-toggle","",'data-id="'+txt(x.id)+'" data-source="'+txt(x.action)+'" data-key="'+txt(x.key)+'" data-date="'+txt(date)+'"')+'</div></article>';
+  return '<article class="rh-calendar-detail-card"><strong>'+txt(x.title)+'</strong><p>'+txt(x.label)+(x.time?' · '+txt(x.time)+' WIB':"")+(x.platform?' · '+txt(x.platform):"")+'</p><p>'+txt(x.checked?"Selesai":date<today()?"Terlambat":"Belum selesai")+(progress.total?" · Checklist "+progress.done+"/"+progress.total:"")+'</p>'+(x.description?'<p>'+txt(x.description)+'</p>':"")+(item.hook?'<p>Hook: '+txt(item.hook)+'</p>':"")+(item.notes?'<p>'+txt(item.notes)+'</p>':"")+'<div class="buttons">'+btn("Buka detail",x.action,"primary",'data-id="'+txt(x.id)+'"')+btn(x.checked?"Batalkan selesai":"Tandai selesai","calendar-deadline-toggle","",'data-id="'+txt(x.id)+'" data-source="'+txt(x.action)+'" data-key="'+txt(x.key)+'" data-date="'+txt(date)+'"')+'</div></article>';
  }).join("");
  modal("Jadwal · "+fmt(date),'<div class="rh-calendar-detail">'+(rows||empty("Tidak ada jadwal pada tanggal ini."))+'<div class="buttons">'+btn("+ Content","calendar-add-content","primary",'data-date="'+txt(date)+'"')+btn("+ Ide","calendar-add-idea","",'data-date="'+txt(date)+'"')+'</div></div>');
 }
-function calendar(embedded=false){const events=workspaceEvents();var d=new Date(today()+"T12:00:00");d.setDate(1);d.setMonth(d.getMonth()+calendarOffset);var y=d.getFullYear(),m=d.getMonth(),start=(d.getDay()+6)%7,days=new Date(y,m+1,0).getDate(),cells=Math.ceil((start+days)/7)*7;
+function calendar(embedded=false){const events=workspaceEvents().filter(x=>!x.archived);var d=new Date(today()+"T12:00:00");d.setDate(1);d.setMonth(d.getMonth()+calendarOffset);var y=d.getFullYear(),m=d.getMonth(),start=(d.getDay()+6)%7,days=new Date(y,m+1,0).getDate(),cells=Math.ceil((start+days)/7)*7;
 var out='<section class="panel rh-calendar-panel">'+(embedded?'<h3 class="rh-dashboard-calendar-title">Konten Kalender</h3>':"")+'<div class="monthline"><div class="buttons">'+btn("‹","prev-month")+ '<h3 style="padding:9px 8px">'+d.toLocaleDateString("id-ID",{month:"long",year:"numeric"})+'</h3>'+btn("›","next-month")+'</div>'+btn("+ Tambah Konten","new-content","primary")+'</div><div class="calendar">';
 ["Sen","Sel","Rab","Kam","Jum","Sab","Min"].forEach(function(w){out+='<div class="dayname">'+w+'</div>';});
-for(var i=0;i<cells;i++){var day=i-start+1;var dateStr=y+"-"+String(m+1).padStart(2,"0")+"-"+String(day).padStart(2,"0");var valid=day>0&&day<=days;var matches=valid?events.filter(x=>x.date===dateStr):[];out+='<div class="day '+(!valid?"out ":"")+(dateStr===today()?"today":"")+'" '+(valid?'data-action="date-click" data-date="'+dateStr+'"':'')+'><span class="daynum">'+(valid?day:"")+'</span>'+matches.map(function(x){return '<button type="button" class="event rh-calendar-event'+(x.checked?" is-done":"")+'" data-action="'+txt(x.action)+'" data-id="'+txt(x.id)+'" data-kind="'+txt(x.type)+'" title="'+txt(x.label+" · "+x.title)+'"><span class="rh-event-title">'+txt(x.title)+'</span><small>'+txt(x.label)+(x.time?' · '+txt(x.time):"")+(x.archived?' · Arsip':"")+(x.checked?" · Selesai":"")+'</small></button>';}).join("")+'</div>';}out+='</div><div class="rh-calendar-legend"><span>Content</span><span>Collaboration</span><span>Ide</span><small>Ketuk tanggal untuk melihat semua jadwal, detail dan progres checklist.</small></div></section>';if(!embedded)out+='<div class="notice">Kalender menyatukan jadwal Ide, Content, serta shooting, posting dan deadline Collaboration. Klik item untuk membuka sumbernya.</div>';return out;}
+for(var i=0;i<cells;i++){var day=i-start+1;var dateStr=y+"-"+String(m+1).padStart(2,"0")+"-"+String(day).padStart(2,"0");var valid=day>0&&day<=days;var matches=valid?events.filter(x=>x.date===dateStr):[];out+='<div class="day '+(!valid?"out ":"")+(dateStr===today()?"today":"")+'" '+(valid?'data-action="date-click" data-date="'+dateStr+'"':'')+'><span class="daynum">'+(valid?day:"")+'</span>'+matches.map(function(x){return '<button type="button" class="event rh-calendar-event'+(x.checked?" is-done":"")+'" data-action="'+txt(x.action)+'" data-id="'+txt(x.id)+'" data-kind="'+txt(x.type)+'" title="'+txt(x.label+" · "+x.title)+'"><span class="rh-event-title">'+txt(x.title)+'</span><small>'+txt(x.label)+(x.time?' · '+txt(x.time):"")+(x.checked?" · Selesai":"")+'</small></button>';}).join("")+'</div>';}out+='</div><div class="rh-calendar-legend"><span>Content</span><span>Collaboration</span><span>Ide</span><small>Ketuk tanggal untuk melihat semua jadwal, detail dan progres checklist.</small></div></section>';if(!embedded)out+='<div class="notice">Kalender menyatukan jadwal Ide, Content, serta shooting, posting dan deadline Collaboration. Klik item untuk membuka sumbernya.</div>';return out;}
 var stages=["Ide","Script","Shooting","Editing","Review","Final"];
 
 /* Creator Content Workspace — one project referenced from Content, Collaboration and Calendar. */
@@ -1519,14 +1530,14 @@ function rhContentCompletion(item){
  const checks=[...(item.checklist||[]),...(item.shots||[])];
  return {done:checks.filter(x=>x.checked).length,total:checks.length};
 }
-function rhProjectCard(item,compact){
+function rhProjectCard(item,compact,archiveView=false){
  const brand=state.brands.find(x=>x.id===item.brand_id);
  const progress=rhContentCompletion(item),percent=progress.total?Math.round(progress.done/progress.total*100):0;
- return '<article class="panel rh-project-card'+(compact?' compact':'')+'"><div class="rh-project-heading"><div><p class="rh-project-kicker">'+txt(brand?brand.name+(brand.campaign?" · "+brand.campaign:""):"Personal Content")+'</p><h3>'+txt(item.title||"Konten tanpa judul")+'</h3></div><span class="rh-platform">'+txt(item.platform||"TikTok")+'</span></div><div class="rh-metadata"><span>'+txt(item.content_type||item.pillar||"Content")+'</span>'+(item.shoot_date?'<span>Shoot: '+txt(rhScheduleLabel(item.shoot_date,item.shoot_time))+'</span>':"")+(item.date?'<span>Post: '+txt(rhScheduleLabel(item.date,item.post_time))+'</span>':"")+(rhArchiveReason(item)?'<span class="rh-archive-tag">'+txt(rhArchiveReason(item))+'</span>':"")+'</div><div class="rh-progress-head"><span>Checklist produksi</span><strong>'+progress.done+' / '+progress.total+'</strong></div><div class="rh-progress"><span style="width:'+percent+'%"></span></div><div class="rh-project-stats"><span>'+n((item.script||[]).length||(item.hook?1:0))+' kalimat</span><span>'+n((item.shots||[]).length)+' shot</span><span>'+n((item.references||[]).length)+' referensi</span></div><div class="buttons">'+btn("Buka Content","edit-content","primary",'data-id="'+txt(item.id)+'"')+(compact?"":btn("Hapus","delete-idea","danger",'data-id="'+txt(item.id)+'"'))+'</div></article>';
+ return '<article class="panel rh-project-card'+(compact?' compact':'')+'"><div class="rh-project-heading"><div><p class="rh-project-kicker">'+txt(brand?brand.name+(brand.campaign?" · "+brand.campaign:""):"Personal Content")+'</p><h3>'+txt(item.title||"Konten tanpa judul")+'</h3></div><span class="rh-platform">'+txt(item.platform||"TikTok")+'</span></div><div class="rh-metadata"><span>'+txt(item.content_type||item.pillar||"Content")+'</span>'+(item.shoot_date&&(archiveView===rhScheduleArchived(item,"Shooting"))?'<span'+(archiveView?' class="rh-archive-tag"':'')+'>Shoot: '+txt(rhScheduleLabel(item.shoot_date,item.shoot_time))+(archiveView?' · Arsip':'')+'</span>':"")+(item.date&&(archiveView===rhScheduleArchived(item,"Posting"))?'<span'+(archiveView?' class="rh-archive-tag"':'')+'>Post: '+txt(rhScheduleLabel(item.date,item.post_time))+(archiveView?' · Arsip':'')+'</span>':"")+'</div><div class="rh-progress-head"><span>Checklist produksi</span><strong>'+progress.done+' / '+progress.total+'</strong></div><div class="rh-progress"><span style="width:'+percent+'%"></span></div><div class="rh-project-stats"><span>'+n((item.script||[]).length||(item.hook?1:0))+' kalimat</span><span>'+n((item.shots||[]).length)+' shot</span><span>'+n((item.references||[]).length)+' referensi</span></div><div class="buttons">'+btn("Buka Content","edit-content","primary",'data-id="'+txt(item.id)+'"')+(compact?"":btn("Hapus","delete-idea","danger",'data-id="'+txt(item.id)+'"'))+'</div></article>';
 }
 function production(){
  const archived=rhArchivedContent(),records=rhArchiveOpen?archived:ownContent().filter(x=>!rhArchiveReason(x));
- return '<div class="rh-content-page"><div class="rh-page-lead"><div><p class="rh-overline">CONTENT WORKSPACE</p><h3>Produksi Konten</h3><p>Tulis script per kalimat, susun shot list, tambahkan referensi dan centang pekerjaan.</p></div>'+btn("+ Content Baru","new-content","primary")+'</div><div class="rh-content-summary rh-archive-toolbar"><span>'+n(records.length)+(rhArchiveOpen?' konten arsip':' konten aktif')+'</span><button type="button" class="button rh-archive-button'+(rhArchiveOpen?' primary':'')+'" data-action="toggle-content-archive"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 7h18v13H3zM2 3h20v4H2zM9 11h6"/></svg>'+(rhArchiveOpen?'Kembali':'Arsip')+' ('+n(archived.length)+')</button></div>'+(rhArchiveOpen?'<p class="muted small">Buka konten dan ubah jadwal untuk mengaktifkannya kembali.</p>':"")+'<div class="rh-project-grid">'+(records.length?records.slice().sort((a,b)=>(b.updated_at||0)-(a.updated_at||0)).map(x=>rhProjectCard(x,false)).join(""):empty(rhArchiveOpen?"Belum ada konten di arsip.":"Belum ada konten aktif. Tekan + Content Baru untuk mulai."))+'</div></div>';
+ return '<div class="rh-content-page"><div class="rh-page-lead"><div><p class="rh-overline">CONTENT WORKSPACE</p><h3>Produksi Konten</h3><p>Tulis script per kalimat, susun shot list, tambahkan referensi dan centang pekerjaan.</p></div>'+btn("+ Content Baru","new-content","primary")+'</div><div class="rh-content-summary rh-archive-toolbar"><span>'+n(records.length)+(rhArchiveOpen?' konten arsip':' konten aktif')+'</span><button type="button" class="button rh-archive-button'+(rhArchiveOpen?' primary':'')+'" data-action="toggle-content-archive"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 7h18v13H3zM2 3h20v4H2zM9 11h6"/></svg>'+(rhArchiveOpen?'Kembali':'Arsip')+' ('+n(archived.length)+')</button></div>'+(rhArchiveOpen?'<p class="muted small">Hanya jadwal yang sudah lewat. Jadwal shooting dan posting diarsipkan secara terpisah; konten tidak dihapus.</p>':"")+'<div class="rh-project-grid">'+(records.length?records.slice().sort((a,b)=>(b.updated_at||0)-(a.updated_at||0)).map(x=>rhProjectCard(x,false,rhArchiveOpen)).join(""):empty(rhArchiveOpen?"Belum ada konten di arsip.":"Belum ada konten aktif. Tekan + Content Baru untuk mulai."))+'</div></div>';
 }
 function contentForm(contentId,date,brandId){
  const item=state.ideas.find(x=>x.id===contentId)||{title:"",pillar:"Education",platform:"TikTok",content_type:brandId?"UGC":"Personal Branding",goal:"Awareness",notes:"",date:date||"",shoot_date:"",brand_id:brandId||"",caption:"",hashtags:""};
@@ -2326,7 +2337,7 @@ async function rhTogglePush(){
 }
 function rhArchiveTick(){
  if(document.visibilityState!=="visible"||document.getElementById("modal-layer")?.classList.contains("open"))return;
- const fingerprint=rhArchivedContent().map(x=>x.id+":"+rhArchiveReason(x)).sort().join("|");
+ const fingerprint=rhArchivedContent().map(x=>x.id+":"+rhArchiveEntries(x).join(",")+":"+rhArchiveReason(x)).sort().join("|");
  if(rhArchiveTick.previous!==undefined&&fingerprint!==rhArchiveTick.previous)render();
  rhArchiveTick.previous=fingerprint;rhPushPaint();
 }

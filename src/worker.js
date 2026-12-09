@@ -140,12 +140,23 @@ function rhScheduleDone(item,kind){
  if(kind==="Posting")return !!item.published_url||saved?.checked===true;
  return !!(item.shots?.length&&item.shots.every(x=>x.checked===true))||saved?.checked===true||rhScheduleDone(item,"Posting");
 }
+function rhScheduleArchived(item,kind,now=Date.now()){
+ if(item.workspace_kind==="idea"&&!item.brand_id)return false;
+ const shooting=kind==="Shooting";
+ const at=rhScheduleTime(shooting?item.shoot_date:item.date,shooting?item.shoot_time:item.post_time,true);
+ return Number.isFinite(at)&&now>at;
+}
+function rhArchiveEntries(item,now=Date.now()){
+ return ["Shooting","Posting"].filter(kind=>rhScheduleArchived(item,kind,now));
+}
 function rhArchiveReason(item,now=Date.now()){
  if(item.workspace_kind==="idea"&&!item.brand_id)return "";
  const post=rhScheduleTime(item.date,item.post_time,true);
- if(Number.isFinite(post)&&now>post)return rhScheduleDone(item,"Posting")?"Posting selesai":"Jadwal posting lewat";
  const shoot=rhScheduleTime(item.shoot_date,item.shoot_time,true);
- if(Number.isFinite(shoot)&&now>shoot&&!rhScheduleDone(item,"Shooting"))return "Jadwal shooting lewat";
+ // Archive a complete content record only when every scheduled phase has passed.
+ if((Number.isFinite(post)&&now<=post)||(Number.isFinite(shoot)&&now<=shoot))return "";
+ if(Number.isFinite(post))return rhScheduleDone(item,"Posting")?"Posting selesai":"Jadwal posting lewat";
+ if(Number.isFinite(shoot))return rhScheduleDone(item,"Shooting")?"Shooting selesai":"Jadwal shooting lewat";
  return "";
 }
 
