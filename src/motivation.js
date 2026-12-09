@@ -1,5 +1,7518 @@
-// 1,500 curated two-sentence messages, 250 per category. No external AI API.
-const BANK={"dawn":[{"id":"dawn-1","title":"Start with Allah","body":"Bangun, jangan lupa salat Subuh dan berdoa. Minta agar langkahmu dimudahkan, lalu jalani harinya satu per satu."},{"id":"dawn-2","title":"Start with Allah","body":"Bangun, jangan lupa salat Subuh dan berdoa. Semoga Allah menjaga niatmu dan memberkahi setiap usaha yang baik."},{"id":"dawn-3","title":"Start with Allah","body":"Bangun, jangan lupa salat Subuh dan berdoa. Setelah itu, siapkan hal sederhana yang perlu kamu kerjakan hari ini."},{"id":"dawn-4","title":"Start with Allah","body":"Bangun, jangan lupa salat Subuh dan berdoa. Jaga salatmu, lakukan yang terbaik, dan serahkan hasilnya kepada Allah."},{"id":"dawn-5","title":"Start with Allah","body":"Bangun, jangan lupa salat Subuh dan berdoa. Nggak perlu tergesa-gesa. Mulai dari yang paling penting dulu."},{"id":"dawn-6","title":"Start with Allah","body":"Bangun, jangan lupa salat Subuh dan berdoa. Semoga kamu diberi hati yang lapang dan tenaga untuk menyelesaikan urusanmu."},{"id":"dawn-7","title":"Start with Allah","body":"Bangun, jangan lupa salat Subuh dan berdoa. Jangan lupa mendoakan keluarga dan orang-orang yang kamu sayangi."},{"id":"dawn-8","title":"Start with Allah","body":"Bangun, jangan lupa salat Subuh dan berdoa. Kalau nanti ada hambatan, ingat untuk tetap sabar dan cari jalan keluarnya."},{"id":"dawn-9","title":"Start with Allah","body":"Bangun, jangan lupa salat Subuh dan berdoa. Minta rezeki yang halal dan cukup, bukan sekadar angka yang besar."},{"id":"dawn-10","title":"Start with Allah","body":"Bangun, jangan lupa salat Subuh dan berdoa. Bismillah, semoga hari ini membawa kebaikan untukmu dan orang di sekitarmu."},{"id":"dawn-11","title":"Bismillah","body":"Awali hari dengan menyebut nama Allah, bukan langsung buka media sosial. Minta agar langkahmu dimudahkan, lalu jalani harinya satu per satu."},{"id":"dawn-12","title":"Bismillah","body":"Awali hari dengan menyebut nama Allah, bukan langsung buka media sosial. Semoga Allah menjaga niatmu dan memberkahi setiap usaha yang baik."},{"id":"dawn-13","title":"Bismillah","body":"Awali hari dengan menyebut nama Allah, bukan langsung buka media sosial. Setelah itu, siapkan hal sederhana yang perlu kamu kerjakan hari ini."},{"id":"dawn-14","title":"Bismillah","body":"Awali hari dengan menyebut nama Allah, bukan langsung buka media sosial. Jaga salatmu, lakukan yang terbaik, dan serahkan hasilnya kepada Allah."},{"id":"dawn-15","title":"Bismillah","body":"Awali hari dengan menyebut nama Allah, bukan langsung buka media sosial. Nggak perlu tergesa-gesa. Mulai dari yang paling penting dulu."},{"id":"dawn-16","title":"Bismillah","body":"Awali hari dengan menyebut nama Allah, bukan langsung buka media sosial. Semoga kamu diberi hati yang lapang dan tenaga untuk menyelesaikan urusanmu."},{"id":"dawn-17","title":"Bismillah","body":"Awali hari dengan menyebut nama Allah, bukan langsung buka media sosial. Jangan lupa mendoakan keluarga dan orang-orang yang kamu sayangi."},{"id":"dawn-18","title":"Bismillah","body":"Awali hari dengan menyebut nama Allah, bukan langsung buka media sosial. Kalau nanti ada hambatan, ingat untuk tetap sabar dan cari jalan keluarnya."},{"id":"dawn-19","title":"Bismillah","body":"Awali hari dengan menyebut nama Allah, bukan langsung buka media sosial. Minta rezeki yang halal dan cukup, bukan sekadar angka yang besar."},{"id":"dawn-20","title":"Bismillah","body":"Awali hari dengan menyebut nama Allah, bukan langsung buka media sosial. Bismillah, semoga hari ini membawa kebaikan untukmu dan orang di sekitarmu."},{"id":"dawn-21","title":"A New Morning","body":"Alhamdulillah, masih dikasih kesempatan buat menjalani hari ini. Minta agar langkahmu dimudahkan, lalu jalani harinya satu per satu."},{"id":"dawn-22","title":"A New Morning","body":"Alhamdulillah, masih dikasih kesempatan buat menjalani hari ini. Semoga Allah menjaga niatmu dan memberkahi setiap usaha yang baik."},{"id":"dawn-23","title":"A New Morning","body":"Alhamdulillah, masih dikasih kesempatan buat menjalani hari ini. Setelah itu, siapkan hal sederhana yang perlu kamu kerjakan hari ini."},{"id":"dawn-24","title":"A New Morning","body":"Alhamdulillah, masih dikasih kesempatan buat menjalani hari ini. Jaga salatmu, lakukan yang terbaik, dan serahkan hasilnya kepada Allah."},{"id":"dawn-25","title":"A New Morning","body":"Alhamdulillah, masih dikasih kesempatan buat menjalani hari ini. Nggak perlu tergesa-gesa. Mulai dari yang paling penting dulu."},{"id":"dawn-26","title":"A New Morning","body":"Alhamdulillah, masih dikasih kesempatan buat menjalani hari ini. Semoga kamu diberi hati yang lapang dan tenaga untuk menyelesaikan urusanmu."},{"id":"dawn-27","title":"A New Morning","body":"Alhamdulillah, masih dikasih kesempatan buat menjalani hari ini. Jangan lupa mendoakan keluarga dan orang-orang yang kamu sayangi."},{"id":"dawn-28","title":"A New Morning","body":"Alhamdulillah, masih dikasih kesempatan buat menjalani hari ini. Kalau nanti ada hambatan, ingat untuk tetap sabar dan cari jalan keluarnya."},{"id":"dawn-29","title":"A New Morning","body":"Alhamdulillah, masih dikasih kesempatan buat menjalani hari ini. Minta rezeki yang halal dan cukup, bukan sekadar angka yang besar."},{"id":"dawn-30","title":"A New Morning","body":"Alhamdulillah, masih dikasih kesempatan buat menjalani hari ini. Bismillah, semoga hari ini membawa kebaikan untukmu dan orang di sekitarmu."},{"id":"dawn-31","title":"Pray First","body":"Sebelum mikirin pekerjaan, sempatkan waktu untuk berdoa. Minta agar langkahmu dimudahkan, lalu jalani harinya satu per satu."},{"id":"dawn-32","title":"Pray First","body":"Sebelum mikirin pekerjaan, sempatkan waktu untuk berdoa. Semoga Allah menjaga niatmu dan memberkahi setiap usaha yang baik."},{"id":"dawn-33","title":"Pray First","body":"Sebelum mikirin pekerjaan, sempatkan waktu untuk berdoa. Setelah itu, siapkan hal sederhana yang perlu kamu kerjakan hari ini."},{"id":"dawn-34","title":"Pray First","body":"Sebelum mikirin pekerjaan, sempatkan waktu untuk berdoa. Jaga salatmu, lakukan yang terbaik, dan serahkan hasilnya kepada Allah."},{"id":"dawn-35","title":"Pray First","body":"Sebelum mikirin pekerjaan, sempatkan waktu untuk berdoa. Nggak perlu tergesa-gesa. Mulai dari yang paling penting dulu."},{"id":"dawn-36","title":"Pray First","body":"Sebelum mikirin pekerjaan, sempatkan waktu untuk berdoa. Semoga kamu diberi hati yang lapang dan tenaga untuk menyelesaikan urusanmu."},{"id":"dawn-37","title":"Pray First","body":"Sebelum mikirin pekerjaan, sempatkan waktu untuk berdoa. Jangan lupa mendoakan keluarga dan orang-orang yang kamu sayangi."},{"id":"dawn-38","title":"Pray First","body":"Sebelum mikirin pekerjaan, sempatkan waktu untuk berdoa. Kalau nanti ada hambatan, ingat untuk tetap sabar dan cari jalan keluarnya."},{"id":"dawn-39","title":"Pray First","body":"Sebelum mikirin pekerjaan, sempatkan waktu untuk berdoa. Minta rezeki yang halal dan cukup, bukan sekadar angka yang besar."},{"id":"dawn-40","title":"Pray First","body":"Sebelum mikirin pekerjaan, sempatkan waktu untuk berdoa. Bismillah, semoga hari ini membawa kebaikan untukmu dan orang di sekitarmu."},{"id":"dawn-41","title":"Good Intentions","body":"Luruskan niatmu pagi ini, termasuk niat bekerja dan mencari rezeki. Minta agar langkahmu dimudahkan, lalu jalani harinya satu per satu."},{"id":"dawn-42","title":"Good Intentions","body":"Luruskan niatmu pagi ini, termasuk niat bekerja dan mencari rezeki. Semoga Allah menjaga niatmu dan memberkahi setiap usaha yang baik."},{"id":"dawn-43","title":"Good Intentions","body":"Luruskan niatmu pagi ini, termasuk niat bekerja dan mencari rezeki. Setelah itu, siapkan hal sederhana yang perlu kamu kerjakan hari ini."},{"id":"dawn-44","title":"Good Intentions","body":"Luruskan niatmu pagi ini, termasuk niat bekerja dan mencari rezeki. Jaga salatmu, lakukan yang terbaik, dan serahkan hasilnya kepada Allah."},{"id":"dawn-45","title":"Good Intentions","body":"Luruskan niatmu pagi ini, termasuk niat bekerja dan mencari rezeki. Nggak perlu tergesa-gesa. Mulai dari yang paling penting dulu."},{"id":"dawn-46","title":"Good Intentions","body":"Luruskan niatmu pagi ini, termasuk niat bekerja dan mencari rezeki. Semoga kamu diberi hati yang lapang dan tenaga untuk menyelesaikan urusanmu."},{"id":"dawn-47","title":"Good Intentions","body":"Luruskan niatmu pagi ini, termasuk niat bekerja dan mencari rezeki. Jangan lupa mendoakan keluarga dan orang-orang yang kamu sayangi."},{"id":"dawn-48","title":"Good Intentions","body":"Luruskan niatmu pagi ini, termasuk niat bekerja dan mencari rezeki. Kalau nanti ada hambatan, ingat untuk tetap sabar dan cari jalan keluarnya."},{"id":"dawn-49","title":"Good Intentions","body":"Luruskan niatmu pagi ini, termasuk niat bekerja dan mencari rezeki. Minta rezeki yang halal dan cukup, bukan sekadar angka yang besar."},{"id":"dawn-50","title":"Good Intentions","body":"Luruskan niatmu pagi ini, termasuk niat bekerja dan mencari rezeki. Bismillah, semoga hari ini membawa kebaikan untukmu dan orang di sekitarmu."},{"id":"dawn-51","title":"Be Grateful","body":"Coba ingat satu hal yang patut kamu syukuri saat bangun. Minta agar langkahmu dimudahkan, lalu jalani harinya satu per satu."},{"id":"dawn-52","title":"Be Grateful","body":"Coba ingat satu hal yang patut kamu syukuri saat bangun. Semoga Allah menjaga niatmu dan memberkahi setiap usaha yang baik."},{"id":"dawn-53","title":"Be Grateful","body":"Coba ingat satu hal yang patut kamu syukuri saat bangun. Setelah itu, siapkan hal sederhana yang perlu kamu kerjakan hari ini."},{"id":"dawn-54","title":"Be Grateful","body":"Coba ingat satu hal yang patut kamu syukuri saat bangun. Jaga salatmu, lakukan yang terbaik, dan serahkan hasilnya kepada Allah."},{"id":"dawn-55","title":"Be Grateful","body":"Coba ingat satu hal yang patut kamu syukuri saat bangun. Nggak perlu tergesa-gesa. Mulai dari yang paling penting dulu."},{"id":"dawn-56","title":"Be Grateful","body":"Coba ingat satu hal yang patut kamu syukuri saat bangun. Semoga kamu diberi hati yang lapang dan tenaga untuk menyelesaikan urusanmu."},{"id":"dawn-57","title":"Be Grateful","body":"Coba ingat satu hal yang patut kamu syukuri saat bangun. Jangan lupa mendoakan keluarga dan orang-orang yang kamu sayangi."},{"id":"dawn-58","title":"Be Grateful","body":"Coba ingat satu hal yang patut kamu syukuri saat bangun. Kalau nanti ada hambatan, ingat untuk tetap sabar dan cari jalan keluarnya."},{"id":"dawn-59","title":"Be Grateful","body":"Coba ingat satu hal yang patut kamu syukuri saat bangun. Minta rezeki yang halal dan cukup, bukan sekadar angka yang besar."},{"id":"dawn-60","title":"Be Grateful","body":"Coba ingat satu hal yang patut kamu syukuri saat bangun. Bismillah, semoga hari ini membawa kebaikan untukmu dan orang di sekitarmu."},{"id":"dawn-61","title":"Trust Allah","body":"Ada banyak hal yang belum kamu tahu tentang hari ini, dan itu nggak apa-apa. Minta agar langkahmu dimudahkan, lalu jalani harinya satu per satu."},{"id":"dawn-62","title":"Trust Allah","body":"Ada banyak hal yang belum kamu tahu tentang hari ini, dan itu nggak apa-apa. Semoga Allah menjaga niatmu dan memberkahi setiap usaha yang baik."},{"id":"dawn-63","title":"Trust Allah","body":"Ada banyak hal yang belum kamu tahu tentang hari ini, dan itu nggak apa-apa. Setelah itu, siapkan hal sederhana yang perlu kamu kerjakan hari ini."},{"id":"dawn-64","title":"Trust Allah","body":"Ada banyak hal yang belum kamu tahu tentang hari ini, dan itu nggak apa-apa. Jaga salatmu, lakukan yang terbaik, dan serahkan hasilnya kepada Allah."},{"id":"dawn-65","title":"Trust Allah","body":"Ada banyak hal yang belum kamu tahu tentang hari ini, dan itu nggak apa-apa. Nggak perlu tergesa-gesa. Mulai dari yang paling penting dulu."},{"id":"dawn-66","title":"Trust Allah","body":"Ada banyak hal yang belum kamu tahu tentang hari ini, dan itu nggak apa-apa. Semoga kamu diberi hati yang lapang dan tenaga untuk menyelesaikan urusanmu."},{"id":"dawn-67","title":"Trust Allah","body":"Ada banyak hal yang belum kamu tahu tentang hari ini, dan itu nggak apa-apa. Jangan lupa mendoakan keluarga dan orang-orang yang kamu sayangi."},{"id":"dawn-68","title":"Trust Allah","body":"Ada banyak hal yang belum kamu tahu tentang hari ini, dan itu nggak apa-apa. Kalau nanti ada hambatan, ingat untuk tetap sabar dan cari jalan keluarnya."},{"id":"dawn-69","title":"Trust Allah","body":"Ada banyak hal yang belum kamu tahu tentang hari ini, dan itu nggak apa-apa. Minta rezeki yang halal dan cukup, bukan sekadar angka yang besar."},{"id":"dawn-70","title":"Trust Allah","body":"Ada banyak hal yang belum kamu tahu tentang hari ini, dan itu nggak apa-apa. Bismillah, semoga hari ini membawa kebaikan untukmu dan orang di sekitarmu."},{"id":"dawn-71","title":"A Quiet Start","body":"Manfaatkan suasana pagi yang masih tenang untuk beribadah. Minta agar langkahmu dimudahkan, lalu jalani harinya satu per satu."},{"id":"dawn-72","title":"A Quiet Start","body":"Manfaatkan suasana pagi yang masih tenang untuk beribadah. Semoga Allah menjaga niatmu dan memberkahi setiap usaha yang baik."},{"id":"dawn-73","title":"A Quiet Start","body":"Manfaatkan suasana pagi yang masih tenang untuk beribadah. Setelah itu, siapkan hal sederhana yang perlu kamu kerjakan hari ini."},{"id":"dawn-74","title":"A Quiet Start","body":"Manfaatkan suasana pagi yang masih tenang untuk beribadah. Jaga salatmu, lakukan yang terbaik, dan serahkan hasilnya kepada Allah."},{"id":"dawn-75","title":"A Quiet Start","body":"Manfaatkan suasana pagi yang masih tenang untuk beribadah. Nggak perlu tergesa-gesa. Mulai dari yang paling penting dulu."},{"id":"dawn-76","title":"A Quiet Start","body":"Manfaatkan suasana pagi yang masih tenang untuk beribadah. Semoga kamu diberi hati yang lapang dan tenaga untuk menyelesaikan urusanmu."},{"id":"dawn-77","title":"A Quiet Start","body":"Manfaatkan suasana pagi yang masih tenang untuk beribadah. Jangan lupa mendoakan keluarga dan orang-orang yang kamu sayangi."},{"id":"dawn-78","title":"A Quiet Start","body":"Manfaatkan suasana pagi yang masih tenang untuk beribadah. Kalau nanti ada hambatan, ingat untuk tetap sabar dan cari jalan keluarnya."},{"id":"dawn-79","title":"A Quiet Start","body":"Manfaatkan suasana pagi yang masih tenang untuk beribadah. Minta rezeki yang halal dan cukup, bukan sekadar angka yang besar."},{"id":"dawn-80","title":"A Quiet Start","body":"Manfaatkan suasana pagi yang masih tenang untuk beribadah. Bismillah, semoga hari ini membawa kebaikan untukmu dan orang di sekitarmu."},{"id":"dawn-81","title":"Morning Prayer","body":"Minta sama Allah supaya diberi kesehatan, kemudahan, dan rezeki yang baik. Minta agar langkahmu dimudahkan, lalu jalani harinya satu per satu."},{"id":"dawn-82","title":"Morning Prayer","body":"Minta sama Allah supaya diberi kesehatan, kemudahan, dan rezeki yang baik. Semoga Allah menjaga niatmu dan memberkahi setiap usaha yang baik."},{"id":"dawn-83","title":"Morning Prayer","body":"Minta sama Allah supaya diberi kesehatan, kemudahan, dan rezeki yang baik. Setelah itu, siapkan hal sederhana yang perlu kamu kerjakan hari ini."},{"id":"dawn-84","title":"Morning Prayer","body":"Minta sama Allah supaya diberi kesehatan, kemudahan, dan rezeki yang baik. Jaga salatmu, lakukan yang terbaik, dan serahkan hasilnya kepada Allah."},{"id":"dawn-85","title":"Morning Prayer","body":"Minta sama Allah supaya diberi kesehatan, kemudahan, dan rezeki yang baik. Nggak perlu tergesa-gesa. Mulai dari yang paling penting dulu."},{"id":"dawn-86","title":"Morning Prayer","body":"Minta sama Allah supaya diberi kesehatan, kemudahan, dan rezeki yang baik. Semoga kamu diberi hati yang lapang dan tenaga untuk menyelesaikan urusanmu."},{"id":"dawn-87","title":"Morning Prayer","body":"Minta sama Allah supaya diberi kesehatan, kemudahan, dan rezeki yang baik. Jangan lupa mendoakan keluarga dan orang-orang yang kamu sayangi."},{"id":"dawn-88","title":"Morning Prayer","body":"Minta sama Allah supaya diberi kesehatan, kemudahan, dan rezeki yang baik. Kalau nanti ada hambatan, ingat untuk tetap sabar dan cari jalan keluarnya."},{"id":"dawn-89","title":"Morning Prayer","body":"Minta sama Allah supaya diberi kesehatan, kemudahan, dan rezeki yang baik. Minta rezeki yang halal dan cukup, bukan sekadar angka yang besar."},{"id":"dawn-90","title":"Morning Prayer","body":"Minta sama Allah supaya diberi kesehatan, kemudahan, dan rezeki yang baik. Bismillah, semoga hari ini membawa kebaikan untukmu dan orang di sekitarmu."},{"id":"dawn-91","title":"One Step Today","body":"Nggak perlu langsung memikirkan semua urusan seminggu ke depan. Minta agar langkahmu dimudahkan, lalu jalani harinya satu per satu."},{"id":"dawn-92","title":"One Step Today","body":"Nggak perlu langsung memikirkan semua urusan seminggu ke depan. Semoga Allah menjaga niatmu dan memberkahi setiap usaha yang baik."},{"id":"dawn-93","title":"One Step Today","body":"Nggak perlu langsung memikirkan semua urusan seminggu ke depan. Setelah itu, siapkan hal sederhana yang perlu kamu kerjakan hari ini."},{"id":"dawn-94","title":"One Step Today","body":"Nggak perlu langsung memikirkan semua urusan seminggu ke depan. Jaga salatmu, lakukan yang terbaik, dan serahkan hasilnya kepada Allah."},{"id":"dawn-95","title":"One Step Today","body":"Nggak perlu langsung memikirkan semua urusan seminggu ke depan. Nggak perlu tergesa-gesa. Mulai dari yang paling penting dulu."},{"id":"dawn-96","title":"One Step Today","body":"Nggak perlu langsung memikirkan semua urusan seminggu ke depan. Semoga kamu diberi hati yang lapang dan tenaga untuk menyelesaikan urusanmu."},{"id":"dawn-97","title":"One Step Today","body":"Nggak perlu langsung memikirkan semua urusan seminggu ke depan. Jangan lupa mendoakan keluarga dan orang-orang yang kamu sayangi."},{"id":"dawn-98","title":"One Step Today","body":"Nggak perlu langsung memikirkan semua urusan seminggu ke depan. Kalau nanti ada hambatan, ingat untuk tetap sabar dan cari jalan keluarnya."},{"id":"dawn-99","title":"One Step Today","body":"Nggak perlu langsung memikirkan semua urusan seminggu ke depan. Minta rezeki yang halal dan cukup, bukan sekadar angka yang besar."},{"id":"dawn-100","title":"One Step Today","body":"Nggak perlu langsung memikirkan semua urusan seminggu ke depan. Bismillah, semoga hari ini membawa kebaikan untukmu dan orang di sekitarmu."},{"id":"dawn-101","title":"Begin Well","body":"Sebelum berangkat atau mulai kerja, pastikan ibadahmu nggak terlewat. Minta agar langkahmu dimudahkan, lalu jalani harinya satu per satu."},{"id":"dawn-102","title":"Begin Well","body":"Sebelum berangkat atau mulai kerja, pastikan ibadahmu nggak terlewat. Semoga Allah menjaga niatmu dan memberkahi setiap usaha yang baik."},{"id":"dawn-103","title":"Begin Well","body":"Sebelum berangkat atau mulai kerja, pastikan ibadahmu nggak terlewat. Setelah itu, siapkan hal sederhana yang perlu kamu kerjakan hari ini."},{"id":"dawn-104","title":"Begin Well","body":"Sebelum berangkat atau mulai kerja, pastikan ibadahmu nggak terlewat. Jaga salatmu, lakukan yang terbaik, dan serahkan hasilnya kepada Allah."},{"id":"dawn-105","title":"Begin Well","body":"Sebelum berangkat atau mulai kerja, pastikan ibadahmu nggak terlewat. Nggak perlu tergesa-gesa. Mulai dari yang paling penting dulu."},{"id":"dawn-106","title":"Begin Well","body":"Sebelum berangkat atau mulai kerja, pastikan ibadahmu nggak terlewat. Semoga kamu diberi hati yang lapang dan tenaga untuk menyelesaikan urusanmu."},{"id":"dawn-107","title":"Begin Well","body":"Sebelum berangkat atau mulai kerja, pastikan ibadahmu nggak terlewat. Jangan lupa mendoakan keluarga dan orang-orang yang kamu sayangi."},{"id":"dawn-108","title":"Begin Well","body":"Sebelum berangkat atau mulai kerja, pastikan ibadahmu nggak terlewat. Kalau nanti ada hambatan, ingat untuk tetap sabar dan cari jalan keluarnya."},{"id":"dawn-109","title":"Begin Well","body":"Sebelum berangkat atau mulai kerja, pastikan ibadahmu nggak terlewat. Minta rezeki yang halal dan cukup, bukan sekadar angka yang besar."},{"id":"dawn-110","title":"Begin Well","body":"Sebelum berangkat atau mulai kerja, pastikan ibadahmu nggak terlewat. Bismillah, semoga hari ini membawa kebaikan untukmu dan orang di sekitarmu."},{"id":"dawn-111","title":"Keep Your Faith","body":"Kalau kemarin berat, hari ini kamu bisa mulai lagi dengan niat yang baik. Minta agar langkahmu dimudahkan, lalu jalani harinya satu per satu."},{"id":"dawn-112","title":"Keep Your Faith","body":"Kalau kemarin berat, hari ini kamu bisa mulai lagi dengan niat yang baik. Semoga Allah menjaga niatmu dan memberkahi setiap usaha yang baik."},{"id":"dawn-113","title":"Keep Your Faith","body":"Kalau kemarin berat, hari ini kamu bisa mulai lagi dengan niat yang baik. Setelah itu, siapkan hal sederhana yang perlu kamu kerjakan hari ini."},{"id":"dawn-114","title":"Keep Your Faith","body":"Kalau kemarin berat, hari ini kamu bisa mulai lagi dengan niat yang baik. Jaga salatmu, lakukan yang terbaik, dan serahkan hasilnya kepada Allah."},{"id":"dawn-115","title":"Keep Your Faith","body":"Kalau kemarin berat, hari ini kamu bisa mulai lagi dengan niat yang baik. Nggak perlu tergesa-gesa. Mulai dari yang paling penting dulu."},{"id":"dawn-116","title":"Keep Your Faith","body":"Kalau kemarin berat, hari ini kamu bisa mulai lagi dengan niat yang baik. Semoga kamu diberi hati yang lapang dan tenaga untuk menyelesaikan urusanmu."},{"id":"dawn-117","title":"Keep Your Faith","body":"Kalau kemarin berat, hari ini kamu bisa mulai lagi dengan niat yang baik. Jangan lupa mendoakan keluarga dan orang-orang yang kamu sayangi."},{"id":"dawn-118","title":"Keep Your Faith","body":"Kalau kemarin berat, hari ini kamu bisa mulai lagi dengan niat yang baik. Kalau nanti ada hambatan, ingat untuk tetap sabar dan cari jalan keluarnya."},{"id":"dawn-119","title":"Keep Your Faith","body":"Kalau kemarin berat, hari ini kamu bisa mulai lagi dengan niat yang baik. Minta rezeki yang halal dan cukup, bukan sekadar angka yang besar."},{"id":"dawn-120","title":"Keep Your Faith","body":"Kalau kemarin berat, hari ini kamu bisa mulai lagi dengan niat yang baik. Bismillah, semoga hari ini membawa kebaikan untukmu dan orang di sekitarmu."},{"id":"dawn-121","title":"Take a Moment","body":"Duduk sebentar, tenangkan pikiran, dan ingat Allah. Minta agar langkahmu dimudahkan, lalu jalani harinya satu per satu."},{"id":"dawn-122","title":"Take a Moment","body":"Duduk sebentar, tenangkan pikiran, dan ingat Allah. Semoga Allah menjaga niatmu dan memberkahi setiap usaha yang baik."},{"id":"dawn-123","title":"Take a Moment","body":"Duduk sebentar, tenangkan pikiran, dan ingat Allah. Setelah itu, siapkan hal sederhana yang perlu kamu kerjakan hari ini."},{"id":"dawn-124","title":"Take a Moment","body":"Duduk sebentar, tenangkan pikiran, dan ingat Allah. Jaga salatmu, lakukan yang terbaik, dan serahkan hasilnya kepada Allah."},{"id":"dawn-125","title":"Take a Moment","body":"Duduk sebentar, tenangkan pikiran, dan ingat Allah. Nggak perlu tergesa-gesa. Mulai dari yang paling penting dulu."},{"id":"dawn-126","title":"Take a Moment","body":"Duduk sebentar, tenangkan pikiran, dan ingat Allah. Semoga kamu diberi hati yang lapang dan tenaga untuk menyelesaikan urusanmu."},{"id":"dawn-127","title":"Take a Moment","body":"Duduk sebentar, tenangkan pikiran, dan ingat Allah. Jangan lupa mendoakan keluarga dan orang-orang yang kamu sayangi."},{"id":"dawn-128","title":"Take a Moment","body":"Duduk sebentar, tenangkan pikiran, dan ingat Allah. Kalau nanti ada hambatan, ingat untuk tetap sabar dan cari jalan keluarnya."},{"id":"dawn-129","title":"Take a Moment","body":"Duduk sebentar, tenangkan pikiran, dan ingat Allah. Minta rezeki yang halal dan cukup, bukan sekadar angka yang besar."},{"id":"dawn-130","title":"Take a Moment","body":"Duduk sebentar, tenangkan pikiran, dan ingat Allah. Bismillah, semoga hari ini membawa kebaikan untukmu dan orang di sekitarmu."},{"id":"dawn-131","title":"Seek Barakah","body":"Jangan cuma minta banyak rezeki, minta juga keberkahan dalam rezekimu. Minta agar langkahmu dimudahkan, lalu jalani harinya satu per satu."},{"id":"dawn-132","title":"Seek Barakah","body":"Jangan cuma minta banyak rezeki, minta juga keberkahan dalam rezekimu. Semoga Allah menjaga niatmu dan memberkahi setiap usaha yang baik."},{"id":"dawn-133","title":"Seek Barakah","body":"Jangan cuma minta banyak rezeki, minta juga keberkahan dalam rezekimu. Setelah itu, siapkan hal sederhana yang perlu kamu kerjakan hari ini."},{"id":"dawn-134","title":"Seek Barakah","body":"Jangan cuma minta banyak rezeki, minta juga keberkahan dalam rezekimu. Jaga salatmu, lakukan yang terbaik, dan serahkan hasilnya kepada Allah."},{"id":"dawn-135","title":"Seek Barakah","body":"Jangan cuma minta banyak rezeki, minta juga keberkahan dalam rezekimu. Nggak perlu tergesa-gesa. Mulai dari yang paling penting dulu."},{"id":"dawn-136","title":"Seek Barakah","body":"Jangan cuma minta banyak rezeki, minta juga keberkahan dalam rezekimu. Semoga kamu diberi hati yang lapang dan tenaga untuk menyelesaikan urusanmu."},{"id":"dawn-137","title":"Seek Barakah","body":"Jangan cuma minta banyak rezeki, minta juga keberkahan dalam rezekimu. Jangan lupa mendoakan keluarga dan orang-orang yang kamu sayangi."},{"id":"dawn-138","title":"Seek Barakah","body":"Jangan cuma minta banyak rezeki, minta juga keberkahan dalam rezekimu. Kalau nanti ada hambatan, ingat untuk tetap sabar dan cari jalan keluarnya."},{"id":"dawn-139","title":"Seek Barakah","body":"Jangan cuma minta banyak rezeki, minta juga keberkahan dalam rezekimu. Minta rezeki yang halal dan cukup, bukan sekadar angka yang besar."},{"id":"dawn-140","title":"Seek Barakah","body":"Jangan cuma minta banyak rezeki, minta juga keberkahan dalam rezekimu. Bismillah, semoga hari ini membawa kebaikan untukmu dan orang di sekitarmu."},{"id":"dawn-141","title":"Morning Reset","body":"Kalau bangun dengan pikiran penuh, coba wudu dan salat dulu. Minta agar langkahmu dimudahkan, lalu jalani harinya satu per satu."},{"id":"dawn-142","title":"Morning Reset","body":"Kalau bangun dengan pikiran penuh, coba wudu dan salat dulu. Semoga Allah menjaga niatmu dan memberkahi setiap usaha yang baik."},{"id":"dawn-143","title":"Morning Reset","body":"Kalau bangun dengan pikiran penuh, coba wudu dan salat dulu. Setelah itu, siapkan hal sederhana yang perlu kamu kerjakan hari ini."},{"id":"dawn-144","title":"Morning Reset","body":"Kalau bangun dengan pikiran penuh, coba wudu dan salat dulu. Jaga salatmu, lakukan yang terbaik, dan serahkan hasilnya kepada Allah."},{"id":"dawn-145","title":"Morning Reset","body":"Kalau bangun dengan pikiran penuh, coba wudu dan salat dulu. Nggak perlu tergesa-gesa. Mulai dari yang paling penting dulu."},{"id":"dawn-146","title":"Morning Reset","body":"Kalau bangun dengan pikiran penuh, coba wudu dan salat dulu. Semoga kamu diberi hati yang lapang dan tenaga untuk menyelesaikan urusanmu."},{"id":"dawn-147","title":"Morning Reset","body":"Kalau bangun dengan pikiran penuh, coba wudu dan salat dulu. Jangan lupa mendoakan keluarga dan orang-orang yang kamu sayangi."},{"id":"dawn-148","title":"Morning Reset","body":"Kalau bangun dengan pikiran penuh, coba wudu dan salat dulu. Kalau nanti ada hambatan, ingat untuk tetap sabar dan cari jalan keluarnya."},{"id":"dawn-149","title":"Morning Reset","body":"Kalau bangun dengan pikiran penuh, coba wudu dan salat dulu. Minta rezeki yang halal dan cukup, bukan sekadar angka yang besar."},{"id":"dawn-150","title":"Morning Reset","body":"Kalau bangun dengan pikiran penuh, coba wudu dan salat dulu. Bismillah, semoga hari ini membawa kebaikan untukmu dan orang di sekitarmu."},{"id":"dawn-151","title":"Be Present","body":"Jangan sampai buru-buru mengejar dunia sampai lupa bersyukur. Minta agar langkahmu dimudahkan, lalu jalani harinya satu per satu."},{"id":"dawn-152","title":"Be Present","body":"Jangan sampai buru-buru mengejar dunia sampai lupa bersyukur. Semoga Allah menjaga niatmu dan memberkahi setiap usaha yang baik."},{"id":"dawn-153","title":"Be Present","body":"Jangan sampai buru-buru mengejar dunia sampai lupa bersyukur. Setelah itu, siapkan hal sederhana yang perlu kamu kerjakan hari ini."},{"id":"dawn-154","title":"Be Present","body":"Jangan sampai buru-buru mengejar dunia sampai lupa bersyukur. Jaga salatmu, lakukan yang terbaik, dan serahkan hasilnya kepada Allah."},{"id":"dawn-155","title":"Be Present","body":"Jangan sampai buru-buru mengejar dunia sampai lupa bersyukur. Nggak perlu tergesa-gesa. Mulai dari yang paling penting dulu."},{"id":"dawn-156","title":"Be Present","body":"Jangan sampai buru-buru mengejar dunia sampai lupa bersyukur. Semoga kamu diberi hati yang lapang dan tenaga untuk menyelesaikan urusanmu."},{"id":"dawn-157","title":"Be Present","body":"Jangan sampai buru-buru mengejar dunia sampai lupa bersyukur. Jangan lupa mendoakan keluarga dan orang-orang yang kamu sayangi."},{"id":"dawn-158","title":"Be Present","body":"Jangan sampai buru-buru mengejar dunia sampai lupa bersyukur. Kalau nanti ada hambatan, ingat untuk tetap sabar dan cari jalan keluarnya."},{"id":"dawn-159","title":"Be Present","body":"Jangan sampai buru-buru mengejar dunia sampai lupa bersyukur. Minta rezeki yang halal dan cukup, bukan sekadar angka yang besar."},{"id":"dawn-160","title":"Be Present","body":"Jangan sampai buru-buru mengejar dunia sampai lupa bersyukur. Bismillah, semoga hari ini membawa kebaikan untukmu dan orang di sekitarmu."},{"id":"dawn-161","title":"Start Small","body":"Satu doa yang tulus lebih baik daripada pagi yang habis buat mengeluh. Minta agar langkahmu dimudahkan, lalu jalani harinya satu per satu."},{"id":"dawn-162","title":"Start Small","body":"Satu doa yang tulus lebih baik daripada pagi yang habis buat mengeluh. Semoga Allah menjaga niatmu dan memberkahi setiap usaha yang baik."},{"id":"dawn-163","title":"Start Small","body":"Satu doa yang tulus lebih baik daripada pagi yang habis buat mengeluh. Setelah itu, siapkan hal sederhana yang perlu kamu kerjakan hari ini."},{"id":"dawn-164","title":"Start Small","body":"Satu doa yang tulus lebih baik daripada pagi yang habis buat mengeluh. Jaga salatmu, lakukan yang terbaik, dan serahkan hasilnya kepada Allah."},{"id":"dawn-165","title":"Start Small","body":"Satu doa yang tulus lebih baik daripada pagi yang habis buat mengeluh. Nggak perlu tergesa-gesa. Mulai dari yang paling penting dulu."},{"id":"dawn-166","title":"Start Small","body":"Satu doa yang tulus lebih baik daripada pagi yang habis buat mengeluh. Semoga kamu diberi hati yang lapang dan tenaga untuk menyelesaikan urusanmu."},{"id":"dawn-167","title":"Start Small","body":"Satu doa yang tulus lebih baik daripada pagi yang habis buat mengeluh. Jangan lupa mendoakan keluarga dan orang-orang yang kamu sayangi."},{"id":"dawn-168","title":"Start Small","body":"Satu doa yang tulus lebih baik daripada pagi yang habis buat mengeluh. Kalau nanti ada hambatan, ingat untuk tetap sabar dan cari jalan keluarnya."},{"id":"dawn-169","title":"Start Small","body":"Satu doa yang tulus lebih baik daripada pagi yang habis buat mengeluh. Minta rezeki yang halal dan cukup, bukan sekadar angka yang besar."},{"id":"dawn-170","title":"Start Small","body":"Satu doa yang tulus lebih baik daripada pagi yang habis buat mengeluh. Bismillah, semoga hari ini membawa kebaikan untukmu dan orang di sekitarmu."},{"id":"dawn-171","title":"Choose Kindness","body":"Niatkan juga untuk memperlakukan orang lain dengan baik hari ini. Minta agar langkahmu dimudahkan, lalu jalani harinya satu per satu."},{"id":"dawn-172","title":"Choose Kindness","body":"Niatkan juga untuk memperlakukan orang lain dengan baik hari ini. Semoga Allah menjaga niatmu dan memberkahi setiap usaha yang baik."},{"id":"dawn-173","title":"Choose Kindness","body":"Niatkan juga untuk memperlakukan orang lain dengan baik hari ini. Setelah itu, siapkan hal sederhana yang perlu kamu kerjakan hari ini."},{"id":"dawn-174","title":"Choose Kindness","body":"Niatkan juga untuk memperlakukan orang lain dengan baik hari ini. Jaga salatmu, lakukan yang terbaik, dan serahkan hasilnya kepada Allah."},{"id":"dawn-175","title":"Choose Kindness","body":"Niatkan juga untuk memperlakukan orang lain dengan baik hari ini. Nggak perlu tergesa-gesa. Mulai dari yang paling penting dulu."},{"id":"dawn-176","title":"Choose Kindness","body":"Niatkan juga untuk memperlakukan orang lain dengan baik hari ini. Semoga kamu diberi hati yang lapang dan tenaga untuk menyelesaikan urusanmu."},{"id":"dawn-177","title":"Choose Kindness","body":"Niatkan juga untuk memperlakukan orang lain dengan baik hari ini. Jangan lupa mendoakan keluarga dan orang-orang yang kamu sayangi."},{"id":"dawn-178","title":"Choose Kindness","body":"Niatkan juga untuk memperlakukan orang lain dengan baik hari ini. Kalau nanti ada hambatan, ingat untuk tetap sabar dan cari jalan keluarnya."},{"id":"dawn-179","title":"Choose Kindness","body":"Niatkan juga untuk memperlakukan orang lain dengan baik hari ini. Minta rezeki yang halal dan cukup, bukan sekadar angka yang besar."},{"id":"dawn-180","title":"Choose Kindness","body":"Niatkan juga untuk memperlakukan orang lain dengan baik hari ini. Bismillah, semoga hari ini membawa kebaikan untukmu dan orang di sekitarmu."},{"id":"dawn-181","title":"A Better Intention","body":"Semoga pekerjaanmu hari ini jadi jalan untuk membantu orang lain. Minta agar langkahmu dimudahkan, lalu jalani harinya satu per satu."},{"id":"dawn-182","title":"A Better Intention","body":"Semoga pekerjaanmu hari ini jadi jalan untuk membantu orang lain. Semoga Allah menjaga niatmu dan memberkahi setiap usaha yang baik."},{"id":"dawn-183","title":"A Better Intention","body":"Semoga pekerjaanmu hari ini jadi jalan untuk membantu orang lain. Setelah itu, siapkan hal sederhana yang perlu kamu kerjakan hari ini."},{"id":"dawn-184","title":"A Better Intention","body":"Semoga pekerjaanmu hari ini jadi jalan untuk membantu orang lain. Jaga salatmu, lakukan yang terbaik, dan serahkan hasilnya kepada Allah."},{"id":"dawn-185","title":"A Better Intention","body":"Semoga pekerjaanmu hari ini jadi jalan untuk membantu orang lain. Nggak perlu tergesa-gesa. Mulai dari yang paling penting dulu."},{"id":"dawn-186","title":"A Better Intention","body":"Semoga pekerjaanmu hari ini jadi jalan untuk membantu orang lain. Semoga kamu diberi hati yang lapang dan tenaga untuk menyelesaikan urusanmu."},{"id":"dawn-187","title":"A Better Intention","body":"Semoga pekerjaanmu hari ini jadi jalan untuk membantu orang lain. Jangan lupa mendoakan keluarga dan orang-orang yang kamu sayangi."},{"id":"dawn-188","title":"A Better Intention","body":"Semoga pekerjaanmu hari ini jadi jalan untuk membantu orang lain. Kalau nanti ada hambatan, ingat untuk tetap sabar dan cari jalan keluarnya."},{"id":"dawn-189","title":"A Better Intention","body":"Semoga pekerjaanmu hari ini jadi jalan untuk membantu orang lain. Minta rezeki yang halal dan cukup, bukan sekadar angka yang besar."},{"id":"dawn-190","title":"A Better Intention","body":"Semoga pekerjaanmu hari ini jadi jalan untuk membantu orang lain. Bismillah, semoga hari ini membawa kebaikan untukmu dan orang di sekitarmu."},{"id":"dawn-191","title":"Stay Grounded","body":"Ingat, kamu bisa berusaha tetapi nggak bisa mengatur semua hasilnya. Minta agar langkahmu dimudahkan, lalu jalani harinya satu per satu."},{"id":"dawn-192","title":"Stay Grounded","body":"Ingat, kamu bisa berusaha tetapi nggak bisa mengatur semua hasilnya. Semoga Allah menjaga niatmu dan memberkahi setiap usaha yang baik."},{"id":"dawn-193","title":"Stay Grounded","body":"Ingat, kamu bisa berusaha tetapi nggak bisa mengatur semua hasilnya. Setelah itu, siapkan hal sederhana yang perlu kamu kerjakan hari ini."},{"id":"dawn-194","title":"Stay Grounded","body":"Ingat, kamu bisa berusaha tetapi nggak bisa mengatur semua hasilnya. Jaga salatmu, lakukan yang terbaik, dan serahkan hasilnya kepada Allah."},{"id":"dawn-195","title":"Stay Grounded","body":"Ingat, kamu bisa berusaha tetapi nggak bisa mengatur semua hasilnya. Nggak perlu tergesa-gesa. Mulai dari yang paling penting dulu."},{"id":"dawn-196","title":"Stay Grounded","body":"Ingat, kamu bisa berusaha tetapi nggak bisa mengatur semua hasilnya. Semoga kamu diberi hati yang lapang dan tenaga untuk menyelesaikan urusanmu."},{"id":"dawn-197","title":"Stay Grounded","body":"Ingat, kamu bisa berusaha tetapi nggak bisa mengatur semua hasilnya. Jangan lupa mendoakan keluarga dan orang-orang yang kamu sayangi."},{"id":"dawn-198","title":"Stay Grounded","body":"Ingat, kamu bisa berusaha tetapi nggak bisa mengatur semua hasilnya. Kalau nanti ada hambatan, ingat untuk tetap sabar dan cari jalan keluarnya."},{"id":"dawn-199","title":"Stay Grounded","body":"Ingat, kamu bisa berusaha tetapi nggak bisa mengatur semua hasilnya. Minta rezeki yang halal dan cukup, bukan sekadar angka yang besar."},{"id":"dawn-200","title":"Stay Grounded","body":"Ingat, kamu bisa berusaha tetapi nggak bisa mengatur semua hasilnya. Bismillah, semoga hari ini membawa kebaikan untukmu dan orang di sekitarmu."},{"id":"dawn-201","title":"Pray and Act","body":"Sampaikan harapanmu kepada Allah, lalu pikirkan apa yang bisa kamu lakukan hari ini. Minta agar langkahmu dimudahkan, lalu jalani harinya satu per satu."},{"id":"dawn-202","title":"Pray and Act","body":"Sampaikan harapanmu kepada Allah, lalu pikirkan apa yang bisa kamu lakukan hari ini. Semoga Allah menjaga niatmu dan memberkahi setiap usaha yang baik."},{"id":"dawn-203","title":"Pray and Act","body":"Sampaikan harapanmu kepada Allah, lalu pikirkan apa yang bisa kamu lakukan hari ini. Setelah itu, siapkan hal sederhana yang perlu kamu kerjakan hari ini."},{"id":"dawn-204","title":"Pray and Act","body":"Sampaikan harapanmu kepada Allah, lalu pikirkan apa yang bisa kamu lakukan hari ini. Jaga salatmu, lakukan yang terbaik, dan serahkan hasilnya kepada Allah."},{"id":"dawn-205","title":"Pray and Act","body":"Sampaikan harapanmu kepada Allah, lalu pikirkan apa yang bisa kamu lakukan hari ini. Nggak perlu tergesa-gesa. Mulai dari yang paling penting dulu."},{"id":"dawn-206","title":"Pray and Act","body":"Sampaikan harapanmu kepada Allah, lalu pikirkan apa yang bisa kamu lakukan hari ini. Semoga kamu diberi hati yang lapang dan tenaga untuk menyelesaikan urusanmu."},{"id":"dawn-207","title":"Pray and Act","body":"Sampaikan harapanmu kepada Allah, lalu pikirkan apa yang bisa kamu lakukan hari ini. Jangan lupa mendoakan keluarga dan orang-orang yang kamu sayangi."},{"id":"dawn-208","title":"Pray and Act","body":"Sampaikan harapanmu kepada Allah, lalu pikirkan apa yang bisa kamu lakukan hari ini. Kalau nanti ada hambatan, ingat untuk tetap sabar dan cari jalan keluarnya."},{"id":"dawn-209","title":"Pray and Act","body":"Sampaikan harapanmu kepada Allah, lalu pikirkan apa yang bisa kamu lakukan hari ini. Minta rezeki yang halal dan cukup, bukan sekadar angka yang besar."},{"id":"dawn-210","title":"Pray and Act","body":"Sampaikan harapanmu kepada Allah, lalu pikirkan apa yang bisa kamu lakukan hari ini. Bismillah, semoga hari ini membawa kebaikan untukmu dan orang di sekitarmu."},{"id":"dawn-211","title":"Fresh Start","body":"Jangan bawa semua rasa kecewa kemarin ke pagi yang baru. Minta agar langkahmu dimudahkan, lalu jalani harinya satu per satu."},{"id":"dawn-212","title":"Fresh Start","body":"Jangan bawa semua rasa kecewa kemarin ke pagi yang baru. Semoga Allah menjaga niatmu dan memberkahi setiap usaha yang baik."},{"id":"dawn-213","title":"Fresh Start","body":"Jangan bawa semua rasa kecewa kemarin ke pagi yang baru. Setelah itu, siapkan hal sederhana yang perlu kamu kerjakan hari ini."},{"id":"dawn-214","title":"Fresh Start","body":"Jangan bawa semua rasa kecewa kemarin ke pagi yang baru. Jaga salatmu, lakukan yang terbaik, dan serahkan hasilnya kepada Allah."},{"id":"dawn-215","title":"Fresh Start","body":"Jangan bawa semua rasa kecewa kemarin ke pagi yang baru. Nggak perlu tergesa-gesa. Mulai dari yang paling penting dulu."},{"id":"dawn-216","title":"Fresh Start","body":"Jangan bawa semua rasa kecewa kemarin ke pagi yang baru. Semoga kamu diberi hati yang lapang dan tenaga untuk menyelesaikan urusanmu."},{"id":"dawn-217","title":"Fresh Start","body":"Jangan bawa semua rasa kecewa kemarin ke pagi yang baru. Jangan lupa mendoakan keluarga dan orang-orang yang kamu sayangi."},{"id":"dawn-218","title":"Fresh Start","body":"Jangan bawa semua rasa kecewa kemarin ke pagi yang baru. Kalau nanti ada hambatan, ingat untuk tetap sabar dan cari jalan keluarnya."},{"id":"dawn-219","title":"Fresh Start","body":"Jangan bawa semua rasa kecewa kemarin ke pagi yang baru. Minta rezeki yang halal dan cukup, bukan sekadar angka yang besar."},{"id":"dawn-220","title":"Fresh Start","body":"Jangan bawa semua rasa kecewa kemarin ke pagi yang baru. Bismillah, semoga hari ini membawa kebaikan untukmu dan orang di sekitarmu."},{"id":"dawn-221","title":"Make Time","body":"Sesibuk apa pun hari ini, sisakan waktu untuk ibadah. Minta agar langkahmu dimudahkan, lalu jalani harinya satu per satu."},{"id":"dawn-222","title":"Make Time","body":"Sesibuk apa pun hari ini, sisakan waktu untuk ibadah. Semoga Allah menjaga niatmu dan memberkahi setiap usaha yang baik."},{"id":"dawn-223","title":"Make Time","body":"Sesibuk apa pun hari ini, sisakan waktu untuk ibadah. Setelah itu, siapkan hal sederhana yang perlu kamu kerjakan hari ini."},{"id":"dawn-224","title":"Make Time","body":"Sesibuk apa pun hari ini, sisakan waktu untuk ibadah. Jaga salatmu, lakukan yang terbaik, dan serahkan hasilnya kepada Allah."},{"id":"dawn-225","title":"Make Time","body":"Sesibuk apa pun hari ini, sisakan waktu untuk ibadah. Nggak perlu tergesa-gesa. Mulai dari yang paling penting dulu."},{"id":"dawn-226","title":"Make Time","body":"Sesibuk apa pun hari ini, sisakan waktu untuk ibadah. Semoga kamu diberi hati yang lapang dan tenaga untuk menyelesaikan urusanmu."},{"id":"dawn-227","title":"Make Time","body":"Sesibuk apa pun hari ini, sisakan waktu untuk ibadah. Jangan lupa mendoakan keluarga dan orang-orang yang kamu sayangi."},{"id":"dawn-228","title":"Make Time","body":"Sesibuk apa pun hari ini, sisakan waktu untuk ibadah. Kalau nanti ada hambatan, ingat untuk tetap sabar dan cari jalan keluarnya."},{"id":"dawn-229","title":"Make Time","body":"Sesibuk apa pun hari ini, sisakan waktu untuk ibadah. Minta rezeki yang halal dan cukup, bukan sekadar angka yang besar."},{"id":"dawn-230","title":"Make Time","body":"Sesibuk apa pun hari ini, sisakan waktu untuk ibadah. Bismillah, semoga hari ini membawa kebaikan untukmu dan orang di sekitarmu."},{"id":"dawn-231","title":"Count Your Blessings","body":"Kesehatan, waktu, dan kesempatan untuk belajar juga termasuk rezeki. Minta agar langkahmu dimudahkan, lalu jalani harinya satu per satu."},{"id":"dawn-232","title":"Count Your Blessings","body":"Kesehatan, waktu, dan kesempatan untuk belajar juga termasuk rezeki. Semoga Allah menjaga niatmu dan memberkahi setiap usaha yang baik."},{"id":"dawn-233","title":"Count Your Blessings","body":"Kesehatan, waktu, dan kesempatan untuk belajar juga termasuk rezeki. Setelah itu, siapkan hal sederhana yang perlu kamu kerjakan hari ini."},{"id":"dawn-234","title":"Count Your Blessings","body":"Kesehatan, waktu, dan kesempatan untuk belajar juga termasuk rezeki. Jaga salatmu, lakukan yang terbaik, dan serahkan hasilnya kepada Allah."},{"id":"dawn-235","title":"Count Your Blessings","body":"Kesehatan, waktu, dan kesempatan untuk belajar juga termasuk rezeki. Nggak perlu tergesa-gesa. Mulai dari yang paling penting dulu."},{"id":"dawn-236","title":"Count Your Blessings","body":"Kesehatan, waktu, dan kesempatan untuk belajar juga termasuk rezeki. Semoga kamu diberi hati yang lapang dan tenaga untuk menyelesaikan urusanmu."},{"id":"dawn-237","title":"Count Your Blessings","body":"Kesehatan, waktu, dan kesempatan untuk belajar juga termasuk rezeki. Jangan lupa mendoakan keluarga dan orang-orang yang kamu sayangi."},{"id":"dawn-238","title":"Count Your Blessings","body":"Kesehatan, waktu, dan kesempatan untuk belajar juga termasuk rezeki. Kalau nanti ada hambatan, ingat untuk tetap sabar dan cari jalan keluarnya."},{"id":"dawn-239","title":"Count Your Blessings","body":"Kesehatan, waktu, dan kesempatan untuk belajar juga termasuk rezeki. Minta rezeki yang halal dan cukup, bukan sekadar angka yang besar."},{"id":"dawn-240","title":"Count Your Blessings","body":"Kesehatan, waktu, dan kesempatan untuk belajar juga termasuk rezeki. Bismillah, semoga hari ini membawa kebaikan untukmu dan orang di sekitarmu."},{"id":"dawn-241","title":"Begin with Peace","body":"Boleh punya target besar, tapi mulai pagi ini tanpa panik. Minta agar langkahmu dimudahkan, lalu jalani harinya satu per satu."},{"id":"dawn-242","title":"Begin with Peace","body":"Boleh punya target besar, tapi mulai pagi ini tanpa panik. Semoga Allah menjaga niatmu dan memberkahi setiap usaha yang baik."},{"id":"dawn-243","title":"Begin with Peace","body":"Boleh punya target besar, tapi mulai pagi ini tanpa panik. Setelah itu, siapkan hal sederhana yang perlu kamu kerjakan hari ini."},{"id":"dawn-244","title":"Begin with Peace","body":"Boleh punya target besar, tapi mulai pagi ini tanpa panik. Jaga salatmu, lakukan yang terbaik, dan serahkan hasilnya kepada Allah."},{"id":"dawn-245","title":"Begin with Peace","body":"Boleh punya target besar, tapi mulai pagi ini tanpa panik. Nggak perlu tergesa-gesa. Mulai dari yang paling penting dulu."},{"id":"dawn-246","title":"Begin with Peace","body":"Boleh punya target besar, tapi mulai pagi ini tanpa panik. Semoga kamu diberi hati yang lapang dan tenaga untuk menyelesaikan urusanmu."},{"id":"dawn-247","title":"Begin with Peace","body":"Boleh punya target besar, tapi mulai pagi ini tanpa panik. Jangan lupa mendoakan keluarga dan orang-orang yang kamu sayangi."},{"id":"dawn-248","title":"Begin with Peace","body":"Boleh punya target besar, tapi mulai pagi ini tanpa panik. Kalau nanti ada hambatan, ingat untuk tetap sabar dan cari jalan keluarnya."},{"id":"dawn-249","title":"Begin with Peace","body":"Boleh punya target besar, tapi mulai pagi ini tanpa panik. Minta rezeki yang halal dan cukup, bukan sekadar angka yang besar."},{"id":"dawn-250","title":"Begin with Peace","body":"Boleh punya target besar, tapi mulai pagi ini tanpa panik. Bismillah, semoga hari ini membawa kebaikan untukmu dan orang di sekitarmu."}],"seven":[{"id":"seven-1","title":"Remember Your Why","body":"Bekerjalah dengan sungguh-sungguh. Masih ada mimpi yang harus diwujudkan dan seseorang yang ingin kamu bahagiakan. Jaga semangat itu, lalu buktikan dengan satu langkah nyata pagi ini."},{"id":"seven-2","title":"Remember Your Why","body":"Bekerjalah dengan sungguh-sungguh. Masih ada mimpi yang harus diwujudkan dan seseorang yang ingin kamu bahagiakan. Semoga lelahmu hari ini menjadi bagian dari kebahagiaan yang kamu perjuangkan."},{"id":"seven-3","title":"Remember Your Why","body":"Bekerjalah dengan sungguh-sungguh. Masih ada mimpi yang harus diwujudkan dan seseorang yang ingin kamu bahagiakan. Pelan nggak apa-apa, asal kamu tetap bergerak ke arah yang kamu pilih."},{"id":"seven-4","title":"Remember Your Why","body":"Bekerjalah dengan sungguh-sungguh. Masih ada mimpi yang harus diwujudkan dan seseorang yang ingin kamu bahagiakan. Jangan lupa bahwa dirimu juga layak merasakan bahagia dalam perjalanan ini."},{"id":"seven-5","title":"Remember Your Why","body":"Bekerjalah dengan sungguh-sungguh. Masih ada mimpi yang harus diwujudkan dan seseorang yang ingin kamu bahagiakan. Bekerjalah dengan niat baik, tanpa mengorbankan kesehatan dan orang yang kamu sayangi."},{"id":"seven-6","title":"Remember Your Why","body":"Bekerjalah dengan sungguh-sungguh. Masih ada mimpi yang harus diwujudkan dan seseorang yang ingin kamu bahagiakan. Belum sampai bukan berarti gagal. Masih ada waktu untuk membangun semuanya."},{"id":"seven-7","title":"Remember Your Why","body":"Bekerjalah dengan sungguh-sungguh. Masih ada mimpi yang harus diwujudkan dan seseorang yang ingin kamu bahagiakan. Teruslah berusaha dan berdoa; semoga Allah memberkahi perjalananmu."},{"id":"seven-8","title":"Remember Your Why","body":"Bekerjalah dengan sungguh-sungguh. Masih ada mimpi yang harus diwujudkan dan seseorang yang ingin kamu bahagiakan. Gunakan waktumu sebaik mungkin, karena mimpi yang indah juga butuh tindakan yang nyata."},{"id":"seven-9","title":"Remember Your Why","body":"Bekerjalah dengan sungguh-sungguh. Masih ada mimpi yang harus diwujudkan dan seseorang yang ingin kamu bahagiakan. Kamu nggak harus membuktikan apa pun kepada semua orang. Cukup tepati komitmenmu sendiri."},{"id":"seven-10","title":"Remember Your Why","body":"Bekerjalah dengan sungguh-sungguh. Masih ada mimpi yang harus diwujudkan dan seseorang yang ingin kamu bahagiakan. Semoga suatu hari hasil dari perjuangan ini bisa kamu nikmati dengan hati yang tenang."},{"id":"seven-11","title":"For the People You Love","body":"Di balik setiap lelahmu, ada wajah orang-orang yang ingin kamu lihat tersenyum. Jaga semangat itu, lalu buktikan dengan satu langkah nyata pagi ini."},{"id":"seven-12","title":"For the People You Love","body":"Di balik setiap lelahmu, ada wajah orang-orang yang ingin kamu lihat tersenyum. Semoga lelahmu hari ini menjadi bagian dari kebahagiaan yang kamu perjuangkan."},{"id":"seven-13","title":"For the People You Love","body":"Di balik setiap lelahmu, ada wajah orang-orang yang ingin kamu lihat tersenyum. Pelan nggak apa-apa, asal kamu tetap bergerak ke arah yang kamu pilih."},{"id":"seven-14","title":"For the People You Love","body":"Di balik setiap lelahmu, ada wajah orang-orang yang ingin kamu lihat tersenyum. Jangan lupa bahwa dirimu juga layak merasakan bahagia dalam perjalanan ini."},{"id":"seven-15","title":"For the People You Love","body":"Di balik setiap lelahmu, ada wajah orang-orang yang ingin kamu lihat tersenyum. Bekerjalah dengan niat baik, tanpa mengorbankan kesehatan dan orang yang kamu sayangi."},{"id":"seven-16","title":"For the People You Love","body":"Di balik setiap lelahmu, ada wajah orang-orang yang ingin kamu lihat tersenyum. Belum sampai bukan berarti gagal. Masih ada waktu untuk membangun semuanya."},{"id":"seven-17","title":"For the People You Love","body":"Di balik setiap lelahmu, ada wajah orang-orang yang ingin kamu lihat tersenyum. Teruslah berusaha dan berdoa; semoga Allah memberkahi perjalananmu."},{"id":"seven-18","title":"For the People You Love","body":"Di balik setiap lelahmu, ada wajah orang-orang yang ingin kamu lihat tersenyum. Gunakan waktumu sebaik mungkin, karena mimpi yang indah juga butuh tindakan yang nyata."},{"id":"seven-19","title":"For the People You Love","body":"Di balik setiap lelahmu, ada wajah orang-orang yang ingin kamu lihat tersenyum. Kamu nggak harus membuktikan apa pun kepada semua orang. Cukup tepati komitmenmu sendiri."},{"id":"seven-20","title":"For the People You Love","body":"Di balik setiap lelahmu, ada wajah orang-orang yang ingin kamu lihat tersenyum. Semoga suatu hari hasil dari perjuangan ini bisa kamu nikmati dengan hati yang tenang."},{"id":"seven-21","title":"The Life You Dream Of","body":"Kehidupan yang kamu impikan nggak akan datang hanya karena kamu sering membayangkannya. Jaga semangat itu, lalu buktikan dengan satu langkah nyata pagi ini."},{"id":"seven-22","title":"The Life You Dream Of","body":"Kehidupan yang kamu impikan nggak akan datang hanya karena kamu sering membayangkannya. Semoga lelahmu hari ini menjadi bagian dari kebahagiaan yang kamu perjuangkan."},{"id":"seven-23","title":"The Life You Dream Of","body":"Kehidupan yang kamu impikan nggak akan datang hanya karena kamu sering membayangkannya. Pelan nggak apa-apa, asal kamu tetap bergerak ke arah yang kamu pilih."},{"id":"seven-24","title":"The Life You Dream Of","body":"Kehidupan yang kamu impikan nggak akan datang hanya karena kamu sering membayangkannya. Jangan lupa bahwa dirimu juga layak merasakan bahagia dalam perjalanan ini."},{"id":"seven-25","title":"The Life You Dream Of","body":"Kehidupan yang kamu impikan nggak akan datang hanya karena kamu sering membayangkannya. Bekerjalah dengan niat baik, tanpa mengorbankan kesehatan dan orang yang kamu sayangi."},{"id":"seven-26","title":"The Life You Dream Of","body":"Kehidupan yang kamu impikan nggak akan datang hanya karena kamu sering membayangkannya. Belum sampai bukan berarti gagal. Masih ada waktu untuk membangun semuanya."},{"id":"seven-27","title":"The Life You Dream Of","body":"Kehidupan yang kamu impikan nggak akan datang hanya karena kamu sering membayangkannya. Teruslah berusaha dan berdoa; semoga Allah memberkahi perjalananmu."},{"id":"seven-28","title":"The Life You Dream Of","body":"Kehidupan yang kamu impikan nggak akan datang hanya karena kamu sering membayangkannya. Gunakan waktumu sebaik mungkin, karena mimpi yang indah juga butuh tindakan yang nyata."},{"id":"seven-29","title":"The Life You Dream Of","body":"Kehidupan yang kamu impikan nggak akan datang hanya karena kamu sering membayangkannya. Kamu nggak harus membuktikan apa pun kepada semua orang. Cukup tepati komitmenmu sendiri."},{"id":"seven-30","title":"The Life You Dream Of","body":"Kehidupan yang kamu impikan nggak akan datang hanya karena kamu sering membayangkannya. Semoga suatu hari hasil dari perjuangan ini bisa kamu nikmati dengan hati yang tenang."},{"id":"seven-31","title":"Keep Your Promise","body":"Ingat janji yang pernah kamu buat kepada diri sendiri: kamu ingin mengubah hidupmu. Jaga semangat itu, lalu buktikan dengan satu langkah nyata pagi ini."},{"id":"seven-32","title":"Keep Your Promise","body":"Ingat janji yang pernah kamu buat kepada diri sendiri: kamu ingin mengubah hidupmu. Semoga lelahmu hari ini menjadi bagian dari kebahagiaan yang kamu perjuangkan."},{"id":"seven-33","title":"Keep Your Promise","body":"Ingat janji yang pernah kamu buat kepada diri sendiri: kamu ingin mengubah hidupmu. Pelan nggak apa-apa, asal kamu tetap bergerak ke arah yang kamu pilih."},{"id":"seven-34","title":"Keep Your Promise","body":"Ingat janji yang pernah kamu buat kepada diri sendiri: kamu ingin mengubah hidupmu. Jangan lupa bahwa dirimu juga layak merasakan bahagia dalam perjalanan ini."},{"id":"seven-35","title":"Keep Your Promise","body":"Ingat janji yang pernah kamu buat kepada diri sendiri: kamu ingin mengubah hidupmu. Bekerjalah dengan niat baik, tanpa mengorbankan kesehatan dan orang yang kamu sayangi."},{"id":"seven-36","title":"Keep Your Promise","body":"Ingat janji yang pernah kamu buat kepada diri sendiri: kamu ingin mengubah hidupmu. Belum sampai bukan berarti gagal. Masih ada waktu untuk membangun semuanya."},{"id":"seven-37","title":"Keep Your Promise","body":"Ingat janji yang pernah kamu buat kepada diri sendiri: kamu ingin mengubah hidupmu. Teruslah berusaha dan berdoa; semoga Allah memberkahi perjalananmu."},{"id":"seven-38","title":"Keep Your Promise","body":"Ingat janji yang pernah kamu buat kepada diri sendiri: kamu ingin mengubah hidupmu. Gunakan waktumu sebaik mungkin, karena mimpi yang indah juga butuh tindakan yang nyata."},{"id":"seven-39","title":"Keep Your Promise","body":"Ingat janji yang pernah kamu buat kepada diri sendiri: kamu ingin mengubah hidupmu. Kamu nggak harus membuktikan apa pun kepada semua orang. Cukup tepati komitmenmu sendiri."},{"id":"seven-40","title":"Keep Your Promise","body":"Ingat janji yang pernah kamu buat kepada diri sendiri: kamu ingin mengubah hidupmu. Semoga suatu hari hasil dari perjuangan ini bisa kamu nikmati dengan hati yang tenang."},{"id":"seven-41","title":"Worth the Effort","body":"Ada banyak hal indah yang belum bisa kamu berikan kepada orang-orang tersayang. Jaga semangat itu, lalu buktikan dengan satu langkah nyata pagi ini."},{"id":"seven-42","title":"Worth the Effort","body":"Ada banyak hal indah yang belum bisa kamu berikan kepada orang-orang tersayang. Semoga lelahmu hari ini menjadi bagian dari kebahagiaan yang kamu perjuangkan."},{"id":"seven-43","title":"Worth the Effort","body":"Ada banyak hal indah yang belum bisa kamu berikan kepada orang-orang tersayang. Pelan nggak apa-apa, asal kamu tetap bergerak ke arah yang kamu pilih."},{"id":"seven-44","title":"Worth the Effort","body":"Ada banyak hal indah yang belum bisa kamu berikan kepada orang-orang tersayang. Jangan lupa bahwa dirimu juga layak merasakan bahagia dalam perjalanan ini."},{"id":"seven-45","title":"Worth the Effort","body":"Ada banyak hal indah yang belum bisa kamu berikan kepada orang-orang tersayang. Bekerjalah dengan niat baik, tanpa mengorbankan kesehatan dan orang yang kamu sayangi."},{"id":"seven-46","title":"Worth the Effort","body":"Ada banyak hal indah yang belum bisa kamu berikan kepada orang-orang tersayang. Belum sampai bukan berarti gagal. Masih ada waktu untuk membangun semuanya."},{"id":"seven-47","title":"Worth the Effort","body":"Ada banyak hal indah yang belum bisa kamu berikan kepada orang-orang tersayang. Teruslah berusaha dan berdoa; semoga Allah memberkahi perjalananmu."},{"id":"seven-48","title":"Worth the Effort","body":"Ada banyak hal indah yang belum bisa kamu berikan kepada orang-orang tersayang. Gunakan waktumu sebaik mungkin, karena mimpi yang indah juga butuh tindakan yang nyata."},{"id":"seven-49","title":"Worth the Effort","body":"Ada banyak hal indah yang belum bisa kamu berikan kepada orang-orang tersayang. Kamu nggak harus membuktikan apa pun kepada semua orang. Cukup tepati komitmenmu sendiri."},{"id":"seven-50","title":"Worth the Effort","body":"Ada banyak hal indah yang belum bisa kamu berikan kepada orang-orang tersayang. Semoga suatu hari hasil dari perjuangan ini bisa kamu nikmati dengan hati yang tenang."},{"id":"seven-51","title":"Build Your Future","body":"Kamu sedang membangun kehidupan yang suatu hari ingin kamu nikmati bersama orang-orang terdekat. Jaga semangat itu, lalu buktikan dengan satu langkah nyata pagi ini."},{"id":"seven-52","title":"Build Your Future","body":"Kamu sedang membangun kehidupan yang suatu hari ingin kamu nikmati bersama orang-orang terdekat. Semoga lelahmu hari ini menjadi bagian dari kebahagiaan yang kamu perjuangkan."},{"id":"seven-53","title":"Build Your Future","body":"Kamu sedang membangun kehidupan yang suatu hari ingin kamu nikmati bersama orang-orang terdekat. Pelan nggak apa-apa, asal kamu tetap bergerak ke arah yang kamu pilih."},{"id":"seven-54","title":"Build Your Future","body":"Kamu sedang membangun kehidupan yang suatu hari ingin kamu nikmati bersama orang-orang terdekat. Jangan lupa bahwa dirimu juga layak merasakan bahagia dalam perjalanan ini."},{"id":"seven-55","title":"Build Your Future","body":"Kamu sedang membangun kehidupan yang suatu hari ingin kamu nikmati bersama orang-orang terdekat. Bekerjalah dengan niat baik, tanpa mengorbankan kesehatan dan orang yang kamu sayangi."},{"id":"seven-56","title":"Build Your Future","body":"Kamu sedang membangun kehidupan yang suatu hari ingin kamu nikmati bersama orang-orang terdekat. Belum sampai bukan berarti gagal. Masih ada waktu untuk membangun semuanya."},{"id":"seven-57","title":"Build Your Future","body":"Kamu sedang membangun kehidupan yang suatu hari ingin kamu nikmati bersama orang-orang terdekat. Teruslah berusaha dan berdoa; semoga Allah memberkahi perjalananmu."},{"id":"seven-58","title":"Build Your Future","body":"Kamu sedang membangun kehidupan yang suatu hari ingin kamu nikmati bersama orang-orang terdekat. Gunakan waktumu sebaik mungkin, karena mimpi yang indah juga butuh tindakan yang nyata."},{"id":"seven-59","title":"Build Your Future","body":"Kamu sedang membangun kehidupan yang suatu hari ingin kamu nikmati bersama orang-orang terdekat. Kamu nggak harus membuktikan apa pun kepada semua orang. Cukup tepati komitmenmu sendiri."},{"id":"seven-60","title":"Build Your Future","body":"Kamu sedang membangun kehidupan yang suatu hari ingin kamu nikmati bersama orang-orang terdekat. Semoga suatu hari hasil dari perjuangan ini bisa kamu nikmati dengan hati yang tenang."},{"id":"seven-61","title":"Make Them Proud","body":"Suatu hari nanti, semoga kerja kerasmu bisa membuat keluarga merasa lebih tenang. Jaga semangat itu, lalu buktikan dengan satu langkah nyata pagi ini."},{"id":"seven-62","title":"Make Them Proud","body":"Suatu hari nanti, semoga kerja kerasmu bisa membuat keluarga merasa lebih tenang. Semoga lelahmu hari ini menjadi bagian dari kebahagiaan yang kamu perjuangkan."},{"id":"seven-63","title":"Make Them Proud","body":"Suatu hari nanti, semoga kerja kerasmu bisa membuat keluarga merasa lebih tenang. Pelan nggak apa-apa, asal kamu tetap bergerak ke arah yang kamu pilih."},{"id":"seven-64","title":"Make Them Proud","body":"Suatu hari nanti, semoga kerja kerasmu bisa membuat keluarga merasa lebih tenang. Jangan lupa bahwa dirimu juga layak merasakan bahagia dalam perjalanan ini."},{"id":"seven-65","title":"Make Them Proud","body":"Suatu hari nanti, semoga kerja kerasmu bisa membuat keluarga merasa lebih tenang. Bekerjalah dengan niat baik, tanpa mengorbankan kesehatan dan orang yang kamu sayangi."},{"id":"seven-66","title":"Make Them Proud","body":"Suatu hari nanti, semoga kerja kerasmu bisa membuat keluarga merasa lebih tenang. Belum sampai bukan berarti gagal. Masih ada waktu untuk membangun semuanya."},{"id":"seven-67","title":"Make Them Proud","body":"Suatu hari nanti, semoga kerja kerasmu bisa membuat keluarga merasa lebih tenang. Teruslah berusaha dan berdoa; semoga Allah memberkahi perjalananmu."},{"id":"seven-68","title":"Make Them Proud","body":"Suatu hari nanti, semoga kerja kerasmu bisa membuat keluarga merasa lebih tenang. Gunakan waktumu sebaik mungkin, karena mimpi yang indah juga butuh tindakan yang nyata."},{"id":"seven-69","title":"Make Them Proud","body":"Suatu hari nanti, semoga kerja kerasmu bisa membuat keluarga merasa lebih tenang. Kamu nggak harus membuktikan apa pun kepada semua orang. Cukup tepati komitmenmu sendiri."},{"id":"seven-70","title":"Make Them Proud","body":"Suatu hari nanti, semoga kerja kerasmu bisa membuat keluarga merasa lebih tenang. Semoga suatu hari hasil dari perjuangan ini bisa kamu nikmati dengan hati yang tenang."},{"id":"seven-71","title":"A Reason to Rise","body":"Bangun dan bergeraklah. Masih banyak cerita baik yang ingin kamu tulis dalam hidupmu. Jaga semangat itu, lalu buktikan dengan satu langkah nyata pagi ini."},{"id":"seven-72","title":"A Reason to Rise","body":"Bangun dan bergeraklah. Masih banyak cerita baik yang ingin kamu tulis dalam hidupmu. Semoga lelahmu hari ini menjadi bagian dari kebahagiaan yang kamu perjuangkan."},{"id":"seven-73","title":"A Reason to Rise","body":"Bangun dan bergeraklah. Masih banyak cerita baik yang ingin kamu tulis dalam hidupmu. Pelan nggak apa-apa, asal kamu tetap bergerak ke arah yang kamu pilih."},{"id":"seven-74","title":"A Reason to Rise","body":"Bangun dan bergeraklah. Masih banyak cerita baik yang ingin kamu tulis dalam hidupmu. Jangan lupa bahwa dirimu juga layak merasakan bahagia dalam perjalanan ini."},{"id":"seven-75","title":"A Reason to Rise","body":"Bangun dan bergeraklah. Masih banyak cerita baik yang ingin kamu tulis dalam hidupmu. Bekerjalah dengan niat baik, tanpa mengorbankan kesehatan dan orang yang kamu sayangi."},{"id":"seven-76","title":"A Reason to Rise","body":"Bangun dan bergeraklah. Masih banyak cerita baik yang ingin kamu tulis dalam hidupmu. Belum sampai bukan berarti gagal. Masih ada waktu untuk membangun semuanya."},{"id":"seven-77","title":"A Reason to Rise","body":"Bangun dan bergeraklah. Masih banyak cerita baik yang ingin kamu tulis dalam hidupmu. Teruslah berusaha dan berdoa; semoga Allah memberkahi perjalananmu."},{"id":"seven-78","title":"A Reason to Rise","body":"Bangun dan bergeraklah. Masih banyak cerita baik yang ingin kamu tulis dalam hidupmu. Gunakan waktumu sebaik mungkin, karena mimpi yang indah juga butuh tindakan yang nyata."},{"id":"seven-79","title":"A Reason to Rise","body":"Bangun dan bergeraklah. Masih banyak cerita baik yang ingin kamu tulis dalam hidupmu. Kamu nggak harus membuktikan apa pun kepada semua orang. Cukup tepati komitmenmu sendiri."},{"id":"seven-80","title":"A Reason to Rise","body":"Bangun dan bergeraklah. Masih banyak cerita baik yang ingin kamu tulis dalam hidupmu. Semoga suatu hari hasil dari perjuangan ini bisa kamu nikmati dengan hati yang tenang."},{"id":"seven-81","title":"Beyond Today","body":"Mungkin pekerjaan hari ini terlihat kecil, tetapi kamu sedang memperjuangkan masa depan yang lebih besar. Jaga semangat itu, lalu buktikan dengan satu langkah nyata pagi ini."},{"id":"seven-82","title":"Beyond Today","body":"Mungkin pekerjaan hari ini terlihat kecil, tetapi kamu sedang memperjuangkan masa depan yang lebih besar. Semoga lelahmu hari ini menjadi bagian dari kebahagiaan yang kamu perjuangkan."},{"id":"seven-83","title":"Beyond Today","body":"Mungkin pekerjaan hari ini terlihat kecil, tetapi kamu sedang memperjuangkan masa depan yang lebih besar. Pelan nggak apa-apa, asal kamu tetap bergerak ke arah yang kamu pilih."},{"id":"seven-84","title":"Beyond Today","body":"Mungkin pekerjaan hari ini terlihat kecil, tetapi kamu sedang memperjuangkan masa depan yang lebih besar. Jangan lupa bahwa dirimu juga layak merasakan bahagia dalam perjalanan ini."},{"id":"seven-85","title":"Beyond Today","body":"Mungkin pekerjaan hari ini terlihat kecil, tetapi kamu sedang memperjuangkan masa depan yang lebih besar. Bekerjalah dengan niat baik, tanpa mengorbankan kesehatan dan orang yang kamu sayangi."},{"id":"seven-86","title":"Beyond Today","body":"Mungkin pekerjaan hari ini terlihat kecil, tetapi kamu sedang memperjuangkan masa depan yang lebih besar. Belum sampai bukan berarti gagal. Masih ada waktu untuk membangun semuanya."},{"id":"seven-87","title":"Beyond Today","body":"Mungkin pekerjaan hari ini terlihat kecil, tetapi kamu sedang memperjuangkan masa depan yang lebih besar. Teruslah berusaha dan berdoa; semoga Allah memberkahi perjalananmu."},{"id":"seven-88","title":"Beyond Today","body":"Mungkin pekerjaan hari ini terlihat kecil, tetapi kamu sedang memperjuangkan masa depan yang lebih besar. Gunakan waktumu sebaik mungkin, karena mimpi yang indah juga butuh tindakan yang nyata."},{"id":"seven-89","title":"Beyond Today","body":"Mungkin pekerjaan hari ini terlihat kecil, tetapi kamu sedang memperjuangkan masa depan yang lebih besar. Kamu nggak harus membuktikan apa pun kepada semua orang. Cukup tepati komitmenmu sendiri."},{"id":"seven-90","title":"Beyond Today","body":"Mungkin pekerjaan hari ini terlihat kecil, tetapi kamu sedang memperjuangkan masa depan yang lebih besar. Semoga suatu hari hasil dari perjuangan ini bisa kamu nikmati dengan hati yang tenang."},{"id":"seven-91","title":"Your Own Journey","body":"Jalanmu mungkin lebih panjang dari yang kamu bayangkan, tapi impianmu tetap layak diperjuangkan. Jaga semangat itu, lalu buktikan dengan satu langkah nyata pagi ini."},{"id":"seven-92","title":"Your Own Journey","body":"Jalanmu mungkin lebih panjang dari yang kamu bayangkan, tapi impianmu tetap layak diperjuangkan. Semoga lelahmu hari ini menjadi bagian dari kebahagiaan yang kamu perjuangkan."},{"id":"seven-93","title":"Your Own Journey","body":"Jalanmu mungkin lebih panjang dari yang kamu bayangkan, tapi impianmu tetap layak diperjuangkan. Pelan nggak apa-apa, asal kamu tetap bergerak ke arah yang kamu pilih."},{"id":"seven-94","title":"Your Own Journey","body":"Jalanmu mungkin lebih panjang dari yang kamu bayangkan, tapi impianmu tetap layak diperjuangkan. Jangan lupa bahwa dirimu juga layak merasakan bahagia dalam perjalanan ini."},{"id":"seven-95","title":"Your Own Journey","body":"Jalanmu mungkin lebih panjang dari yang kamu bayangkan, tapi impianmu tetap layak diperjuangkan. Bekerjalah dengan niat baik, tanpa mengorbankan kesehatan dan orang yang kamu sayangi."},{"id":"seven-96","title":"Your Own Journey","body":"Jalanmu mungkin lebih panjang dari yang kamu bayangkan, tapi impianmu tetap layak diperjuangkan. Belum sampai bukan berarti gagal. Masih ada waktu untuk membangun semuanya."},{"id":"seven-97","title":"Your Own Journey","body":"Jalanmu mungkin lebih panjang dari yang kamu bayangkan, tapi impianmu tetap layak diperjuangkan. Teruslah berusaha dan berdoa; semoga Allah memberkahi perjalananmu."},{"id":"seven-98","title":"Your Own Journey","body":"Jalanmu mungkin lebih panjang dari yang kamu bayangkan, tapi impianmu tetap layak diperjuangkan. Gunakan waktumu sebaik mungkin, karena mimpi yang indah juga butuh tindakan yang nyata."},{"id":"seven-99","title":"Your Own Journey","body":"Jalanmu mungkin lebih panjang dari yang kamu bayangkan, tapi impianmu tetap layak diperjuangkan. Kamu nggak harus membuktikan apa pun kepada semua orang. Cukup tepati komitmenmu sendiri."},{"id":"seven-100","title":"Your Own Journey","body":"Jalanmu mungkin lebih panjang dari yang kamu bayangkan, tapi impianmu tetap layak diperjuangkan. Semoga suatu hari hasil dari perjuangan ini bisa kamu nikmati dengan hati yang tenang."},{"id":"seven-101","title":"Keep the Fire","body":"Jangan biarkan beberapa kegagalan membuatmu melupakan semua alasan kamu ingin berhasil. Jaga semangat itu, lalu buktikan dengan satu langkah nyata pagi ini."},{"id":"seven-102","title":"Keep the Fire","body":"Jangan biarkan beberapa kegagalan membuatmu melupakan semua alasan kamu ingin berhasil. Semoga lelahmu hari ini menjadi bagian dari kebahagiaan yang kamu perjuangkan."},{"id":"seven-103","title":"Keep the Fire","body":"Jangan biarkan beberapa kegagalan membuatmu melupakan semua alasan kamu ingin berhasil. Pelan nggak apa-apa, asal kamu tetap bergerak ke arah yang kamu pilih."},{"id":"seven-104","title":"Keep the Fire","body":"Jangan biarkan beberapa kegagalan membuatmu melupakan semua alasan kamu ingin berhasil. Jangan lupa bahwa dirimu juga layak merasakan bahagia dalam perjalanan ini."},{"id":"seven-105","title":"Keep the Fire","body":"Jangan biarkan beberapa kegagalan membuatmu melupakan semua alasan kamu ingin berhasil. Bekerjalah dengan niat baik, tanpa mengorbankan kesehatan dan orang yang kamu sayangi."},{"id":"seven-106","title":"Keep the Fire","body":"Jangan biarkan beberapa kegagalan membuatmu melupakan semua alasan kamu ingin berhasil. Belum sampai bukan berarti gagal. Masih ada waktu untuk membangun semuanya."},{"id":"seven-107","title":"Keep the Fire","body":"Jangan biarkan beberapa kegagalan membuatmu melupakan semua alasan kamu ingin berhasil. Teruslah berusaha dan berdoa; semoga Allah memberkahi perjalananmu."},{"id":"seven-108","title":"Keep the Fire","body":"Jangan biarkan beberapa kegagalan membuatmu melupakan semua alasan kamu ingin berhasil. Gunakan waktumu sebaik mungkin, karena mimpi yang indah juga butuh tindakan yang nyata."},{"id":"seven-109","title":"Keep the Fire","body":"Jangan biarkan beberapa kegagalan membuatmu melupakan semua alasan kamu ingin berhasil. Kamu nggak harus membuktikan apa pun kepada semua orang. Cukup tepati komitmenmu sendiri."},{"id":"seven-110","title":"Keep the Fire","body":"Jangan biarkan beberapa kegagalan membuatmu melupakan semua alasan kamu ingin berhasil. Semoga suatu hari hasil dari perjuangan ini bisa kamu nikmati dengan hati yang tenang."},{"id":"seven-111","title":"One Day","body":"Semoga suatu hari kamu bisa melihat ke belakang dan tersenyum karena dulu memilih untuk terus berusaha. Jaga semangat itu, lalu buktikan dengan satu langkah nyata pagi ini."},{"id":"seven-112","title":"One Day","body":"Semoga suatu hari kamu bisa melihat ke belakang dan tersenyum karena dulu memilih untuk terus berusaha. Semoga lelahmu hari ini menjadi bagian dari kebahagiaan yang kamu perjuangkan."},{"id":"seven-113","title":"One Day","body":"Semoga suatu hari kamu bisa melihat ke belakang dan tersenyum karena dulu memilih untuk terus berusaha. Pelan nggak apa-apa, asal kamu tetap bergerak ke arah yang kamu pilih."},{"id":"seven-114","title":"One Day","body":"Semoga suatu hari kamu bisa melihat ke belakang dan tersenyum karena dulu memilih untuk terus berusaha. Jangan lupa bahwa dirimu juga layak merasakan bahagia dalam perjalanan ini."},{"id":"seven-115","title":"One Day","body":"Semoga suatu hari kamu bisa melihat ke belakang dan tersenyum karena dulu memilih untuk terus berusaha. Bekerjalah dengan niat baik, tanpa mengorbankan kesehatan dan orang yang kamu sayangi."},{"id":"seven-116","title":"One Day","body":"Semoga suatu hari kamu bisa melihat ke belakang dan tersenyum karena dulu memilih untuk terus berusaha. Belum sampai bukan berarti gagal. Masih ada waktu untuk membangun semuanya."},{"id":"seven-117","title":"One Day","body":"Semoga suatu hari kamu bisa melihat ke belakang dan tersenyum karena dulu memilih untuk terus berusaha. Teruslah berusaha dan berdoa; semoga Allah memberkahi perjalananmu."},{"id":"seven-118","title":"One Day","body":"Semoga suatu hari kamu bisa melihat ke belakang dan tersenyum karena dulu memilih untuk terus berusaha. Gunakan waktumu sebaik mungkin, karena mimpi yang indah juga butuh tindakan yang nyata."},{"id":"seven-119","title":"One Day","body":"Semoga suatu hari kamu bisa melihat ke belakang dan tersenyum karena dulu memilih untuk terus berusaha. Kamu nggak harus membuktikan apa pun kepada semua orang. Cukup tepati komitmenmu sendiri."},{"id":"seven-120","title":"One Day","body":"Semoga suatu hari kamu bisa melihat ke belakang dan tersenyum karena dulu memilih untuk terus berusaha. Semoga suatu hari hasil dari perjuangan ini bisa kamu nikmati dengan hati yang tenang."},{"id":"seven-121","title":"For a Better Tomorrow","body":"Ada masa depan yang ingin kamu siapkan, bukan hanya untuk dirimu sendiri. Jaga semangat itu, lalu buktikan dengan satu langkah nyata pagi ini."},{"id":"seven-122","title":"For a Better Tomorrow","body":"Ada masa depan yang ingin kamu siapkan, bukan hanya untuk dirimu sendiri. Semoga lelahmu hari ini menjadi bagian dari kebahagiaan yang kamu perjuangkan."},{"id":"seven-123","title":"For a Better Tomorrow","body":"Ada masa depan yang ingin kamu siapkan, bukan hanya untuk dirimu sendiri. Pelan nggak apa-apa, asal kamu tetap bergerak ke arah yang kamu pilih."},{"id":"seven-124","title":"For a Better Tomorrow","body":"Ada masa depan yang ingin kamu siapkan, bukan hanya untuk dirimu sendiri. Jangan lupa bahwa dirimu juga layak merasakan bahagia dalam perjalanan ini."},{"id":"seven-125","title":"For a Better Tomorrow","body":"Ada masa depan yang ingin kamu siapkan, bukan hanya untuk dirimu sendiri. Bekerjalah dengan niat baik, tanpa mengorbankan kesehatan dan orang yang kamu sayangi."},{"id":"seven-126","title":"For a Better Tomorrow","body":"Ada masa depan yang ingin kamu siapkan, bukan hanya untuk dirimu sendiri. Belum sampai bukan berarti gagal. Masih ada waktu untuk membangun semuanya."},{"id":"seven-127","title":"For a Better Tomorrow","body":"Ada masa depan yang ingin kamu siapkan, bukan hanya untuk dirimu sendiri. Teruslah berusaha dan berdoa; semoga Allah memberkahi perjalananmu."},{"id":"seven-128","title":"For a Better Tomorrow","body":"Ada masa depan yang ingin kamu siapkan, bukan hanya untuk dirimu sendiri. Gunakan waktumu sebaik mungkin, karena mimpi yang indah juga butuh tindakan yang nyata."},{"id":"seven-129","title":"For a Better Tomorrow","body":"Ada masa depan yang ingin kamu siapkan, bukan hanya untuk dirimu sendiri. Kamu nggak harus membuktikan apa pun kepada semua orang. Cukup tepati komitmenmu sendiri."},{"id":"seven-130","title":"For a Better Tomorrow","body":"Ada masa depan yang ingin kamu siapkan, bukan hanya untuk dirimu sendiri. Semoga suatu hari hasil dari perjuangan ini bisa kamu nikmati dengan hati yang tenang."},{"id":"seven-131","title":"Make It Real","body":"Mimpi-mimpi itu pernah membuatmu bersemangat. Sekarang saatnya memberi mereka usaha yang nyata. Jaga semangat itu, lalu buktikan dengan satu langkah nyata pagi ini."},{"id":"seven-132","title":"Make It Real","body":"Mimpi-mimpi itu pernah membuatmu bersemangat. Sekarang saatnya memberi mereka usaha yang nyata. Semoga lelahmu hari ini menjadi bagian dari kebahagiaan yang kamu perjuangkan."},{"id":"seven-133","title":"Make It Real","body":"Mimpi-mimpi itu pernah membuatmu bersemangat. Sekarang saatnya memberi mereka usaha yang nyata. Pelan nggak apa-apa, asal kamu tetap bergerak ke arah yang kamu pilih."},{"id":"seven-134","title":"Make It Real","body":"Mimpi-mimpi itu pernah membuatmu bersemangat. Sekarang saatnya memberi mereka usaha yang nyata. Jangan lupa bahwa dirimu juga layak merasakan bahagia dalam perjalanan ini."},{"id":"seven-135","title":"Make It Real","body":"Mimpi-mimpi itu pernah membuatmu bersemangat. Sekarang saatnya memberi mereka usaha yang nyata. Bekerjalah dengan niat baik, tanpa mengorbankan kesehatan dan orang yang kamu sayangi."},{"id":"seven-136","title":"Make It Real","body":"Mimpi-mimpi itu pernah membuatmu bersemangat. Sekarang saatnya memberi mereka usaha yang nyata. Belum sampai bukan berarti gagal. Masih ada waktu untuk membangun semuanya."},{"id":"seven-137","title":"Make It Real","body":"Mimpi-mimpi itu pernah membuatmu bersemangat. Sekarang saatnya memberi mereka usaha yang nyata. Teruslah berusaha dan berdoa; semoga Allah memberkahi perjalananmu."},{"id":"seven-138","title":"Make It Real","body":"Mimpi-mimpi itu pernah membuatmu bersemangat. Sekarang saatnya memberi mereka usaha yang nyata. Gunakan waktumu sebaik mungkin, karena mimpi yang indah juga butuh tindakan yang nyata."},{"id":"seven-139","title":"Make It Real","body":"Mimpi-mimpi itu pernah membuatmu bersemangat. Sekarang saatnya memberi mereka usaha yang nyata. Kamu nggak harus membuktikan apa pun kepada semua orang. Cukup tepati komitmenmu sendiri."},{"id":"seven-140","title":"Make It Real","body":"Mimpi-mimpi itu pernah membuatmu bersemangat. Sekarang saatnya memberi mereka usaha yang nyata. Semoga suatu hari hasil dari perjuangan ini bisa kamu nikmati dengan hati yang tenang."},{"id":"seven-141","title":"Earn Your Freedom","body":"Kamu ingin punya lebih banyak pilihan dalam hidup, dan itu perlu dibangun dari sekarang. Jaga semangat itu, lalu buktikan dengan satu langkah nyata pagi ini."},{"id":"seven-142","title":"Earn Your Freedom","body":"Kamu ingin punya lebih banyak pilihan dalam hidup, dan itu perlu dibangun dari sekarang. Semoga lelahmu hari ini menjadi bagian dari kebahagiaan yang kamu perjuangkan."},{"id":"seven-143","title":"Earn Your Freedom","body":"Kamu ingin punya lebih banyak pilihan dalam hidup, dan itu perlu dibangun dari sekarang. Pelan nggak apa-apa, asal kamu tetap bergerak ke arah yang kamu pilih."},{"id":"seven-144","title":"Earn Your Freedom","body":"Kamu ingin punya lebih banyak pilihan dalam hidup, dan itu perlu dibangun dari sekarang. Jangan lupa bahwa dirimu juga layak merasakan bahagia dalam perjalanan ini."},{"id":"seven-145","title":"Earn Your Freedom","body":"Kamu ingin punya lebih banyak pilihan dalam hidup, dan itu perlu dibangun dari sekarang. Bekerjalah dengan niat baik, tanpa mengorbankan kesehatan dan orang yang kamu sayangi."},{"id":"seven-146","title":"Earn Your Freedom","body":"Kamu ingin punya lebih banyak pilihan dalam hidup, dan itu perlu dibangun dari sekarang. Belum sampai bukan berarti gagal. Masih ada waktu untuk membangun semuanya."},{"id":"seven-147","title":"Earn Your Freedom","body":"Kamu ingin punya lebih banyak pilihan dalam hidup, dan itu perlu dibangun dari sekarang. Teruslah berusaha dan berdoa; semoga Allah memberkahi perjalananmu."},{"id":"seven-148","title":"Earn Your Freedom","body":"Kamu ingin punya lebih banyak pilihan dalam hidup, dan itu perlu dibangun dari sekarang. Gunakan waktumu sebaik mungkin, karena mimpi yang indah juga butuh tindakan yang nyata."},{"id":"seven-149","title":"Earn Your Freedom","body":"Kamu ingin punya lebih banyak pilihan dalam hidup, dan itu perlu dibangun dari sekarang. Kamu nggak harus membuktikan apa pun kepada semua orang. Cukup tepati komitmenmu sendiri."},{"id":"seven-150","title":"Earn Your Freedom","body":"Kamu ingin punya lebih banyak pilihan dalam hidup, dan itu perlu dibangun dari sekarang. Semoga suatu hari hasil dari perjuangan ini bisa kamu nikmati dengan hati yang tenang."},{"id":"seven-151","title":"Remember the Beginning","body":"Ingat saat kamu pertama kali ingin mengubah keadaan. Semangat itu masih bisa kamu jaga. Jaga semangat itu, lalu buktikan dengan satu langkah nyata pagi ini."},{"id":"seven-152","title":"Remember the Beginning","body":"Ingat saat kamu pertama kali ingin mengubah keadaan. Semangat itu masih bisa kamu jaga. Semoga lelahmu hari ini menjadi bagian dari kebahagiaan yang kamu perjuangkan."},{"id":"seven-153","title":"Remember the Beginning","body":"Ingat saat kamu pertama kali ingin mengubah keadaan. Semangat itu masih bisa kamu jaga. Pelan nggak apa-apa, asal kamu tetap bergerak ke arah yang kamu pilih."},{"id":"seven-154","title":"Remember the Beginning","body":"Ingat saat kamu pertama kali ingin mengubah keadaan. Semangat itu masih bisa kamu jaga. Jangan lupa bahwa dirimu juga layak merasakan bahagia dalam perjalanan ini."},{"id":"seven-155","title":"Remember the Beginning","body":"Ingat saat kamu pertama kali ingin mengubah keadaan. Semangat itu masih bisa kamu jaga. Bekerjalah dengan niat baik, tanpa mengorbankan kesehatan dan orang yang kamu sayangi."},{"id":"seven-156","title":"Remember the Beginning","body":"Ingat saat kamu pertama kali ingin mengubah keadaan. Semangat itu masih bisa kamu jaga. Belum sampai bukan berarti gagal. Masih ada waktu untuk membangun semuanya."},{"id":"seven-157","title":"Remember the Beginning","body":"Ingat saat kamu pertama kali ingin mengubah keadaan. Semangat itu masih bisa kamu jaga. Teruslah berusaha dan berdoa; semoga Allah memberkahi perjalananmu."},{"id":"seven-158","title":"Remember the Beginning","body":"Ingat saat kamu pertama kali ingin mengubah keadaan. Semangat itu masih bisa kamu jaga. Gunakan waktumu sebaik mungkin, karena mimpi yang indah juga butuh tindakan yang nyata."},{"id":"seven-159","title":"Remember the Beginning","body":"Ingat saat kamu pertama kali ingin mengubah keadaan. Semangat itu masih bisa kamu jaga. Kamu nggak harus membuktikan apa pun kepada semua orang. Cukup tepati komitmenmu sendiri."},{"id":"seven-160","title":"Remember the Beginning","body":"Ingat saat kamu pertama kali ingin mengubah keadaan. Semangat itu masih bisa kamu jaga. Semoga suatu hari hasil dari perjuangan ini bisa kamu nikmati dengan hati yang tenang."},{"id":"seven-161","title":"A Meaningful Effort","body":"Bukan sekadar uang yang kamu kejar, tetapi kesempatan untuk hidup lebih layak dan membantu orang tersayang. Jaga semangat itu, lalu buktikan dengan satu langkah nyata pagi ini."},{"id":"seven-162","title":"A Meaningful Effort","body":"Bukan sekadar uang yang kamu kejar, tetapi kesempatan untuk hidup lebih layak dan membantu orang tersayang. Semoga lelahmu hari ini menjadi bagian dari kebahagiaan yang kamu perjuangkan."},{"id":"seven-163","title":"A Meaningful Effort","body":"Bukan sekadar uang yang kamu kejar, tetapi kesempatan untuk hidup lebih layak dan membantu orang tersayang. Pelan nggak apa-apa, asal kamu tetap bergerak ke arah yang kamu pilih."},{"id":"seven-164","title":"A Meaningful Effort","body":"Bukan sekadar uang yang kamu kejar, tetapi kesempatan untuk hidup lebih layak dan membantu orang tersayang. Jangan lupa bahwa dirimu juga layak merasakan bahagia dalam perjalanan ini."},{"id":"seven-165","title":"A Meaningful Effort","body":"Bukan sekadar uang yang kamu kejar, tetapi kesempatan untuk hidup lebih layak dan membantu orang tersayang. Bekerjalah dengan niat baik, tanpa mengorbankan kesehatan dan orang yang kamu sayangi."},{"id":"seven-166","title":"A Meaningful Effort","body":"Bukan sekadar uang yang kamu kejar, tetapi kesempatan untuk hidup lebih layak dan membantu orang tersayang. Belum sampai bukan berarti gagal. Masih ada waktu untuk membangun semuanya."},{"id":"seven-167","title":"A Meaningful Effort","body":"Bukan sekadar uang yang kamu kejar, tetapi kesempatan untuk hidup lebih layak dan membantu orang tersayang. Teruslah berusaha dan berdoa; semoga Allah memberkahi perjalananmu."},{"id":"seven-168","title":"A Meaningful Effort","body":"Bukan sekadar uang yang kamu kejar, tetapi kesempatan untuk hidup lebih layak dan membantu orang tersayang. Gunakan waktumu sebaik mungkin, karena mimpi yang indah juga butuh tindakan yang nyata."},{"id":"seven-169","title":"A Meaningful Effort","body":"Bukan sekadar uang yang kamu kejar, tetapi kesempatan untuk hidup lebih layak dan membantu orang tersayang. Kamu nggak harus membuktikan apa pun kepada semua orang. Cukup tepati komitmenmu sendiri."},{"id":"seven-170","title":"A Meaningful Effort","body":"Bukan sekadar uang yang kamu kejar, tetapi kesempatan untuk hidup lebih layak dan membantu orang tersayang. Semoga suatu hari hasil dari perjuangan ini bisa kamu nikmati dengan hati yang tenang."},{"id":"seven-171","title":"Your Future Self","body":"Semoga dirimu di masa depan berterima kasih atas usaha yang kamu lakukan hari ini. Jaga semangat itu, lalu buktikan dengan satu langkah nyata pagi ini."},{"id":"seven-172","title":"Your Future Self","body":"Semoga dirimu di masa depan berterima kasih atas usaha yang kamu lakukan hari ini. Semoga lelahmu hari ini menjadi bagian dari kebahagiaan yang kamu perjuangkan."},{"id":"seven-173","title":"Your Future Self","body":"Semoga dirimu di masa depan berterima kasih atas usaha yang kamu lakukan hari ini. Pelan nggak apa-apa, asal kamu tetap bergerak ke arah yang kamu pilih."},{"id":"seven-174","title":"Your Future Self","body":"Semoga dirimu di masa depan berterima kasih atas usaha yang kamu lakukan hari ini. Jangan lupa bahwa dirimu juga layak merasakan bahagia dalam perjalanan ini."},{"id":"seven-175","title":"Your Future Self","body":"Semoga dirimu di masa depan berterima kasih atas usaha yang kamu lakukan hari ini. Bekerjalah dengan niat baik, tanpa mengorbankan kesehatan dan orang yang kamu sayangi."},{"id":"seven-176","title":"Your Future Self","body":"Semoga dirimu di masa depan berterima kasih atas usaha yang kamu lakukan hari ini. Belum sampai bukan berarti gagal. Masih ada waktu untuk membangun semuanya."},{"id":"seven-177","title":"Your Future Self","body":"Semoga dirimu di masa depan berterima kasih atas usaha yang kamu lakukan hari ini. Teruslah berusaha dan berdoa; semoga Allah memberkahi perjalananmu."},{"id":"seven-178","title":"Your Future Self","body":"Semoga dirimu di masa depan berterima kasih atas usaha yang kamu lakukan hari ini. Gunakan waktumu sebaik mungkin, karena mimpi yang indah juga butuh tindakan yang nyata."},{"id":"seven-179","title":"Your Future Self","body":"Semoga dirimu di masa depan berterima kasih atas usaha yang kamu lakukan hari ini. Kamu nggak harus membuktikan apa pun kepada semua orang. Cukup tepati komitmenmu sendiri."},{"id":"seven-180","title":"Your Future Self","body":"Semoga dirimu di masa depan berterima kasih atas usaha yang kamu lakukan hari ini. Semoga suatu hari hasil dari perjuangan ini bisa kamu nikmati dengan hati yang tenang."},{"id":"seven-181","title":"Keep Moving Forward","body":"Mungkin belum semua orang memahami tujuanmu, tapi kamu tahu kenapa perjalanan ini penting. Jaga semangat itu, lalu buktikan dengan satu langkah nyata pagi ini."},{"id":"seven-182","title":"Keep Moving Forward","body":"Mungkin belum semua orang memahami tujuanmu, tapi kamu tahu kenapa perjalanan ini penting. Semoga lelahmu hari ini menjadi bagian dari kebahagiaan yang kamu perjuangkan."},{"id":"seven-183","title":"Keep Moving Forward","body":"Mungkin belum semua orang memahami tujuanmu, tapi kamu tahu kenapa perjalanan ini penting. Pelan nggak apa-apa, asal kamu tetap bergerak ke arah yang kamu pilih."},{"id":"seven-184","title":"Keep Moving Forward","body":"Mungkin belum semua orang memahami tujuanmu, tapi kamu tahu kenapa perjalanan ini penting. Jangan lupa bahwa dirimu juga layak merasakan bahagia dalam perjalanan ini."},{"id":"seven-185","title":"Keep Moving Forward","body":"Mungkin belum semua orang memahami tujuanmu, tapi kamu tahu kenapa perjalanan ini penting. Bekerjalah dengan niat baik, tanpa mengorbankan kesehatan dan orang yang kamu sayangi."},{"id":"seven-186","title":"Keep Moving Forward","body":"Mungkin belum semua orang memahami tujuanmu, tapi kamu tahu kenapa perjalanan ini penting. Belum sampai bukan berarti gagal. Masih ada waktu untuk membangun semuanya."},{"id":"seven-187","title":"Keep Moving Forward","body":"Mungkin belum semua orang memahami tujuanmu, tapi kamu tahu kenapa perjalanan ini penting. Teruslah berusaha dan berdoa; semoga Allah memberkahi perjalananmu."},{"id":"seven-188","title":"Keep Moving Forward","body":"Mungkin belum semua orang memahami tujuanmu, tapi kamu tahu kenapa perjalanan ini penting. Gunakan waktumu sebaik mungkin, karena mimpi yang indah juga butuh tindakan yang nyata."},{"id":"seven-189","title":"Keep Moving Forward","body":"Mungkin belum semua orang memahami tujuanmu, tapi kamu tahu kenapa perjalanan ini penting. Kamu nggak harus membuktikan apa pun kepada semua orang. Cukup tepati komitmenmu sendiri."},{"id":"seven-190","title":"Keep Moving Forward","body":"Mungkin belum semua orang memahami tujuanmu, tapi kamu tahu kenapa perjalanan ini penting. Semoga suatu hari hasil dari perjuangan ini bisa kamu nikmati dengan hati yang tenang."},{"id":"seven-191","title":"Dreams Need Action","body":"Masih ada tempat yang ingin kamu kunjungi, pengalaman yang ingin kamu punya, dan impian yang ingin kamu capai. Jaga semangat itu, lalu buktikan dengan satu langkah nyata pagi ini."},{"id":"seven-192","title":"Dreams Need Action","body":"Masih ada tempat yang ingin kamu kunjungi, pengalaman yang ingin kamu punya, dan impian yang ingin kamu capai. Semoga lelahmu hari ini menjadi bagian dari kebahagiaan yang kamu perjuangkan."},{"id":"seven-193","title":"Dreams Need Action","body":"Masih ada tempat yang ingin kamu kunjungi, pengalaman yang ingin kamu punya, dan impian yang ingin kamu capai. Pelan nggak apa-apa, asal kamu tetap bergerak ke arah yang kamu pilih."},{"id":"seven-194","title":"Dreams Need Action","body":"Masih ada tempat yang ingin kamu kunjungi, pengalaman yang ingin kamu punya, dan impian yang ingin kamu capai. Jangan lupa bahwa dirimu juga layak merasakan bahagia dalam perjalanan ini."},{"id":"seven-195","title":"Dreams Need Action","body":"Masih ada tempat yang ingin kamu kunjungi, pengalaman yang ingin kamu punya, dan impian yang ingin kamu capai. Bekerjalah dengan niat baik, tanpa mengorbankan kesehatan dan orang yang kamu sayangi."},{"id":"seven-196","title":"Dreams Need Action","body":"Masih ada tempat yang ingin kamu kunjungi, pengalaman yang ingin kamu punya, dan impian yang ingin kamu capai. Belum sampai bukan berarti gagal. Masih ada waktu untuk membangun semuanya."},{"id":"seven-197","title":"Dreams Need Action","body":"Masih ada tempat yang ingin kamu kunjungi, pengalaman yang ingin kamu punya, dan impian yang ingin kamu capai. Teruslah berusaha dan berdoa; semoga Allah memberkahi perjalananmu."},{"id":"seven-198","title":"Dreams Need Action","body":"Masih ada tempat yang ingin kamu kunjungi, pengalaman yang ingin kamu punya, dan impian yang ingin kamu capai. Gunakan waktumu sebaik mungkin, karena mimpi yang indah juga butuh tindakan yang nyata."},{"id":"seven-199","title":"Dreams Need Action","body":"Masih ada tempat yang ingin kamu kunjungi, pengalaman yang ingin kamu punya, dan impian yang ingin kamu capai. Kamu nggak harus membuktikan apa pun kepada semua orang. Cukup tepati komitmenmu sendiri."},{"id":"seven-200","title":"Dreams Need Action","body":"Masih ada tempat yang ingin kamu kunjungi, pengalaman yang ingin kamu punya, dan impian yang ingin kamu capai. Semoga suatu hari hasil dari perjuangan ini bisa kamu nikmati dengan hati yang tenang."},{"id":"seven-201","title":"A Stronger Heart","body":"Kerja keras bukan berarti kamu tidak boleh lelah. Artinya kamu tahu apa yang ingin diperjuangkan. Jaga semangat itu, lalu buktikan dengan satu langkah nyata pagi ini."},{"id":"seven-202","title":"A Stronger Heart","body":"Kerja keras bukan berarti kamu tidak boleh lelah. Artinya kamu tahu apa yang ingin diperjuangkan. Semoga lelahmu hari ini menjadi bagian dari kebahagiaan yang kamu perjuangkan."},{"id":"seven-203","title":"A Stronger Heart","body":"Kerja keras bukan berarti kamu tidak boleh lelah. Artinya kamu tahu apa yang ingin diperjuangkan. Pelan nggak apa-apa, asal kamu tetap bergerak ke arah yang kamu pilih."},{"id":"seven-204","title":"A Stronger Heart","body":"Kerja keras bukan berarti kamu tidak boleh lelah. Artinya kamu tahu apa yang ingin diperjuangkan. Jangan lupa bahwa dirimu juga layak merasakan bahagia dalam perjalanan ini."},{"id":"seven-205","title":"A Stronger Heart","body":"Kerja keras bukan berarti kamu tidak boleh lelah. Artinya kamu tahu apa yang ingin diperjuangkan. Bekerjalah dengan niat baik, tanpa mengorbankan kesehatan dan orang yang kamu sayangi."},{"id":"seven-206","title":"A Stronger Heart","body":"Kerja keras bukan berarti kamu tidak boleh lelah. Artinya kamu tahu apa yang ingin diperjuangkan. Belum sampai bukan berarti gagal. Masih ada waktu untuk membangun semuanya."},{"id":"seven-207","title":"A Stronger Heart","body":"Kerja keras bukan berarti kamu tidak boleh lelah. Artinya kamu tahu apa yang ingin diperjuangkan. Teruslah berusaha dan berdoa; semoga Allah memberkahi perjalananmu."},{"id":"seven-208","title":"A Stronger Heart","body":"Kerja keras bukan berarti kamu tidak boleh lelah. Artinya kamu tahu apa yang ingin diperjuangkan. Gunakan waktumu sebaik mungkin, karena mimpi yang indah juga butuh tindakan yang nyata."},{"id":"seven-209","title":"A Stronger Heart","body":"Kerja keras bukan berarti kamu tidak boleh lelah. Artinya kamu tahu apa yang ingin diperjuangkan. Kamu nggak harus membuktikan apa pun kepada semua orang. Cukup tepati komitmenmu sendiri."},{"id":"seven-210","title":"A Stronger Heart","body":"Kerja keras bukan berarti kamu tidak boleh lelah. Artinya kamu tahu apa yang ingin diperjuangkan. Semoga suatu hari hasil dari perjuangan ini bisa kamu nikmati dengan hati yang tenang."},{"id":"seven-211","title":"Leave a Good Legacy","body":"Kamu punya kesempatan untuk membangun sesuatu yang manfaatnya bisa dirasakan orang lain. Jaga semangat itu, lalu buktikan dengan satu langkah nyata pagi ini."},{"id":"seven-212","title":"Leave a Good Legacy","body":"Kamu punya kesempatan untuk membangun sesuatu yang manfaatnya bisa dirasakan orang lain. Semoga lelahmu hari ini menjadi bagian dari kebahagiaan yang kamu perjuangkan."},{"id":"seven-213","title":"Leave a Good Legacy","body":"Kamu punya kesempatan untuk membangun sesuatu yang manfaatnya bisa dirasakan orang lain. Pelan nggak apa-apa, asal kamu tetap bergerak ke arah yang kamu pilih."},{"id":"seven-214","title":"Leave a Good Legacy","body":"Kamu punya kesempatan untuk membangun sesuatu yang manfaatnya bisa dirasakan orang lain. Jangan lupa bahwa dirimu juga layak merasakan bahagia dalam perjalanan ini."},{"id":"seven-215","title":"Leave a Good Legacy","body":"Kamu punya kesempatan untuk membangun sesuatu yang manfaatnya bisa dirasakan orang lain. Bekerjalah dengan niat baik, tanpa mengorbankan kesehatan dan orang yang kamu sayangi."},{"id":"seven-216","title":"Leave a Good Legacy","body":"Kamu punya kesempatan untuk membangun sesuatu yang manfaatnya bisa dirasakan orang lain. Belum sampai bukan berarti gagal. Masih ada waktu untuk membangun semuanya."},{"id":"seven-217","title":"Leave a Good Legacy","body":"Kamu punya kesempatan untuk membangun sesuatu yang manfaatnya bisa dirasakan orang lain. Teruslah berusaha dan berdoa; semoga Allah memberkahi perjalananmu."},{"id":"seven-218","title":"Leave a Good Legacy","body":"Kamu punya kesempatan untuk membangun sesuatu yang manfaatnya bisa dirasakan orang lain. Gunakan waktumu sebaik mungkin, karena mimpi yang indah juga butuh tindakan yang nyata."},{"id":"seven-219","title":"Leave a Good Legacy","body":"Kamu punya kesempatan untuk membangun sesuatu yang manfaatnya bisa dirasakan orang lain. Kamu nggak harus membuktikan apa pun kepada semua orang. Cukup tepati komitmenmu sendiri."},{"id":"seven-220","title":"Leave a Good Legacy","body":"Kamu punya kesempatan untuk membangun sesuatu yang manfaatnya bisa dirasakan orang lain. Semoga suatu hari hasil dari perjuangan ini bisa kamu nikmati dengan hati yang tenang."},{"id":"seven-221","title":"Your Time Will Come","body":"Jangan terlalu sibuk menghitung keberhasilan orang lain sampai lupa memperjuangkan kehidupanmu sendiri. Jaga semangat itu, lalu buktikan dengan satu langkah nyata pagi ini."},{"id":"seven-222","title":"Your Time Will Come","body":"Jangan terlalu sibuk menghitung keberhasilan orang lain sampai lupa memperjuangkan kehidupanmu sendiri. Semoga lelahmu hari ini menjadi bagian dari kebahagiaan yang kamu perjuangkan."},{"id":"seven-223","title":"Your Time Will Come","body":"Jangan terlalu sibuk menghitung keberhasilan orang lain sampai lupa memperjuangkan kehidupanmu sendiri. Pelan nggak apa-apa, asal kamu tetap bergerak ke arah yang kamu pilih."},{"id":"seven-224","title":"Your Time Will Come","body":"Jangan terlalu sibuk menghitung keberhasilan orang lain sampai lupa memperjuangkan kehidupanmu sendiri. Jangan lupa bahwa dirimu juga layak merasakan bahagia dalam perjalanan ini."},{"id":"seven-225","title":"Your Time Will Come","body":"Jangan terlalu sibuk menghitung keberhasilan orang lain sampai lupa memperjuangkan kehidupanmu sendiri. Bekerjalah dengan niat baik, tanpa mengorbankan kesehatan dan orang yang kamu sayangi."},{"id":"seven-226","title":"Your Time Will Come","body":"Jangan terlalu sibuk menghitung keberhasilan orang lain sampai lupa memperjuangkan kehidupanmu sendiri. Belum sampai bukan berarti gagal. Masih ada waktu untuk membangun semuanya."},{"id":"seven-227","title":"Your Time Will Come","body":"Jangan terlalu sibuk menghitung keberhasilan orang lain sampai lupa memperjuangkan kehidupanmu sendiri. Teruslah berusaha dan berdoa; semoga Allah memberkahi perjalananmu."},{"id":"seven-228","title":"Your Time Will Come","body":"Jangan terlalu sibuk menghitung keberhasilan orang lain sampai lupa memperjuangkan kehidupanmu sendiri. Gunakan waktumu sebaik mungkin, karena mimpi yang indah juga butuh tindakan yang nyata."},{"id":"seven-229","title":"Your Time Will Come","body":"Jangan terlalu sibuk menghitung keberhasilan orang lain sampai lupa memperjuangkan kehidupanmu sendiri. Kamu nggak harus membuktikan apa pun kepada semua orang. Cukup tepati komitmenmu sendiri."},{"id":"seven-230","title":"Your Time Will Come","body":"Jangan terlalu sibuk menghitung keberhasilan orang lain sampai lupa memperjuangkan kehidupanmu sendiri. Semoga suatu hari hasil dari perjuangan ini bisa kamu nikmati dengan hati yang tenang."},{"id":"seven-231","title":"Keep Believing","body":"Hasil mungkin belum datang secepat harapanmu, tetapi langkah yang jujur dan konsisten tetap berarti. Jaga semangat itu, lalu buktikan dengan satu langkah nyata pagi ini."},{"id":"seven-232","title":"Keep Believing","body":"Hasil mungkin belum datang secepat harapanmu, tetapi langkah yang jujur dan konsisten tetap berarti. Semoga lelahmu hari ini menjadi bagian dari kebahagiaan yang kamu perjuangkan."},{"id":"seven-233","title":"Keep Believing","body":"Hasil mungkin belum datang secepat harapanmu, tetapi langkah yang jujur dan konsisten tetap berarti. Pelan nggak apa-apa, asal kamu tetap bergerak ke arah yang kamu pilih."},{"id":"seven-234","title":"Keep Believing","body":"Hasil mungkin belum datang secepat harapanmu, tetapi langkah yang jujur dan konsisten tetap berarti. Jangan lupa bahwa dirimu juga layak merasakan bahagia dalam perjalanan ini."},{"id":"seven-235","title":"Keep Believing","body":"Hasil mungkin belum datang secepat harapanmu, tetapi langkah yang jujur dan konsisten tetap berarti. Bekerjalah dengan niat baik, tanpa mengorbankan kesehatan dan orang yang kamu sayangi."},{"id":"seven-236","title":"Keep Believing","body":"Hasil mungkin belum datang secepat harapanmu, tetapi langkah yang jujur dan konsisten tetap berarti. Belum sampai bukan berarti gagal. Masih ada waktu untuk membangun semuanya."},{"id":"seven-237","title":"Keep Believing","body":"Hasil mungkin belum datang secepat harapanmu, tetapi langkah yang jujur dan konsisten tetap berarti. Teruslah berusaha dan berdoa; semoga Allah memberkahi perjalananmu."},{"id":"seven-238","title":"Keep Believing","body":"Hasil mungkin belum datang secepat harapanmu, tetapi langkah yang jujur dan konsisten tetap berarti. Gunakan waktumu sebaik mungkin, karena mimpi yang indah juga butuh tindakan yang nyata."},{"id":"seven-239","title":"Keep Believing","body":"Hasil mungkin belum datang secepat harapanmu, tetapi langkah yang jujur dan konsisten tetap berarti. Kamu nggak harus membuktikan apa pun kepada semua orang. Cukup tepati komitmenmu sendiri."},{"id":"seven-240","title":"Keep Believing","body":"Hasil mungkin belum datang secepat harapanmu, tetapi langkah yang jujur dan konsisten tetap berarti. Semoga suatu hari hasil dari perjuangan ini bisa kamu nikmati dengan hati yang tenang."},{"id":"seven-241","title":"For Every Dream","body":"Ada impian yang belum terwujud dan doa yang masih kamu bawa sampai hari ini. Jaga semangat itu, lalu buktikan dengan satu langkah nyata pagi ini."},{"id":"seven-242","title":"For Every Dream","body":"Ada impian yang belum terwujud dan doa yang masih kamu bawa sampai hari ini. Semoga lelahmu hari ini menjadi bagian dari kebahagiaan yang kamu perjuangkan."},{"id":"seven-243","title":"For Every Dream","body":"Ada impian yang belum terwujud dan doa yang masih kamu bawa sampai hari ini. Pelan nggak apa-apa, asal kamu tetap bergerak ke arah yang kamu pilih."},{"id":"seven-244","title":"For Every Dream","body":"Ada impian yang belum terwujud dan doa yang masih kamu bawa sampai hari ini. Jangan lupa bahwa dirimu juga layak merasakan bahagia dalam perjalanan ini."},{"id":"seven-245","title":"For Every Dream","body":"Ada impian yang belum terwujud dan doa yang masih kamu bawa sampai hari ini. Bekerjalah dengan niat baik, tanpa mengorbankan kesehatan dan orang yang kamu sayangi."},{"id":"seven-246","title":"For Every Dream","body":"Ada impian yang belum terwujud dan doa yang masih kamu bawa sampai hari ini. Belum sampai bukan berarti gagal. Masih ada waktu untuk membangun semuanya."},{"id":"seven-247","title":"For Every Dream","body":"Ada impian yang belum terwujud dan doa yang masih kamu bawa sampai hari ini. Teruslah berusaha dan berdoa; semoga Allah memberkahi perjalananmu."},{"id":"seven-248","title":"For Every Dream","body":"Ada impian yang belum terwujud dan doa yang masih kamu bawa sampai hari ini. Gunakan waktumu sebaik mungkin, karena mimpi yang indah juga butuh tindakan yang nyata."},{"id":"seven-249","title":"For Every Dream","body":"Ada impian yang belum terwujud dan doa yang masih kamu bawa sampai hari ini. Kamu nggak harus membuktikan apa pun kepada semua orang. Cukup tepati komitmenmu sendiri."},{"id":"seven-250","title":"For Every Dream","body":"Ada impian yang belum terwujud dan doa yang masih kamu bawa sampai hari ini. Semoga suatu hari hasil dari perjuangan ini bisa kamu nikmati dengan hati yang tenang."}],"morning":[{"id":"morning-1","title":"Stay Focused","body":"Udah mulai kerja atau masih pindah-pindah aplikasi? Setelah itu, lanjut ke satu tugas yang bisa kamu selesaikan sebelum makan siang."},{"id":"morning-2","title":"Stay Focused","body":"Udah mulai kerja atau masih pindah-pindah aplikasi? Yang penting ada hasil nyata, nggak harus langsung sempurna."},{"id":"morning-3","title":"Stay Focused","body":"Udah mulai kerja atau masih pindah-pindah aplikasi? Matikan gangguan yang nggak perlu selama kamu mengerjakannya."},{"id":"morning-4","title":"Stay Focused","body":"Udah mulai kerja atau masih pindah-pindah aplikasi? Kalau mentok, cari bantuan atau referensi secukupnya, terus coba lagi."},{"id":"morning-5","title":"Stay Focused","body":"Udah mulai kerja atau masih pindah-pindah aplikasi? Jangan lupa minum dan ambil jeda kalau mulai kehilangan fokus."},{"id":"morning-6","title":"Stay Focused","body":"Udah mulai kerja atau masih pindah-pindah aplikasi? Kerjakan sesuai prioritas, bukan sekadar yang paling gampang."},{"id":"morning-7","title":"Stay Focused","body":"Udah mulai kerja atau masih pindah-pindah aplikasi? Nanti kamu bisa evaluasi hasilnya, sekarang fokus bikin progres dulu."},{"id":"morning-8","title":"Stay Focused","body":"Udah mulai kerja atau masih pindah-pindah aplikasi? Coba catat apa yang sudah selesai supaya progresnya kelihatan."},{"id":"morning-9","title":"Stay Focused","body":"Udah mulai kerja atau masih pindah-pindah aplikasi? Jangan bandingin progresmu dengan orang lain. Kerjain targetmu sendiri."},{"id":"morning-10","title":"Stay Focused","body":"Udah mulai kerja atau masih pindah-pindah aplikasi? Mulai dari yang bisa kamu kontrol sekarang, nggak perlu mikirin semuanya sekaligus."},{"id":"morning-11","title":"Do One Thing","body":"Pilih satu pekerjaan yang paling penting pagi ini. Setelah itu, lanjut ke satu tugas yang bisa kamu selesaikan sebelum makan siang."},{"id":"morning-12","title":"Do One Thing","body":"Pilih satu pekerjaan yang paling penting pagi ini. Yang penting ada hasil nyata, nggak harus langsung sempurna."},{"id":"morning-13","title":"Do One Thing","body":"Pilih satu pekerjaan yang paling penting pagi ini. Matikan gangguan yang nggak perlu selama kamu mengerjakannya."},{"id":"morning-14","title":"Do One Thing","body":"Pilih satu pekerjaan yang paling penting pagi ini. Kalau mentok, cari bantuan atau referensi secukupnya, terus coba lagi."},{"id":"morning-15","title":"Do One Thing","body":"Pilih satu pekerjaan yang paling penting pagi ini. Jangan lupa minum dan ambil jeda kalau mulai kehilangan fokus."},{"id":"morning-16","title":"Do One Thing","body":"Pilih satu pekerjaan yang paling penting pagi ini. Kerjakan sesuai prioritas, bukan sekadar yang paling gampang."},{"id":"morning-17","title":"Do One Thing","body":"Pilih satu pekerjaan yang paling penting pagi ini. Nanti kamu bisa evaluasi hasilnya, sekarang fokus bikin progres dulu."},{"id":"morning-18","title":"Do One Thing","body":"Pilih satu pekerjaan yang paling penting pagi ini. Coba catat apa yang sudah selesai supaya progresnya kelihatan."},{"id":"morning-19","title":"Do One Thing","body":"Pilih satu pekerjaan yang paling penting pagi ini. Jangan bandingin progresmu dengan orang lain. Kerjain targetmu sendiri."},{"id":"morning-20","title":"Do One Thing","body":"Pilih satu pekerjaan yang paling penting pagi ini. Mulai dari yang bisa kamu kontrol sekarang, nggak perlu mikirin semuanya sekaligus."},{"id":"morning-21","title":"Less Scrolling","body":"Coba cek, berapa lama waktu yang udah habis buat scrolling? Setelah itu, lanjut ke satu tugas yang bisa kamu selesaikan sebelum makan siang."},{"id":"morning-22","title":"Less Scrolling","body":"Coba cek, berapa lama waktu yang udah habis buat scrolling? Yang penting ada hasil nyata, nggak harus langsung sempurna."},{"id":"morning-23","title":"Less Scrolling","body":"Coba cek, berapa lama waktu yang udah habis buat scrolling? Matikan gangguan yang nggak perlu selama kamu mengerjakannya."},{"id":"morning-24","title":"Less Scrolling","body":"Coba cek, berapa lama waktu yang udah habis buat scrolling? Kalau mentok, cari bantuan atau referensi secukupnya, terus coba lagi."},{"id":"morning-25","title":"Less Scrolling","body":"Coba cek, berapa lama waktu yang udah habis buat scrolling? Jangan lupa minum dan ambil jeda kalau mulai kehilangan fokus."},{"id":"morning-26","title":"Less Scrolling","body":"Coba cek, berapa lama waktu yang udah habis buat scrolling? Kerjakan sesuai prioritas, bukan sekadar yang paling gampang."},{"id":"morning-27","title":"Less Scrolling","body":"Coba cek, berapa lama waktu yang udah habis buat scrolling? Nanti kamu bisa evaluasi hasilnya, sekarang fokus bikin progres dulu."},{"id":"morning-28","title":"Less Scrolling","body":"Coba cek, berapa lama waktu yang udah habis buat scrolling? Coba catat apa yang sudah selesai supaya progresnya kelihatan."},{"id":"morning-29","title":"Less Scrolling","body":"Coba cek, berapa lama waktu yang udah habis buat scrolling? Jangan bandingin progresmu dengan orang lain. Kerjain targetmu sendiri."},{"id":"morning-30","title":"Less Scrolling","body":"Coba cek, berapa lama waktu yang udah habis buat scrolling? Mulai dari yang bisa kamu kontrol sekarang, nggak perlu mikirin semuanya sekaligus."},{"id":"morning-31","title":"Start Now","body":"Kalau masih nunggu mood, coba mulai aja selama sepuluh menit. Setelah itu, lanjut ke satu tugas yang bisa kamu selesaikan sebelum makan siang."},{"id":"morning-32","title":"Start Now","body":"Kalau masih nunggu mood, coba mulai aja selama sepuluh menit. Yang penting ada hasil nyata, nggak harus langsung sempurna."},{"id":"morning-33","title":"Start Now","body":"Kalau masih nunggu mood, coba mulai aja selama sepuluh menit. Matikan gangguan yang nggak perlu selama kamu mengerjakannya."},{"id":"morning-34","title":"Start Now","body":"Kalau masih nunggu mood, coba mulai aja selama sepuluh menit. Kalau mentok, cari bantuan atau referensi secukupnya, terus coba lagi."},{"id":"morning-35","title":"Start Now","body":"Kalau masih nunggu mood, coba mulai aja selama sepuluh menit. Jangan lupa minum dan ambil jeda kalau mulai kehilangan fokus."},{"id":"morning-36","title":"Start Now","body":"Kalau masih nunggu mood, coba mulai aja selama sepuluh menit. Kerjakan sesuai prioritas, bukan sekadar yang paling gampang."},{"id":"morning-37","title":"Start Now","body":"Kalau masih nunggu mood, coba mulai aja selama sepuluh menit. Nanti kamu bisa evaluasi hasilnya, sekarang fokus bikin progres dulu."},{"id":"morning-38","title":"Start Now","body":"Kalau masih nunggu mood, coba mulai aja selama sepuluh menit. Coba catat apa yang sudah selesai supaya progresnya kelihatan."},{"id":"morning-39","title":"Start Now","body":"Kalau masih nunggu mood, coba mulai aja selama sepuluh menit. Jangan bandingin progresmu dengan orang lain. Kerjain targetmu sendiri."},{"id":"morning-40","title":"Start Now","body":"Kalau masih nunggu mood, coba mulai aja selama sepuluh menit. Mulai dari yang bisa kamu kontrol sekarang, nggak perlu mikirin semuanya sekaligus."},{"id":"morning-41","title":"Make It Simple","body":"Kalau pekerjaan terasa ribet, pecah dulu jadi langkah kecil. Setelah itu, lanjut ke satu tugas yang bisa kamu selesaikan sebelum makan siang."},{"id":"morning-42","title":"Make It Simple","body":"Kalau pekerjaan terasa ribet, pecah dulu jadi langkah kecil. Yang penting ada hasil nyata, nggak harus langsung sempurna."},{"id":"morning-43","title":"Make It Simple","body":"Kalau pekerjaan terasa ribet, pecah dulu jadi langkah kecil. Matikan gangguan yang nggak perlu selama kamu mengerjakannya."},{"id":"morning-44","title":"Make It Simple","body":"Kalau pekerjaan terasa ribet, pecah dulu jadi langkah kecil. Kalau mentok, cari bantuan atau referensi secukupnya, terus coba lagi."},{"id":"morning-45","title":"Make It Simple","body":"Kalau pekerjaan terasa ribet, pecah dulu jadi langkah kecil. Jangan lupa minum dan ambil jeda kalau mulai kehilangan fokus."},{"id":"morning-46","title":"Make It Simple","body":"Kalau pekerjaan terasa ribet, pecah dulu jadi langkah kecil. Kerjakan sesuai prioritas, bukan sekadar yang paling gampang."},{"id":"morning-47","title":"Make It Simple","body":"Kalau pekerjaan terasa ribet, pecah dulu jadi langkah kecil. Nanti kamu bisa evaluasi hasilnya, sekarang fokus bikin progres dulu."},{"id":"morning-48","title":"Make It Simple","body":"Kalau pekerjaan terasa ribet, pecah dulu jadi langkah kecil. Coba catat apa yang sudah selesai supaya progresnya kelihatan."},{"id":"morning-49","title":"Make It Simple","body":"Kalau pekerjaan terasa ribet, pecah dulu jadi langkah kecil. Jangan bandingin progresmu dengan orang lain. Kerjain targetmu sendiri."},{"id":"morning-50","title":"Make It Simple","body":"Kalau pekerjaan terasa ribet, pecah dulu jadi langkah kecil. Mulai dari yang bisa kamu kontrol sekarang, nggak perlu mikirin semuanya sekaligus."},{"id":"morning-51","title":"Finish the Script","body":"Ada script yang belum selesai? Kerjain bagian hook atau isinya dulu. Setelah itu, lanjut ke satu tugas yang bisa kamu selesaikan sebelum makan siang."},{"id":"morning-52","title":"Finish the Script","body":"Ada script yang belum selesai? Kerjain bagian hook atau isinya dulu. Yang penting ada hasil nyata, nggak harus langsung sempurna."},{"id":"morning-53","title":"Finish the Script","body":"Ada script yang belum selesai? Kerjain bagian hook atau isinya dulu. Matikan gangguan yang nggak perlu selama kamu mengerjakannya."},{"id":"morning-54","title":"Finish the Script","body":"Ada script yang belum selesai? Kerjain bagian hook atau isinya dulu. Kalau mentok, cari bantuan atau referensi secukupnya, terus coba lagi."},{"id":"morning-55","title":"Finish the Script","body":"Ada script yang belum selesai? Kerjain bagian hook atau isinya dulu. Jangan lupa minum dan ambil jeda kalau mulai kehilangan fokus."},{"id":"morning-56","title":"Finish the Script","body":"Ada script yang belum selesai? Kerjain bagian hook atau isinya dulu. Kerjakan sesuai prioritas, bukan sekadar yang paling gampang."},{"id":"morning-57","title":"Finish the Script","body":"Ada script yang belum selesai? Kerjain bagian hook atau isinya dulu. Nanti kamu bisa evaluasi hasilnya, sekarang fokus bikin progres dulu."},{"id":"morning-58","title":"Finish the Script","body":"Ada script yang belum selesai? Kerjain bagian hook atau isinya dulu. Coba catat apa yang sudah selesai supaya progresnya kelihatan."},{"id":"morning-59","title":"Finish the Script","body":"Ada script yang belum selesai? Kerjain bagian hook atau isinya dulu. Jangan bandingin progresmu dengan orang lain. Kerjain targetmu sendiri."},{"id":"morning-60","title":"Finish the Script","body":"Ada script yang belum selesai? Kerjain bagian hook atau isinya dulu. Mulai dari yang bisa kamu kontrol sekarang, nggak perlu mikirin semuanya sekaligus."},{"id":"morning-61","title":"Film Something","body":"Kalau udah punya ide konten, coba rekam satu bagian hari ini. Setelah itu, lanjut ke satu tugas yang bisa kamu selesaikan sebelum makan siang."},{"id":"morning-62","title":"Film Something","body":"Kalau udah punya ide konten, coba rekam satu bagian hari ini. Yang penting ada hasil nyata, nggak harus langsung sempurna."},{"id":"morning-63","title":"Film Something","body":"Kalau udah punya ide konten, coba rekam satu bagian hari ini. Matikan gangguan yang nggak perlu selama kamu mengerjakannya."},{"id":"morning-64","title":"Film Something","body":"Kalau udah punya ide konten, coba rekam satu bagian hari ini. Kalau mentok, cari bantuan atau referensi secukupnya, terus coba lagi."},{"id":"morning-65","title":"Film Something","body":"Kalau udah punya ide konten, coba rekam satu bagian hari ini. Jangan lupa minum dan ambil jeda kalau mulai kehilangan fokus."},{"id":"morning-66","title":"Film Something","body":"Kalau udah punya ide konten, coba rekam satu bagian hari ini. Kerjakan sesuai prioritas, bukan sekadar yang paling gampang."},{"id":"morning-67","title":"Film Something","body":"Kalau udah punya ide konten, coba rekam satu bagian hari ini. Nanti kamu bisa evaluasi hasilnya, sekarang fokus bikin progres dulu."},{"id":"morning-68","title":"Film Something","body":"Kalau udah punya ide konten, coba rekam satu bagian hari ini. Coba catat apa yang sudah selesai supaya progresnya kelihatan."},{"id":"morning-69","title":"Film Something","body":"Kalau udah punya ide konten, coba rekam satu bagian hari ini. Jangan bandingin progresmu dengan orang lain. Kerjain targetmu sendiri."},{"id":"morning-70","title":"Film Something","body":"Kalau udah punya ide konten, coba rekam satu bagian hari ini. Mulai dari yang bisa kamu kontrol sekarang, nggak perlu mikirin semuanya sekaligus."},{"id":"morning-71","title":"Plan Less","body":"Jangan sampai waktumu habis cuma buat bikin rencana baru. Setelah itu, lanjut ke satu tugas yang bisa kamu selesaikan sebelum makan siang."},{"id":"morning-72","title":"Plan Less","body":"Jangan sampai waktumu habis cuma buat bikin rencana baru. Yang penting ada hasil nyata, nggak harus langsung sempurna."},{"id":"morning-73","title":"Plan Less","body":"Jangan sampai waktumu habis cuma buat bikin rencana baru. Matikan gangguan yang nggak perlu selama kamu mengerjakannya."},{"id":"morning-74","title":"Plan Less","body":"Jangan sampai waktumu habis cuma buat bikin rencana baru. Kalau mentok, cari bantuan atau referensi secukupnya, terus coba lagi."},{"id":"morning-75","title":"Plan Less","body":"Jangan sampai waktumu habis cuma buat bikin rencana baru. Jangan lupa minum dan ambil jeda kalau mulai kehilangan fokus."},{"id":"morning-76","title":"Plan Less","body":"Jangan sampai waktumu habis cuma buat bikin rencana baru. Kerjakan sesuai prioritas, bukan sekadar yang paling gampang."},{"id":"morning-77","title":"Plan Less","body":"Jangan sampai waktumu habis cuma buat bikin rencana baru. Nanti kamu bisa evaluasi hasilnya, sekarang fokus bikin progres dulu."},{"id":"morning-78","title":"Plan Less","body":"Jangan sampai waktumu habis cuma buat bikin rencana baru. Coba catat apa yang sudah selesai supaya progresnya kelihatan."},{"id":"morning-79","title":"Plan Less","body":"Jangan sampai waktumu habis cuma buat bikin rencana baru. Jangan bandingin progresmu dengan orang lain. Kerjain targetmu sendiri."},{"id":"morning-80","title":"Plan Less","body":"Jangan sampai waktumu habis cuma buat bikin rencana baru. Mulai dari yang bisa kamu kontrol sekarang, nggak perlu mikirin semuanya sekaligus."},{"id":"morning-81","title":"Work First","body":"Notif yang nggak penting bisa dicek nanti. Setelah itu, lanjut ke satu tugas yang bisa kamu selesaikan sebelum makan siang."},{"id":"morning-82","title":"Work First","body":"Notif yang nggak penting bisa dicek nanti. Yang penting ada hasil nyata, nggak harus langsung sempurna."},{"id":"morning-83","title":"Work First","body":"Notif yang nggak penting bisa dicek nanti. Matikan gangguan yang nggak perlu selama kamu mengerjakannya."},{"id":"morning-84","title":"Work First","body":"Notif yang nggak penting bisa dicek nanti. Kalau mentok, cari bantuan atau referensi secukupnya, terus coba lagi."},{"id":"morning-85","title":"Work First","body":"Notif yang nggak penting bisa dicek nanti. Jangan lupa minum dan ambil jeda kalau mulai kehilangan fokus."},{"id":"morning-86","title":"Work First","body":"Notif yang nggak penting bisa dicek nanti. Kerjakan sesuai prioritas, bukan sekadar yang paling gampang."},{"id":"morning-87","title":"Work First","body":"Notif yang nggak penting bisa dicek nanti. Nanti kamu bisa evaluasi hasilnya, sekarang fokus bikin progres dulu."},{"id":"morning-88","title":"Work First","body":"Notif yang nggak penting bisa dicek nanti. Coba catat apa yang sudah selesai supaya progresnya kelihatan."},{"id":"morning-89","title":"Work First","body":"Notif yang nggak penting bisa dicek nanti. Jangan bandingin progresmu dengan orang lain. Kerjain targetmu sendiri."},{"id":"morning-90","title":"Work First","body":"Notif yang nggak penting bisa dicek nanti. Mulai dari yang bisa kamu kontrol sekarang, nggak perlu mikirin semuanya sekaligus."},{"id":"morning-91","title":"Check Your Progress","body":"Coba lihat checklist pagi ini, mana yang belum disentuh? Setelah itu, lanjut ke satu tugas yang bisa kamu selesaikan sebelum makan siang."},{"id":"morning-92","title":"Check Your Progress","body":"Coba lihat checklist pagi ini, mana yang belum disentuh? Yang penting ada hasil nyata, nggak harus langsung sempurna."},{"id":"morning-93","title":"Check Your Progress","body":"Coba lihat checklist pagi ini, mana yang belum disentuh? Matikan gangguan yang nggak perlu selama kamu mengerjakannya."},{"id":"morning-94","title":"Check Your Progress","body":"Coba lihat checklist pagi ini, mana yang belum disentuh? Kalau mentok, cari bantuan atau referensi secukupnya, terus coba lagi."},{"id":"morning-95","title":"Check Your Progress","body":"Coba lihat checklist pagi ini, mana yang belum disentuh? Jangan lupa minum dan ambil jeda kalau mulai kehilangan fokus."},{"id":"morning-96","title":"Check Your Progress","body":"Coba lihat checklist pagi ini, mana yang belum disentuh? Kerjakan sesuai prioritas, bukan sekadar yang paling gampang."},{"id":"morning-97","title":"Check Your Progress","body":"Coba lihat checklist pagi ini, mana yang belum disentuh? Nanti kamu bisa evaluasi hasilnya, sekarang fokus bikin progres dulu."},{"id":"morning-98","title":"Check Your Progress","body":"Coba lihat checklist pagi ini, mana yang belum disentuh? Coba catat apa yang sudah selesai supaya progresnya kelihatan."},{"id":"morning-99","title":"Check Your Progress","body":"Coba lihat checklist pagi ini, mana yang belum disentuh? Jangan bandingin progresmu dengan orang lain. Kerjain targetmu sendiri."},{"id":"morning-100","title":"Check Your Progress","body":"Coba lihat checklist pagi ini, mana yang belum disentuh? Mulai dari yang bisa kamu kontrol sekarang, nggak perlu mikirin semuanya sekaligus."},{"id":"morning-101","title":"Use Your Time","body":"Pagi ini masih ada waktu bagus buat ngerjain sesuatu tanpa banyak gangguan. Setelah itu, lanjut ke satu tugas yang bisa kamu selesaikan sebelum makan siang."},{"id":"morning-102","title":"Use Your Time","body":"Pagi ini masih ada waktu bagus buat ngerjain sesuatu tanpa banyak gangguan. Yang penting ada hasil nyata, nggak harus langsung sempurna."},{"id":"morning-103","title":"Use Your Time","body":"Pagi ini masih ada waktu bagus buat ngerjain sesuatu tanpa banyak gangguan. Matikan gangguan yang nggak perlu selama kamu mengerjakannya."},{"id":"morning-104","title":"Use Your Time","body":"Pagi ini masih ada waktu bagus buat ngerjain sesuatu tanpa banyak gangguan. Kalau mentok, cari bantuan atau referensi secukupnya, terus coba lagi."},{"id":"morning-105","title":"Use Your Time","body":"Pagi ini masih ada waktu bagus buat ngerjain sesuatu tanpa banyak gangguan. Jangan lupa minum dan ambil jeda kalau mulai kehilangan fokus."},{"id":"morning-106","title":"Use Your Time","body":"Pagi ini masih ada waktu bagus buat ngerjain sesuatu tanpa banyak gangguan. Kerjakan sesuai prioritas, bukan sekadar yang paling gampang."},{"id":"morning-107","title":"Use Your Time","body":"Pagi ini masih ada waktu bagus buat ngerjain sesuatu tanpa banyak gangguan. Nanti kamu bisa evaluasi hasilnya, sekarang fokus bikin progres dulu."},{"id":"morning-108","title":"Use Your Time","body":"Pagi ini masih ada waktu bagus buat ngerjain sesuatu tanpa banyak gangguan. Coba catat apa yang sudah selesai supaya progresnya kelihatan."},{"id":"morning-109","title":"Use Your Time","body":"Pagi ini masih ada waktu bagus buat ngerjain sesuatu tanpa banyak gangguan. Jangan bandingin progresmu dengan orang lain. Kerjain targetmu sendiri."},{"id":"morning-110","title":"Use Your Time","body":"Pagi ini masih ada waktu bagus buat ngerjain sesuatu tanpa banyak gangguan. Mulai dari yang bisa kamu kontrol sekarang, nggak perlu mikirin semuanya sekaligus."},{"id":"morning-111","title":"Keep It Real","body":"Nggak perlu menunggu alat yang sempurna untuk bikin konten. Setelah itu, lanjut ke satu tugas yang bisa kamu selesaikan sebelum makan siang."},{"id":"morning-112","title":"Keep It Real","body":"Nggak perlu menunggu alat yang sempurna untuk bikin konten. Yang penting ada hasil nyata, nggak harus langsung sempurna."},{"id":"morning-113","title":"Keep It Real","body":"Nggak perlu menunggu alat yang sempurna untuk bikin konten. Matikan gangguan yang nggak perlu selama kamu mengerjakannya."},{"id":"morning-114","title":"Keep It Real","body":"Nggak perlu menunggu alat yang sempurna untuk bikin konten. Kalau mentok, cari bantuan atau referensi secukupnya, terus coba lagi."},{"id":"morning-115","title":"Keep It Real","body":"Nggak perlu menunggu alat yang sempurna untuk bikin konten. Jangan lupa minum dan ambil jeda kalau mulai kehilangan fokus."},{"id":"morning-116","title":"Keep It Real","body":"Nggak perlu menunggu alat yang sempurna untuk bikin konten. Kerjakan sesuai prioritas, bukan sekadar yang paling gampang."},{"id":"morning-117","title":"Keep It Real","body":"Nggak perlu menunggu alat yang sempurna untuk bikin konten. Nanti kamu bisa evaluasi hasilnya, sekarang fokus bikin progres dulu."},{"id":"morning-118","title":"Keep It Real","body":"Nggak perlu menunggu alat yang sempurna untuk bikin konten. Coba catat apa yang sudah selesai supaya progresnya kelihatan."},{"id":"morning-119","title":"Keep It Real","body":"Nggak perlu menunggu alat yang sempurna untuk bikin konten. Jangan bandingin progresmu dengan orang lain. Kerjain targetmu sendiri."},{"id":"morning-120","title":"Keep It Real","body":"Nggak perlu menunggu alat yang sempurna untuk bikin konten. Mulai dari yang bisa kamu kontrol sekarang, nggak perlu mikirin semuanya sekaligus."},{"id":"morning-121","title":"Practice Today","body":"Pilih satu kemampuan yang bisa kamu latih pagi ini. Setelah itu, lanjut ke satu tugas yang bisa kamu selesaikan sebelum makan siang."},{"id":"morning-122","title":"Practice Today","body":"Pilih satu kemampuan yang bisa kamu latih pagi ini. Yang penting ada hasil nyata, nggak harus langsung sempurna."},{"id":"morning-123","title":"Practice Today","body":"Pilih satu kemampuan yang bisa kamu latih pagi ini. Matikan gangguan yang nggak perlu selama kamu mengerjakannya."},{"id":"morning-124","title":"Practice Today","body":"Pilih satu kemampuan yang bisa kamu latih pagi ini. Kalau mentok, cari bantuan atau referensi secukupnya, terus coba lagi."},{"id":"morning-125","title":"Practice Today","body":"Pilih satu kemampuan yang bisa kamu latih pagi ini. Jangan lupa minum dan ambil jeda kalau mulai kehilangan fokus."},{"id":"morning-126","title":"Practice Today","body":"Pilih satu kemampuan yang bisa kamu latih pagi ini. Kerjakan sesuai prioritas, bukan sekadar yang paling gampang."},{"id":"morning-127","title":"Practice Today","body":"Pilih satu kemampuan yang bisa kamu latih pagi ini. Nanti kamu bisa evaluasi hasilnya, sekarang fokus bikin progres dulu."},{"id":"morning-128","title":"Practice Today","body":"Pilih satu kemampuan yang bisa kamu latih pagi ini. Coba catat apa yang sudah selesai supaya progresnya kelihatan."},{"id":"morning-129","title":"Practice Today","body":"Pilih satu kemampuan yang bisa kamu latih pagi ini. Jangan bandingin progresmu dengan orang lain. Kerjain targetmu sendiri."},{"id":"morning-130","title":"Practice Today","body":"Pilih satu kemampuan yang bisa kamu latih pagi ini. Mulai dari yang bisa kamu kontrol sekarang, nggak perlu mikirin semuanya sekaligus."},{"id":"morning-131","title":"Clear the Desk","body":"Kalau tempat kerja berantakan, rapikan yang perlu saja. Setelah itu, lanjut ke satu tugas yang bisa kamu selesaikan sebelum makan siang."},{"id":"morning-132","title":"Clear the Desk","body":"Kalau tempat kerja berantakan, rapikan yang perlu saja. Yang penting ada hasil nyata, nggak harus langsung sempurna."},{"id":"morning-133","title":"Clear the Desk","body":"Kalau tempat kerja berantakan, rapikan yang perlu saja. Matikan gangguan yang nggak perlu selama kamu mengerjakannya."},{"id":"morning-134","title":"Clear the Desk","body":"Kalau tempat kerja berantakan, rapikan yang perlu saja. Kalau mentok, cari bantuan atau referensi secukupnya, terus coba lagi."},{"id":"morning-135","title":"Clear the Desk","body":"Kalau tempat kerja berantakan, rapikan yang perlu saja. Jangan lupa minum dan ambil jeda kalau mulai kehilangan fokus."},{"id":"morning-136","title":"Clear the Desk","body":"Kalau tempat kerja berantakan, rapikan yang perlu saja. Kerjakan sesuai prioritas, bukan sekadar yang paling gampang."},{"id":"morning-137","title":"Clear the Desk","body":"Kalau tempat kerja berantakan, rapikan yang perlu saja. Nanti kamu bisa evaluasi hasilnya, sekarang fokus bikin progres dulu."},{"id":"morning-138","title":"Clear the Desk","body":"Kalau tempat kerja berantakan, rapikan yang perlu saja. Coba catat apa yang sudah selesai supaya progresnya kelihatan."},{"id":"morning-139","title":"Clear the Desk","body":"Kalau tempat kerja berantakan, rapikan yang perlu saja. Jangan bandingin progresmu dengan orang lain. Kerjain targetmu sendiri."},{"id":"morning-140","title":"Clear the Desk","body":"Kalau tempat kerja berantakan, rapikan yang perlu saja. Mulai dari yang bisa kamu kontrol sekarang, nggak perlu mikirin semuanya sekaligus."},{"id":"morning-141","title":"Pick a Priority","body":"Bedakan pekerjaan yang penting dengan yang cuma bikin kelihatan sibuk. Setelah itu, lanjut ke satu tugas yang bisa kamu selesaikan sebelum makan siang."},{"id":"morning-142","title":"Pick a Priority","body":"Bedakan pekerjaan yang penting dengan yang cuma bikin kelihatan sibuk. Yang penting ada hasil nyata, nggak harus langsung sempurna."},{"id":"morning-143","title":"Pick a Priority","body":"Bedakan pekerjaan yang penting dengan yang cuma bikin kelihatan sibuk. Matikan gangguan yang nggak perlu selama kamu mengerjakannya."},{"id":"morning-144","title":"Pick a Priority","body":"Bedakan pekerjaan yang penting dengan yang cuma bikin kelihatan sibuk. Kalau mentok, cari bantuan atau referensi secukupnya, terus coba lagi."},{"id":"morning-145","title":"Pick a Priority","body":"Bedakan pekerjaan yang penting dengan yang cuma bikin kelihatan sibuk. Jangan lupa minum dan ambil jeda kalau mulai kehilangan fokus."},{"id":"morning-146","title":"Pick a Priority","body":"Bedakan pekerjaan yang penting dengan yang cuma bikin kelihatan sibuk. Kerjakan sesuai prioritas, bukan sekadar yang paling gampang."},{"id":"morning-147","title":"Pick a Priority","body":"Bedakan pekerjaan yang penting dengan yang cuma bikin kelihatan sibuk. Nanti kamu bisa evaluasi hasilnya, sekarang fokus bikin progres dulu."},{"id":"morning-148","title":"Pick a Priority","body":"Bedakan pekerjaan yang penting dengan yang cuma bikin kelihatan sibuk. Coba catat apa yang sudah selesai supaya progresnya kelihatan."},{"id":"morning-149","title":"Pick a Priority","body":"Bedakan pekerjaan yang penting dengan yang cuma bikin kelihatan sibuk. Jangan bandingin progresmu dengan orang lain. Kerjain targetmu sendiri."},{"id":"morning-150","title":"Pick a Priority","body":"Bedakan pekerjaan yang penting dengan yang cuma bikin kelihatan sibuk. Mulai dari yang bisa kamu kontrol sekarang, nggak perlu mikirin semuanya sekaligus."},{"id":"morning-151","title":"Break the Habit","body":"Kalau kebiasaan buka HP bikin fokus hilang, taruh sebentar di luar jangkauan. Setelah itu, lanjut ke satu tugas yang bisa kamu selesaikan sebelum makan siang."},{"id":"morning-152","title":"Break the Habit","body":"Kalau kebiasaan buka HP bikin fokus hilang, taruh sebentar di luar jangkauan. Yang penting ada hasil nyata, nggak harus langsung sempurna."},{"id":"morning-153","title":"Break the Habit","body":"Kalau kebiasaan buka HP bikin fokus hilang, taruh sebentar di luar jangkauan. Matikan gangguan yang nggak perlu selama kamu mengerjakannya."},{"id":"morning-154","title":"Break the Habit","body":"Kalau kebiasaan buka HP bikin fokus hilang, taruh sebentar di luar jangkauan. Kalau mentok, cari bantuan atau referensi secukupnya, terus coba lagi."},{"id":"morning-155","title":"Break the Habit","body":"Kalau kebiasaan buka HP bikin fokus hilang, taruh sebentar di luar jangkauan. Jangan lupa minum dan ambil jeda kalau mulai kehilangan fokus."},{"id":"morning-156","title":"Break the Habit","body":"Kalau kebiasaan buka HP bikin fokus hilang, taruh sebentar di luar jangkauan. Kerjakan sesuai prioritas, bukan sekadar yang paling gampang."},{"id":"morning-157","title":"Break the Habit","body":"Kalau kebiasaan buka HP bikin fokus hilang, taruh sebentar di luar jangkauan. Nanti kamu bisa evaluasi hasilnya, sekarang fokus bikin progres dulu."},{"id":"morning-158","title":"Break the Habit","body":"Kalau kebiasaan buka HP bikin fokus hilang, taruh sebentar di luar jangkauan. Coba catat apa yang sudah selesai supaya progresnya kelihatan."},{"id":"morning-159","title":"Break the Habit","body":"Kalau kebiasaan buka HP bikin fokus hilang, taruh sebentar di luar jangkauan. Jangan bandingin progresmu dengan orang lain. Kerjain targetmu sendiri."},{"id":"morning-160","title":"Break the Habit","body":"Kalau kebiasaan buka HP bikin fokus hilang, taruh sebentar di luar jangkauan. Mulai dari yang bisa kamu kontrol sekarang, nggak perlu mikirin semuanya sekaligus."},{"id":"morning-161","title":"Draft It First","body":"Bikin versi kasar dulu, baru rapikan setelah idenya jelas. Setelah itu, lanjut ke satu tugas yang bisa kamu selesaikan sebelum makan siang."},{"id":"morning-162","title":"Draft It First","body":"Bikin versi kasar dulu, baru rapikan setelah idenya jelas. Yang penting ada hasil nyata, nggak harus langsung sempurna."},{"id":"morning-163","title":"Draft It First","body":"Bikin versi kasar dulu, baru rapikan setelah idenya jelas. Matikan gangguan yang nggak perlu selama kamu mengerjakannya."},{"id":"morning-164","title":"Draft It First","body":"Bikin versi kasar dulu, baru rapikan setelah idenya jelas. Kalau mentok, cari bantuan atau referensi secukupnya, terus coba lagi."},{"id":"morning-165","title":"Draft It First","body":"Bikin versi kasar dulu, baru rapikan setelah idenya jelas. Jangan lupa minum dan ambil jeda kalau mulai kehilangan fokus."},{"id":"morning-166","title":"Draft It First","body":"Bikin versi kasar dulu, baru rapikan setelah idenya jelas. Kerjakan sesuai prioritas, bukan sekadar yang paling gampang."},{"id":"morning-167","title":"Draft It First","body":"Bikin versi kasar dulu, baru rapikan setelah idenya jelas. Nanti kamu bisa evaluasi hasilnya, sekarang fokus bikin progres dulu."},{"id":"morning-168","title":"Draft It First","body":"Bikin versi kasar dulu, baru rapikan setelah idenya jelas. Coba catat apa yang sudah selesai supaya progresnya kelihatan."},{"id":"morning-169","title":"Draft It First","body":"Bikin versi kasar dulu, baru rapikan setelah idenya jelas. Jangan bandingin progresmu dengan orang lain. Kerjain targetmu sendiri."},{"id":"morning-170","title":"Draft It First","body":"Bikin versi kasar dulu, baru rapikan setelah idenya jelas. Mulai dari yang bisa kamu kontrol sekarang, nggak perlu mikirin semuanya sekaligus."},{"id":"morning-171","title":"Keep Learning","body":"Ketemu kendala teknis? Cari satu solusi, lalu langsung coba. Setelah itu, lanjut ke satu tugas yang bisa kamu selesaikan sebelum makan siang."},{"id":"morning-172","title":"Keep Learning","body":"Ketemu kendala teknis? Cari satu solusi, lalu langsung coba. Yang penting ada hasil nyata, nggak harus langsung sempurna."},{"id":"morning-173","title":"Keep Learning","body":"Ketemu kendala teknis? Cari satu solusi, lalu langsung coba. Matikan gangguan yang nggak perlu selama kamu mengerjakannya."},{"id":"morning-174","title":"Keep Learning","body":"Ketemu kendala teknis? Cari satu solusi, lalu langsung coba. Kalau mentok, cari bantuan atau referensi secukupnya, terus coba lagi."},{"id":"morning-175","title":"Keep Learning","body":"Ketemu kendala teknis? Cari satu solusi, lalu langsung coba. Jangan lupa minum dan ambil jeda kalau mulai kehilangan fokus."},{"id":"morning-176","title":"Keep Learning","body":"Ketemu kendala teknis? Cari satu solusi, lalu langsung coba. Kerjakan sesuai prioritas, bukan sekadar yang paling gampang."},{"id":"morning-177","title":"Keep Learning","body":"Ketemu kendala teknis? Cari satu solusi, lalu langsung coba. Nanti kamu bisa evaluasi hasilnya, sekarang fokus bikin progres dulu."},{"id":"morning-178","title":"Keep Learning","body":"Ketemu kendala teknis? Cari satu solusi, lalu langsung coba. Coba catat apa yang sudah selesai supaya progresnya kelihatan."},{"id":"morning-179","title":"Keep Learning","body":"Ketemu kendala teknis? Cari satu solusi, lalu langsung coba. Jangan bandingin progresmu dengan orang lain. Kerjain targetmu sendiri."},{"id":"morning-180","title":"Keep Learning","body":"Ketemu kendala teknis? Cari satu solusi, lalu langsung coba. Mulai dari yang bisa kamu kontrol sekarang, nggak perlu mikirin semuanya sekaligus."},{"id":"morning-181","title":"Create Before You Consume","body":"Sebelum lihat konten orang lain terlalu lama, bikin sesuatu buat akunmu sendiri. Setelah itu, lanjut ke satu tugas yang bisa kamu selesaikan sebelum makan siang."},{"id":"morning-182","title":"Create Before You Consume","body":"Sebelum lihat konten orang lain terlalu lama, bikin sesuatu buat akunmu sendiri. Yang penting ada hasil nyata, nggak harus langsung sempurna."},{"id":"morning-183","title":"Create Before You Consume","body":"Sebelum lihat konten orang lain terlalu lama, bikin sesuatu buat akunmu sendiri. Matikan gangguan yang nggak perlu selama kamu mengerjakannya."},{"id":"morning-184","title":"Create Before You Consume","body":"Sebelum lihat konten orang lain terlalu lama, bikin sesuatu buat akunmu sendiri. Kalau mentok, cari bantuan atau referensi secukupnya, terus coba lagi."},{"id":"morning-185","title":"Create Before You Consume","body":"Sebelum lihat konten orang lain terlalu lama, bikin sesuatu buat akunmu sendiri. Jangan lupa minum dan ambil jeda kalau mulai kehilangan fokus."},{"id":"morning-186","title":"Create Before You Consume","body":"Sebelum lihat konten orang lain terlalu lama, bikin sesuatu buat akunmu sendiri. Kerjakan sesuai prioritas, bukan sekadar yang paling gampang."},{"id":"morning-187","title":"Create Before You Consume","body":"Sebelum lihat konten orang lain terlalu lama, bikin sesuatu buat akunmu sendiri. Nanti kamu bisa evaluasi hasilnya, sekarang fokus bikin progres dulu."},{"id":"morning-188","title":"Create Before You Consume","body":"Sebelum lihat konten orang lain terlalu lama, bikin sesuatu buat akunmu sendiri. Coba catat apa yang sudah selesai supaya progresnya kelihatan."},{"id":"morning-189","title":"Create Before You Consume","body":"Sebelum lihat konten orang lain terlalu lama, bikin sesuatu buat akunmu sendiri. Jangan bandingin progresmu dengan orang lain. Kerjain targetmu sendiri."},{"id":"morning-190","title":"Create Before You Consume","body":"Sebelum lihat konten orang lain terlalu lama, bikin sesuatu buat akunmu sendiri. Mulai dari yang bisa kamu kontrol sekarang, nggak perlu mikirin semuanya sekaligus."},{"id":"morning-191","title":"Check the Calendar","body":"Lihat jadwal shooting dan posting yang paling dekat. Setelah itu, lanjut ke satu tugas yang bisa kamu selesaikan sebelum makan siang."},{"id":"morning-192","title":"Check the Calendar","body":"Lihat jadwal shooting dan posting yang paling dekat. Yang penting ada hasil nyata, nggak harus langsung sempurna."},{"id":"morning-193","title":"Check the Calendar","body":"Lihat jadwal shooting dan posting yang paling dekat. Matikan gangguan yang nggak perlu selama kamu mengerjakannya."},{"id":"morning-194","title":"Check the Calendar","body":"Lihat jadwal shooting dan posting yang paling dekat. Kalau mentok, cari bantuan atau referensi secukupnya, terus coba lagi."},{"id":"morning-195","title":"Check the Calendar","body":"Lihat jadwal shooting dan posting yang paling dekat. Jangan lupa minum dan ambil jeda kalau mulai kehilangan fokus."},{"id":"morning-196","title":"Check the Calendar","body":"Lihat jadwal shooting dan posting yang paling dekat. Kerjakan sesuai prioritas, bukan sekadar yang paling gampang."},{"id":"morning-197","title":"Check the Calendar","body":"Lihat jadwal shooting dan posting yang paling dekat. Nanti kamu bisa evaluasi hasilnya, sekarang fokus bikin progres dulu."},{"id":"morning-198","title":"Check the Calendar","body":"Lihat jadwal shooting dan posting yang paling dekat. Coba catat apa yang sudah selesai supaya progresnya kelihatan."},{"id":"morning-199","title":"Check the Calendar","body":"Lihat jadwal shooting dan posting yang paling dekat. Jangan bandingin progresmu dengan orang lain. Kerjain targetmu sendiri."},{"id":"morning-200","title":"Check the Calendar","body":"Lihat jadwal shooting dan posting yang paling dekat. Mulai dari yang bisa kamu kontrol sekarang, nggak perlu mikirin semuanya sekaligus."},{"id":"morning-201","title":"Just Ten Minutes","body":"Coba mulai pekerjaan yang kamu tunda dengan target sepuluh menit. Setelah itu, lanjut ke satu tugas yang bisa kamu selesaikan sebelum makan siang."},{"id":"morning-202","title":"Just Ten Minutes","body":"Coba mulai pekerjaan yang kamu tunda dengan target sepuluh menit. Yang penting ada hasil nyata, nggak harus langsung sempurna."},{"id":"morning-203","title":"Just Ten Minutes","body":"Coba mulai pekerjaan yang kamu tunda dengan target sepuluh menit. Matikan gangguan yang nggak perlu selama kamu mengerjakannya."},{"id":"morning-204","title":"Just Ten Minutes","body":"Coba mulai pekerjaan yang kamu tunda dengan target sepuluh menit. Kalau mentok, cari bantuan atau referensi secukupnya, terus coba lagi."},{"id":"morning-205","title":"Just Ten Minutes","body":"Coba mulai pekerjaan yang kamu tunda dengan target sepuluh menit. Jangan lupa minum dan ambil jeda kalau mulai kehilangan fokus."},{"id":"morning-206","title":"Just Ten Minutes","body":"Coba mulai pekerjaan yang kamu tunda dengan target sepuluh menit. Kerjakan sesuai prioritas, bukan sekadar yang paling gampang."},{"id":"morning-207","title":"Just Ten Minutes","body":"Coba mulai pekerjaan yang kamu tunda dengan target sepuluh menit. Nanti kamu bisa evaluasi hasilnya, sekarang fokus bikin progres dulu."},{"id":"morning-208","title":"Just Ten Minutes","body":"Coba mulai pekerjaan yang kamu tunda dengan target sepuluh menit. Coba catat apa yang sudah selesai supaya progresnya kelihatan."},{"id":"morning-209","title":"Just Ten Minutes","body":"Coba mulai pekerjaan yang kamu tunda dengan target sepuluh menit. Jangan bandingin progresmu dengan orang lain. Kerjain targetmu sendiri."},{"id":"morning-210","title":"Just Ten Minutes","body":"Coba mulai pekerjaan yang kamu tunda dengan target sepuluh menit. Mulai dari yang bisa kamu kontrol sekarang, nggak perlu mikirin semuanya sekaligus."},{"id":"morning-211","title":"No Overthinking","body":"Kalau pilihanmu sama-sama masuk akal, pilih salah satu dan lanjutkan. Setelah itu, lanjut ke satu tugas yang bisa kamu selesaikan sebelum makan siang."},{"id":"morning-212","title":"No Overthinking","body":"Kalau pilihanmu sama-sama masuk akal, pilih salah satu dan lanjutkan. Yang penting ada hasil nyata, nggak harus langsung sempurna."},{"id":"morning-213","title":"No Overthinking","body":"Kalau pilihanmu sama-sama masuk akal, pilih salah satu dan lanjutkan. Matikan gangguan yang nggak perlu selama kamu mengerjakannya."},{"id":"morning-214","title":"No Overthinking","body":"Kalau pilihanmu sama-sama masuk akal, pilih salah satu dan lanjutkan. Kalau mentok, cari bantuan atau referensi secukupnya, terus coba lagi."},{"id":"morning-215","title":"No Overthinking","body":"Kalau pilihanmu sama-sama masuk akal, pilih salah satu dan lanjutkan. Jangan lupa minum dan ambil jeda kalau mulai kehilangan fokus."},{"id":"morning-216","title":"No Overthinking","body":"Kalau pilihanmu sama-sama masuk akal, pilih salah satu dan lanjutkan. Kerjakan sesuai prioritas, bukan sekadar yang paling gampang."},{"id":"morning-217","title":"No Overthinking","body":"Kalau pilihanmu sama-sama masuk akal, pilih salah satu dan lanjutkan. Nanti kamu bisa evaluasi hasilnya, sekarang fokus bikin progres dulu."},{"id":"morning-218","title":"No Overthinking","body":"Kalau pilihanmu sama-sama masuk akal, pilih salah satu dan lanjutkan. Coba catat apa yang sudah selesai supaya progresnya kelihatan."},{"id":"morning-219","title":"No Overthinking","body":"Kalau pilihanmu sama-sama masuk akal, pilih salah satu dan lanjutkan. Jangan bandingin progresmu dengan orang lain. Kerjain targetmu sendiri."},{"id":"morning-220","title":"No Overthinking","body":"Kalau pilihanmu sama-sama masuk akal, pilih salah satu dan lanjutkan. Mulai dari yang bisa kamu kontrol sekarang, nggak perlu mikirin semuanya sekaligus."},{"id":"morning-221","title":"Make a Checklist","body":"Tulis tiga hal yang benar-benar perlu selesai hari ini. Setelah itu, lanjut ke satu tugas yang bisa kamu selesaikan sebelum makan siang."},{"id":"morning-222","title":"Make a Checklist","body":"Tulis tiga hal yang benar-benar perlu selesai hari ini. Yang penting ada hasil nyata, nggak harus langsung sempurna."},{"id":"morning-223","title":"Make a Checklist","body":"Tulis tiga hal yang benar-benar perlu selesai hari ini. Matikan gangguan yang nggak perlu selama kamu mengerjakannya."},{"id":"morning-224","title":"Make a Checklist","body":"Tulis tiga hal yang benar-benar perlu selesai hari ini. Kalau mentok, cari bantuan atau referensi secukupnya, terus coba lagi."},{"id":"morning-225","title":"Make a Checklist","body":"Tulis tiga hal yang benar-benar perlu selesai hari ini. Jangan lupa minum dan ambil jeda kalau mulai kehilangan fokus."},{"id":"morning-226","title":"Make a Checklist","body":"Tulis tiga hal yang benar-benar perlu selesai hari ini. Kerjakan sesuai prioritas, bukan sekadar yang paling gampang."},{"id":"morning-227","title":"Make a Checklist","body":"Tulis tiga hal yang benar-benar perlu selesai hari ini. Nanti kamu bisa evaluasi hasilnya, sekarang fokus bikin progres dulu."},{"id":"morning-228","title":"Make a Checklist","body":"Tulis tiga hal yang benar-benar perlu selesai hari ini. Coba catat apa yang sudah selesai supaya progresnya kelihatan."},{"id":"morning-229","title":"Make a Checklist","body":"Tulis tiga hal yang benar-benar perlu selesai hari ini. Jangan bandingin progresmu dengan orang lain. Kerjain targetmu sendiri."},{"id":"morning-230","title":"Make a Checklist","body":"Tulis tiga hal yang benar-benar perlu selesai hari ini. Mulai dari yang bisa kamu kontrol sekarang, nggak perlu mikirin semuanya sekaligus."},{"id":"morning-231","title":"Keep It Moving","body":"Satu pekerjaan yang selesai lebih berguna daripada lima yang cuma dibuka. Setelah itu, lanjut ke satu tugas yang bisa kamu selesaikan sebelum makan siang."},{"id":"morning-232","title":"Keep It Moving","body":"Satu pekerjaan yang selesai lebih berguna daripada lima yang cuma dibuka. Yang penting ada hasil nyata, nggak harus langsung sempurna."},{"id":"morning-233","title":"Keep It Moving","body":"Satu pekerjaan yang selesai lebih berguna daripada lima yang cuma dibuka. Matikan gangguan yang nggak perlu selama kamu mengerjakannya."},{"id":"morning-234","title":"Keep It Moving","body":"Satu pekerjaan yang selesai lebih berguna daripada lima yang cuma dibuka. Kalau mentok, cari bantuan atau referensi secukupnya, terus coba lagi."},{"id":"morning-235","title":"Keep It Moving","body":"Satu pekerjaan yang selesai lebih berguna daripada lima yang cuma dibuka. Jangan lupa minum dan ambil jeda kalau mulai kehilangan fokus."},{"id":"morning-236","title":"Keep It Moving","body":"Satu pekerjaan yang selesai lebih berguna daripada lima yang cuma dibuka. Kerjakan sesuai prioritas, bukan sekadar yang paling gampang."},{"id":"morning-237","title":"Keep It Moving","body":"Satu pekerjaan yang selesai lebih berguna daripada lima yang cuma dibuka. Nanti kamu bisa evaluasi hasilnya, sekarang fokus bikin progres dulu."},{"id":"morning-238","title":"Keep It Moving","body":"Satu pekerjaan yang selesai lebih berguna daripada lima yang cuma dibuka. Coba catat apa yang sudah selesai supaya progresnya kelihatan."},{"id":"morning-239","title":"Keep It Moving","body":"Satu pekerjaan yang selesai lebih berguna daripada lima yang cuma dibuka. Jangan bandingin progresmu dengan orang lain. Kerjain targetmu sendiri."},{"id":"morning-240","title":"Keep It Moving","body":"Satu pekerjaan yang selesai lebih berguna daripada lima yang cuma dibuka. Mulai dari yang bisa kamu kontrol sekarang, nggak perlu mikirin semuanya sekaligus."},{"id":"morning-241","title":"Find Your Rhythm","body":"Kalau fokus mulai pecah, ambil jeda singkat dan atur ulang ritmemu. Setelah itu, lanjut ke satu tugas yang bisa kamu selesaikan sebelum makan siang."},{"id":"morning-242","title":"Find Your Rhythm","body":"Kalau fokus mulai pecah, ambil jeda singkat dan atur ulang ritmemu. Yang penting ada hasil nyata, nggak harus langsung sempurna."},{"id":"morning-243","title":"Find Your Rhythm","body":"Kalau fokus mulai pecah, ambil jeda singkat dan atur ulang ritmemu. Matikan gangguan yang nggak perlu selama kamu mengerjakannya."},{"id":"morning-244","title":"Find Your Rhythm","body":"Kalau fokus mulai pecah, ambil jeda singkat dan atur ulang ritmemu. Kalau mentok, cari bantuan atau referensi secukupnya, terus coba lagi."},{"id":"morning-245","title":"Find Your Rhythm","body":"Kalau fokus mulai pecah, ambil jeda singkat dan atur ulang ritmemu. Jangan lupa minum dan ambil jeda kalau mulai kehilangan fokus."},{"id":"morning-246","title":"Find Your Rhythm","body":"Kalau fokus mulai pecah, ambil jeda singkat dan atur ulang ritmemu. Kerjakan sesuai prioritas, bukan sekadar yang paling gampang."},{"id":"morning-247","title":"Find Your Rhythm","body":"Kalau fokus mulai pecah, ambil jeda singkat dan atur ulang ritmemu. Nanti kamu bisa evaluasi hasilnya, sekarang fokus bikin progres dulu."},{"id":"morning-248","title":"Find Your Rhythm","body":"Kalau fokus mulai pecah, ambil jeda singkat dan atur ulang ritmemu. Coba catat apa yang sudah selesai supaya progresnya kelihatan."},{"id":"morning-249","title":"Find Your Rhythm","body":"Kalau fokus mulai pecah, ambil jeda singkat dan atur ulang ritmemu. Jangan bandingin progresmu dengan orang lain. Kerjain targetmu sendiri."},{"id":"morning-250","title":"Find Your Rhythm","body":"Kalau fokus mulai pecah, ambil jeda singkat dan atur ulang ritmemu. Mulai dari yang bisa kamu kontrol sekarang, nggak perlu mikirin semuanya sekaligus."}],"noon":[{"id":"noon-1","title":"Make Money Today","body":"Hari ini udah dapat berapa? Target Rp100.000 udah tercapai belum? Setelah istirahat siang, pilih satu langkah penjualan yang bisa langsung kamu kerjakan."},{"id":"noon-2","title":"Make Money Today","body":"Hari ini udah dapat berapa? Target Rp100.000 udah tercapai belum? Kalau belum ada hasil, evaluasi caranya dan coba pendekatan yang lebih relevan."},{"id":"noon-3","title":"Make Money Today","body":"Hari ini udah dapat berapa? Target Rp100.000 udah tercapai belum? Jangan spam orang. Buat penawaran yang sesuai dengan kebutuhan mereka."},{"id":"noon-4","title":"Make Money Today","body":"Hari ini udah dapat berapa? Target Rp100.000 udah tercapai belum? Ingat, target harian itu pengingat untuk bergerak, bukan alasan buat panik."},{"id":"noon-5","title":"Make Money Today","body":"Hari ini udah dapat berapa? Target Rp100.000 udah tercapai belum? Utamakan pekerjaan yang dibayar dengan jelas dan bisa kamu penuhi."},{"id":"noon-6","title":"Make Money Today","body":"Hari ini udah dapat berapa? Target Rp100.000 udah tercapai belum? Coba sisihkan waktu khusus buat cari peluang, bukan cuma nunggu pekerjaan datang."},{"id":"noon-7","title":"Make Money Today","body":"Hari ini udah dapat berapa? Target Rp100.000 udah tercapai belum? Catat progresnya supaya besok kamu tahu cara mana yang perlu diperbaiki."},{"id":"noon-8","title":"Make Money Today","body":"Hari ini udah dapat berapa? Target Rp100.000 udah tercapai belum? Jangan asal turunin harga. Cari solusi yang cocok untuk kebutuhan dan budget klien."},{"id":"noon-9","title":"Make Money Today","body":"Hari ini udah dapat berapa? Target Rp100.000 udah tercapai belum? Kejar peluang yang masuk akal tanpa mengorbankan kualitas pekerjaanmu."},{"id":"noon-10","title":"Make Money Today","body":"Hari ini udah dapat berapa? Target Rp100.000 udah tercapai belum? Masih ada waktu hari ini. Lakukan satu tindakan yang bisa membuka peluang pemasukan."},{"id":"noon-11","title":"Find Your Next Client","body":"Udah berapa calon klien yang kamu hubungi sejak pagi? Setelah istirahat siang, pilih satu langkah penjualan yang bisa langsung kamu kerjakan."},{"id":"noon-12","title":"Find Your Next Client","body":"Udah berapa calon klien yang kamu hubungi sejak pagi? Kalau belum ada hasil, evaluasi caranya dan coba pendekatan yang lebih relevan."},{"id":"noon-13","title":"Find Your Next Client","body":"Udah berapa calon klien yang kamu hubungi sejak pagi? Jangan spam orang. Buat penawaran yang sesuai dengan kebutuhan mereka."},{"id":"noon-14","title":"Find Your Next Client","body":"Udah berapa calon klien yang kamu hubungi sejak pagi? Ingat, target harian itu pengingat untuk bergerak, bukan alasan buat panik."},{"id":"noon-15","title":"Find Your Next Client","body":"Udah berapa calon klien yang kamu hubungi sejak pagi? Utamakan pekerjaan yang dibayar dengan jelas dan bisa kamu penuhi."},{"id":"noon-16","title":"Find Your Next Client","body":"Udah berapa calon klien yang kamu hubungi sejak pagi? Coba sisihkan waktu khusus buat cari peluang, bukan cuma nunggu pekerjaan datang."},{"id":"noon-17","title":"Find Your Next Client","body":"Udah berapa calon klien yang kamu hubungi sejak pagi? Catat progresnya supaya besok kamu tahu cara mana yang perlu diperbaiki."},{"id":"noon-18","title":"Find Your Next Client","body":"Udah berapa calon klien yang kamu hubungi sejak pagi? Jangan asal turunin harga. Cari solusi yang cocok untuk kebutuhan dan budget klien."},{"id":"noon-19","title":"Find Your Next Client","body":"Udah berapa calon klien yang kamu hubungi sejak pagi? Kejar peluang yang masuk akal tanpa mengorbankan kualitas pekerjaanmu."},{"id":"noon-20","title":"Find Your Next Client","body":"Udah berapa calon klien yang kamu hubungi sejak pagi? Masih ada waktu hari ini. Lakukan satu tindakan yang bisa membuka peluang pemasukan."},{"id":"noon-21","title":"Send the Offer","body":"Ada bisnis yang cocok pakai jasa konten, editing, atau website kamu? Setelah istirahat siang, pilih satu langkah penjualan yang bisa langsung kamu kerjakan."},{"id":"noon-22","title":"Send the Offer","body":"Ada bisnis yang cocok pakai jasa konten, editing, atau website kamu? Kalau belum ada hasil, evaluasi caranya dan coba pendekatan yang lebih relevan."},{"id":"noon-23","title":"Send the Offer","body":"Ada bisnis yang cocok pakai jasa konten, editing, atau website kamu? Jangan spam orang. Buat penawaran yang sesuai dengan kebutuhan mereka."},{"id":"noon-24","title":"Send the Offer","body":"Ada bisnis yang cocok pakai jasa konten, editing, atau website kamu? Ingat, target harian itu pengingat untuk bergerak, bukan alasan buat panik."},{"id":"noon-25","title":"Send the Offer","body":"Ada bisnis yang cocok pakai jasa konten, editing, atau website kamu? Utamakan pekerjaan yang dibayar dengan jelas dan bisa kamu penuhi."},{"id":"noon-26","title":"Send the Offer","body":"Ada bisnis yang cocok pakai jasa konten, editing, atau website kamu? Coba sisihkan waktu khusus buat cari peluang, bukan cuma nunggu pekerjaan datang."},{"id":"noon-27","title":"Send the Offer","body":"Ada bisnis yang cocok pakai jasa konten, editing, atau website kamu? Catat progresnya supaya besok kamu tahu cara mana yang perlu diperbaiki."},{"id":"noon-28","title":"Send the Offer","body":"Ada bisnis yang cocok pakai jasa konten, editing, atau website kamu? Jangan asal turunin harga. Cari solusi yang cocok untuk kebutuhan dan budget klien."},{"id":"noon-29","title":"Send the Offer","body":"Ada bisnis yang cocok pakai jasa konten, editing, atau website kamu? Kejar peluang yang masuk akal tanpa mengorbankan kualitas pekerjaanmu."},{"id":"noon-30","title":"Send the Offer","body":"Ada bisnis yang cocok pakai jasa konten, editing, atau website kamu? Masih ada waktu hari ini. Lakukan satu tindakan yang bisa membuka peluang pemasukan."},{"id":"noon-31","title":"Follow Up","body":"Cek calon klien yang sebelumnya pernah tanya harga tapi belum kasih kabar. Setelah istirahat siang, pilih satu langkah penjualan yang bisa langsung kamu kerjakan."},{"id":"noon-32","title":"Follow Up","body":"Cek calon klien yang sebelumnya pernah tanya harga tapi belum kasih kabar. Kalau belum ada hasil, evaluasi caranya dan coba pendekatan yang lebih relevan."},{"id":"noon-33","title":"Follow Up","body":"Cek calon klien yang sebelumnya pernah tanya harga tapi belum kasih kabar. Jangan spam orang. Buat penawaran yang sesuai dengan kebutuhan mereka."},{"id":"noon-34","title":"Follow Up","body":"Cek calon klien yang sebelumnya pernah tanya harga tapi belum kasih kabar. Ingat, target harian itu pengingat untuk bergerak, bukan alasan buat panik."},{"id":"noon-35","title":"Follow Up","body":"Cek calon klien yang sebelumnya pernah tanya harga tapi belum kasih kabar. Utamakan pekerjaan yang dibayar dengan jelas dan bisa kamu penuhi."},{"id":"noon-36","title":"Follow Up","body":"Cek calon klien yang sebelumnya pernah tanya harga tapi belum kasih kabar. Coba sisihkan waktu khusus buat cari peluang, bukan cuma nunggu pekerjaan datang."},{"id":"noon-37","title":"Follow Up","body":"Cek calon klien yang sebelumnya pernah tanya harga tapi belum kasih kabar. Catat progresnya supaya besok kamu tahu cara mana yang perlu diperbaiki."},{"id":"noon-38","title":"Follow Up","body":"Cek calon klien yang sebelumnya pernah tanya harga tapi belum kasih kabar. Jangan asal turunin harga. Cari solusi yang cocok untuk kebutuhan dan budget klien."},{"id":"noon-39","title":"Follow Up","body":"Cek calon klien yang sebelumnya pernah tanya harga tapi belum kasih kabar. Kejar peluang yang masuk akal tanpa mengorbankan kualitas pekerjaanmu."},{"id":"noon-40","title":"Follow Up","body":"Cek calon klien yang sebelumnya pernah tanya harga tapi belum kasih kabar. Masih ada waktu hari ini. Lakukan satu tindakan yang bisa membuka peluang pemasukan."},{"id":"noon-41","title":"Check Your Income","body":"Coba catat pemasukan yang benar-benar udah masuk hari ini, bukan sekadar deal. Setelah istirahat siang, pilih satu langkah penjualan yang bisa langsung kamu kerjakan."},{"id":"noon-42","title":"Check Your Income","body":"Coba catat pemasukan yang benar-benar udah masuk hari ini, bukan sekadar deal. Kalau belum ada hasil, evaluasi caranya dan coba pendekatan yang lebih relevan."},{"id":"noon-43","title":"Check Your Income","body":"Coba catat pemasukan yang benar-benar udah masuk hari ini, bukan sekadar deal. Jangan spam orang. Buat penawaran yang sesuai dengan kebutuhan mereka."},{"id":"noon-44","title":"Check Your Income","body":"Coba catat pemasukan yang benar-benar udah masuk hari ini, bukan sekadar deal. Ingat, target harian itu pengingat untuk bergerak, bukan alasan buat panik."},{"id":"noon-45","title":"Check Your Income","body":"Coba catat pemasukan yang benar-benar udah masuk hari ini, bukan sekadar deal. Utamakan pekerjaan yang dibayar dengan jelas dan bisa kamu penuhi."},{"id":"noon-46","title":"Check Your Income","body":"Coba catat pemasukan yang benar-benar udah masuk hari ini, bukan sekadar deal. Coba sisihkan waktu khusus buat cari peluang, bukan cuma nunggu pekerjaan datang."},{"id":"noon-47","title":"Check Your Income","body":"Coba catat pemasukan yang benar-benar udah masuk hari ini, bukan sekadar deal. Catat progresnya supaya besok kamu tahu cara mana yang perlu diperbaiki."},{"id":"noon-48","title":"Check Your Income","body":"Coba catat pemasukan yang benar-benar udah masuk hari ini, bukan sekadar deal. Jangan asal turunin harga. Cari solusi yang cocok untuk kebutuhan dan budget klien."},{"id":"noon-49","title":"Check Your Income","body":"Coba catat pemasukan yang benar-benar udah masuk hari ini, bukan sekadar deal. Kejar peluang yang masuk akal tanpa mengorbankan kualitas pekerjaanmu."},{"id":"noon-50","title":"Check Your Income","body":"Coba catat pemasukan yang benar-benar udah masuk hari ini, bukan sekadar deal. Masih ada waktu hari ini. Lakukan satu tindakan yang bisa membuka peluang pemasukan."},{"id":"noon-51","title":"Show Your Work","body":"Udah pernah ngirim portofolio yang paling relevan ke calon klien? Setelah istirahat siang, pilih satu langkah penjualan yang bisa langsung kamu kerjakan."},{"id":"noon-52","title":"Show Your Work","body":"Udah pernah ngirim portofolio yang paling relevan ke calon klien? Kalau belum ada hasil, evaluasi caranya dan coba pendekatan yang lebih relevan."},{"id":"noon-53","title":"Show Your Work","body":"Udah pernah ngirim portofolio yang paling relevan ke calon klien? Jangan spam orang. Buat penawaran yang sesuai dengan kebutuhan mereka."},{"id":"noon-54","title":"Show Your Work","body":"Udah pernah ngirim portofolio yang paling relevan ke calon klien? Ingat, target harian itu pengingat untuk bergerak, bukan alasan buat panik."},{"id":"noon-55","title":"Show Your Work","body":"Udah pernah ngirim portofolio yang paling relevan ke calon klien? Utamakan pekerjaan yang dibayar dengan jelas dan bisa kamu penuhi."},{"id":"noon-56","title":"Show Your Work","body":"Udah pernah ngirim portofolio yang paling relevan ke calon klien? Coba sisihkan waktu khusus buat cari peluang, bukan cuma nunggu pekerjaan datang."},{"id":"noon-57","title":"Show Your Work","body":"Udah pernah ngirim portofolio yang paling relevan ke calon klien? Catat progresnya supaya besok kamu tahu cara mana yang perlu diperbaiki."},{"id":"noon-58","title":"Show Your Work","body":"Udah pernah ngirim portofolio yang paling relevan ke calon klien? Jangan asal turunin harga. Cari solusi yang cocok untuk kebutuhan dan budget klien."},{"id":"noon-59","title":"Show Your Work","body":"Udah pernah ngirim portofolio yang paling relevan ke calon klien? Kejar peluang yang masuk akal tanpa mengorbankan kualitas pekerjaanmu."},{"id":"noon-60","title":"Show Your Work","body":"Udah pernah ngirim portofolio yang paling relevan ke calon klien? Masih ada waktu hari ini. Lakukan satu tindakan yang bisa membuka peluang pemasukan."},{"id":"noon-61","title":"Offer Your Skills","body":"Kemampuan bikin konten dan website kamu punya nilai, jangan cuma disimpan. Setelah istirahat siang, pilih satu langkah penjualan yang bisa langsung kamu kerjakan."},{"id":"noon-62","title":"Offer Your Skills","body":"Kemampuan bikin konten dan website kamu punya nilai, jangan cuma disimpan. Kalau belum ada hasil, evaluasi caranya dan coba pendekatan yang lebih relevan."},{"id":"noon-63","title":"Offer Your Skills","body":"Kemampuan bikin konten dan website kamu punya nilai, jangan cuma disimpan. Jangan spam orang. Buat penawaran yang sesuai dengan kebutuhan mereka."},{"id":"noon-64","title":"Offer Your Skills","body":"Kemampuan bikin konten dan website kamu punya nilai, jangan cuma disimpan. Ingat, target harian itu pengingat untuk bergerak, bukan alasan buat panik."},{"id":"noon-65","title":"Offer Your Skills","body":"Kemampuan bikin konten dan website kamu punya nilai, jangan cuma disimpan. Utamakan pekerjaan yang dibayar dengan jelas dan bisa kamu penuhi."},{"id":"noon-66","title":"Offer Your Skills","body":"Kemampuan bikin konten dan website kamu punya nilai, jangan cuma disimpan. Coba sisihkan waktu khusus buat cari peluang, bukan cuma nunggu pekerjaan datang."},{"id":"noon-67","title":"Offer Your Skills","body":"Kemampuan bikin konten dan website kamu punya nilai, jangan cuma disimpan. Catat progresnya supaya besok kamu tahu cara mana yang perlu diperbaiki."},{"id":"noon-68","title":"Offer Your Skills","body":"Kemampuan bikin konten dan website kamu punya nilai, jangan cuma disimpan. Jangan asal turunin harga. Cari solusi yang cocok untuk kebutuhan dan budget klien."},{"id":"noon-69","title":"Offer Your Skills","body":"Kemampuan bikin konten dan website kamu punya nilai, jangan cuma disimpan. Kejar peluang yang masuk akal tanpa mengorbankan kualitas pekerjaanmu."},{"id":"noon-70","title":"Offer Your Skills","body":"Kemampuan bikin konten dan website kamu punya nilai, jangan cuma disimpan. Masih ada waktu hari ini. Lakukan satu tindakan yang bisa membuka peluang pemasukan."},{"id":"noon-71","title":"Open New Doors","body":"Cari satu UMKM yang memang bisa terbantu dengan layananmu. Setelah istirahat siang, pilih satu langkah penjualan yang bisa langsung kamu kerjakan."},{"id":"noon-72","title":"Open New Doors","body":"Cari satu UMKM yang memang bisa terbantu dengan layananmu. Kalau belum ada hasil, evaluasi caranya dan coba pendekatan yang lebih relevan."},{"id":"noon-73","title":"Open New Doors","body":"Cari satu UMKM yang memang bisa terbantu dengan layananmu. Jangan spam orang. Buat penawaran yang sesuai dengan kebutuhan mereka."},{"id":"noon-74","title":"Open New Doors","body":"Cari satu UMKM yang memang bisa terbantu dengan layananmu. Ingat, target harian itu pengingat untuk bergerak, bukan alasan buat panik."},{"id":"noon-75","title":"Open New Doors","body":"Cari satu UMKM yang memang bisa terbantu dengan layananmu. Utamakan pekerjaan yang dibayar dengan jelas dan bisa kamu penuhi."},{"id":"noon-76","title":"Open New Doors","body":"Cari satu UMKM yang memang bisa terbantu dengan layananmu. Coba sisihkan waktu khusus buat cari peluang, bukan cuma nunggu pekerjaan datang."},{"id":"noon-77","title":"Open New Doors","body":"Cari satu UMKM yang memang bisa terbantu dengan layananmu. Catat progresnya supaya besok kamu tahu cara mana yang perlu diperbaiki."},{"id":"noon-78","title":"Open New Doors","body":"Cari satu UMKM yang memang bisa terbantu dengan layananmu. Jangan asal turunin harga. Cari solusi yang cocok untuk kebutuhan dan budget klien."},{"id":"noon-79","title":"Open New Doors","body":"Cari satu UMKM yang memang bisa terbantu dengan layananmu. Kejar peluang yang masuk akal tanpa mengorbankan kualitas pekerjaanmu."},{"id":"noon-80","title":"Open New Doors","body":"Cari satu UMKM yang memang bisa terbantu dengan layananmu. Masih ada waktu hari ini. Lakukan satu tindakan yang bisa membuka peluang pemasukan."},{"id":"noon-81","title":"Turn Skill into Income","body":"Pikirkan jasa yang bisa kamu selesaikan dengan kualitas baik dalam waktu yang tersedia. Setelah istirahat siang, pilih satu langkah penjualan yang bisa langsung kamu kerjakan."},{"id":"noon-82","title":"Turn Skill into Income","body":"Pikirkan jasa yang bisa kamu selesaikan dengan kualitas baik dalam waktu yang tersedia. Kalau belum ada hasil, evaluasi caranya dan coba pendekatan yang lebih relevan."},{"id":"noon-83","title":"Turn Skill into Income","body":"Pikirkan jasa yang bisa kamu selesaikan dengan kualitas baik dalam waktu yang tersedia. Jangan spam orang. Buat penawaran yang sesuai dengan kebutuhan mereka."},{"id":"noon-84","title":"Turn Skill into Income","body":"Pikirkan jasa yang bisa kamu selesaikan dengan kualitas baik dalam waktu yang tersedia. Ingat, target harian itu pengingat untuk bergerak, bukan alasan buat panik."},{"id":"noon-85","title":"Turn Skill into Income","body":"Pikirkan jasa yang bisa kamu selesaikan dengan kualitas baik dalam waktu yang tersedia. Utamakan pekerjaan yang dibayar dengan jelas dan bisa kamu penuhi."},{"id":"noon-86","title":"Turn Skill into Income","body":"Pikirkan jasa yang bisa kamu selesaikan dengan kualitas baik dalam waktu yang tersedia. Coba sisihkan waktu khusus buat cari peluang, bukan cuma nunggu pekerjaan datang."},{"id":"noon-87","title":"Turn Skill into Income","body":"Pikirkan jasa yang bisa kamu selesaikan dengan kualitas baik dalam waktu yang tersedia. Catat progresnya supaya besok kamu tahu cara mana yang perlu diperbaiki."},{"id":"noon-88","title":"Turn Skill into Income","body":"Pikirkan jasa yang bisa kamu selesaikan dengan kualitas baik dalam waktu yang tersedia. Jangan asal turunin harga. Cari solusi yang cocok untuk kebutuhan dan budget klien."},{"id":"noon-89","title":"Turn Skill into Income","body":"Pikirkan jasa yang bisa kamu selesaikan dengan kualitas baik dalam waktu yang tersedia. Kejar peluang yang masuk akal tanpa mengorbankan kualitas pekerjaanmu."},{"id":"noon-90","title":"Turn Skill into Income","body":"Pikirkan jasa yang bisa kamu selesaikan dengan kualitas baik dalam waktu yang tersedia. Masih ada waktu hari ini. Lakukan satu tindakan yang bisa membuka peluang pemasukan."},{"id":"noon-91","title":"Reach Out","body":"Jangan cuma menunggu chat masuk. Coba mulai percakapan dengan calon klien. Setelah istirahat siang, pilih satu langkah penjualan yang bisa langsung kamu kerjakan."},{"id":"noon-92","title":"Reach Out","body":"Jangan cuma menunggu chat masuk. Coba mulai percakapan dengan calon klien. Kalau belum ada hasil, evaluasi caranya dan coba pendekatan yang lebih relevan."},{"id":"noon-93","title":"Reach Out","body":"Jangan cuma menunggu chat masuk. Coba mulai percakapan dengan calon klien. Jangan spam orang. Buat penawaran yang sesuai dengan kebutuhan mereka."},{"id":"noon-94","title":"Reach Out","body":"Jangan cuma menunggu chat masuk. Coba mulai percakapan dengan calon klien. Ingat, target harian itu pengingat untuk bergerak, bukan alasan buat panik."},{"id":"noon-95","title":"Reach Out","body":"Jangan cuma menunggu chat masuk. Coba mulai percakapan dengan calon klien. Utamakan pekerjaan yang dibayar dengan jelas dan bisa kamu penuhi."},{"id":"noon-96","title":"Reach Out","body":"Jangan cuma menunggu chat masuk. Coba mulai percakapan dengan calon klien. Coba sisihkan waktu khusus buat cari peluang, bukan cuma nunggu pekerjaan datang."},{"id":"noon-97","title":"Reach Out","body":"Jangan cuma menunggu chat masuk. Coba mulai percakapan dengan calon klien. Catat progresnya supaya besok kamu tahu cara mana yang perlu diperbaiki."},{"id":"noon-98","title":"Reach Out","body":"Jangan cuma menunggu chat masuk. Coba mulai percakapan dengan calon klien. Jangan asal turunin harga. Cari solusi yang cocok untuk kebutuhan dan budget klien."},{"id":"noon-99","title":"Reach Out","body":"Jangan cuma menunggu chat masuk. Coba mulai percakapan dengan calon klien. Kejar peluang yang masuk akal tanpa mengorbankan kualitas pekerjaanmu."},{"id":"noon-100","title":"Reach Out","body":"Jangan cuma menunggu chat masuk. Coba mulai percakapan dengan calon klien. Masih ada waktu hari ini. Lakukan satu tindakan yang bisa membuka peluang pemasukan."},{"id":"noon-101","title":"Check the Pipeline","body":"Dari semua prospek yang ada, siapa yang paling mungkin lanjut ke penawaran? Setelah istirahat siang, pilih satu langkah penjualan yang bisa langsung kamu kerjakan."},{"id":"noon-102","title":"Check the Pipeline","body":"Dari semua prospek yang ada, siapa yang paling mungkin lanjut ke penawaran? Kalau belum ada hasil, evaluasi caranya dan coba pendekatan yang lebih relevan."},{"id":"noon-103","title":"Check the Pipeline","body":"Dari semua prospek yang ada, siapa yang paling mungkin lanjut ke penawaran? Jangan spam orang. Buat penawaran yang sesuai dengan kebutuhan mereka."},{"id":"noon-104","title":"Check the Pipeline","body":"Dari semua prospek yang ada, siapa yang paling mungkin lanjut ke penawaran? Ingat, target harian itu pengingat untuk bergerak, bukan alasan buat panik."},{"id":"noon-105","title":"Check the Pipeline","body":"Dari semua prospek yang ada, siapa yang paling mungkin lanjut ke penawaran? Utamakan pekerjaan yang dibayar dengan jelas dan bisa kamu penuhi."},{"id":"noon-106","title":"Check the Pipeline","body":"Dari semua prospek yang ada, siapa yang paling mungkin lanjut ke penawaran? Coba sisihkan waktu khusus buat cari peluang, bukan cuma nunggu pekerjaan datang."},{"id":"noon-107","title":"Check the Pipeline","body":"Dari semua prospek yang ada, siapa yang paling mungkin lanjut ke penawaran? Catat progresnya supaya besok kamu tahu cara mana yang perlu diperbaiki."},{"id":"noon-108","title":"Check the Pipeline","body":"Dari semua prospek yang ada, siapa yang paling mungkin lanjut ke penawaran? Jangan asal turunin harga. Cari solusi yang cocok untuk kebutuhan dan budget klien."},{"id":"noon-109","title":"Check the Pipeline","body":"Dari semua prospek yang ada, siapa yang paling mungkin lanjut ke penawaran? Kejar peluang yang masuk akal tanpa mengorbankan kualitas pekerjaanmu."},{"id":"noon-110","title":"Check the Pipeline","body":"Dari semua prospek yang ada, siapa yang paling mungkin lanjut ke penawaran? Masih ada waktu hari ini. Lakukan satu tindakan yang bisa membuka peluang pemasukan."},{"id":"noon-111","title":"Make a Clear Offer","body":"Kalau nawarin jasa, jelasin hasil yang bisa didapat klien, bukan cuma harganya. Setelah istirahat siang, pilih satu langkah penjualan yang bisa langsung kamu kerjakan."},{"id":"noon-112","title":"Make a Clear Offer","body":"Kalau nawarin jasa, jelasin hasil yang bisa didapat klien, bukan cuma harganya. Kalau belum ada hasil, evaluasi caranya dan coba pendekatan yang lebih relevan."},{"id":"noon-113","title":"Make a Clear Offer","body":"Kalau nawarin jasa, jelasin hasil yang bisa didapat klien, bukan cuma harganya. Jangan spam orang. Buat penawaran yang sesuai dengan kebutuhan mereka."},{"id":"noon-114","title":"Make a Clear Offer","body":"Kalau nawarin jasa, jelasin hasil yang bisa didapat klien, bukan cuma harganya. Ingat, target harian itu pengingat untuk bergerak, bukan alasan buat panik."},{"id":"noon-115","title":"Make a Clear Offer","body":"Kalau nawarin jasa, jelasin hasil yang bisa didapat klien, bukan cuma harganya. Utamakan pekerjaan yang dibayar dengan jelas dan bisa kamu penuhi."},{"id":"noon-116","title":"Make a Clear Offer","body":"Kalau nawarin jasa, jelasin hasil yang bisa didapat klien, bukan cuma harganya. Coba sisihkan waktu khusus buat cari peluang, bukan cuma nunggu pekerjaan datang."},{"id":"noon-117","title":"Make a Clear Offer","body":"Kalau nawarin jasa, jelasin hasil yang bisa didapat klien, bukan cuma harganya. Catat progresnya supaya besok kamu tahu cara mana yang perlu diperbaiki."},{"id":"noon-118","title":"Make a Clear Offer","body":"Kalau nawarin jasa, jelasin hasil yang bisa didapat klien, bukan cuma harganya. Jangan asal turunin harga. Cari solusi yang cocok untuk kebutuhan dan budget klien."},{"id":"noon-119","title":"Make a Clear Offer","body":"Kalau nawarin jasa, jelasin hasil yang bisa didapat klien, bukan cuma harganya. Kejar peluang yang masuk akal tanpa mengorbankan kualitas pekerjaanmu."},{"id":"noon-120","title":"Make a Clear Offer","body":"Kalau nawarin jasa, jelasin hasil yang bisa didapat klien, bukan cuma harganya. Masih ada waktu hari ini. Lakukan satu tindakan yang bisa membuka peluang pemasukan."},{"id":"noon-121","title":"Know Your Numbers","body":"Berapa pemasukan hari ini dan berapa pengeluaran yang udah terjadi? Setelah istirahat siang, pilih satu langkah penjualan yang bisa langsung kamu kerjakan."},{"id":"noon-122","title":"Know Your Numbers","body":"Berapa pemasukan hari ini dan berapa pengeluaran yang udah terjadi? Kalau belum ada hasil, evaluasi caranya dan coba pendekatan yang lebih relevan."},{"id":"noon-123","title":"Know Your Numbers","body":"Berapa pemasukan hari ini dan berapa pengeluaran yang udah terjadi? Jangan spam orang. Buat penawaran yang sesuai dengan kebutuhan mereka."},{"id":"noon-124","title":"Know Your Numbers","body":"Berapa pemasukan hari ini dan berapa pengeluaran yang udah terjadi? Ingat, target harian itu pengingat untuk bergerak, bukan alasan buat panik."},{"id":"noon-125","title":"Know Your Numbers","body":"Berapa pemasukan hari ini dan berapa pengeluaran yang udah terjadi? Utamakan pekerjaan yang dibayar dengan jelas dan bisa kamu penuhi."},{"id":"noon-126","title":"Know Your Numbers","body":"Berapa pemasukan hari ini dan berapa pengeluaran yang udah terjadi? Coba sisihkan waktu khusus buat cari peluang, bukan cuma nunggu pekerjaan datang."},{"id":"noon-127","title":"Know Your Numbers","body":"Berapa pemasukan hari ini dan berapa pengeluaran yang udah terjadi? Catat progresnya supaya besok kamu tahu cara mana yang perlu diperbaiki."},{"id":"noon-128","title":"Know Your Numbers","body":"Berapa pemasukan hari ini dan berapa pengeluaran yang udah terjadi? Jangan asal turunin harga. Cari solusi yang cocok untuk kebutuhan dan budget klien."},{"id":"noon-129","title":"Know Your Numbers","body":"Berapa pemasukan hari ini dan berapa pengeluaran yang udah terjadi? Kejar peluang yang masuk akal tanpa mengorbankan kualitas pekerjaanmu."},{"id":"noon-130","title":"Know Your Numbers","body":"Berapa pemasukan hari ini dan berapa pengeluaran yang udah terjadi? Masih ada waktu hari ini. Lakukan satu tindakan yang bisa membuka peluang pemasukan."},{"id":"noon-131","title":"Find a Real Opportunity","body":"Cari peluang yang benar-benar cocok dengan kemampuan dan waktumu. Setelah istirahat siang, pilih satu langkah penjualan yang bisa langsung kamu kerjakan."},{"id":"noon-132","title":"Find a Real Opportunity","body":"Cari peluang yang benar-benar cocok dengan kemampuan dan waktumu. Kalau belum ada hasil, evaluasi caranya dan coba pendekatan yang lebih relevan."},{"id":"noon-133","title":"Find a Real Opportunity","body":"Cari peluang yang benar-benar cocok dengan kemampuan dan waktumu. Jangan spam orang. Buat penawaran yang sesuai dengan kebutuhan mereka."},{"id":"noon-134","title":"Find a Real Opportunity","body":"Cari peluang yang benar-benar cocok dengan kemampuan dan waktumu. Ingat, target harian itu pengingat untuk bergerak, bukan alasan buat panik."},{"id":"noon-135","title":"Find a Real Opportunity","body":"Cari peluang yang benar-benar cocok dengan kemampuan dan waktumu. Utamakan pekerjaan yang dibayar dengan jelas dan bisa kamu penuhi."},{"id":"noon-136","title":"Find a Real Opportunity","body":"Cari peluang yang benar-benar cocok dengan kemampuan dan waktumu. Coba sisihkan waktu khusus buat cari peluang, bukan cuma nunggu pekerjaan datang."},{"id":"noon-137","title":"Find a Real Opportunity","body":"Cari peluang yang benar-benar cocok dengan kemampuan dan waktumu. Catat progresnya supaya besok kamu tahu cara mana yang perlu diperbaiki."},{"id":"noon-138","title":"Find a Real Opportunity","body":"Cari peluang yang benar-benar cocok dengan kemampuan dan waktumu. Jangan asal turunin harga. Cari solusi yang cocok untuk kebutuhan dan budget klien."},{"id":"noon-139","title":"Find a Real Opportunity","body":"Cari peluang yang benar-benar cocok dengan kemampuan dan waktumu. Kejar peluang yang masuk akal tanpa mengorbankan kualitas pekerjaanmu."},{"id":"noon-140","title":"Find a Real Opportunity","body":"Cari peluang yang benar-benar cocok dengan kemampuan dan waktumu. Masih ada waktu hari ini. Lakukan satu tindakan yang bisa membuka peluang pemasukan."},{"id":"noon-141","title":"Ask for Referrals","body":"Ada klien lama yang puas dengan hasil pekerjaanmu? Coba minta rekomendasi dengan sopan. Setelah istirahat siang, pilih satu langkah penjualan yang bisa langsung kamu kerjakan."},{"id":"noon-142","title":"Ask for Referrals","body":"Ada klien lama yang puas dengan hasil pekerjaanmu? Coba minta rekomendasi dengan sopan. Kalau belum ada hasil, evaluasi caranya dan coba pendekatan yang lebih relevan."},{"id":"noon-143","title":"Ask for Referrals","body":"Ada klien lama yang puas dengan hasil pekerjaanmu? Coba minta rekomendasi dengan sopan. Jangan spam orang. Buat penawaran yang sesuai dengan kebutuhan mereka."},{"id":"noon-144","title":"Ask for Referrals","body":"Ada klien lama yang puas dengan hasil pekerjaanmu? Coba minta rekomendasi dengan sopan. Ingat, target harian itu pengingat untuk bergerak, bukan alasan buat panik."},{"id":"noon-145","title":"Ask for Referrals","body":"Ada klien lama yang puas dengan hasil pekerjaanmu? Coba minta rekomendasi dengan sopan. Utamakan pekerjaan yang dibayar dengan jelas dan bisa kamu penuhi."},{"id":"noon-146","title":"Ask for Referrals","body":"Ada klien lama yang puas dengan hasil pekerjaanmu? Coba minta rekomendasi dengan sopan. Coba sisihkan waktu khusus buat cari peluang, bukan cuma nunggu pekerjaan datang."},{"id":"noon-147","title":"Ask for Referrals","body":"Ada klien lama yang puas dengan hasil pekerjaanmu? Coba minta rekomendasi dengan sopan. Catat progresnya supaya besok kamu tahu cara mana yang perlu diperbaiki."},{"id":"noon-148","title":"Ask for Referrals","body":"Ada klien lama yang puas dengan hasil pekerjaanmu? Coba minta rekomendasi dengan sopan. Jangan asal turunin harga. Cari solusi yang cocok untuk kebutuhan dan budget klien."},{"id":"noon-149","title":"Ask for Referrals","body":"Ada klien lama yang puas dengan hasil pekerjaanmu? Coba minta rekomendasi dengan sopan. Kejar peluang yang masuk akal tanpa mengorbankan kualitas pekerjaanmu."},{"id":"noon-150","title":"Ask for Referrals","body":"Ada klien lama yang puas dengan hasil pekerjaanmu? Coba minta rekomendasi dengan sopan. Masih ada waktu hari ini. Lakukan satu tindakan yang bisa membuka peluang pemasukan."},{"id":"noon-151","title":"Improve Your Pitch","body":"Kalau penawaran kemarin belum direspons, cek apakah pesannya terlalu umum. Setelah istirahat siang, pilih satu langkah penjualan yang bisa langsung kamu kerjakan."},{"id":"noon-152","title":"Improve Your Pitch","body":"Kalau penawaran kemarin belum direspons, cek apakah pesannya terlalu umum. Kalau belum ada hasil, evaluasi caranya dan coba pendekatan yang lebih relevan."},{"id":"noon-153","title":"Improve Your Pitch","body":"Kalau penawaran kemarin belum direspons, cek apakah pesannya terlalu umum. Jangan spam orang. Buat penawaran yang sesuai dengan kebutuhan mereka."},{"id":"noon-154","title":"Improve Your Pitch","body":"Kalau penawaran kemarin belum direspons, cek apakah pesannya terlalu umum. Ingat, target harian itu pengingat untuk bergerak, bukan alasan buat panik."},{"id":"noon-155","title":"Improve Your Pitch","body":"Kalau penawaran kemarin belum direspons, cek apakah pesannya terlalu umum. Utamakan pekerjaan yang dibayar dengan jelas dan bisa kamu penuhi."},{"id":"noon-156","title":"Improve Your Pitch","body":"Kalau penawaran kemarin belum direspons, cek apakah pesannya terlalu umum. Coba sisihkan waktu khusus buat cari peluang, bukan cuma nunggu pekerjaan datang."},{"id":"noon-157","title":"Improve Your Pitch","body":"Kalau penawaran kemarin belum direspons, cek apakah pesannya terlalu umum. Catat progresnya supaya besok kamu tahu cara mana yang perlu diperbaiki."},{"id":"noon-158","title":"Improve Your Pitch","body":"Kalau penawaran kemarin belum direspons, cek apakah pesannya terlalu umum. Jangan asal turunin harga. Cari solusi yang cocok untuk kebutuhan dan budget klien."},{"id":"noon-159","title":"Improve Your Pitch","body":"Kalau penawaran kemarin belum direspons, cek apakah pesannya terlalu umum. Kejar peluang yang masuk akal tanpa mengorbankan kualitas pekerjaanmu."},{"id":"noon-160","title":"Improve Your Pitch","body":"Kalau penawaran kemarin belum direspons, cek apakah pesannya terlalu umum. Masih ada waktu hari ini. Lakukan satu tindakan yang bisa membuka peluang pemasukan."},{"id":"noon-161","title":"Close the Loop","body":"Ada pekerjaan yang sudah selesai tapi invoice atau pembayarannya belum ditindaklanjuti? Setelah istirahat siang, pilih satu langkah penjualan yang bisa langsung kamu kerjakan."},{"id":"noon-162","title":"Close the Loop","body":"Ada pekerjaan yang sudah selesai tapi invoice atau pembayarannya belum ditindaklanjuti? Kalau belum ada hasil, evaluasi caranya dan coba pendekatan yang lebih relevan."},{"id":"noon-163","title":"Close the Loop","body":"Ada pekerjaan yang sudah selesai tapi invoice atau pembayarannya belum ditindaklanjuti? Jangan spam orang. Buat penawaran yang sesuai dengan kebutuhan mereka."},{"id":"noon-164","title":"Close the Loop","body":"Ada pekerjaan yang sudah selesai tapi invoice atau pembayarannya belum ditindaklanjuti? Ingat, target harian itu pengingat untuk bergerak, bukan alasan buat panik."},{"id":"noon-165","title":"Close the Loop","body":"Ada pekerjaan yang sudah selesai tapi invoice atau pembayarannya belum ditindaklanjuti? Utamakan pekerjaan yang dibayar dengan jelas dan bisa kamu penuhi."},{"id":"noon-166","title":"Close the Loop","body":"Ada pekerjaan yang sudah selesai tapi invoice atau pembayarannya belum ditindaklanjuti? Coba sisihkan waktu khusus buat cari peluang, bukan cuma nunggu pekerjaan datang."},{"id":"noon-167","title":"Close the Loop","body":"Ada pekerjaan yang sudah selesai tapi invoice atau pembayarannya belum ditindaklanjuti? Catat progresnya supaya besok kamu tahu cara mana yang perlu diperbaiki."},{"id":"noon-168","title":"Close the Loop","body":"Ada pekerjaan yang sudah selesai tapi invoice atau pembayarannya belum ditindaklanjuti? Jangan asal turunin harga. Cari solusi yang cocok untuk kebutuhan dan budget klien."},{"id":"noon-169","title":"Close the Loop","body":"Ada pekerjaan yang sudah selesai tapi invoice atau pembayarannya belum ditindaklanjuti? Kejar peluang yang masuk akal tanpa mengorbankan kualitas pekerjaanmu."},{"id":"noon-170","title":"Close the Loop","body":"Ada pekerjaan yang sudah selesai tapi invoice atau pembayarannya belum ditindaklanjuti? Masih ada waktu hari ini. Lakukan satu tindakan yang bisa membuka peluang pemasukan."},{"id":"noon-171","title":"Build Relationships","body":"Cari klien bukan cuma soal jualan, tapi juga memahami kebutuhan orang. Setelah istirahat siang, pilih satu langkah penjualan yang bisa langsung kamu kerjakan."},{"id":"noon-172","title":"Build Relationships","body":"Cari klien bukan cuma soal jualan, tapi juga memahami kebutuhan orang. Kalau belum ada hasil, evaluasi caranya dan coba pendekatan yang lebih relevan."},{"id":"noon-173","title":"Build Relationships","body":"Cari klien bukan cuma soal jualan, tapi juga memahami kebutuhan orang. Jangan spam orang. Buat penawaran yang sesuai dengan kebutuhan mereka."},{"id":"noon-174","title":"Build Relationships","body":"Cari klien bukan cuma soal jualan, tapi juga memahami kebutuhan orang. Ingat, target harian itu pengingat untuk bergerak, bukan alasan buat panik."},{"id":"noon-175","title":"Build Relationships","body":"Cari klien bukan cuma soal jualan, tapi juga memahami kebutuhan orang. Utamakan pekerjaan yang dibayar dengan jelas dan bisa kamu penuhi."},{"id":"noon-176","title":"Build Relationships","body":"Cari klien bukan cuma soal jualan, tapi juga memahami kebutuhan orang. Coba sisihkan waktu khusus buat cari peluang, bukan cuma nunggu pekerjaan datang."},{"id":"noon-177","title":"Build Relationships","body":"Cari klien bukan cuma soal jualan, tapi juga memahami kebutuhan orang. Catat progresnya supaya besok kamu tahu cara mana yang perlu diperbaiki."},{"id":"noon-178","title":"Build Relationships","body":"Cari klien bukan cuma soal jualan, tapi juga memahami kebutuhan orang. Jangan asal turunin harga. Cari solusi yang cocok untuk kebutuhan dan budget klien."},{"id":"noon-179","title":"Build Relationships","body":"Cari klien bukan cuma soal jualan, tapi juga memahami kebutuhan orang. Kejar peluang yang masuk akal tanpa mengorbankan kualitas pekerjaanmu."},{"id":"noon-180","title":"Build Relationships","body":"Cari klien bukan cuma soal jualan, tapi juga memahami kebutuhan orang. Masih ada waktu hari ini. Lakukan satu tindakan yang bisa membuka peluang pemasukan."},{"id":"noon-181","title":"Use Your Portfolio","body":"Pilih contoh pekerjaan yang menunjukkan hasil, bukan sekadar tampilan bagus. Setelah istirahat siang, pilih satu langkah penjualan yang bisa langsung kamu kerjakan."},{"id":"noon-182","title":"Use Your Portfolio","body":"Pilih contoh pekerjaan yang menunjukkan hasil, bukan sekadar tampilan bagus. Kalau belum ada hasil, evaluasi caranya dan coba pendekatan yang lebih relevan."},{"id":"noon-183","title":"Use Your Portfolio","body":"Pilih contoh pekerjaan yang menunjukkan hasil, bukan sekadar tampilan bagus. Jangan spam orang. Buat penawaran yang sesuai dengan kebutuhan mereka."},{"id":"noon-184","title":"Use Your Portfolio","body":"Pilih contoh pekerjaan yang menunjukkan hasil, bukan sekadar tampilan bagus. Ingat, target harian itu pengingat untuk bergerak, bukan alasan buat panik."},{"id":"noon-185","title":"Use Your Portfolio","body":"Pilih contoh pekerjaan yang menunjukkan hasil, bukan sekadar tampilan bagus. Utamakan pekerjaan yang dibayar dengan jelas dan bisa kamu penuhi."},{"id":"noon-186","title":"Use Your Portfolio","body":"Pilih contoh pekerjaan yang menunjukkan hasil, bukan sekadar tampilan bagus. Coba sisihkan waktu khusus buat cari peluang, bukan cuma nunggu pekerjaan datang."},{"id":"noon-187","title":"Use Your Portfolio","body":"Pilih contoh pekerjaan yang menunjukkan hasil, bukan sekadar tampilan bagus. Catat progresnya supaya besok kamu tahu cara mana yang perlu diperbaiki."},{"id":"noon-188","title":"Use Your Portfolio","body":"Pilih contoh pekerjaan yang menunjukkan hasil, bukan sekadar tampilan bagus. Jangan asal turunin harga. Cari solusi yang cocok untuk kebutuhan dan budget klien."},{"id":"noon-189","title":"Use Your Portfolio","body":"Pilih contoh pekerjaan yang menunjukkan hasil, bukan sekadar tampilan bagus. Kejar peluang yang masuk akal tanpa mengorbankan kualitas pekerjaanmu."},{"id":"noon-190","title":"Use Your Portfolio","body":"Pilih contoh pekerjaan yang menunjukkan hasil, bukan sekadar tampilan bagus. Masih ada waktu hari ini. Lakukan satu tindakan yang bisa membuka peluang pemasukan."},{"id":"noon-191","title":"Price It Right","body":"Cek apakah harga penawaranmu sudah menutup biaya, waktu, dan margin yang wajar. Setelah istirahat siang, pilih satu langkah penjualan yang bisa langsung kamu kerjakan."},{"id":"noon-192","title":"Price It Right","body":"Cek apakah harga penawaranmu sudah menutup biaya, waktu, dan margin yang wajar. Kalau belum ada hasil, evaluasi caranya dan coba pendekatan yang lebih relevan."},{"id":"noon-193","title":"Price It Right","body":"Cek apakah harga penawaranmu sudah menutup biaya, waktu, dan margin yang wajar. Jangan spam orang. Buat penawaran yang sesuai dengan kebutuhan mereka."},{"id":"noon-194","title":"Price It Right","body":"Cek apakah harga penawaranmu sudah menutup biaya, waktu, dan margin yang wajar. Ingat, target harian itu pengingat untuk bergerak, bukan alasan buat panik."},{"id":"noon-195","title":"Price It Right","body":"Cek apakah harga penawaranmu sudah menutup biaya, waktu, dan margin yang wajar. Utamakan pekerjaan yang dibayar dengan jelas dan bisa kamu penuhi."},{"id":"noon-196","title":"Price It Right","body":"Cek apakah harga penawaranmu sudah menutup biaya, waktu, dan margin yang wajar. Coba sisihkan waktu khusus buat cari peluang, bukan cuma nunggu pekerjaan datang."},{"id":"noon-197","title":"Price It Right","body":"Cek apakah harga penawaranmu sudah menutup biaya, waktu, dan margin yang wajar. Catat progresnya supaya besok kamu tahu cara mana yang perlu diperbaiki."},{"id":"noon-198","title":"Price It Right","body":"Cek apakah harga penawaranmu sudah menutup biaya, waktu, dan margin yang wajar. Jangan asal turunin harga. Cari solusi yang cocok untuk kebutuhan dan budget klien."},{"id":"noon-199","title":"Price It Right","body":"Cek apakah harga penawaranmu sudah menutup biaya, waktu, dan margin yang wajar. Kejar peluang yang masuk akal tanpa mengorbankan kualitas pekerjaanmu."},{"id":"noon-200","title":"Price It Right","body":"Cek apakah harga penawaranmu sudah menutup biaya, waktu, dan margin yang wajar. Masih ada waktu hari ini. Lakukan satu tindakan yang bisa membuka peluang pemasukan."},{"id":"noon-201","title":"Review the Target","body":"Kalau target Rp100.000 belum tercapai, cari satu tindakan yang paling realistis untuk mengejarnya. Setelah istirahat siang, pilih satu langkah penjualan yang bisa langsung kamu kerjakan."},{"id":"noon-202","title":"Review the Target","body":"Kalau target Rp100.000 belum tercapai, cari satu tindakan yang paling realistis untuk mengejarnya. Kalau belum ada hasil, evaluasi caranya dan coba pendekatan yang lebih relevan."},{"id":"noon-203","title":"Review the Target","body":"Kalau target Rp100.000 belum tercapai, cari satu tindakan yang paling realistis untuk mengejarnya. Jangan spam orang. Buat penawaran yang sesuai dengan kebutuhan mereka."},{"id":"noon-204","title":"Review the Target","body":"Kalau target Rp100.000 belum tercapai, cari satu tindakan yang paling realistis untuk mengejarnya. Ingat, target harian itu pengingat untuk bergerak, bukan alasan buat panik."},{"id":"noon-205","title":"Review the Target","body":"Kalau target Rp100.000 belum tercapai, cari satu tindakan yang paling realistis untuk mengejarnya. Utamakan pekerjaan yang dibayar dengan jelas dan bisa kamu penuhi."},{"id":"noon-206","title":"Review the Target","body":"Kalau target Rp100.000 belum tercapai, cari satu tindakan yang paling realistis untuk mengejarnya. Coba sisihkan waktu khusus buat cari peluang, bukan cuma nunggu pekerjaan datang."},{"id":"noon-207","title":"Review the Target","body":"Kalau target Rp100.000 belum tercapai, cari satu tindakan yang paling realistis untuk mengejarnya. Catat progresnya supaya besok kamu tahu cara mana yang perlu diperbaiki."},{"id":"noon-208","title":"Review the Target","body":"Kalau target Rp100.000 belum tercapai, cari satu tindakan yang paling realistis untuk mengejarnya. Jangan asal turunin harga. Cari solusi yang cocok untuk kebutuhan dan budget klien."},{"id":"noon-209","title":"Review the Target","body":"Kalau target Rp100.000 belum tercapai, cari satu tindakan yang paling realistis untuk mengejarnya. Kejar peluang yang masuk akal tanpa mengorbankan kualitas pekerjaanmu."},{"id":"noon-210","title":"Review the Target","body":"Kalau target Rp100.000 belum tercapai, cari satu tindakan yang paling realistis untuk mengejarnya. Masih ada waktu hari ini. Lakukan satu tindakan yang bisa membuka peluang pemasukan."},{"id":"noon-211","title":"Think Like a Business","body":"Kesibukan hari ini udah membantu mendatangkan pemasukan atau belum? Setelah istirahat siang, pilih satu langkah penjualan yang bisa langsung kamu kerjakan."},{"id":"noon-212","title":"Think Like a Business","body":"Kesibukan hari ini udah membantu mendatangkan pemasukan atau belum? Kalau belum ada hasil, evaluasi caranya dan coba pendekatan yang lebih relevan."},{"id":"noon-213","title":"Think Like a Business","body":"Kesibukan hari ini udah membantu mendatangkan pemasukan atau belum? Jangan spam orang. Buat penawaran yang sesuai dengan kebutuhan mereka."},{"id":"noon-214","title":"Think Like a Business","body":"Kesibukan hari ini udah membantu mendatangkan pemasukan atau belum? Ingat, target harian itu pengingat untuk bergerak, bukan alasan buat panik."},{"id":"noon-215","title":"Think Like a Business","body":"Kesibukan hari ini udah membantu mendatangkan pemasukan atau belum? Utamakan pekerjaan yang dibayar dengan jelas dan bisa kamu penuhi."},{"id":"noon-216","title":"Think Like a Business","body":"Kesibukan hari ini udah membantu mendatangkan pemasukan atau belum? Coba sisihkan waktu khusus buat cari peluang, bukan cuma nunggu pekerjaan datang."},{"id":"noon-217","title":"Think Like a Business","body":"Kesibukan hari ini udah membantu mendatangkan pemasukan atau belum? Catat progresnya supaya besok kamu tahu cara mana yang perlu diperbaiki."},{"id":"noon-218","title":"Think Like a Business","body":"Kesibukan hari ini udah membantu mendatangkan pemasukan atau belum? Jangan asal turunin harga. Cari solusi yang cocok untuk kebutuhan dan budget klien."},{"id":"noon-219","title":"Think Like a Business","body":"Kesibukan hari ini udah membantu mendatangkan pemasukan atau belum? Kejar peluang yang masuk akal tanpa mengorbankan kualitas pekerjaanmu."},{"id":"noon-220","title":"Think Like a Business","body":"Kesibukan hari ini udah membantu mendatangkan pemasukan atau belum? Masih ada waktu hari ini. Lakukan satu tindakan yang bisa membuka peluang pemasukan."},{"id":"noon-221","title":"Send a Proposal","body":"Ada percakapan bisnis yang sudah cukup jelas untuk kamu kirimi penawaran? Setelah istirahat siang, pilih satu langkah penjualan yang bisa langsung kamu kerjakan."},{"id":"noon-222","title":"Send a Proposal","body":"Ada percakapan bisnis yang sudah cukup jelas untuk kamu kirimi penawaran? Kalau belum ada hasil, evaluasi caranya dan coba pendekatan yang lebih relevan."},{"id":"noon-223","title":"Send a Proposal","body":"Ada percakapan bisnis yang sudah cukup jelas untuk kamu kirimi penawaran? Jangan spam orang. Buat penawaran yang sesuai dengan kebutuhan mereka."},{"id":"noon-224","title":"Send a Proposal","body":"Ada percakapan bisnis yang sudah cukup jelas untuk kamu kirimi penawaran? Ingat, target harian itu pengingat untuk bergerak, bukan alasan buat panik."},{"id":"noon-225","title":"Send a Proposal","body":"Ada percakapan bisnis yang sudah cukup jelas untuk kamu kirimi penawaran? Utamakan pekerjaan yang dibayar dengan jelas dan bisa kamu penuhi."},{"id":"noon-226","title":"Send a Proposal","body":"Ada percakapan bisnis yang sudah cukup jelas untuk kamu kirimi penawaran? Coba sisihkan waktu khusus buat cari peluang, bukan cuma nunggu pekerjaan datang."},{"id":"noon-227","title":"Send a Proposal","body":"Ada percakapan bisnis yang sudah cukup jelas untuk kamu kirimi penawaran? Catat progresnya supaya besok kamu tahu cara mana yang perlu diperbaiki."},{"id":"noon-228","title":"Send a Proposal","body":"Ada percakapan bisnis yang sudah cukup jelas untuk kamu kirimi penawaran? Jangan asal turunin harga. Cari solusi yang cocok untuk kebutuhan dan budget klien."},{"id":"noon-229","title":"Send a Proposal","body":"Ada percakapan bisnis yang sudah cukup jelas untuk kamu kirimi penawaran? Kejar peluang yang masuk akal tanpa mengorbankan kualitas pekerjaanmu."},{"id":"noon-230","title":"Send a Proposal","body":"Ada percakapan bisnis yang sudah cukup jelas untuk kamu kirimi penawaran? Masih ada waktu hari ini. Lakukan satu tindakan yang bisa membuka peluang pemasukan."},{"id":"noon-231","title":"Start a Conversation","body":"Coba kenalan dengan pemilik usaha yang memang membutuhkan bantuan digital. Setelah istirahat siang, pilih satu langkah penjualan yang bisa langsung kamu kerjakan."},{"id":"noon-232","title":"Start a Conversation","body":"Coba kenalan dengan pemilik usaha yang memang membutuhkan bantuan digital. Kalau belum ada hasil, evaluasi caranya dan coba pendekatan yang lebih relevan."},{"id":"noon-233","title":"Start a Conversation","body":"Coba kenalan dengan pemilik usaha yang memang membutuhkan bantuan digital. Jangan spam orang. Buat penawaran yang sesuai dengan kebutuhan mereka."},{"id":"noon-234","title":"Start a Conversation","body":"Coba kenalan dengan pemilik usaha yang memang membutuhkan bantuan digital. Ingat, target harian itu pengingat untuk bergerak, bukan alasan buat panik."},{"id":"noon-235","title":"Start a Conversation","body":"Coba kenalan dengan pemilik usaha yang memang membutuhkan bantuan digital. Utamakan pekerjaan yang dibayar dengan jelas dan bisa kamu penuhi."},{"id":"noon-236","title":"Start a Conversation","body":"Coba kenalan dengan pemilik usaha yang memang membutuhkan bantuan digital. Coba sisihkan waktu khusus buat cari peluang, bukan cuma nunggu pekerjaan datang."},{"id":"noon-237","title":"Start a Conversation","body":"Coba kenalan dengan pemilik usaha yang memang membutuhkan bantuan digital. Catat progresnya supaya besok kamu tahu cara mana yang perlu diperbaiki."},{"id":"noon-238","title":"Start a Conversation","body":"Coba kenalan dengan pemilik usaha yang memang membutuhkan bantuan digital. Jangan asal turunin harga. Cari solusi yang cocok untuk kebutuhan dan budget klien."},{"id":"noon-239","title":"Start a Conversation","body":"Coba kenalan dengan pemilik usaha yang memang membutuhkan bantuan digital. Kejar peluang yang masuk akal tanpa mengorbankan kualitas pekerjaanmu."},{"id":"noon-240","title":"Start a Conversation","body":"Coba kenalan dengan pemilik usaha yang memang membutuhkan bantuan digital. Masih ada waktu hari ini. Lakukan satu tindakan yang bisa membuka peluang pemasukan."},{"id":"noon-241","title":"Track the Results","body":"Catat berapa penawaran, balasan, deal, dan pemasukan yang kamu punya hari ini. Setelah istirahat siang, pilih satu langkah penjualan yang bisa langsung kamu kerjakan."},{"id":"noon-242","title":"Track the Results","body":"Catat berapa penawaran, balasan, deal, dan pemasukan yang kamu punya hari ini. Kalau belum ada hasil, evaluasi caranya dan coba pendekatan yang lebih relevan."},{"id":"noon-243","title":"Track the Results","body":"Catat berapa penawaran, balasan, deal, dan pemasukan yang kamu punya hari ini. Jangan spam orang. Buat penawaran yang sesuai dengan kebutuhan mereka."},{"id":"noon-244","title":"Track the Results","body":"Catat berapa penawaran, balasan, deal, dan pemasukan yang kamu punya hari ini. Ingat, target harian itu pengingat untuk bergerak, bukan alasan buat panik."},{"id":"noon-245","title":"Track the Results","body":"Catat berapa penawaran, balasan, deal, dan pemasukan yang kamu punya hari ini. Utamakan pekerjaan yang dibayar dengan jelas dan bisa kamu penuhi."},{"id":"noon-246","title":"Track the Results","body":"Catat berapa penawaran, balasan, deal, dan pemasukan yang kamu punya hari ini. Coba sisihkan waktu khusus buat cari peluang, bukan cuma nunggu pekerjaan datang."},{"id":"noon-247","title":"Track the Results","body":"Catat berapa penawaran, balasan, deal, dan pemasukan yang kamu punya hari ini. Catat progresnya supaya besok kamu tahu cara mana yang perlu diperbaiki."},{"id":"noon-248","title":"Track the Results","body":"Catat berapa penawaran, balasan, deal, dan pemasukan yang kamu punya hari ini. Jangan asal turunin harga. Cari solusi yang cocok untuk kebutuhan dan budget klien."},{"id":"noon-249","title":"Track the Results","body":"Catat berapa penawaran, balasan, deal, dan pemasukan yang kamu punya hari ini. Kejar peluang yang masuk akal tanpa mengorbankan kualitas pekerjaanmu."},{"id":"noon-250","title":"Track the Results","body":"Catat berapa penawaran, balasan, deal, dan pemasukan yang kamu punya hari ini. Masih ada waktu hari ini. Lakukan satu tindakan yang bisa membuka peluang pemasukan."}],"afternoon":[{"id":"afternoon-1","title":"Keep Going","body":"Udah capek? Istirahat sebentar sebelum lanjut. Nggak harus semuanya beres hari ini, tapi usahakan satu hal berjalan lebih baik."},{"id":"afternoon-2","title":"Keep Going","body":"Udah capek? Istirahat sebentar sebelum lanjut. Kalau butuh jeda, ambil jeda yang wajar dan tentukan kapan mau lanjut."},{"id":"afternoon-3","title":"Keep Going","body":"Udah capek? Istirahat sebentar sebelum lanjut. Jangan paksa diri ngejar hasil kalau kualitasnya malah turun."},{"id":"afternoon-4","title":"Keep Going","body":"Udah capek? Istirahat sebentar sebelum lanjut. Catat yang penting, supaya kamu nggak perlu mengulang kebingungan yang sama besok."},{"id":"afternoon-5","title":"Keep Going","body":"Udah capek? Istirahat sebentar sebelum lanjut. Fokus ke hal yang bisa kamu perbaiki sekarang."},{"id":"afternoon-6","title":"Keep Going","body":"Udah capek? Istirahat sebentar sebelum lanjut. Kalau sudah selesai, cek kembali hasilnya sebelum pindah ke pekerjaan berikutnya."},{"id":"afternoon-7","title":"Keep Going","body":"Udah capek? Istirahat sebentar sebelum lanjut. Sesuaikan target dengan tenaga dan waktu yang memang masih tersedia."},{"id":"afternoon-8","title":"Keep Going","body":"Udah capek? Istirahat sebentar sebelum lanjut. Kalau target belum tercapai, evaluasi tanpa menyalahkan diri sendiri terus-menerus."},{"id":"afternoon-9","title":"Keep Going","body":"Udah capek? Istirahat sebentar sebelum lanjut. Jangan abaikan kesehatan hanya demi terlihat produktif."},{"id":"afternoon-10","title":"Keep Going","body":"Udah capek? Istirahat sebentar sebelum lanjut. Yang penting tetap ada arah, bukan sekadar menghabiskan waktu."},{"id":"afternoon-11","title":"Check Your Energy","body":"Coba cek, kamu butuh makan, minum, atau sekadar menjauh dari layar? Nggak harus semuanya beres hari ini, tapi usahakan satu hal berjalan lebih baik."},{"id":"afternoon-12","title":"Check Your Energy","body":"Coba cek, kamu butuh makan, minum, atau sekadar menjauh dari layar? Kalau butuh jeda, ambil jeda yang wajar dan tentukan kapan mau lanjut."},{"id":"afternoon-13","title":"Check Your Energy","body":"Coba cek, kamu butuh makan, minum, atau sekadar menjauh dari layar? Jangan paksa diri ngejar hasil kalau kualitasnya malah turun."},{"id":"afternoon-14","title":"Check Your Energy","body":"Coba cek, kamu butuh makan, minum, atau sekadar menjauh dari layar? Catat yang penting, supaya kamu nggak perlu mengulang kebingungan yang sama besok."},{"id":"afternoon-15","title":"Check Your Energy","body":"Coba cek, kamu butuh makan, minum, atau sekadar menjauh dari layar? Fokus ke hal yang bisa kamu perbaiki sekarang."},{"id":"afternoon-16","title":"Check Your Energy","body":"Coba cek, kamu butuh makan, minum, atau sekadar menjauh dari layar? Kalau sudah selesai, cek kembali hasilnya sebelum pindah ke pekerjaan berikutnya."},{"id":"afternoon-17","title":"Check Your Energy","body":"Coba cek, kamu butuh makan, minum, atau sekadar menjauh dari layar? Sesuaikan target dengan tenaga dan waktu yang memang masih tersedia."},{"id":"afternoon-18","title":"Check Your Energy","body":"Coba cek, kamu butuh makan, minum, atau sekadar menjauh dari layar? Kalau target belum tercapai, evaluasi tanpa menyalahkan diri sendiri terus-menerus."},{"id":"afternoon-19","title":"Check Your Energy","body":"Coba cek, kamu butuh makan, minum, atau sekadar menjauh dari layar? Jangan abaikan kesehatan hanya demi terlihat produktif."},{"id":"afternoon-20","title":"Check Your Energy","body":"Coba cek, kamu butuh makan, minum, atau sekadar menjauh dari layar? Yang penting tetap ada arah, bukan sekadar menghabiskan waktu."},{"id":"afternoon-21","title":"Review the Day","body":"Lihat lagi pekerjaan yang udah kamu kerjain sejak pagi. Nggak harus semuanya beres hari ini, tapi usahakan satu hal berjalan lebih baik."},{"id":"afternoon-22","title":"Review the Day","body":"Lihat lagi pekerjaan yang udah kamu kerjain sejak pagi. Kalau butuh jeda, ambil jeda yang wajar dan tentukan kapan mau lanjut."},{"id":"afternoon-23","title":"Review the Day","body":"Lihat lagi pekerjaan yang udah kamu kerjain sejak pagi. Jangan paksa diri ngejar hasil kalau kualitasnya malah turun."},{"id":"afternoon-24","title":"Review the Day","body":"Lihat lagi pekerjaan yang udah kamu kerjain sejak pagi. Catat yang penting, supaya kamu nggak perlu mengulang kebingungan yang sama besok."},{"id":"afternoon-25","title":"Review the Day","body":"Lihat lagi pekerjaan yang udah kamu kerjain sejak pagi. Fokus ke hal yang bisa kamu perbaiki sekarang."},{"id":"afternoon-26","title":"Review the Day","body":"Lihat lagi pekerjaan yang udah kamu kerjain sejak pagi. Kalau sudah selesai, cek kembali hasilnya sebelum pindah ke pekerjaan berikutnya."},{"id":"afternoon-27","title":"Review the Day","body":"Lihat lagi pekerjaan yang udah kamu kerjain sejak pagi. Sesuaikan target dengan tenaga dan waktu yang memang masih tersedia."},{"id":"afternoon-28","title":"Review the Day","body":"Lihat lagi pekerjaan yang udah kamu kerjain sejak pagi. Kalau target belum tercapai, evaluasi tanpa menyalahkan diri sendiri terus-menerus."},{"id":"afternoon-29","title":"Review the Day","body":"Lihat lagi pekerjaan yang udah kamu kerjain sejak pagi. Jangan abaikan kesehatan hanya demi terlihat produktif."},{"id":"afternoon-30","title":"Review the Day","body":"Lihat lagi pekerjaan yang udah kamu kerjain sejak pagi. Yang penting tetap ada arah, bukan sekadar menghabiskan waktu."},{"id":"afternoon-31","title":"Finish Strong","body":"Masih ada satu pekerjaan penting yang bisa kamu selesaikan sore ini? Nggak harus semuanya beres hari ini, tapi usahakan satu hal berjalan lebih baik."},{"id":"afternoon-32","title":"Finish Strong","body":"Masih ada satu pekerjaan penting yang bisa kamu selesaikan sore ini? Kalau butuh jeda, ambil jeda yang wajar dan tentukan kapan mau lanjut."},{"id":"afternoon-33","title":"Finish Strong","body":"Masih ada satu pekerjaan penting yang bisa kamu selesaikan sore ini? Jangan paksa diri ngejar hasil kalau kualitasnya malah turun."},{"id":"afternoon-34","title":"Finish Strong","body":"Masih ada satu pekerjaan penting yang bisa kamu selesaikan sore ini? Catat yang penting, supaya kamu nggak perlu mengulang kebingungan yang sama besok."},{"id":"afternoon-35","title":"Finish Strong","body":"Masih ada satu pekerjaan penting yang bisa kamu selesaikan sore ini? Fokus ke hal yang bisa kamu perbaiki sekarang."},{"id":"afternoon-36","title":"Finish Strong","body":"Masih ada satu pekerjaan penting yang bisa kamu selesaikan sore ini? Kalau sudah selesai, cek kembali hasilnya sebelum pindah ke pekerjaan berikutnya."},{"id":"afternoon-37","title":"Finish Strong","body":"Masih ada satu pekerjaan penting yang bisa kamu selesaikan sore ini? Sesuaikan target dengan tenaga dan waktu yang memang masih tersedia."},{"id":"afternoon-38","title":"Finish Strong","body":"Masih ada satu pekerjaan penting yang bisa kamu selesaikan sore ini? Kalau target belum tercapai, evaluasi tanpa menyalahkan diri sendiri terus-menerus."},{"id":"afternoon-39","title":"Finish Strong","body":"Masih ada satu pekerjaan penting yang bisa kamu selesaikan sore ini? Jangan abaikan kesehatan hanya demi terlihat produktif."},{"id":"afternoon-40","title":"Finish Strong","body":"Masih ada satu pekerjaan penting yang bisa kamu selesaikan sore ini? Yang penting tetap ada arah, bukan sekadar menghabiskan waktu."},{"id":"afternoon-41","title":"Keep Improving","body":"Kalau hasil konten belum sesuai harapan, pilih satu hal untuk diperbaiki. Nggak harus semuanya beres hari ini, tapi usahakan satu hal berjalan lebih baik."},{"id":"afternoon-42","title":"Keep Improving","body":"Kalau hasil konten belum sesuai harapan, pilih satu hal untuk diperbaiki. Kalau butuh jeda, ambil jeda yang wajar dan tentukan kapan mau lanjut."},{"id":"afternoon-43","title":"Keep Improving","body":"Kalau hasil konten belum sesuai harapan, pilih satu hal untuk diperbaiki. Jangan paksa diri ngejar hasil kalau kualitasnya malah turun."},{"id":"afternoon-44","title":"Keep Improving","body":"Kalau hasil konten belum sesuai harapan, pilih satu hal untuk diperbaiki. Catat yang penting, supaya kamu nggak perlu mengulang kebingungan yang sama besok."},{"id":"afternoon-45","title":"Keep Improving","body":"Kalau hasil konten belum sesuai harapan, pilih satu hal untuk diperbaiki. Fokus ke hal yang bisa kamu perbaiki sekarang."},{"id":"afternoon-46","title":"Keep Improving","body":"Kalau hasil konten belum sesuai harapan, pilih satu hal untuk diperbaiki. Kalau sudah selesai, cek kembali hasilnya sebelum pindah ke pekerjaan berikutnya."},{"id":"afternoon-47","title":"Keep Improving","body":"Kalau hasil konten belum sesuai harapan, pilih satu hal untuk diperbaiki. Sesuaikan target dengan tenaga dan waktu yang memang masih tersedia."},{"id":"afternoon-48","title":"Keep Improving","body":"Kalau hasil konten belum sesuai harapan, pilih satu hal untuk diperbaiki. Kalau target belum tercapai, evaluasi tanpa menyalahkan diri sendiri terus-menerus."},{"id":"afternoon-49","title":"Keep Improving","body":"Kalau hasil konten belum sesuai harapan, pilih satu hal untuk diperbaiki. Jangan abaikan kesehatan hanya demi terlihat produktif."},{"id":"afternoon-50","title":"Keep Improving","body":"Kalau hasil konten belum sesuai harapan, pilih satu hal untuk diperbaiki. Yang penting tetap ada arah, bukan sekadar menghabiskan waktu."},{"id":"afternoon-51","title":"Learn from Today","body":"Ada kesalahan hari ini? Catat pelajarannya, nggak perlu dibawa jadi beban. Nggak harus semuanya beres hari ini, tapi usahakan satu hal berjalan lebih baik."},{"id":"afternoon-52","title":"Learn from Today","body":"Ada kesalahan hari ini? Catat pelajarannya, nggak perlu dibawa jadi beban. Kalau butuh jeda, ambil jeda yang wajar dan tentukan kapan mau lanjut."},{"id":"afternoon-53","title":"Learn from Today","body":"Ada kesalahan hari ini? Catat pelajarannya, nggak perlu dibawa jadi beban. Jangan paksa diri ngejar hasil kalau kualitasnya malah turun."},{"id":"afternoon-54","title":"Learn from Today","body":"Ada kesalahan hari ini? Catat pelajarannya, nggak perlu dibawa jadi beban. Catat yang penting, supaya kamu nggak perlu mengulang kebingungan yang sama besok."},{"id":"afternoon-55","title":"Learn from Today","body":"Ada kesalahan hari ini? Catat pelajarannya, nggak perlu dibawa jadi beban. Fokus ke hal yang bisa kamu perbaiki sekarang."},{"id":"afternoon-56","title":"Learn from Today","body":"Ada kesalahan hari ini? Catat pelajarannya, nggak perlu dibawa jadi beban. Kalau sudah selesai, cek kembali hasilnya sebelum pindah ke pekerjaan berikutnya."},{"id":"afternoon-57","title":"Learn from Today","body":"Ada kesalahan hari ini? Catat pelajarannya, nggak perlu dibawa jadi beban. Sesuaikan target dengan tenaga dan waktu yang memang masih tersedia."},{"id":"afternoon-58","title":"Learn from Today","body":"Ada kesalahan hari ini? Catat pelajarannya, nggak perlu dibawa jadi beban. Kalau target belum tercapai, evaluasi tanpa menyalahkan diri sendiri terus-menerus."},{"id":"afternoon-59","title":"Learn from Today","body":"Ada kesalahan hari ini? Catat pelajarannya, nggak perlu dibawa jadi beban. Jangan abaikan kesehatan hanya demi terlihat produktif."},{"id":"afternoon-60","title":"Learn from Today","body":"Ada kesalahan hari ini? Catat pelajarannya, nggak perlu dibawa jadi beban. Yang penting tetap ada arah, bukan sekadar menghabiskan waktu."},{"id":"afternoon-61","title":"Be Consistent","body":"Nggak semua konten harus viral. Konsistensi juga perlu dilatih. Nggak harus semuanya beres hari ini, tapi usahakan satu hal berjalan lebih baik."},{"id":"afternoon-62","title":"Be Consistent","body":"Nggak semua konten harus viral. Konsistensi juga perlu dilatih. Kalau butuh jeda, ambil jeda yang wajar dan tentukan kapan mau lanjut."},{"id":"afternoon-63","title":"Be Consistent","body":"Nggak semua konten harus viral. Konsistensi juga perlu dilatih. Jangan paksa diri ngejar hasil kalau kualitasnya malah turun."},{"id":"afternoon-64","title":"Be Consistent","body":"Nggak semua konten harus viral. Konsistensi juga perlu dilatih. Catat yang penting, supaya kamu nggak perlu mengulang kebingungan yang sama besok."},{"id":"afternoon-65","title":"Be Consistent","body":"Nggak semua konten harus viral. Konsistensi juga perlu dilatih. Fokus ke hal yang bisa kamu perbaiki sekarang."},{"id":"afternoon-66","title":"Be Consistent","body":"Nggak semua konten harus viral. Konsistensi juga perlu dilatih. Kalau sudah selesai, cek kembali hasilnya sebelum pindah ke pekerjaan berikutnya."},{"id":"afternoon-67","title":"Be Consistent","body":"Nggak semua konten harus viral. Konsistensi juga perlu dilatih. Sesuaikan target dengan tenaga dan waktu yang memang masih tersedia."},{"id":"afternoon-68","title":"Be Consistent","body":"Nggak semua konten harus viral. Konsistensi juga perlu dilatih. Kalau target belum tercapai, evaluasi tanpa menyalahkan diri sendiri terus-menerus."},{"id":"afternoon-69","title":"Be Consistent","body":"Nggak semua konten harus viral. Konsistensi juga perlu dilatih. Jangan abaikan kesehatan hanya demi terlihat produktif."},{"id":"afternoon-70","title":"Be Consistent","body":"Nggak semua konten harus viral. Konsistensi juga perlu dilatih. Yang penting tetap ada arah, bukan sekadar menghabiskan waktu."},{"id":"afternoon-71","title":"Protect Your Focus","body":"Kalau banyak chat masuk, coba jadwalkan waktu khusus buat membalasnya. Nggak harus semuanya beres hari ini, tapi usahakan satu hal berjalan lebih baik."},{"id":"afternoon-72","title":"Protect Your Focus","body":"Kalau banyak chat masuk, coba jadwalkan waktu khusus buat membalasnya. Kalau butuh jeda, ambil jeda yang wajar dan tentukan kapan mau lanjut."},{"id":"afternoon-73","title":"Protect Your Focus","body":"Kalau banyak chat masuk, coba jadwalkan waktu khusus buat membalasnya. Jangan paksa diri ngejar hasil kalau kualitasnya malah turun."},{"id":"afternoon-74","title":"Protect Your Focus","body":"Kalau banyak chat masuk, coba jadwalkan waktu khusus buat membalasnya. Catat yang penting, supaya kamu nggak perlu mengulang kebingungan yang sama besok."},{"id":"afternoon-75","title":"Protect Your Focus","body":"Kalau banyak chat masuk, coba jadwalkan waktu khusus buat membalasnya. Fokus ke hal yang bisa kamu perbaiki sekarang."},{"id":"afternoon-76","title":"Protect Your Focus","body":"Kalau banyak chat masuk, coba jadwalkan waktu khusus buat membalasnya. Kalau sudah selesai, cek kembali hasilnya sebelum pindah ke pekerjaan berikutnya."},{"id":"afternoon-77","title":"Protect Your Focus","body":"Kalau banyak chat masuk, coba jadwalkan waktu khusus buat membalasnya. Sesuaikan target dengan tenaga dan waktu yang memang masih tersedia."},{"id":"afternoon-78","title":"Protect Your Focus","body":"Kalau banyak chat masuk, coba jadwalkan waktu khusus buat membalasnya. Kalau target belum tercapai, evaluasi tanpa menyalahkan diri sendiri terus-menerus."},{"id":"afternoon-79","title":"Protect Your Focus","body":"Kalau banyak chat masuk, coba jadwalkan waktu khusus buat membalasnya. Jangan abaikan kesehatan hanya demi terlihat produktif."},{"id":"afternoon-80","title":"Protect Your Focus","body":"Kalau banyak chat masuk, coba jadwalkan waktu khusus buat membalasnya. Yang penting tetap ada arah, bukan sekadar menghabiskan waktu."},{"id":"afternoon-81","title":"Better Than Yesterday","body":"Coba ingat satu kemampuan yang udah lebih baik dibanding kemarin. Nggak harus semuanya beres hari ini, tapi usahakan satu hal berjalan lebih baik."},{"id":"afternoon-82","title":"Better Than Yesterday","body":"Coba ingat satu kemampuan yang udah lebih baik dibanding kemarin. Kalau butuh jeda, ambil jeda yang wajar dan tentukan kapan mau lanjut."},{"id":"afternoon-83","title":"Better Than Yesterday","body":"Coba ingat satu kemampuan yang udah lebih baik dibanding kemarin. Jangan paksa diri ngejar hasil kalau kualitasnya malah turun."},{"id":"afternoon-84","title":"Better Than Yesterday","body":"Coba ingat satu kemampuan yang udah lebih baik dibanding kemarin. Catat yang penting, supaya kamu nggak perlu mengulang kebingungan yang sama besok."},{"id":"afternoon-85","title":"Better Than Yesterday","body":"Coba ingat satu kemampuan yang udah lebih baik dibanding kemarin. Fokus ke hal yang bisa kamu perbaiki sekarang."},{"id":"afternoon-86","title":"Better Than Yesterday","body":"Coba ingat satu kemampuan yang udah lebih baik dibanding kemarin. Kalau sudah selesai, cek kembali hasilnya sebelum pindah ke pekerjaan berikutnya."},{"id":"afternoon-87","title":"Better Than Yesterday","body":"Coba ingat satu kemampuan yang udah lebih baik dibanding kemarin. Sesuaikan target dengan tenaga dan waktu yang memang masih tersedia."},{"id":"afternoon-88","title":"Better Than Yesterday","body":"Coba ingat satu kemampuan yang udah lebih baik dibanding kemarin. Kalau target belum tercapai, evaluasi tanpa menyalahkan diri sendiri terus-menerus."},{"id":"afternoon-89","title":"Better Than Yesterday","body":"Coba ingat satu kemampuan yang udah lebih baik dibanding kemarin. Jangan abaikan kesehatan hanya demi terlihat produktif."},{"id":"afternoon-90","title":"Better Than Yesterday","body":"Coba ingat satu kemampuan yang udah lebih baik dibanding kemarin. Yang penting tetap ada arah, bukan sekadar menghabiskan waktu."},{"id":"afternoon-91","title":"Review the Edit","body":"Kalau lagi editing, cek ulang audio, pacing, dan typo sebelum final export. Nggak harus semuanya beres hari ini, tapi usahakan satu hal berjalan lebih baik."},{"id":"afternoon-92","title":"Review the Edit","body":"Kalau lagi editing, cek ulang audio, pacing, dan typo sebelum final export. Kalau butuh jeda, ambil jeda yang wajar dan tentukan kapan mau lanjut."},{"id":"afternoon-93","title":"Review the Edit","body":"Kalau lagi editing, cek ulang audio, pacing, dan typo sebelum final export. Jangan paksa diri ngejar hasil kalau kualitasnya malah turun."},{"id":"afternoon-94","title":"Review the Edit","body":"Kalau lagi editing, cek ulang audio, pacing, dan typo sebelum final export. Catat yang penting, supaya kamu nggak perlu mengulang kebingungan yang sama besok."},{"id":"afternoon-95","title":"Review the Edit","body":"Kalau lagi editing, cek ulang audio, pacing, dan typo sebelum final export. Fokus ke hal yang bisa kamu perbaiki sekarang."},{"id":"afternoon-96","title":"Review the Edit","body":"Kalau lagi editing, cek ulang audio, pacing, dan typo sebelum final export. Kalau sudah selesai, cek kembali hasilnya sebelum pindah ke pekerjaan berikutnya."},{"id":"afternoon-97","title":"Review the Edit","body":"Kalau lagi editing, cek ulang audio, pacing, dan typo sebelum final export. Sesuaikan target dengan tenaga dan waktu yang memang masih tersedia."},{"id":"afternoon-98","title":"Review the Edit","body":"Kalau lagi editing, cek ulang audio, pacing, dan typo sebelum final export. Kalau target belum tercapai, evaluasi tanpa menyalahkan diri sendiri terus-menerus."},{"id":"afternoon-99","title":"Review the Edit","body":"Kalau lagi editing, cek ulang audio, pacing, dan typo sebelum final export. Jangan abaikan kesehatan hanya demi terlihat produktif."},{"id":"afternoon-100","title":"Review the Edit","body":"Kalau lagi editing, cek ulang audio, pacing, dan typo sebelum final export. Yang penting tetap ada arah, bukan sekadar menghabiskan waktu."},{"id":"afternoon-101","title":"Make the Next Move","body":"Kalau pekerjaan utama udah selesai, lihat apa langkah berikutnya yang paling masuk akal. Nggak harus semuanya beres hari ini, tapi usahakan satu hal berjalan lebih baik."},{"id":"afternoon-102","title":"Make the Next Move","body":"Kalau pekerjaan utama udah selesai, lihat apa langkah berikutnya yang paling masuk akal. Kalau butuh jeda, ambil jeda yang wajar dan tentukan kapan mau lanjut."},{"id":"afternoon-103","title":"Make the Next Move","body":"Kalau pekerjaan utama udah selesai, lihat apa langkah berikutnya yang paling masuk akal. Jangan paksa diri ngejar hasil kalau kualitasnya malah turun."},{"id":"afternoon-104","title":"Make the Next Move","body":"Kalau pekerjaan utama udah selesai, lihat apa langkah berikutnya yang paling masuk akal. Catat yang penting, supaya kamu nggak perlu mengulang kebingungan yang sama besok."},{"id":"afternoon-105","title":"Make the Next Move","body":"Kalau pekerjaan utama udah selesai, lihat apa langkah berikutnya yang paling masuk akal. Fokus ke hal yang bisa kamu perbaiki sekarang."},{"id":"afternoon-106","title":"Make the Next Move","body":"Kalau pekerjaan utama udah selesai, lihat apa langkah berikutnya yang paling masuk akal. Kalau sudah selesai, cek kembali hasilnya sebelum pindah ke pekerjaan berikutnya."},{"id":"afternoon-107","title":"Make the Next Move","body":"Kalau pekerjaan utama udah selesai, lihat apa langkah berikutnya yang paling masuk akal. Sesuaikan target dengan tenaga dan waktu yang memang masih tersedia."},{"id":"afternoon-108","title":"Make the Next Move","body":"Kalau pekerjaan utama udah selesai, lihat apa langkah berikutnya yang paling masuk akal. Kalau target belum tercapai, evaluasi tanpa menyalahkan diri sendiri terus-menerus."},{"id":"afternoon-109","title":"Make the Next Move","body":"Kalau pekerjaan utama udah selesai, lihat apa langkah berikutnya yang paling masuk akal. Jangan abaikan kesehatan hanya demi terlihat produktif."},{"id":"afternoon-110","title":"Make the Next Move","body":"Kalau pekerjaan utama udah selesai, lihat apa langkah berikutnya yang paling masuk akal. Yang penting tetap ada arah, bukan sekadar menghabiskan waktu."},{"id":"afternoon-111","title":"Take a Break","body":"Kalau duduk terlalu lama, coba berdiri dan jalan sebentar. Nggak harus semuanya beres hari ini, tapi usahakan satu hal berjalan lebih baik."},{"id":"afternoon-112","title":"Take a Break","body":"Kalau duduk terlalu lama, coba berdiri dan jalan sebentar. Kalau butuh jeda, ambil jeda yang wajar dan tentukan kapan mau lanjut."},{"id":"afternoon-113","title":"Take a Break","body":"Kalau duduk terlalu lama, coba berdiri dan jalan sebentar. Jangan paksa diri ngejar hasil kalau kualitasnya malah turun."},{"id":"afternoon-114","title":"Take a Break","body":"Kalau duduk terlalu lama, coba berdiri dan jalan sebentar. Catat yang penting, supaya kamu nggak perlu mengulang kebingungan yang sama besok."},{"id":"afternoon-115","title":"Take a Break","body":"Kalau duduk terlalu lama, coba berdiri dan jalan sebentar. Fokus ke hal yang bisa kamu perbaiki sekarang."},{"id":"afternoon-116","title":"Take a Break","body":"Kalau duduk terlalu lama, coba berdiri dan jalan sebentar. Kalau sudah selesai, cek kembali hasilnya sebelum pindah ke pekerjaan berikutnya."},{"id":"afternoon-117","title":"Take a Break","body":"Kalau duduk terlalu lama, coba berdiri dan jalan sebentar. Sesuaikan target dengan tenaga dan waktu yang memang masih tersedia."},{"id":"afternoon-118","title":"Take a Break","body":"Kalau duduk terlalu lama, coba berdiri dan jalan sebentar. Kalau target belum tercapai, evaluasi tanpa menyalahkan diri sendiri terus-menerus."},{"id":"afternoon-119","title":"Take a Break","body":"Kalau duduk terlalu lama, coba berdiri dan jalan sebentar. Jangan abaikan kesehatan hanya demi terlihat produktif."},{"id":"afternoon-120","title":"Take a Break","body":"Kalau duduk terlalu lama, coba berdiri dan jalan sebentar. Yang penting tetap ada arah, bukan sekadar menghabiskan waktu."},{"id":"afternoon-121","title":"Try Another Way","body":"Kalau cara pertama nggak berhasil, coba alternatif yang lebih sederhana. Nggak harus semuanya beres hari ini, tapi usahakan satu hal berjalan lebih baik."},{"id":"afternoon-122","title":"Try Another Way","body":"Kalau cara pertama nggak berhasil, coba alternatif yang lebih sederhana. Kalau butuh jeda, ambil jeda yang wajar dan tentukan kapan mau lanjut."},{"id":"afternoon-123","title":"Try Another Way","body":"Kalau cara pertama nggak berhasil, coba alternatif yang lebih sederhana. Jangan paksa diri ngejar hasil kalau kualitasnya malah turun."},{"id":"afternoon-124","title":"Try Another Way","body":"Kalau cara pertama nggak berhasil, coba alternatif yang lebih sederhana. Catat yang penting, supaya kamu nggak perlu mengulang kebingungan yang sama besok."},{"id":"afternoon-125","title":"Try Another Way","body":"Kalau cara pertama nggak berhasil, coba alternatif yang lebih sederhana. Fokus ke hal yang bisa kamu perbaiki sekarang."},{"id":"afternoon-126","title":"Try Another Way","body":"Kalau cara pertama nggak berhasil, coba alternatif yang lebih sederhana. Kalau sudah selesai, cek kembali hasilnya sebelum pindah ke pekerjaan berikutnya."},{"id":"afternoon-127","title":"Try Another Way","body":"Kalau cara pertama nggak berhasil, coba alternatif yang lebih sederhana. Sesuaikan target dengan tenaga dan waktu yang memang masih tersedia."},{"id":"afternoon-128","title":"Try Another Way","body":"Kalau cara pertama nggak berhasil, coba alternatif yang lebih sederhana. Kalau target belum tercapai, evaluasi tanpa menyalahkan diri sendiri terus-menerus."},{"id":"afternoon-129","title":"Try Another Way","body":"Kalau cara pertama nggak berhasil, coba alternatif yang lebih sederhana. Jangan abaikan kesehatan hanya demi terlihat produktif."},{"id":"afternoon-130","title":"Try Another Way","body":"Kalau cara pertama nggak berhasil, coba alternatif yang lebih sederhana. Yang penting tetap ada arah, bukan sekadar menghabiskan waktu."},{"id":"afternoon-131","title":"Keep Your Balance","body":"Kerja penting, tapi makan dan istirahat juga penting. Nggak harus semuanya beres hari ini, tapi usahakan satu hal berjalan lebih baik."},{"id":"afternoon-132","title":"Keep Your Balance","body":"Kerja penting, tapi makan dan istirahat juga penting. Kalau butuh jeda, ambil jeda yang wajar dan tentukan kapan mau lanjut."},{"id":"afternoon-133","title":"Keep Your Balance","body":"Kerja penting, tapi makan dan istirahat juga penting. Jangan paksa diri ngejar hasil kalau kualitasnya malah turun."},{"id":"afternoon-134","title":"Keep Your Balance","body":"Kerja penting, tapi makan dan istirahat juga penting. Catat yang penting, supaya kamu nggak perlu mengulang kebingungan yang sama besok."},{"id":"afternoon-135","title":"Keep Your Balance","body":"Kerja penting, tapi makan dan istirahat juga penting. Fokus ke hal yang bisa kamu perbaiki sekarang."},{"id":"afternoon-136","title":"Keep Your Balance","body":"Kerja penting, tapi makan dan istirahat juga penting. Kalau sudah selesai, cek kembali hasilnya sebelum pindah ke pekerjaan berikutnya."},{"id":"afternoon-137","title":"Keep Your Balance","body":"Kerja penting, tapi makan dan istirahat juga penting. Sesuaikan target dengan tenaga dan waktu yang memang masih tersedia."},{"id":"afternoon-138","title":"Keep Your Balance","body":"Kerja penting, tapi makan dan istirahat juga penting. Kalau target belum tercapai, evaluasi tanpa menyalahkan diri sendiri terus-menerus."},{"id":"afternoon-139","title":"Keep Your Balance","body":"Kerja penting, tapi makan dan istirahat juga penting. Jangan abaikan kesehatan hanya demi terlihat produktif."},{"id":"afternoon-140","title":"Keep Your Balance","body":"Kerja penting, tapi makan dan istirahat juga penting. Yang penting tetap ada arah, bukan sekadar menghabiskan waktu."},{"id":"afternoon-141","title":"Small Wins","body":"Ada pekerjaan kecil yang udah selesai hari ini? Itu juga progres. Nggak harus semuanya beres hari ini, tapi usahakan satu hal berjalan lebih baik."},{"id":"afternoon-142","title":"Small Wins","body":"Ada pekerjaan kecil yang udah selesai hari ini? Itu juga progres. Kalau butuh jeda, ambil jeda yang wajar dan tentukan kapan mau lanjut."},{"id":"afternoon-143","title":"Small Wins","body":"Ada pekerjaan kecil yang udah selesai hari ini? Itu juga progres. Jangan paksa diri ngejar hasil kalau kualitasnya malah turun."},{"id":"afternoon-144","title":"Small Wins","body":"Ada pekerjaan kecil yang udah selesai hari ini? Itu juga progres. Catat yang penting, supaya kamu nggak perlu mengulang kebingungan yang sama besok."},{"id":"afternoon-145","title":"Small Wins","body":"Ada pekerjaan kecil yang udah selesai hari ini? Itu juga progres. Fokus ke hal yang bisa kamu perbaiki sekarang."},{"id":"afternoon-146","title":"Small Wins","body":"Ada pekerjaan kecil yang udah selesai hari ini? Itu juga progres. Kalau sudah selesai, cek kembali hasilnya sebelum pindah ke pekerjaan berikutnya."},{"id":"afternoon-147","title":"Small Wins","body":"Ada pekerjaan kecil yang udah selesai hari ini? Itu juga progres. Sesuaikan target dengan tenaga dan waktu yang memang masih tersedia."},{"id":"afternoon-148","title":"Small Wins","body":"Ada pekerjaan kecil yang udah selesai hari ini? Itu juga progres. Kalau target belum tercapai, evaluasi tanpa menyalahkan diri sendiri terus-menerus."},{"id":"afternoon-149","title":"Small Wins","body":"Ada pekerjaan kecil yang udah selesai hari ini? Itu juga progres. Jangan abaikan kesehatan hanya demi terlihat produktif."},{"id":"afternoon-150","title":"Small Wins","body":"Ada pekerjaan kecil yang udah selesai hari ini? Itu juga progres. Yang penting tetap ada arah, bukan sekadar menghabiskan waktu."},{"id":"afternoon-151","title":"Don't Rush","body":"Kalau ngejar deadline, tetap cek kualitas hasil sebelum dikirim. Nggak harus semuanya beres hari ini, tapi usahakan satu hal berjalan lebih baik."},{"id":"afternoon-152","title":"Don't Rush","body":"Kalau ngejar deadline, tetap cek kualitas hasil sebelum dikirim. Kalau butuh jeda, ambil jeda yang wajar dan tentukan kapan mau lanjut."},{"id":"afternoon-153","title":"Don't Rush","body":"Kalau ngejar deadline, tetap cek kualitas hasil sebelum dikirim. Jangan paksa diri ngejar hasil kalau kualitasnya malah turun."},{"id":"afternoon-154","title":"Don't Rush","body":"Kalau ngejar deadline, tetap cek kualitas hasil sebelum dikirim. Catat yang penting, supaya kamu nggak perlu mengulang kebingungan yang sama besok."},{"id":"afternoon-155","title":"Don't Rush","body":"Kalau ngejar deadline, tetap cek kualitas hasil sebelum dikirim. Fokus ke hal yang bisa kamu perbaiki sekarang."},{"id":"afternoon-156","title":"Don't Rush","body":"Kalau ngejar deadline, tetap cek kualitas hasil sebelum dikirim. Kalau sudah selesai, cek kembali hasilnya sebelum pindah ke pekerjaan berikutnya."},{"id":"afternoon-157","title":"Don't Rush","body":"Kalau ngejar deadline, tetap cek kualitas hasil sebelum dikirim. Sesuaikan target dengan tenaga dan waktu yang memang masih tersedia."},{"id":"afternoon-158","title":"Don't Rush","body":"Kalau ngejar deadline, tetap cek kualitas hasil sebelum dikirim. Kalau target belum tercapai, evaluasi tanpa menyalahkan diri sendiri terus-menerus."},{"id":"afternoon-159","title":"Don't Rush","body":"Kalau ngejar deadline, tetap cek kualitas hasil sebelum dikirim. Jangan abaikan kesehatan hanya demi terlihat produktif."},{"id":"afternoon-160","title":"Don't Rush","body":"Kalau ngejar deadline, tetap cek kualitas hasil sebelum dikirim. Yang penting tetap ada arah, bukan sekadar menghabiskan waktu."},{"id":"afternoon-161","title":"Check Tomorrow","body":"Lihat sebentar jadwal besok supaya nggak kaget saat bangun. Nggak harus semuanya beres hari ini, tapi usahakan satu hal berjalan lebih baik."},{"id":"afternoon-162","title":"Check Tomorrow","body":"Lihat sebentar jadwal besok supaya nggak kaget saat bangun. Kalau butuh jeda, ambil jeda yang wajar dan tentukan kapan mau lanjut."},{"id":"afternoon-163","title":"Check Tomorrow","body":"Lihat sebentar jadwal besok supaya nggak kaget saat bangun. Jangan paksa diri ngejar hasil kalau kualitasnya malah turun."},{"id":"afternoon-164","title":"Check Tomorrow","body":"Lihat sebentar jadwal besok supaya nggak kaget saat bangun. Catat yang penting, supaya kamu nggak perlu mengulang kebingungan yang sama besok."},{"id":"afternoon-165","title":"Check Tomorrow","body":"Lihat sebentar jadwal besok supaya nggak kaget saat bangun. Fokus ke hal yang bisa kamu perbaiki sekarang."},{"id":"afternoon-166","title":"Check Tomorrow","body":"Lihat sebentar jadwal besok supaya nggak kaget saat bangun. Kalau sudah selesai, cek kembali hasilnya sebelum pindah ke pekerjaan berikutnya."},{"id":"afternoon-167","title":"Check Tomorrow","body":"Lihat sebentar jadwal besok supaya nggak kaget saat bangun. Sesuaikan target dengan tenaga dan waktu yang memang masih tersedia."},{"id":"afternoon-168","title":"Check Tomorrow","body":"Lihat sebentar jadwal besok supaya nggak kaget saat bangun. Kalau target belum tercapai, evaluasi tanpa menyalahkan diri sendiri terus-menerus."},{"id":"afternoon-169","title":"Check Tomorrow","body":"Lihat sebentar jadwal besok supaya nggak kaget saat bangun. Jangan abaikan kesehatan hanya demi terlihat produktif."},{"id":"afternoon-170","title":"Check Tomorrow","body":"Lihat sebentar jadwal besok supaya nggak kaget saat bangun. Yang penting tetap ada arah, bukan sekadar menghabiskan waktu."},{"id":"afternoon-171","title":"Stop Comparing","body":"Nggak perlu sibuk ngukur hidupmu dari highlight orang lain. Nggak harus semuanya beres hari ini, tapi usahakan satu hal berjalan lebih baik."},{"id":"afternoon-172","title":"Stop Comparing","body":"Nggak perlu sibuk ngukur hidupmu dari highlight orang lain. Kalau butuh jeda, ambil jeda yang wajar dan tentukan kapan mau lanjut."},{"id":"afternoon-173","title":"Stop Comparing","body":"Nggak perlu sibuk ngukur hidupmu dari highlight orang lain. Jangan paksa diri ngejar hasil kalau kualitasnya malah turun."},{"id":"afternoon-174","title":"Stop Comparing","body":"Nggak perlu sibuk ngukur hidupmu dari highlight orang lain. Catat yang penting, supaya kamu nggak perlu mengulang kebingungan yang sama besok."},{"id":"afternoon-175","title":"Stop Comparing","body":"Nggak perlu sibuk ngukur hidupmu dari highlight orang lain. Fokus ke hal yang bisa kamu perbaiki sekarang."},{"id":"afternoon-176","title":"Stop Comparing","body":"Nggak perlu sibuk ngukur hidupmu dari highlight orang lain. Kalau sudah selesai, cek kembali hasilnya sebelum pindah ke pekerjaan berikutnya."},{"id":"afternoon-177","title":"Stop Comparing","body":"Nggak perlu sibuk ngukur hidupmu dari highlight orang lain. Sesuaikan target dengan tenaga dan waktu yang memang masih tersedia."},{"id":"afternoon-178","title":"Stop Comparing","body":"Nggak perlu sibuk ngukur hidupmu dari highlight orang lain. Kalau target belum tercapai, evaluasi tanpa menyalahkan diri sendiri terus-menerus."},{"id":"afternoon-179","title":"Stop Comparing","body":"Nggak perlu sibuk ngukur hidupmu dari highlight orang lain. Jangan abaikan kesehatan hanya demi terlihat produktif."},{"id":"afternoon-180","title":"Stop Comparing","body":"Nggak perlu sibuk ngukur hidupmu dari highlight orang lain. Yang penting tetap ada arah, bukan sekadar menghabiskan waktu."},{"id":"afternoon-181","title":"Make It Useful","body":"Saat bikin konten, pikirkan apa yang bisa didapat penonton dari videomu. Nggak harus semuanya beres hari ini, tapi usahakan satu hal berjalan lebih baik."},{"id":"afternoon-182","title":"Make It Useful","body":"Saat bikin konten, pikirkan apa yang bisa didapat penonton dari videomu. Kalau butuh jeda, ambil jeda yang wajar dan tentukan kapan mau lanjut."},{"id":"afternoon-183","title":"Make It Useful","body":"Saat bikin konten, pikirkan apa yang bisa didapat penonton dari videomu. Jangan paksa diri ngejar hasil kalau kualitasnya malah turun."},{"id":"afternoon-184","title":"Make It Useful","body":"Saat bikin konten, pikirkan apa yang bisa didapat penonton dari videomu. Catat yang penting, supaya kamu nggak perlu mengulang kebingungan yang sama besok."},{"id":"afternoon-185","title":"Make It Useful","body":"Saat bikin konten, pikirkan apa yang bisa didapat penonton dari videomu. Fokus ke hal yang bisa kamu perbaiki sekarang."},{"id":"afternoon-186","title":"Make It Useful","body":"Saat bikin konten, pikirkan apa yang bisa didapat penonton dari videomu. Kalau sudah selesai, cek kembali hasilnya sebelum pindah ke pekerjaan berikutnya."},{"id":"afternoon-187","title":"Make It Useful","body":"Saat bikin konten, pikirkan apa yang bisa didapat penonton dari videomu. Sesuaikan target dengan tenaga dan waktu yang memang masih tersedia."},{"id":"afternoon-188","title":"Make It Useful","body":"Saat bikin konten, pikirkan apa yang bisa didapat penonton dari videomu. Kalau target belum tercapai, evaluasi tanpa menyalahkan diri sendiri terus-menerus."},{"id":"afternoon-189","title":"Make It Useful","body":"Saat bikin konten, pikirkan apa yang bisa didapat penonton dari videomu. Jangan abaikan kesehatan hanya demi terlihat produktif."},{"id":"afternoon-190","title":"Make It Useful","body":"Saat bikin konten, pikirkan apa yang bisa didapat penonton dari videomu. Yang penting tetap ada arah, bukan sekadar menghabiskan waktu."},{"id":"afternoon-191","title":"Stay Curious","body":"Kalau ada teknik baru yang menarik, coba pelajari tanpa harus langsung beli alat. Nggak harus semuanya beres hari ini, tapi usahakan satu hal berjalan lebih baik."},{"id":"afternoon-192","title":"Stay Curious","body":"Kalau ada teknik baru yang menarik, coba pelajari tanpa harus langsung beli alat. Kalau butuh jeda, ambil jeda yang wajar dan tentukan kapan mau lanjut."},{"id":"afternoon-193","title":"Stay Curious","body":"Kalau ada teknik baru yang menarik, coba pelajari tanpa harus langsung beli alat. Jangan paksa diri ngejar hasil kalau kualitasnya malah turun."},{"id":"afternoon-194","title":"Stay Curious","body":"Kalau ada teknik baru yang menarik, coba pelajari tanpa harus langsung beli alat. Catat yang penting, supaya kamu nggak perlu mengulang kebingungan yang sama besok."},{"id":"afternoon-195","title":"Stay Curious","body":"Kalau ada teknik baru yang menarik, coba pelajari tanpa harus langsung beli alat. Fokus ke hal yang bisa kamu perbaiki sekarang."},{"id":"afternoon-196","title":"Stay Curious","body":"Kalau ada teknik baru yang menarik, coba pelajari tanpa harus langsung beli alat. Kalau sudah selesai, cek kembali hasilnya sebelum pindah ke pekerjaan berikutnya."},{"id":"afternoon-197","title":"Stay Curious","body":"Kalau ada teknik baru yang menarik, coba pelajari tanpa harus langsung beli alat. Sesuaikan target dengan tenaga dan waktu yang memang masih tersedia."},{"id":"afternoon-198","title":"Stay Curious","body":"Kalau ada teknik baru yang menarik, coba pelajari tanpa harus langsung beli alat. Kalau target belum tercapai, evaluasi tanpa menyalahkan diri sendiri terus-menerus."},{"id":"afternoon-199","title":"Stay Curious","body":"Kalau ada teknik baru yang menarik, coba pelajari tanpa harus langsung beli alat. Jangan abaikan kesehatan hanya demi terlihat produktif."},{"id":"afternoon-200","title":"Stay Curious","body":"Kalau ada teknik baru yang menarik, coba pelajari tanpa harus langsung beli alat. Yang penting tetap ada arah, bukan sekadar menghabiskan waktu."},{"id":"afternoon-201","title":"Clear the Backlog","body":"Pilih satu pekerjaan tertunda yang masih relevan untuk diselesaikan. Nggak harus semuanya beres hari ini, tapi usahakan satu hal berjalan lebih baik."},{"id":"afternoon-202","title":"Clear the Backlog","body":"Pilih satu pekerjaan tertunda yang masih relevan untuk diselesaikan. Kalau butuh jeda, ambil jeda yang wajar dan tentukan kapan mau lanjut."},{"id":"afternoon-203","title":"Clear the Backlog","body":"Pilih satu pekerjaan tertunda yang masih relevan untuk diselesaikan. Jangan paksa diri ngejar hasil kalau kualitasnya malah turun."},{"id":"afternoon-204","title":"Clear the Backlog","body":"Pilih satu pekerjaan tertunda yang masih relevan untuk diselesaikan. Catat yang penting, supaya kamu nggak perlu mengulang kebingungan yang sama besok."},{"id":"afternoon-205","title":"Clear the Backlog","body":"Pilih satu pekerjaan tertunda yang masih relevan untuk diselesaikan. Fokus ke hal yang bisa kamu perbaiki sekarang."},{"id":"afternoon-206","title":"Clear the Backlog","body":"Pilih satu pekerjaan tertunda yang masih relevan untuk diselesaikan. Kalau sudah selesai, cek kembali hasilnya sebelum pindah ke pekerjaan berikutnya."},{"id":"afternoon-207","title":"Clear the Backlog","body":"Pilih satu pekerjaan tertunda yang masih relevan untuk diselesaikan. Sesuaikan target dengan tenaga dan waktu yang memang masih tersedia."},{"id":"afternoon-208","title":"Clear the Backlog","body":"Pilih satu pekerjaan tertunda yang masih relevan untuk diselesaikan. Kalau target belum tercapai, evaluasi tanpa menyalahkan diri sendiri terus-menerus."},{"id":"afternoon-209","title":"Clear the Backlog","body":"Pilih satu pekerjaan tertunda yang masih relevan untuk diselesaikan. Jangan abaikan kesehatan hanya demi terlihat produktif."},{"id":"afternoon-210","title":"Clear the Backlog","body":"Pilih satu pekerjaan tertunda yang masih relevan untuk diselesaikan. Yang penting tetap ada arah, bukan sekadar menghabiskan waktu."},{"id":"afternoon-211","title":"Keep Your Word","body":"Kalau ada janji ke klien, pastikan komunikasi progresnya jelas. Nggak harus semuanya beres hari ini, tapi usahakan satu hal berjalan lebih baik."},{"id":"afternoon-212","title":"Keep Your Word","body":"Kalau ada janji ke klien, pastikan komunikasi progresnya jelas. Kalau butuh jeda, ambil jeda yang wajar dan tentukan kapan mau lanjut."},{"id":"afternoon-213","title":"Keep Your Word","body":"Kalau ada janji ke klien, pastikan komunikasi progresnya jelas. Jangan paksa diri ngejar hasil kalau kualitasnya malah turun."},{"id":"afternoon-214","title":"Keep Your Word","body":"Kalau ada janji ke klien, pastikan komunikasi progresnya jelas. Catat yang penting, supaya kamu nggak perlu mengulang kebingungan yang sama besok."},{"id":"afternoon-215","title":"Keep Your Word","body":"Kalau ada janji ke klien, pastikan komunikasi progresnya jelas. Fokus ke hal yang bisa kamu perbaiki sekarang."},{"id":"afternoon-216","title":"Keep Your Word","body":"Kalau ada janji ke klien, pastikan komunikasi progresnya jelas. Kalau sudah selesai, cek kembali hasilnya sebelum pindah ke pekerjaan berikutnya."},{"id":"afternoon-217","title":"Keep Your Word","body":"Kalau ada janji ke klien, pastikan komunikasi progresnya jelas. Sesuaikan target dengan tenaga dan waktu yang memang masih tersedia."},{"id":"afternoon-218","title":"Keep Your Word","body":"Kalau ada janji ke klien, pastikan komunikasi progresnya jelas. Kalau target belum tercapai, evaluasi tanpa menyalahkan diri sendiri terus-menerus."},{"id":"afternoon-219","title":"Keep Your Word","body":"Kalau ada janji ke klien, pastikan komunikasi progresnya jelas. Jangan abaikan kesehatan hanya demi terlihat produktif."},{"id":"afternoon-220","title":"Keep Your Word","body":"Kalau ada janji ke klien, pastikan komunikasi progresnya jelas. Yang penting tetap ada arah, bukan sekadar menghabiskan waktu."},{"id":"afternoon-221","title":"Reflect and Adjust","body":"Kalau jadwal hari ini meleset, susun ulang dengan lebih realistis. Nggak harus semuanya beres hari ini, tapi usahakan satu hal berjalan lebih baik."},{"id":"afternoon-222","title":"Reflect and Adjust","body":"Kalau jadwal hari ini meleset, susun ulang dengan lebih realistis. Kalau butuh jeda, ambil jeda yang wajar dan tentukan kapan mau lanjut."},{"id":"afternoon-223","title":"Reflect and Adjust","body":"Kalau jadwal hari ini meleset, susun ulang dengan lebih realistis. Jangan paksa diri ngejar hasil kalau kualitasnya malah turun."},{"id":"afternoon-224","title":"Reflect and Adjust","body":"Kalau jadwal hari ini meleset, susun ulang dengan lebih realistis. Catat yang penting, supaya kamu nggak perlu mengulang kebingungan yang sama besok."},{"id":"afternoon-225","title":"Reflect and Adjust","body":"Kalau jadwal hari ini meleset, susun ulang dengan lebih realistis. Fokus ke hal yang bisa kamu perbaiki sekarang."},{"id":"afternoon-226","title":"Reflect and Adjust","body":"Kalau jadwal hari ini meleset, susun ulang dengan lebih realistis. Kalau sudah selesai, cek kembali hasilnya sebelum pindah ke pekerjaan berikutnya."},{"id":"afternoon-227","title":"Reflect and Adjust","body":"Kalau jadwal hari ini meleset, susun ulang dengan lebih realistis. Sesuaikan target dengan tenaga dan waktu yang memang masih tersedia."},{"id":"afternoon-228","title":"Reflect and Adjust","body":"Kalau jadwal hari ini meleset, susun ulang dengan lebih realistis. Kalau target belum tercapai, evaluasi tanpa menyalahkan diri sendiri terus-menerus."},{"id":"afternoon-229","title":"Reflect and Adjust","body":"Kalau jadwal hari ini meleset, susun ulang dengan lebih realistis. Jangan abaikan kesehatan hanya demi terlihat produktif."},{"id":"afternoon-230","title":"Reflect and Adjust","body":"Kalau jadwal hari ini meleset, susun ulang dengan lebih realistis. Yang penting tetap ada arah, bukan sekadar menghabiskan waktu."},{"id":"afternoon-231","title":"One More Step","body":"Kalau tenaga masih cukup, selesaikan satu langkah kecil lagi. Nggak harus semuanya beres hari ini, tapi usahakan satu hal berjalan lebih baik."},{"id":"afternoon-232","title":"One More Step","body":"Kalau tenaga masih cukup, selesaikan satu langkah kecil lagi. Kalau butuh jeda, ambil jeda yang wajar dan tentukan kapan mau lanjut."},{"id":"afternoon-233","title":"One More Step","body":"Kalau tenaga masih cukup, selesaikan satu langkah kecil lagi. Jangan paksa diri ngejar hasil kalau kualitasnya malah turun."},{"id":"afternoon-234","title":"One More Step","body":"Kalau tenaga masih cukup, selesaikan satu langkah kecil lagi. Catat yang penting, supaya kamu nggak perlu mengulang kebingungan yang sama besok."},{"id":"afternoon-235","title":"One More Step","body":"Kalau tenaga masih cukup, selesaikan satu langkah kecil lagi. Fokus ke hal yang bisa kamu perbaiki sekarang."},{"id":"afternoon-236","title":"One More Step","body":"Kalau tenaga masih cukup, selesaikan satu langkah kecil lagi. Kalau sudah selesai, cek kembali hasilnya sebelum pindah ke pekerjaan berikutnya."},{"id":"afternoon-237","title":"One More Step","body":"Kalau tenaga masih cukup, selesaikan satu langkah kecil lagi. Sesuaikan target dengan tenaga dan waktu yang memang masih tersedia."},{"id":"afternoon-238","title":"One More Step","body":"Kalau tenaga masih cukup, selesaikan satu langkah kecil lagi. Kalau target belum tercapai, evaluasi tanpa menyalahkan diri sendiri terus-menerus."},{"id":"afternoon-239","title":"One More Step","body":"Kalau tenaga masih cukup, selesaikan satu langkah kecil lagi. Jangan abaikan kesehatan hanya demi terlihat produktif."},{"id":"afternoon-240","title":"One More Step","body":"Kalau tenaga masih cukup, selesaikan satu langkah kecil lagi. Yang penting tetap ada arah, bukan sekadar menghabiskan waktu."},{"id":"afternoon-241","title":"Close the Workday","body":"Menjelang sore, rapikan file dan catatan pekerjaan yang perlu dilanjutkan. Nggak harus semuanya beres hari ini, tapi usahakan satu hal berjalan lebih baik."},{"id":"afternoon-242","title":"Close the Workday","body":"Menjelang sore, rapikan file dan catatan pekerjaan yang perlu dilanjutkan. Kalau butuh jeda, ambil jeda yang wajar dan tentukan kapan mau lanjut."},{"id":"afternoon-243","title":"Close the Workday","body":"Menjelang sore, rapikan file dan catatan pekerjaan yang perlu dilanjutkan. Jangan paksa diri ngejar hasil kalau kualitasnya malah turun."},{"id":"afternoon-244","title":"Close the Workday","body":"Menjelang sore, rapikan file dan catatan pekerjaan yang perlu dilanjutkan. Catat yang penting, supaya kamu nggak perlu mengulang kebingungan yang sama besok."},{"id":"afternoon-245","title":"Close the Workday","body":"Menjelang sore, rapikan file dan catatan pekerjaan yang perlu dilanjutkan. Fokus ke hal yang bisa kamu perbaiki sekarang."},{"id":"afternoon-246","title":"Close the Workday","body":"Menjelang sore, rapikan file dan catatan pekerjaan yang perlu dilanjutkan. Kalau sudah selesai, cek kembali hasilnya sebelum pindah ke pekerjaan berikutnya."},{"id":"afternoon-247","title":"Close the Workday","body":"Menjelang sore, rapikan file dan catatan pekerjaan yang perlu dilanjutkan. Sesuaikan target dengan tenaga dan waktu yang memang masih tersedia."},{"id":"afternoon-248","title":"Close the Workday","body":"Menjelang sore, rapikan file dan catatan pekerjaan yang perlu dilanjutkan. Kalau target belum tercapai, evaluasi tanpa menyalahkan diri sendiri terus-menerus."},{"id":"afternoon-249","title":"Close the Workday","body":"Menjelang sore, rapikan file dan catatan pekerjaan yang perlu dilanjutkan. Jangan abaikan kesehatan hanya demi terlihat produktif."},{"id":"afternoon-250","title":"Close the Workday","body":"Menjelang sore, rapikan file dan catatan pekerjaan yang perlu dilanjutkan. Yang penting tetap ada arah, bukan sekadar menghabiskan waktu."}],"night":[{"id":"night-1","title":"Rest Your Mind","body":"Sudah, cukup untuk hari ini. Kamu boleh meletakkan semua beban pekerjaanmu sebentar. Jangan lupa doa sebelum tidur. Semoga Allah menjaga dan menenangkan hatimu."},{"id":"night-2","title":"Rest Your Mind","body":"Sudah, cukup untuk hari ini. Kamu boleh meletakkan semua beban pekerjaanmu sebentar. Syukuri apa yang ada, lalu beri tubuhmu kesempatan untuk pulih."},{"id":"night-3","title":"Rest Your Mind","body":"Sudah, cukup untuk hari ini. Kamu boleh meletakkan semua beban pekerjaanmu sebentar. Tarik napas pelan, jauhkan layar, dan tidurlah dengan tenang."},{"id":"night-4","title":"Rest Your Mind","body":"Sudah, cukup untuk hari ini. Kamu boleh meletakkan semua beban pekerjaanmu sebentar. Semoga besok kamu bangun dengan pikiran yang lebih jernih dan hati yang lebih lapang."},{"id":"night-5","title":"Rest Your Mind","body":"Sudah, cukup untuk hari ini. Kamu boleh meletakkan semua beban pekerjaanmu sebentar. Kamu nggak perlu membuktikan apa pun malam ini. Beristirahatlah."},{"id":"night-6","title":"Rest Your Mind","body":"Sudah, cukup untuk hari ini. Kamu boleh meletakkan semua beban pekerjaanmu sebentar. Doakan juga orang-orang yang kamu sayangi sebelum memejamkan mata."},{"id":"night-7","title":"Rest Your Mind","body":"Sudah, cukup untuk hari ini. Kamu boleh meletakkan semua beban pekerjaanmu sebentar. Catat yang perlu diingat untuk besok, lalu lepaskan sisanya sampai pagi."},{"id":"night-8","title":"Rest Your Mind","body":"Sudah, cukup untuk hari ini. Kamu boleh meletakkan semua beban pekerjaanmu sebentar. Semoga Allah mengampuni kekuranganmu dan memberkahi usaha baikmu."},{"id":"night-9","title":"Rest Your Mind","body":"Sudah, cukup untuk hari ini. Kamu boleh meletakkan semua beban pekerjaanmu sebentar. Biarkan malam ini menjadi jeda yang baik, bukan tambahan tekanan."},{"id":"night-10","title":"Rest Your Mind","body":"Sudah, cukup untuk hari ini. Kamu boleh meletakkan semua beban pekerjaanmu sebentar. Besok kita mulai lagi, pelan-pelan, dengan niat yang baik."},{"id":"night-11","title":"A Peaceful Night","body":"Malam ini nggak perlu mencari jawaban untuk semua hal yang membuatmu gelisah. Jangan lupa doa sebelum tidur. Semoga Allah menjaga dan menenangkan hatimu."},{"id":"night-12","title":"A Peaceful Night","body":"Malam ini nggak perlu mencari jawaban untuk semua hal yang membuatmu gelisah. Syukuri apa yang ada, lalu beri tubuhmu kesempatan untuk pulih."},{"id":"night-13","title":"A Peaceful Night","body":"Malam ini nggak perlu mencari jawaban untuk semua hal yang membuatmu gelisah. Tarik napas pelan, jauhkan layar, dan tidurlah dengan tenang."},{"id":"night-14","title":"A Peaceful Night","body":"Malam ini nggak perlu mencari jawaban untuk semua hal yang membuatmu gelisah. Semoga besok kamu bangun dengan pikiran yang lebih jernih dan hati yang lebih lapang."},{"id":"night-15","title":"A Peaceful Night","body":"Malam ini nggak perlu mencari jawaban untuk semua hal yang membuatmu gelisah. Kamu nggak perlu membuktikan apa pun malam ini. Beristirahatlah."},{"id":"night-16","title":"A Peaceful Night","body":"Malam ini nggak perlu mencari jawaban untuk semua hal yang membuatmu gelisah. Doakan juga orang-orang yang kamu sayangi sebelum memejamkan mata."},{"id":"night-17","title":"A Peaceful Night","body":"Malam ini nggak perlu mencari jawaban untuk semua hal yang membuatmu gelisah. Catat yang perlu diingat untuk besok, lalu lepaskan sisanya sampai pagi."},{"id":"night-18","title":"A Peaceful Night","body":"Malam ini nggak perlu mencari jawaban untuk semua hal yang membuatmu gelisah. Semoga Allah mengampuni kekuranganmu dan memberkahi usaha baikmu."},{"id":"night-19","title":"A Peaceful Night","body":"Malam ini nggak perlu mencari jawaban untuk semua hal yang membuatmu gelisah. Biarkan malam ini menjadi jeda yang baik, bukan tambahan tekanan."},{"id":"night-20","title":"A Peaceful Night","body":"Malam ini nggak perlu mencari jawaban untuk semua hal yang membuatmu gelisah. Besok kita mulai lagi, pelan-pelan, dengan niat yang baik."},{"id":"night-21","title":"Let Go of Today","body":"Apa pun yang belum selesai, biarkan menjadi bagian dari pekerjaan besok. Jangan lupa doa sebelum tidur. Semoga Allah menjaga dan menenangkan hatimu."},{"id":"night-22","title":"Let Go of Today","body":"Apa pun yang belum selesai, biarkan menjadi bagian dari pekerjaan besok. Syukuri apa yang ada, lalu beri tubuhmu kesempatan untuk pulih."},{"id":"night-23","title":"Let Go of Today","body":"Apa pun yang belum selesai, biarkan menjadi bagian dari pekerjaan besok. Tarik napas pelan, jauhkan layar, dan tidurlah dengan tenang."},{"id":"night-24","title":"Let Go of Today","body":"Apa pun yang belum selesai, biarkan menjadi bagian dari pekerjaan besok. Semoga besok kamu bangun dengan pikiran yang lebih jernih dan hati yang lebih lapang."},{"id":"night-25","title":"Let Go of Today","body":"Apa pun yang belum selesai, biarkan menjadi bagian dari pekerjaan besok. Kamu nggak perlu membuktikan apa pun malam ini. Beristirahatlah."},{"id":"night-26","title":"Let Go of Today","body":"Apa pun yang belum selesai, biarkan menjadi bagian dari pekerjaan besok. Doakan juga orang-orang yang kamu sayangi sebelum memejamkan mata."},{"id":"night-27","title":"Let Go of Today","body":"Apa pun yang belum selesai, biarkan menjadi bagian dari pekerjaan besok. Catat yang perlu diingat untuk besok, lalu lepaskan sisanya sampai pagi."},{"id":"night-28","title":"Let Go of Today","body":"Apa pun yang belum selesai, biarkan menjadi bagian dari pekerjaan besok. Semoga Allah mengampuni kekuranganmu dan memberkahi usaha baikmu."},{"id":"night-29","title":"Let Go of Today","body":"Apa pun yang belum selesai, biarkan menjadi bagian dari pekerjaan besok. Biarkan malam ini menjadi jeda yang baik, bukan tambahan tekanan."},{"id":"night-30","title":"Let Go of Today","body":"Apa pun yang belum selesai, biarkan menjadi bagian dari pekerjaan besok. Besok kita mulai lagi, pelan-pelan, dengan niat yang baik."},{"id":"night-31","title":"You Deserve Rest","body":"Setelah semua usaha hari ini, tubuh dan pikiranmu juga layak beristirahat. Jangan lupa doa sebelum tidur. Semoga Allah menjaga dan menenangkan hatimu."},{"id":"night-32","title":"You Deserve Rest","body":"Setelah semua usaha hari ini, tubuh dan pikiranmu juga layak beristirahat. Syukuri apa yang ada, lalu beri tubuhmu kesempatan untuk pulih."},{"id":"night-33","title":"You Deserve Rest","body":"Setelah semua usaha hari ini, tubuh dan pikiranmu juga layak beristirahat. Tarik napas pelan, jauhkan layar, dan tidurlah dengan tenang."},{"id":"night-34","title":"You Deserve Rest","body":"Setelah semua usaha hari ini, tubuh dan pikiranmu juga layak beristirahat. Semoga besok kamu bangun dengan pikiran yang lebih jernih dan hati yang lebih lapang."},{"id":"night-35","title":"You Deserve Rest","body":"Setelah semua usaha hari ini, tubuh dan pikiranmu juga layak beristirahat. Kamu nggak perlu membuktikan apa pun malam ini. Beristirahatlah."},{"id":"night-36","title":"You Deserve Rest","body":"Setelah semua usaha hari ini, tubuh dan pikiranmu juga layak beristirahat. Doakan juga orang-orang yang kamu sayangi sebelum memejamkan mata."},{"id":"night-37","title":"You Deserve Rest","body":"Setelah semua usaha hari ini, tubuh dan pikiranmu juga layak beristirahat. Catat yang perlu diingat untuk besok, lalu lepaskan sisanya sampai pagi."},{"id":"night-38","title":"You Deserve Rest","body":"Setelah semua usaha hari ini, tubuh dan pikiranmu juga layak beristirahat. Semoga Allah mengampuni kekuranganmu dan memberkahi usaha baikmu."},{"id":"night-39","title":"You Deserve Rest","body":"Setelah semua usaha hari ini, tubuh dan pikiranmu juga layak beristirahat. Biarkan malam ini menjadi jeda yang baik, bukan tambahan tekanan."},{"id":"night-40","title":"You Deserve Rest","body":"Setelah semua usaha hari ini, tubuh dan pikiranmu juga layak beristirahat. Besok kita mulai lagi, pelan-pelan, dengan niat yang baik."},{"id":"night-41","title":"Trust the Night","body":"Ada hal-hal yang hanya bisa kamu usahakan, bukan kamu kendalikan sepenuhnya. Jangan lupa doa sebelum tidur. Semoga Allah menjaga dan menenangkan hatimu."},{"id":"night-42","title":"Trust the Night","body":"Ada hal-hal yang hanya bisa kamu usahakan, bukan kamu kendalikan sepenuhnya. Syukuri apa yang ada, lalu beri tubuhmu kesempatan untuk pulih."},{"id":"night-43","title":"Trust the Night","body":"Ada hal-hal yang hanya bisa kamu usahakan, bukan kamu kendalikan sepenuhnya. Tarik napas pelan, jauhkan layar, dan tidurlah dengan tenang."},{"id":"night-44","title":"Trust the Night","body":"Ada hal-hal yang hanya bisa kamu usahakan, bukan kamu kendalikan sepenuhnya. Semoga besok kamu bangun dengan pikiran yang lebih jernih dan hati yang lebih lapang."},{"id":"night-45","title":"Trust the Night","body":"Ada hal-hal yang hanya bisa kamu usahakan, bukan kamu kendalikan sepenuhnya. Kamu nggak perlu membuktikan apa pun malam ini. Beristirahatlah."},{"id":"night-46","title":"Trust the Night","body":"Ada hal-hal yang hanya bisa kamu usahakan, bukan kamu kendalikan sepenuhnya. Doakan juga orang-orang yang kamu sayangi sebelum memejamkan mata."},{"id":"night-47","title":"Trust the Night","body":"Ada hal-hal yang hanya bisa kamu usahakan, bukan kamu kendalikan sepenuhnya. Catat yang perlu diingat untuk besok, lalu lepaskan sisanya sampai pagi."},{"id":"night-48","title":"Trust the Night","body":"Ada hal-hal yang hanya bisa kamu usahakan, bukan kamu kendalikan sepenuhnya. Semoga Allah mengampuni kekuranganmu dan memberkahi usaha baikmu."},{"id":"night-49","title":"Trust the Night","body":"Ada hal-hal yang hanya bisa kamu usahakan, bukan kamu kendalikan sepenuhnya. Biarkan malam ini menjadi jeda yang baik, bukan tambahan tekanan."},{"id":"night-50","title":"Trust the Night","body":"Ada hal-hal yang hanya bisa kamu usahakan, bukan kamu kendalikan sepenuhnya. Besok kita mulai lagi, pelan-pelan, dengan niat yang baik."},{"id":"night-51","title":"Be Gentle Tonight","body":"Kalau hari ini belum sesuai harapan, jangan jadikan malam sebagai waktu untuk menghukum dirimu. Jangan lupa doa sebelum tidur. Semoga Allah menjaga dan menenangkan hatimu."},{"id":"night-52","title":"Be Gentle Tonight","body":"Kalau hari ini belum sesuai harapan, jangan jadikan malam sebagai waktu untuk menghukum dirimu. Syukuri apa yang ada, lalu beri tubuhmu kesempatan untuk pulih."},{"id":"night-53","title":"Be Gentle Tonight","body":"Kalau hari ini belum sesuai harapan, jangan jadikan malam sebagai waktu untuk menghukum dirimu. Tarik napas pelan, jauhkan layar, dan tidurlah dengan tenang."},{"id":"night-54","title":"Be Gentle Tonight","body":"Kalau hari ini belum sesuai harapan, jangan jadikan malam sebagai waktu untuk menghukum dirimu. Semoga besok kamu bangun dengan pikiran yang lebih jernih dan hati yang lebih lapang."},{"id":"night-55","title":"Be Gentle Tonight","body":"Kalau hari ini belum sesuai harapan, jangan jadikan malam sebagai waktu untuk menghukum dirimu. Kamu nggak perlu membuktikan apa pun malam ini. Beristirahatlah."},{"id":"night-56","title":"Be Gentle Tonight","body":"Kalau hari ini belum sesuai harapan, jangan jadikan malam sebagai waktu untuk menghukum dirimu. Doakan juga orang-orang yang kamu sayangi sebelum memejamkan mata."},{"id":"night-57","title":"Be Gentle Tonight","body":"Kalau hari ini belum sesuai harapan, jangan jadikan malam sebagai waktu untuk menghukum dirimu. Catat yang perlu diingat untuk besok, lalu lepaskan sisanya sampai pagi."},{"id":"night-58","title":"Be Gentle Tonight","body":"Kalau hari ini belum sesuai harapan, jangan jadikan malam sebagai waktu untuk menghukum dirimu. Semoga Allah mengampuni kekuranganmu dan memberkahi usaha baikmu."},{"id":"night-59","title":"Be Gentle Tonight","body":"Kalau hari ini belum sesuai harapan, jangan jadikan malam sebagai waktu untuk menghukum dirimu. Biarkan malam ini menjadi jeda yang baik, bukan tambahan tekanan."},{"id":"night-60","title":"Be Gentle Tonight","body":"Kalau hari ini belum sesuai harapan, jangan jadikan malam sebagai waktu untuk menghukum dirimu. Besok kita mulai lagi, pelan-pelan, dengan niat yang baik."},{"id":"night-61","title":"Tomorrow Is Another Day","body":"Besok masih ada kesempatan untuk memperbaiki hal-hal yang belum berjalan baik. Jangan lupa doa sebelum tidur. Semoga Allah menjaga dan menenangkan hatimu."},{"id":"night-62","title":"Tomorrow Is Another Day","body":"Besok masih ada kesempatan untuk memperbaiki hal-hal yang belum berjalan baik. Syukuri apa yang ada, lalu beri tubuhmu kesempatan untuk pulih."},{"id":"night-63","title":"Tomorrow Is Another Day","body":"Besok masih ada kesempatan untuk memperbaiki hal-hal yang belum berjalan baik. Tarik napas pelan, jauhkan layar, dan tidurlah dengan tenang."},{"id":"night-64","title":"Tomorrow Is Another Day","body":"Besok masih ada kesempatan untuk memperbaiki hal-hal yang belum berjalan baik. Semoga besok kamu bangun dengan pikiran yang lebih jernih dan hati yang lebih lapang."},{"id":"night-65","title":"Tomorrow Is Another Day","body":"Besok masih ada kesempatan untuk memperbaiki hal-hal yang belum berjalan baik. Kamu nggak perlu membuktikan apa pun malam ini. Beristirahatlah."},{"id":"night-66","title":"Tomorrow Is Another Day","body":"Besok masih ada kesempatan untuk memperbaiki hal-hal yang belum berjalan baik. Doakan juga orang-orang yang kamu sayangi sebelum memejamkan mata."},{"id":"night-67","title":"Tomorrow Is Another Day","body":"Besok masih ada kesempatan untuk memperbaiki hal-hal yang belum berjalan baik. Catat yang perlu diingat untuk besok, lalu lepaskan sisanya sampai pagi."},{"id":"night-68","title":"Tomorrow Is Another Day","body":"Besok masih ada kesempatan untuk memperbaiki hal-hal yang belum berjalan baik. Semoga Allah mengampuni kekuranganmu dan memberkahi usaha baikmu."},{"id":"night-69","title":"Tomorrow Is Another Day","body":"Besok masih ada kesempatan untuk memperbaiki hal-hal yang belum berjalan baik. Biarkan malam ini menjadi jeda yang baik, bukan tambahan tekanan."},{"id":"night-70","title":"Tomorrow Is Another Day","body":"Besok masih ada kesempatan untuk memperbaiki hal-hal yang belum berjalan baik. Besok kita mulai lagi, pelan-pelan, dengan niat yang baik."},{"id":"night-71","title":"Close Your Eyes","body":"Biarkan pikiranmu perlahan tenang, tanpa terus mengejar target yang belum tercapai. Jangan lupa doa sebelum tidur. Semoga Allah menjaga dan menenangkan hatimu."},{"id":"night-72","title":"Close Your Eyes","body":"Biarkan pikiranmu perlahan tenang, tanpa terus mengejar target yang belum tercapai. Syukuri apa yang ada, lalu beri tubuhmu kesempatan untuk pulih."},{"id":"night-73","title":"Close Your Eyes","body":"Biarkan pikiranmu perlahan tenang, tanpa terus mengejar target yang belum tercapai. Tarik napas pelan, jauhkan layar, dan tidurlah dengan tenang."},{"id":"night-74","title":"Close Your Eyes","body":"Biarkan pikiranmu perlahan tenang, tanpa terus mengejar target yang belum tercapai. Semoga besok kamu bangun dengan pikiran yang lebih jernih dan hati yang lebih lapang."},{"id":"night-75","title":"Close Your Eyes","body":"Biarkan pikiranmu perlahan tenang, tanpa terus mengejar target yang belum tercapai. Kamu nggak perlu membuktikan apa pun malam ini. Beristirahatlah."},{"id":"night-76","title":"Close Your Eyes","body":"Biarkan pikiranmu perlahan tenang, tanpa terus mengejar target yang belum tercapai. Doakan juga orang-orang yang kamu sayangi sebelum memejamkan mata."},{"id":"night-77","title":"Close Your Eyes","body":"Biarkan pikiranmu perlahan tenang, tanpa terus mengejar target yang belum tercapai. Catat yang perlu diingat untuk besok, lalu lepaskan sisanya sampai pagi."},{"id":"night-78","title":"Close Your Eyes","body":"Biarkan pikiranmu perlahan tenang, tanpa terus mengejar target yang belum tercapai. Semoga Allah mengampuni kekuranganmu dan memberkahi usaha baikmu."},{"id":"night-79","title":"Close Your Eyes","body":"Biarkan pikiranmu perlahan tenang, tanpa terus mengejar target yang belum tercapai. Biarkan malam ini menjadi jeda yang baik, bukan tambahan tekanan."},{"id":"night-80","title":"Close Your Eyes","body":"Biarkan pikiranmu perlahan tenang, tanpa terus mengejar target yang belum tercapai. Besok kita mulai lagi, pelan-pelan, dengan niat yang baik."},{"id":"night-81","title":"A Grateful Heart","body":"Sebelum tidur, coba ingat satu kebaikan kecil yang kamu temui hari ini. Jangan lupa doa sebelum tidur. Semoga Allah menjaga dan menenangkan hatimu."},{"id":"night-82","title":"A Grateful Heart","body":"Sebelum tidur, coba ingat satu kebaikan kecil yang kamu temui hari ini. Syukuri apa yang ada, lalu beri tubuhmu kesempatan untuk pulih."},{"id":"night-83","title":"A Grateful Heart","body":"Sebelum tidur, coba ingat satu kebaikan kecil yang kamu temui hari ini. Tarik napas pelan, jauhkan layar, dan tidurlah dengan tenang."},{"id":"night-84","title":"A Grateful Heart","body":"Sebelum tidur, coba ingat satu kebaikan kecil yang kamu temui hari ini. Semoga besok kamu bangun dengan pikiran yang lebih jernih dan hati yang lebih lapang."},{"id":"night-85","title":"A Grateful Heart","body":"Sebelum tidur, coba ingat satu kebaikan kecil yang kamu temui hari ini. Kamu nggak perlu membuktikan apa pun malam ini. Beristirahatlah."},{"id":"night-86","title":"A Grateful Heart","body":"Sebelum tidur, coba ingat satu kebaikan kecil yang kamu temui hari ini. Doakan juga orang-orang yang kamu sayangi sebelum memejamkan mata."},{"id":"night-87","title":"A Grateful Heart","body":"Sebelum tidur, coba ingat satu kebaikan kecil yang kamu temui hari ini. Catat yang perlu diingat untuk besok, lalu lepaskan sisanya sampai pagi."},{"id":"night-88","title":"A Grateful Heart","body":"Sebelum tidur, coba ingat satu kebaikan kecil yang kamu temui hari ini. Semoga Allah mengampuni kekuranganmu dan memberkahi usaha baikmu."},{"id":"night-89","title":"A Grateful Heart","body":"Sebelum tidur, coba ingat satu kebaikan kecil yang kamu temui hari ini. Biarkan malam ini menjadi jeda yang baik, bukan tambahan tekanan."},{"id":"night-90","title":"A Grateful Heart","body":"Sebelum tidur, coba ingat satu kebaikan kecil yang kamu temui hari ini. Besok kita mulai lagi, pelan-pelan, dengan niat yang baik."},{"id":"night-91","title":"Leave It to Allah","body":"Serahkan hal-hal yang berada di luar kemampuanmu kepada Allah. Jangan lupa doa sebelum tidur. Semoga Allah menjaga dan menenangkan hatimu."},{"id":"night-92","title":"Leave It to Allah","body":"Serahkan hal-hal yang berada di luar kemampuanmu kepada Allah. Syukuri apa yang ada, lalu beri tubuhmu kesempatan untuk pulih."},{"id":"night-93","title":"Leave It to Allah","body":"Serahkan hal-hal yang berada di luar kemampuanmu kepada Allah. Tarik napas pelan, jauhkan layar, dan tidurlah dengan tenang."},{"id":"night-94","title":"Leave It to Allah","body":"Serahkan hal-hal yang berada di luar kemampuanmu kepada Allah. Semoga besok kamu bangun dengan pikiran yang lebih jernih dan hati yang lebih lapang."},{"id":"night-95","title":"Leave It to Allah","body":"Serahkan hal-hal yang berada di luar kemampuanmu kepada Allah. Kamu nggak perlu membuktikan apa pun malam ini. Beristirahatlah."},{"id":"night-96","title":"Leave It to Allah","body":"Serahkan hal-hal yang berada di luar kemampuanmu kepada Allah. Doakan juga orang-orang yang kamu sayangi sebelum memejamkan mata."},{"id":"night-97","title":"Leave It to Allah","body":"Serahkan hal-hal yang berada di luar kemampuanmu kepada Allah. Catat yang perlu diingat untuk besok, lalu lepaskan sisanya sampai pagi."},{"id":"night-98","title":"Leave It to Allah","body":"Serahkan hal-hal yang berada di luar kemampuanmu kepada Allah. Semoga Allah mengampuni kekuranganmu dan memberkahi usaha baikmu."},{"id":"night-99","title":"Leave It to Allah","body":"Serahkan hal-hal yang berada di luar kemampuanmu kepada Allah. Biarkan malam ini menjadi jeda yang baik, bukan tambahan tekanan."},{"id":"night-100","title":"Leave It to Allah","body":"Serahkan hal-hal yang berada di luar kemampuanmu kepada Allah. Besok kita mulai lagi, pelan-pelan, dengan niat yang baik."},{"id":"night-101","title":"Quiet Reflection","body":"Lihat kembali harimu dengan jujur, tanpa perlu menghakimi setiap kekurangan. Jangan lupa doa sebelum tidur. Semoga Allah menjaga dan menenangkan hatimu."},{"id":"night-102","title":"Quiet Reflection","body":"Lihat kembali harimu dengan jujur, tanpa perlu menghakimi setiap kekurangan. Syukuri apa yang ada, lalu beri tubuhmu kesempatan untuk pulih."},{"id":"night-103","title":"Quiet Reflection","body":"Lihat kembali harimu dengan jujur, tanpa perlu menghakimi setiap kekurangan. Tarik napas pelan, jauhkan layar, dan tidurlah dengan tenang."},{"id":"night-104","title":"Quiet Reflection","body":"Lihat kembali harimu dengan jujur, tanpa perlu menghakimi setiap kekurangan. Semoga besok kamu bangun dengan pikiran yang lebih jernih dan hati yang lebih lapang."},{"id":"night-105","title":"Quiet Reflection","body":"Lihat kembali harimu dengan jujur, tanpa perlu menghakimi setiap kekurangan. Kamu nggak perlu membuktikan apa pun malam ini. Beristirahatlah."},{"id":"night-106","title":"Quiet Reflection","body":"Lihat kembali harimu dengan jujur, tanpa perlu menghakimi setiap kekurangan. Doakan juga orang-orang yang kamu sayangi sebelum memejamkan mata."},{"id":"night-107","title":"Quiet Reflection","body":"Lihat kembali harimu dengan jujur, tanpa perlu menghakimi setiap kekurangan. Catat yang perlu diingat untuk besok, lalu lepaskan sisanya sampai pagi."},{"id":"night-108","title":"Quiet Reflection","body":"Lihat kembali harimu dengan jujur, tanpa perlu menghakimi setiap kekurangan. Semoga Allah mengampuni kekuranganmu dan memberkahi usaha baikmu."},{"id":"night-109","title":"Quiet Reflection","body":"Lihat kembali harimu dengan jujur, tanpa perlu menghakimi setiap kekurangan. Biarkan malam ini menjadi jeda yang baik, bukan tambahan tekanan."},{"id":"night-110","title":"Quiet Reflection","body":"Lihat kembali harimu dengan jujur, tanpa perlu menghakimi setiap kekurangan. Besok kita mulai lagi, pelan-pelan, dengan niat yang baik."},{"id":"night-111","title":"Rest Without Guilt","body":"Istirahat bukan sesuatu yang harus kamu bayar dengan keberhasilan. Jangan lupa doa sebelum tidur. Semoga Allah menjaga dan menenangkan hatimu."},{"id":"night-112","title":"Rest Without Guilt","body":"Istirahat bukan sesuatu yang harus kamu bayar dengan keberhasilan. Syukuri apa yang ada, lalu beri tubuhmu kesempatan untuk pulih."},{"id":"night-113","title":"Rest Without Guilt","body":"Istirahat bukan sesuatu yang harus kamu bayar dengan keberhasilan. Tarik napas pelan, jauhkan layar, dan tidurlah dengan tenang."},{"id":"night-114","title":"Rest Without Guilt","body":"Istirahat bukan sesuatu yang harus kamu bayar dengan keberhasilan. Semoga besok kamu bangun dengan pikiran yang lebih jernih dan hati yang lebih lapang."},{"id":"night-115","title":"Rest Without Guilt","body":"Istirahat bukan sesuatu yang harus kamu bayar dengan keberhasilan. Kamu nggak perlu membuktikan apa pun malam ini. Beristirahatlah."},{"id":"night-116","title":"Rest Without Guilt","body":"Istirahat bukan sesuatu yang harus kamu bayar dengan keberhasilan. Doakan juga orang-orang yang kamu sayangi sebelum memejamkan mata."},{"id":"night-117","title":"Rest Without Guilt","body":"Istirahat bukan sesuatu yang harus kamu bayar dengan keberhasilan. Catat yang perlu diingat untuk besok, lalu lepaskan sisanya sampai pagi."},{"id":"night-118","title":"Rest Without Guilt","body":"Istirahat bukan sesuatu yang harus kamu bayar dengan keberhasilan. Semoga Allah mengampuni kekuranganmu dan memberkahi usaha baikmu."},{"id":"night-119","title":"Rest Without Guilt","body":"Istirahat bukan sesuatu yang harus kamu bayar dengan keberhasilan. Biarkan malam ini menjadi jeda yang baik, bukan tambahan tekanan."},{"id":"night-120","title":"Rest Without Guilt","body":"Istirahat bukan sesuatu yang harus kamu bayar dengan keberhasilan. Besok kita mulai lagi, pelan-pelan, dengan niat yang baik."},{"id":"night-121","title":"Peace over Pressure","body":"Kamu nggak harus membawa seluruh tekanan hari ini sampai ke tempat tidur. Jangan lupa doa sebelum tidur. Semoga Allah menjaga dan menenangkan hatimu."},{"id":"night-122","title":"Peace over Pressure","body":"Kamu nggak harus membawa seluruh tekanan hari ini sampai ke tempat tidur. Syukuri apa yang ada, lalu beri tubuhmu kesempatan untuk pulih."},{"id":"night-123","title":"Peace over Pressure","body":"Kamu nggak harus membawa seluruh tekanan hari ini sampai ke tempat tidur. Tarik napas pelan, jauhkan layar, dan tidurlah dengan tenang."},{"id":"night-124","title":"Peace over Pressure","body":"Kamu nggak harus membawa seluruh tekanan hari ini sampai ke tempat tidur. Semoga besok kamu bangun dengan pikiran yang lebih jernih dan hati yang lebih lapang."},{"id":"night-125","title":"Peace over Pressure","body":"Kamu nggak harus membawa seluruh tekanan hari ini sampai ke tempat tidur. Kamu nggak perlu membuktikan apa pun malam ini. Beristirahatlah."},{"id":"night-126","title":"Peace over Pressure","body":"Kamu nggak harus membawa seluruh tekanan hari ini sampai ke tempat tidur. Doakan juga orang-orang yang kamu sayangi sebelum memejamkan mata."},{"id":"night-127","title":"Peace over Pressure","body":"Kamu nggak harus membawa seluruh tekanan hari ini sampai ke tempat tidur. Catat yang perlu diingat untuk besok, lalu lepaskan sisanya sampai pagi."},{"id":"night-128","title":"Peace over Pressure","body":"Kamu nggak harus membawa seluruh tekanan hari ini sampai ke tempat tidur. Semoga Allah mengampuni kekuranganmu dan memberkahi usaha baikmu."},{"id":"night-129","title":"Peace over Pressure","body":"Kamu nggak harus membawa seluruh tekanan hari ini sampai ke tempat tidur. Biarkan malam ini menjadi jeda yang baik, bukan tambahan tekanan."},{"id":"night-130","title":"Peace over Pressure","body":"Kamu nggak harus membawa seluruh tekanan hari ini sampai ke tempat tidur. Besok kita mulai lagi, pelan-pelan, dengan niat yang baik."},{"id":"night-131","title":"Good Night","body":"Semoga malam ini menjadi ruang untuk memulihkan tenaga setelah perjalanan yang panjang. Jangan lupa doa sebelum tidur. Semoga Allah menjaga dan menenangkan hatimu."},{"id":"night-132","title":"Good Night","body":"Semoga malam ini menjadi ruang untuk memulihkan tenaga setelah perjalanan yang panjang. Syukuri apa yang ada, lalu beri tubuhmu kesempatan untuk pulih."},{"id":"night-133","title":"Good Night","body":"Semoga malam ini menjadi ruang untuk memulihkan tenaga setelah perjalanan yang panjang. Tarik napas pelan, jauhkan layar, dan tidurlah dengan tenang."},{"id":"night-134","title":"Good Night","body":"Semoga malam ini menjadi ruang untuk memulihkan tenaga setelah perjalanan yang panjang. Semoga besok kamu bangun dengan pikiran yang lebih jernih dan hati yang lebih lapang."},{"id":"night-135","title":"Good Night","body":"Semoga malam ini menjadi ruang untuk memulihkan tenaga setelah perjalanan yang panjang. Kamu nggak perlu membuktikan apa pun malam ini. Beristirahatlah."},{"id":"night-136","title":"Good Night","body":"Semoga malam ini menjadi ruang untuk memulihkan tenaga setelah perjalanan yang panjang. Doakan juga orang-orang yang kamu sayangi sebelum memejamkan mata."},{"id":"night-137","title":"Good Night","body":"Semoga malam ini menjadi ruang untuk memulihkan tenaga setelah perjalanan yang panjang. Catat yang perlu diingat untuk besok, lalu lepaskan sisanya sampai pagi."},{"id":"night-138","title":"Good Night","body":"Semoga malam ini menjadi ruang untuk memulihkan tenaga setelah perjalanan yang panjang. Semoga Allah mengampuni kekuranganmu dan memberkahi usaha baikmu."},{"id":"night-139","title":"Good Night","body":"Semoga malam ini menjadi ruang untuk memulihkan tenaga setelah perjalanan yang panjang. Biarkan malam ini menjadi jeda yang baik, bukan tambahan tekanan."},{"id":"night-140","title":"Good Night","body":"Semoga malam ini menjadi ruang untuk memulihkan tenaga setelah perjalanan yang panjang. Besok kita mulai lagi, pelan-pelan, dengan niat yang baik."},{"id":"night-141","title":"Forgive Yourself","body":"Kalau ada kesalahan, akui dan perbaiki semampumu. Jangan terus mengulangnya dalam pikiran. Jangan lupa doa sebelum tidur. Semoga Allah menjaga dan menenangkan hatimu."},{"id":"night-142","title":"Forgive Yourself","body":"Kalau ada kesalahan, akui dan perbaiki semampumu. Jangan terus mengulangnya dalam pikiran. Syukuri apa yang ada, lalu beri tubuhmu kesempatan untuk pulih."},{"id":"night-143","title":"Forgive Yourself","body":"Kalau ada kesalahan, akui dan perbaiki semampumu. Jangan terus mengulangnya dalam pikiran. Tarik napas pelan, jauhkan layar, dan tidurlah dengan tenang."},{"id":"night-144","title":"Forgive Yourself","body":"Kalau ada kesalahan, akui dan perbaiki semampumu. Jangan terus mengulangnya dalam pikiran. Semoga besok kamu bangun dengan pikiran yang lebih jernih dan hati yang lebih lapang."},{"id":"night-145","title":"Forgive Yourself","body":"Kalau ada kesalahan, akui dan perbaiki semampumu. Jangan terus mengulangnya dalam pikiran. Kamu nggak perlu membuktikan apa pun malam ini. Beristirahatlah."},{"id":"night-146","title":"Forgive Yourself","body":"Kalau ada kesalahan, akui dan perbaiki semampumu. Jangan terus mengulangnya dalam pikiran. Doakan juga orang-orang yang kamu sayangi sebelum memejamkan mata."},{"id":"night-147","title":"Forgive Yourself","body":"Kalau ada kesalahan, akui dan perbaiki semampumu. Jangan terus mengulangnya dalam pikiran. Catat yang perlu diingat untuk besok, lalu lepaskan sisanya sampai pagi."},{"id":"night-148","title":"Forgive Yourself","body":"Kalau ada kesalahan, akui dan perbaiki semampumu. Jangan terus mengulangnya dalam pikiran. Semoga Allah mengampuni kekuranganmu dan memberkahi usaha baikmu."},{"id":"night-149","title":"Forgive Yourself","body":"Kalau ada kesalahan, akui dan perbaiki semampumu. Jangan terus mengulangnya dalam pikiran. Biarkan malam ini menjadi jeda yang baik, bukan tambahan tekanan."},{"id":"night-150","title":"Forgive Yourself","body":"Kalau ada kesalahan, akui dan perbaiki semampumu. Jangan terus mengulangnya dalam pikiran. Besok kita mulai lagi, pelan-pelan, dengan niat yang baik."},{"id":"night-151","title":"A Moment of Stillness","body":"Di tengah ambisi yang besar, kamu juga berhak menikmati malam yang sederhana dan tenang. Jangan lupa doa sebelum tidur. Semoga Allah menjaga dan menenangkan hatimu."},{"id":"night-152","title":"A Moment of Stillness","body":"Di tengah ambisi yang besar, kamu juga berhak menikmati malam yang sederhana dan tenang. Syukuri apa yang ada, lalu beri tubuhmu kesempatan untuk pulih."},{"id":"night-153","title":"A Moment of Stillness","body":"Di tengah ambisi yang besar, kamu juga berhak menikmati malam yang sederhana dan tenang. Tarik napas pelan, jauhkan layar, dan tidurlah dengan tenang."},{"id":"night-154","title":"A Moment of Stillness","body":"Di tengah ambisi yang besar, kamu juga berhak menikmati malam yang sederhana dan tenang. Semoga besok kamu bangun dengan pikiran yang lebih jernih dan hati yang lebih lapang."},{"id":"night-155","title":"A Moment of Stillness","body":"Di tengah ambisi yang besar, kamu juga berhak menikmati malam yang sederhana dan tenang. Kamu nggak perlu membuktikan apa pun malam ini. Beristirahatlah."},{"id":"night-156","title":"A Moment of Stillness","body":"Di tengah ambisi yang besar, kamu juga berhak menikmati malam yang sederhana dan tenang. Doakan juga orang-orang yang kamu sayangi sebelum memejamkan mata."},{"id":"night-157","title":"A Moment of Stillness","body":"Di tengah ambisi yang besar, kamu juga berhak menikmati malam yang sederhana dan tenang. Catat yang perlu diingat untuk besok, lalu lepaskan sisanya sampai pagi."},{"id":"night-158","title":"A Moment of Stillness","body":"Di tengah ambisi yang besar, kamu juga berhak menikmati malam yang sederhana dan tenang. Semoga Allah mengampuni kekuranganmu dan memberkahi usaha baikmu."},{"id":"night-159","title":"A Moment of Stillness","body":"Di tengah ambisi yang besar, kamu juga berhak menikmati malam yang sederhana dan tenang. Biarkan malam ini menjadi jeda yang baik, bukan tambahan tekanan."},{"id":"night-160","title":"A Moment of Stillness","body":"Di tengah ambisi yang besar, kamu juga berhak menikmati malam yang sederhana dan tenang. Besok kita mulai lagi, pelan-pelan, dengan niat yang baik."},{"id":"night-161","title":"Hold on to Hope","body":"Hari yang berat tidak berarti semua hari setelahnya akan sama. Jangan lupa doa sebelum tidur. Semoga Allah menjaga dan menenangkan hatimu."},{"id":"night-162","title":"Hold on to Hope","body":"Hari yang berat tidak berarti semua hari setelahnya akan sama. Syukuri apa yang ada, lalu beri tubuhmu kesempatan untuk pulih."},{"id":"night-163","title":"Hold on to Hope","body":"Hari yang berat tidak berarti semua hari setelahnya akan sama. Tarik napas pelan, jauhkan layar, dan tidurlah dengan tenang."},{"id":"night-164","title":"Hold on to Hope","body":"Hari yang berat tidak berarti semua hari setelahnya akan sama. Semoga besok kamu bangun dengan pikiran yang lebih jernih dan hati yang lebih lapang."},{"id":"night-165","title":"Hold on to Hope","body":"Hari yang berat tidak berarti semua hari setelahnya akan sama. Kamu nggak perlu membuktikan apa pun malam ini. Beristirahatlah."},{"id":"night-166","title":"Hold on to Hope","body":"Hari yang berat tidak berarti semua hari setelahnya akan sama. Doakan juga orang-orang yang kamu sayangi sebelum memejamkan mata."},{"id":"night-167","title":"Hold on to Hope","body":"Hari yang berat tidak berarti semua hari setelahnya akan sama. Catat yang perlu diingat untuk besok, lalu lepaskan sisanya sampai pagi."},{"id":"night-168","title":"Hold on to Hope","body":"Hari yang berat tidak berarti semua hari setelahnya akan sama. Semoga Allah mengampuni kekuranganmu dan memberkahi usaha baikmu."},{"id":"night-169","title":"Hold on to Hope","body":"Hari yang berat tidak berarti semua hari setelahnya akan sama. Biarkan malam ini menjadi jeda yang baik, bukan tambahan tekanan."},{"id":"night-170","title":"Hold on to Hope","body":"Hari yang berat tidak berarti semua hari setelahnya akan sama. Besok kita mulai lagi, pelan-pelan, dengan niat yang baik."},{"id":"night-171","title":"Enough for Now","body":"Hasil hari ini mungkin belum seperti yang kamu doakan, tetapi kamu sudah mencoba. Jangan lupa doa sebelum tidur. Semoga Allah menjaga dan menenangkan hatimu."},{"id":"night-172","title":"Enough for Now","body":"Hasil hari ini mungkin belum seperti yang kamu doakan, tetapi kamu sudah mencoba. Syukuri apa yang ada, lalu beri tubuhmu kesempatan untuk pulih."},{"id":"night-173","title":"Enough for Now","body":"Hasil hari ini mungkin belum seperti yang kamu doakan, tetapi kamu sudah mencoba. Tarik napas pelan, jauhkan layar, dan tidurlah dengan tenang."},{"id":"night-174","title":"Enough for Now","body":"Hasil hari ini mungkin belum seperti yang kamu doakan, tetapi kamu sudah mencoba. Semoga besok kamu bangun dengan pikiran yang lebih jernih dan hati yang lebih lapang."},{"id":"night-175","title":"Enough for Now","body":"Hasil hari ini mungkin belum seperti yang kamu doakan, tetapi kamu sudah mencoba. Kamu nggak perlu membuktikan apa pun malam ini. Beristirahatlah."},{"id":"night-176","title":"Enough for Now","body":"Hasil hari ini mungkin belum seperti yang kamu doakan, tetapi kamu sudah mencoba. Doakan juga orang-orang yang kamu sayangi sebelum memejamkan mata."},{"id":"night-177","title":"Enough for Now","body":"Hasil hari ini mungkin belum seperti yang kamu doakan, tetapi kamu sudah mencoba. Catat yang perlu diingat untuk besok, lalu lepaskan sisanya sampai pagi."},{"id":"night-178","title":"Enough for Now","body":"Hasil hari ini mungkin belum seperti yang kamu doakan, tetapi kamu sudah mencoba. Semoga Allah mengampuni kekuranganmu dan memberkahi usaha baikmu."},{"id":"night-179","title":"Enough for Now","body":"Hasil hari ini mungkin belum seperti yang kamu doakan, tetapi kamu sudah mencoba. Biarkan malam ini menjadi jeda yang baik, bukan tambahan tekanan."},{"id":"night-180","title":"Enough for Now","body":"Hasil hari ini mungkin belum seperti yang kamu doakan, tetapi kamu sudah mencoba. Besok kita mulai lagi, pelan-pelan, dengan niat yang baik."},{"id":"night-181","title":"Sleep in Peace","body":"Tinggalkan sejenak angka, target, dan perbandingan yang membuat pikiranmu penuh. Jangan lupa doa sebelum tidur. Semoga Allah menjaga dan menenangkan hatimu."},{"id":"night-182","title":"Sleep in Peace","body":"Tinggalkan sejenak angka, target, dan perbandingan yang membuat pikiranmu penuh. Syukuri apa yang ada, lalu beri tubuhmu kesempatan untuk pulih."},{"id":"night-183","title":"Sleep in Peace","body":"Tinggalkan sejenak angka, target, dan perbandingan yang membuat pikiranmu penuh. Tarik napas pelan, jauhkan layar, dan tidurlah dengan tenang."},{"id":"night-184","title":"Sleep in Peace","body":"Tinggalkan sejenak angka, target, dan perbandingan yang membuat pikiranmu penuh. Semoga besok kamu bangun dengan pikiran yang lebih jernih dan hati yang lebih lapang."},{"id":"night-185","title":"Sleep in Peace","body":"Tinggalkan sejenak angka, target, dan perbandingan yang membuat pikiranmu penuh. Kamu nggak perlu membuktikan apa pun malam ini. Beristirahatlah."},{"id":"night-186","title":"Sleep in Peace","body":"Tinggalkan sejenak angka, target, dan perbandingan yang membuat pikiranmu penuh. Doakan juga orang-orang yang kamu sayangi sebelum memejamkan mata."},{"id":"night-187","title":"Sleep in Peace","body":"Tinggalkan sejenak angka, target, dan perbandingan yang membuat pikiranmu penuh. Catat yang perlu diingat untuk besok, lalu lepaskan sisanya sampai pagi."},{"id":"night-188","title":"Sleep in Peace","body":"Tinggalkan sejenak angka, target, dan perbandingan yang membuat pikiranmu penuh. Semoga Allah mengampuni kekuranganmu dan memberkahi usaha baikmu."},{"id":"night-189","title":"Sleep in Peace","body":"Tinggalkan sejenak angka, target, dan perbandingan yang membuat pikiranmu penuh. Biarkan malam ini menjadi jeda yang baik, bukan tambahan tekanan."},{"id":"night-190","title":"Sleep in Peace","body":"Tinggalkan sejenak angka, target, dan perbandingan yang membuat pikiranmu penuh. Besok kita mulai lagi, pelan-pelan, dengan niat yang baik."},{"id":"night-191","title":"A Softer Ending","body":"Tidak semua perjalanan harus ditutup dengan kemenangan. Kadang cukup dengan pelajaran. Jangan lupa doa sebelum tidur. Semoga Allah menjaga dan menenangkan hatimu."},{"id":"night-192","title":"A Softer Ending","body":"Tidak semua perjalanan harus ditutup dengan kemenangan. Kadang cukup dengan pelajaran. Syukuri apa yang ada, lalu beri tubuhmu kesempatan untuk pulih."},{"id":"night-193","title":"A Softer Ending","body":"Tidak semua perjalanan harus ditutup dengan kemenangan. Kadang cukup dengan pelajaran. Tarik napas pelan, jauhkan layar, dan tidurlah dengan tenang."},{"id":"night-194","title":"A Softer Ending","body":"Tidak semua perjalanan harus ditutup dengan kemenangan. Kadang cukup dengan pelajaran. Semoga besok kamu bangun dengan pikiran yang lebih jernih dan hati yang lebih lapang."},{"id":"night-195","title":"A Softer Ending","body":"Tidak semua perjalanan harus ditutup dengan kemenangan. Kadang cukup dengan pelajaran. Kamu nggak perlu membuktikan apa pun malam ini. Beristirahatlah."},{"id":"night-196","title":"A Softer Ending","body":"Tidak semua perjalanan harus ditutup dengan kemenangan. Kadang cukup dengan pelajaran. Doakan juga orang-orang yang kamu sayangi sebelum memejamkan mata."},{"id":"night-197","title":"A Softer Ending","body":"Tidak semua perjalanan harus ditutup dengan kemenangan. Kadang cukup dengan pelajaran. Catat yang perlu diingat untuk besok, lalu lepaskan sisanya sampai pagi."},{"id":"night-198","title":"A Softer Ending","body":"Tidak semua perjalanan harus ditutup dengan kemenangan. Kadang cukup dengan pelajaran. Semoga Allah mengampuni kekuranganmu dan memberkahi usaha baikmu."},{"id":"night-199","title":"A Softer Ending","body":"Tidak semua perjalanan harus ditutup dengan kemenangan. Kadang cukup dengan pelajaran. Biarkan malam ini menjadi jeda yang baik, bukan tambahan tekanan."},{"id":"night-200","title":"A Softer Ending","body":"Tidak semua perjalanan harus ditutup dengan kemenangan. Kadang cukup dengan pelajaran. Besok kita mulai lagi, pelan-pelan, dengan niat yang baik."},{"id":"night-201","title":"Protect Your Peace","body":"Malam bukan waktunya menyelesaikan semua kekhawatiran tentang masa depan. Jangan lupa doa sebelum tidur. Semoga Allah menjaga dan menenangkan hatimu."},{"id":"night-202","title":"Protect Your Peace","body":"Malam bukan waktunya menyelesaikan semua kekhawatiran tentang masa depan. Syukuri apa yang ada, lalu beri tubuhmu kesempatan untuk pulih."},{"id":"night-203","title":"Protect Your Peace","body":"Malam bukan waktunya menyelesaikan semua kekhawatiran tentang masa depan. Tarik napas pelan, jauhkan layar, dan tidurlah dengan tenang."},{"id":"night-204","title":"Protect Your Peace","body":"Malam bukan waktunya menyelesaikan semua kekhawatiran tentang masa depan. Semoga besok kamu bangun dengan pikiran yang lebih jernih dan hati yang lebih lapang."},{"id":"night-205","title":"Protect Your Peace","body":"Malam bukan waktunya menyelesaikan semua kekhawatiran tentang masa depan. Kamu nggak perlu membuktikan apa pun malam ini. Beristirahatlah."},{"id":"night-206","title":"Protect Your Peace","body":"Malam bukan waktunya menyelesaikan semua kekhawatiran tentang masa depan. Doakan juga orang-orang yang kamu sayangi sebelum memejamkan mata."},{"id":"night-207","title":"Protect Your Peace","body":"Malam bukan waktunya menyelesaikan semua kekhawatiran tentang masa depan. Catat yang perlu diingat untuk besok, lalu lepaskan sisanya sampai pagi."},{"id":"night-208","title":"Protect Your Peace","body":"Malam bukan waktunya menyelesaikan semua kekhawatiran tentang masa depan. Semoga Allah mengampuni kekuranganmu dan memberkahi usaha baikmu."},{"id":"night-209","title":"Protect Your Peace","body":"Malam bukan waktunya menyelesaikan semua kekhawatiran tentang masa depan. Biarkan malam ini menjadi jeda yang baik, bukan tambahan tekanan."},{"id":"night-210","title":"Protect Your Peace","body":"Malam bukan waktunya menyelesaikan semua kekhawatiran tentang masa depan. Besok kita mulai lagi, pelan-pelan, dengan niat yang baik."},{"id":"night-211","title":"Faith and Rest","body":"Setelah berusaha sepanjang hari, izinkan dirimu berhenti dan kembali mengingat Allah. Jangan lupa doa sebelum tidur. Semoga Allah menjaga dan menenangkan hatimu."},{"id":"night-212","title":"Faith and Rest","body":"Setelah berusaha sepanjang hari, izinkan dirimu berhenti dan kembali mengingat Allah. Syukuri apa yang ada, lalu beri tubuhmu kesempatan untuk pulih."},{"id":"night-213","title":"Faith and Rest","body":"Setelah berusaha sepanjang hari, izinkan dirimu berhenti dan kembali mengingat Allah. Tarik napas pelan, jauhkan layar, dan tidurlah dengan tenang."},{"id":"night-214","title":"Faith and Rest","body":"Setelah berusaha sepanjang hari, izinkan dirimu berhenti dan kembali mengingat Allah. Semoga besok kamu bangun dengan pikiran yang lebih jernih dan hati yang lebih lapang."},{"id":"night-215","title":"Faith and Rest","body":"Setelah berusaha sepanjang hari, izinkan dirimu berhenti dan kembali mengingat Allah. Kamu nggak perlu membuktikan apa pun malam ini. Beristirahatlah."},{"id":"night-216","title":"Faith and Rest","body":"Setelah berusaha sepanjang hari, izinkan dirimu berhenti dan kembali mengingat Allah. Doakan juga orang-orang yang kamu sayangi sebelum memejamkan mata."},{"id":"night-217","title":"Faith and Rest","body":"Setelah berusaha sepanjang hari, izinkan dirimu berhenti dan kembali mengingat Allah. Catat yang perlu diingat untuk besok, lalu lepaskan sisanya sampai pagi."},{"id":"night-218","title":"Faith and Rest","body":"Setelah berusaha sepanjang hari, izinkan dirimu berhenti dan kembali mengingat Allah. Semoga Allah mengampuni kekuranganmu dan memberkahi usaha baikmu."},{"id":"night-219","title":"Faith and Rest","body":"Setelah berusaha sepanjang hari, izinkan dirimu berhenti dan kembali mengingat Allah. Biarkan malam ini menjadi jeda yang baik, bukan tambahan tekanan."},{"id":"night-220","title":"Faith and Rest","body":"Setelah berusaha sepanjang hari, izinkan dirimu berhenti dan kembali mengingat Allah. Besok kita mulai lagi, pelan-pelan, dengan niat yang baik."},{"id":"night-221","title":"End with Gratitude","body":"Ada hal baik yang mungkin terlewat karena kamu terlalu fokus pada apa yang belum tercapai. Jangan lupa doa sebelum tidur. Semoga Allah menjaga dan menenangkan hatimu."},{"id":"night-222","title":"End with Gratitude","body":"Ada hal baik yang mungkin terlewat karena kamu terlalu fokus pada apa yang belum tercapai. Syukuri apa yang ada, lalu beri tubuhmu kesempatan untuk pulih."},{"id":"night-223","title":"End with Gratitude","body":"Ada hal baik yang mungkin terlewat karena kamu terlalu fokus pada apa yang belum tercapai. Tarik napas pelan, jauhkan layar, dan tidurlah dengan tenang."},{"id":"night-224","title":"End with Gratitude","body":"Ada hal baik yang mungkin terlewat karena kamu terlalu fokus pada apa yang belum tercapai. Semoga besok kamu bangun dengan pikiran yang lebih jernih dan hati yang lebih lapang."},{"id":"night-225","title":"End with Gratitude","body":"Ada hal baik yang mungkin terlewat karena kamu terlalu fokus pada apa yang belum tercapai. Kamu nggak perlu membuktikan apa pun malam ini. Beristirahatlah."},{"id":"night-226","title":"End with Gratitude","body":"Ada hal baik yang mungkin terlewat karena kamu terlalu fokus pada apa yang belum tercapai. Doakan juga orang-orang yang kamu sayangi sebelum memejamkan mata."},{"id":"night-227","title":"End with Gratitude","body":"Ada hal baik yang mungkin terlewat karena kamu terlalu fokus pada apa yang belum tercapai. Catat yang perlu diingat untuk besok, lalu lepaskan sisanya sampai pagi."},{"id":"night-228","title":"End with Gratitude","body":"Ada hal baik yang mungkin terlewat karena kamu terlalu fokus pada apa yang belum tercapai. Semoga Allah mengampuni kekuranganmu dan memberkahi usaha baikmu."},{"id":"night-229","title":"End with Gratitude","body":"Ada hal baik yang mungkin terlewat karena kamu terlalu fokus pada apa yang belum tercapai. Biarkan malam ini menjadi jeda yang baik, bukan tambahan tekanan."},{"id":"night-230","title":"End with Gratitude","body":"Ada hal baik yang mungkin terlewat karena kamu terlalu fokus pada apa yang belum tercapai. Besok kita mulai lagi, pelan-pelan, dengan niat yang baik."},{"id":"night-231","title":"Clear Your Heart","body":"Kalau ada rasa kecewa yang masih tersisa, beri ruang untuk merasakannya tanpa berlarut-larut. Jangan lupa doa sebelum tidur. Semoga Allah menjaga dan menenangkan hatimu."},{"id":"night-232","title":"Clear Your Heart","body":"Kalau ada rasa kecewa yang masih tersisa, beri ruang untuk merasakannya tanpa berlarut-larut. Syukuri apa yang ada, lalu beri tubuhmu kesempatan untuk pulih."},{"id":"night-233","title":"Clear Your Heart","body":"Kalau ada rasa kecewa yang masih tersisa, beri ruang untuk merasakannya tanpa berlarut-larut. Tarik napas pelan, jauhkan layar, dan tidurlah dengan tenang."},{"id":"night-234","title":"Clear Your Heart","body":"Kalau ada rasa kecewa yang masih tersisa, beri ruang untuk merasakannya tanpa berlarut-larut. Semoga besok kamu bangun dengan pikiran yang lebih jernih dan hati yang lebih lapang."},{"id":"night-235","title":"Clear Your Heart","body":"Kalau ada rasa kecewa yang masih tersisa, beri ruang untuk merasakannya tanpa berlarut-larut. Kamu nggak perlu membuktikan apa pun malam ini. Beristirahatlah."},{"id":"night-236","title":"Clear Your Heart","body":"Kalau ada rasa kecewa yang masih tersisa, beri ruang untuk merasakannya tanpa berlarut-larut. Doakan juga orang-orang yang kamu sayangi sebelum memejamkan mata."},{"id":"night-237","title":"Clear Your Heart","body":"Kalau ada rasa kecewa yang masih tersisa, beri ruang untuk merasakannya tanpa berlarut-larut. Catat yang perlu diingat untuk besok, lalu lepaskan sisanya sampai pagi."},{"id":"night-238","title":"Clear Your Heart","body":"Kalau ada rasa kecewa yang masih tersisa, beri ruang untuk merasakannya tanpa berlarut-larut. Semoga Allah mengampuni kekuranganmu dan memberkahi usaha baikmu."},{"id":"night-239","title":"Clear Your Heart","body":"Kalau ada rasa kecewa yang masih tersisa, beri ruang untuk merasakannya tanpa berlarut-larut. Biarkan malam ini menjadi jeda yang baik, bukan tambahan tekanan."},{"id":"night-240","title":"Clear Your Heart","body":"Kalau ada rasa kecewa yang masih tersisa, beri ruang untuk merasakannya tanpa berlarut-larut. Besok kita mulai lagi, pelan-pelan, dengan niat yang baik."},{"id":"night-241","title":"See You Tomorrow","body":"Mimpi-mimpimu masih ada, tapi malam ini kamu nggak harus terus mengejarnya. Jangan lupa doa sebelum tidur. Semoga Allah menjaga dan menenangkan hatimu."},{"id":"night-242","title":"See You Tomorrow","body":"Mimpi-mimpimu masih ada, tapi malam ini kamu nggak harus terus mengejarnya. Syukuri apa yang ada, lalu beri tubuhmu kesempatan untuk pulih."},{"id":"night-243","title":"See You Tomorrow","body":"Mimpi-mimpimu masih ada, tapi malam ini kamu nggak harus terus mengejarnya. Tarik napas pelan, jauhkan layar, dan tidurlah dengan tenang."},{"id":"night-244","title":"See You Tomorrow","body":"Mimpi-mimpimu masih ada, tapi malam ini kamu nggak harus terus mengejarnya. Semoga besok kamu bangun dengan pikiran yang lebih jernih dan hati yang lebih lapang."},{"id":"night-245","title":"See You Tomorrow","body":"Mimpi-mimpimu masih ada, tapi malam ini kamu nggak harus terus mengejarnya. Kamu nggak perlu membuktikan apa pun malam ini. Beristirahatlah."},{"id":"night-246","title":"See You Tomorrow","body":"Mimpi-mimpimu masih ada, tapi malam ini kamu nggak harus terus mengejarnya. Doakan juga orang-orang yang kamu sayangi sebelum memejamkan mata."},{"id":"night-247","title":"See You Tomorrow","body":"Mimpi-mimpimu masih ada, tapi malam ini kamu nggak harus terus mengejarnya. Catat yang perlu diingat untuk besok, lalu lepaskan sisanya sampai pagi."},{"id":"night-248","title":"See You Tomorrow","body":"Mimpi-mimpimu masih ada, tapi malam ini kamu nggak harus terus mengejarnya. Semoga Allah mengampuni kekuranganmu dan memberkahi usaha baikmu."},{"id":"night-249","title":"See You Tomorrow","body":"Mimpi-mimpimu masih ada, tapi malam ini kamu nggak harus terus mengejarnya. Biarkan malam ini menjadi jeda yang baik, bukan tambahan tekanan."},{"id":"night-250","title":"See You Tomorrow","body":"Mimpi-mimpimu masih ada, tapi malam ini kamu nggak harus terus mengejarnya. Besok kita mulai lagi, pelan-pelan, dengan niat yang baik."}]};
+// 1,500 purpose-specific messages; grouped by subject and paired with relevant actions.
+const BANK={
+ "dawn": [
+  {
+   "id": "dawn-1",
+   "title": "Morning Prayer",
+   "body": "Udah bangun? Jangan lupa salat Subuh kalau waktunya sudah masuk. Minta sama Allah supaya urusan hari ini dimudahkan."
+  },
+  {
+   "id": "dawn-2",
+   "title": "Morning Prayer",
+   "body": "Udah bangun? Jangan lupa salat Subuh kalau waktunya sudah masuk. Doakan juga keluarga dan orang yang kamu sayangi."
+  },
+  {
+   "id": "dawn-3",
+   "title": "Morning Prayer",
+   "body": "Udah bangun? Jangan lupa salat Subuh kalau waktunya sudah masuk. Semoga Allah memberi kesehatan dan rezeki yang halal hari ini."
+  },
+  {
+   "id": "dawn-4",
+   "title": "Morning Prayer",
+   "body": "Udah bangun? Jangan lupa salat Subuh kalau waktunya sudah masuk. Setelah ibadah, siapkan pekerjaan yang paling penting."
+  },
+  {
+   "id": "dawn-5",
+   "title": "Morning Prayer",
+   "body": "Udah bangun? Jangan lupa salat Subuh kalau waktunya sudah masuk. Luangkan beberapa menit untuk berdoa dengan tenang."
+  },
+  {
+   "id": "dawn-6",
+   "title": "Morning Prayer",
+   "body": "Udah bangun? Jangan lupa salat Subuh kalau waktunya sudah masuk. Minta agar kamu bisa menjalani hari ini dengan sabar."
+  },
+  {
+   "id": "dawn-7",
+   "title": "Morning Prayer",
+   "body": "Udah bangun? Jangan lupa salat Subuh kalau waktunya sudah masuk. Jaga waktu salat meskipun nanti banyak pekerjaan."
+  },
+  {
+   "id": "dawn-8",
+   "title": "Morning Prayer",
+   "body": "Udah bangun? Jangan lupa salat Subuh kalau waktunya sudah masuk. Semoga pekerjaan hari ini bermanfaat dan diberkahi."
+  },
+  {
+   "id": "dawn-9",
+   "title": "Morning Prayer",
+   "body": "Udah bangun? Jangan lupa salat Subuh kalau waktunya sudah masuk. Minta kekuatan untuk menyelesaikan kewajibanmu hari ini."
+  },
+  {
+   "id": "dawn-10",
+   "title": "Morning Prayer",
+   "body": "Udah bangun? Jangan lupa salat Subuh kalau waktunya sudah masuk. Niatkan pekerjaan hari ini sebagai usaha yang baik dan halal."
+  },
+  {
+   "id": "dawn-11",
+   "title": "Morning Prayer",
+   "body": "Sebelum mulai kerja, sempatkan waktu buat ibadah. Minta sama Allah supaya urusan hari ini dimudahkan."
+  },
+  {
+   "id": "dawn-12",
+   "title": "Morning Prayer",
+   "body": "Sebelum mulai kerja, sempatkan waktu buat ibadah. Doakan juga keluarga dan orang yang kamu sayangi."
+  },
+  {
+   "id": "dawn-13",
+   "title": "Morning Prayer",
+   "body": "Sebelum mulai kerja, sempatkan waktu buat ibadah. Semoga Allah memberi kesehatan dan rezeki yang halal hari ini."
+  },
+  {
+   "id": "dawn-14",
+   "title": "Morning Prayer",
+   "body": "Sebelum mulai kerja, sempatkan waktu buat ibadah. Setelah ibadah, siapkan pekerjaan yang paling penting."
+  },
+  {
+   "id": "dawn-15",
+   "title": "Morning Prayer",
+   "body": "Sebelum mulai kerja, sempatkan waktu buat ibadah. Luangkan beberapa menit untuk berdoa dengan tenang."
+  },
+  {
+   "id": "dawn-16",
+   "title": "Morning Prayer",
+   "body": "Sebelum mulai kerja, sempatkan waktu buat ibadah. Minta agar kamu bisa menjalani hari ini dengan sabar."
+  },
+  {
+   "id": "dawn-17",
+   "title": "Morning Prayer",
+   "body": "Sebelum mulai kerja, sempatkan waktu buat ibadah. Jaga waktu salat meskipun nanti banyak pekerjaan."
+  },
+  {
+   "id": "dawn-18",
+   "title": "Morning Prayer",
+   "body": "Sebelum mulai kerja, sempatkan waktu buat ibadah. Semoga pekerjaan hari ini bermanfaat dan diberkahi."
+  },
+  {
+   "id": "dawn-19",
+   "title": "Morning Prayer",
+   "body": "Sebelum mulai kerja, sempatkan waktu buat ibadah. Minta kekuatan untuk menyelesaikan kewajibanmu hari ini."
+  },
+  {
+   "id": "dawn-20",
+   "title": "Morning Prayer",
+   "body": "Sebelum mulai kerja, sempatkan waktu buat ibadah. Niatkan pekerjaan hari ini sebagai usaha yang baik dan halal."
+  },
+  {
+   "id": "dawn-21",
+   "title": "Morning Prayer",
+   "body": "Hari ini banyak urusan, tapi jangan sampai salat terlewat. Minta sama Allah supaya urusan hari ini dimudahkan."
+  },
+  {
+   "id": "dawn-22",
+   "title": "Morning Prayer",
+   "body": "Hari ini banyak urusan, tapi jangan sampai salat terlewat. Doakan juga keluarga dan orang yang kamu sayangi."
+  },
+  {
+   "id": "dawn-23",
+   "title": "Morning Prayer",
+   "body": "Hari ini banyak urusan, tapi jangan sampai salat terlewat. Semoga Allah memberi kesehatan dan rezeki yang halal hari ini."
+  },
+  {
+   "id": "dawn-24",
+   "title": "Morning Prayer",
+   "body": "Hari ini banyak urusan, tapi jangan sampai salat terlewat. Setelah ibadah, siapkan pekerjaan yang paling penting."
+  },
+  {
+   "id": "dawn-25",
+   "title": "Morning Prayer",
+   "body": "Hari ini banyak urusan, tapi jangan sampai salat terlewat. Luangkan beberapa menit untuk berdoa dengan tenang."
+  },
+  {
+   "id": "dawn-26",
+   "title": "Morning Prayer",
+   "body": "Hari ini banyak urusan, tapi jangan sampai salat terlewat. Minta agar kamu bisa menjalani hari ini dengan sabar."
+  },
+  {
+   "id": "dawn-27",
+   "title": "Morning Prayer",
+   "body": "Hari ini banyak urusan, tapi jangan sampai salat terlewat. Jaga waktu salat meskipun nanti banyak pekerjaan."
+  },
+  {
+   "id": "dawn-28",
+   "title": "Morning Prayer",
+   "body": "Hari ini banyak urusan, tapi jangan sampai salat terlewat. Semoga pekerjaan hari ini bermanfaat dan diberkahi."
+  },
+  {
+   "id": "dawn-29",
+   "title": "Morning Prayer",
+   "body": "Hari ini banyak urusan, tapi jangan sampai salat terlewat. Minta kekuatan untuk menyelesaikan kewajibanmu hari ini."
+  },
+  {
+   "id": "dawn-30",
+   "title": "Morning Prayer",
+   "body": "Hari ini banyak urusan, tapi jangan sampai salat terlewat. Niatkan pekerjaan hari ini sebagai usaha yang baik dan halal."
+  },
+  {
+   "id": "dawn-31",
+   "title": "Morning Prayer",
+   "body": "Kalau masih ada waktu sebelum Subuh, manfaatkan untuk berdoa. Minta sama Allah supaya urusan hari ini dimudahkan."
+  },
+  {
+   "id": "dawn-32",
+   "title": "Morning Prayer",
+   "body": "Kalau masih ada waktu sebelum Subuh, manfaatkan untuk berdoa. Doakan juga keluarga dan orang yang kamu sayangi."
+  },
+  {
+   "id": "dawn-33",
+   "title": "Morning Prayer",
+   "body": "Kalau masih ada waktu sebelum Subuh, manfaatkan untuk berdoa. Semoga Allah memberi kesehatan dan rezeki yang halal hari ini."
+  },
+  {
+   "id": "dawn-34",
+   "title": "Morning Prayer",
+   "body": "Kalau masih ada waktu sebelum Subuh, manfaatkan untuk berdoa. Setelah ibadah, siapkan pekerjaan yang paling penting."
+  },
+  {
+   "id": "dawn-35",
+   "title": "Morning Prayer",
+   "body": "Kalau masih ada waktu sebelum Subuh, manfaatkan untuk berdoa. Luangkan beberapa menit untuk berdoa dengan tenang."
+  },
+  {
+   "id": "dawn-36",
+   "title": "Morning Prayer",
+   "body": "Kalau masih ada waktu sebelum Subuh, manfaatkan untuk berdoa. Minta agar kamu bisa menjalani hari ini dengan sabar."
+  },
+  {
+   "id": "dawn-37",
+   "title": "Morning Prayer",
+   "body": "Kalau masih ada waktu sebelum Subuh, manfaatkan untuk berdoa. Jaga waktu salat meskipun nanti banyak pekerjaan."
+  },
+  {
+   "id": "dawn-38",
+   "title": "Morning Prayer",
+   "body": "Kalau masih ada waktu sebelum Subuh, manfaatkan untuk berdoa. Semoga pekerjaan hari ini bermanfaat dan diberkahi."
+  },
+  {
+   "id": "dawn-39",
+   "title": "Morning Prayer",
+   "body": "Kalau masih ada waktu sebelum Subuh, manfaatkan untuk berdoa. Minta kekuatan untuk menyelesaikan kewajibanmu hari ini."
+  },
+  {
+   "id": "dawn-40",
+   "title": "Morning Prayer",
+   "body": "Kalau masih ada waktu sebelum Subuh, manfaatkan untuk berdoa. Niatkan pekerjaan hari ini sebagai usaha yang baik dan halal."
+  },
+  {
+   "id": "dawn-41",
+   "title": "Morning Prayer",
+   "body": "Mulai hari ini dengan ibadah, bukan langsung buka HP. Minta sama Allah supaya urusan hari ini dimudahkan."
+  },
+  {
+   "id": "dawn-42",
+   "title": "Morning Prayer",
+   "body": "Mulai hari ini dengan ibadah, bukan langsung buka HP. Doakan juga keluarga dan orang yang kamu sayangi."
+  },
+  {
+   "id": "dawn-43",
+   "title": "Morning Prayer",
+   "body": "Mulai hari ini dengan ibadah, bukan langsung buka HP. Semoga Allah memberi kesehatan dan rezeki yang halal hari ini."
+  },
+  {
+   "id": "dawn-44",
+   "title": "Morning Prayer",
+   "body": "Mulai hari ini dengan ibadah, bukan langsung buka HP. Setelah ibadah, siapkan pekerjaan yang paling penting."
+  },
+  {
+   "id": "dawn-45",
+   "title": "Morning Prayer",
+   "body": "Mulai hari ini dengan ibadah, bukan langsung buka HP. Luangkan beberapa menit untuk berdoa dengan tenang."
+  },
+  {
+   "id": "dawn-46",
+   "title": "Morning Prayer",
+   "body": "Mulai hari ini dengan ibadah, bukan langsung buka HP. Minta agar kamu bisa menjalani hari ini dengan sabar."
+  },
+  {
+   "id": "dawn-47",
+   "title": "Morning Prayer",
+   "body": "Mulai hari ini dengan ibadah, bukan langsung buka HP. Jaga waktu salat meskipun nanti banyak pekerjaan."
+  },
+  {
+   "id": "dawn-48",
+   "title": "Morning Prayer",
+   "body": "Mulai hari ini dengan ibadah, bukan langsung buka HP. Semoga pekerjaan hari ini bermanfaat dan diberkahi."
+  },
+  {
+   "id": "dawn-49",
+   "title": "Morning Prayer",
+   "body": "Mulai hari ini dengan ibadah, bukan langsung buka HP. Minta kekuatan untuk menyelesaikan kewajibanmu hari ini."
+  },
+  {
+   "id": "dawn-50",
+   "title": "Morning Prayer",
+   "body": "Mulai hari ini dengan ibadah, bukan langsung buka HP. Niatkan pekerjaan hari ini sebagai usaha yang baik dan halal."
+  },
+  {
+   "id": "dawn-51",
+   "title": "Be Grateful",
+   "body": "Alhamdulillah, hari ini masih bisa bangun dan beraktivitas. Ucapkan syukur, lalu lakukan pekerjaanmu dengan sungguh-sungguh."
+  },
+  {
+   "id": "dawn-52",
+   "title": "Be Grateful",
+   "body": "Alhamdulillah, hari ini masih bisa bangun dan beraktivitas. Semoga kamu bisa memanfaatkan waktu yang diberikan hari ini."
+  },
+  {
+   "id": "dawn-53",
+   "title": "Be Grateful",
+   "body": "Alhamdulillah, hari ini masih bisa bangun dan beraktivitas. Jangan lupa bersyukur atas hal sederhana yang sering kamu abaikan."
+  },
+  {
+   "id": "dawn-54",
+   "title": "Be Grateful",
+   "body": "Alhamdulillah, hari ini masih bisa bangun dan beraktivitas. Minta agar Allah menambah keberkahan, bukan hanya jumlah rezeki."
+  },
+  {
+   "id": "dawn-55",
+   "title": "Be Grateful",
+   "body": "Alhamdulillah, hari ini masih bisa bangun dan beraktivitas. Luangkan waktu untuk mendoakan orang yang sudah membantumu."
+  },
+  {
+   "id": "dawn-56",
+   "title": "Be Grateful",
+   "body": "Alhamdulillah, hari ini masih bisa bangun dan beraktivitas. Rawat kesehatanmu dan jangan menunda kewajiban."
+  },
+  {
+   "id": "dawn-57",
+   "title": "Be Grateful",
+   "body": "Alhamdulillah, hari ini masih bisa bangun dan beraktivitas. Kerjakan sesuatu yang bermanfaat hari ini."
+  },
+  {
+   "id": "dawn-58",
+   "title": "Be Grateful",
+   "body": "Alhamdulillah, hari ini masih bisa bangun dan beraktivitas. Semoga hari ini kamu lebih sabar dan lebih bertanggung jawab."
+  },
+  {
+   "id": "dawn-59",
+   "title": "Be Grateful",
+   "body": "Alhamdulillah, hari ini masih bisa bangun dan beraktivitas. Syukuri yang sudah ada tanpa berhenti berusaha."
+  },
+  {
+   "id": "dawn-60",
+   "title": "Be Grateful",
+   "body": "Alhamdulillah, hari ini masih bisa bangun dan beraktivitas. Jalani hari ini tanpa terus membandingkan hidupmu dengan orang lain."
+  },
+  {
+   "id": "dawn-61",
+   "title": "Be Grateful",
+   "body": "Coba ingat apa yang sudah Allah berikan sampai hari ini. Ucapkan syukur, lalu lakukan pekerjaanmu dengan sungguh-sungguh."
+  },
+  {
+   "id": "dawn-62",
+   "title": "Be Grateful",
+   "body": "Coba ingat apa yang sudah Allah berikan sampai hari ini. Semoga kamu bisa memanfaatkan waktu yang diberikan hari ini."
+  },
+  {
+   "id": "dawn-63",
+   "title": "Be Grateful",
+   "body": "Coba ingat apa yang sudah Allah berikan sampai hari ini. Jangan lupa bersyukur atas hal sederhana yang sering kamu abaikan."
+  },
+  {
+   "id": "dawn-64",
+   "title": "Be Grateful",
+   "body": "Coba ingat apa yang sudah Allah berikan sampai hari ini. Minta agar Allah menambah keberkahan, bukan hanya jumlah rezeki."
+  },
+  {
+   "id": "dawn-65",
+   "title": "Be Grateful",
+   "body": "Coba ingat apa yang sudah Allah berikan sampai hari ini. Luangkan waktu untuk mendoakan orang yang sudah membantumu."
+  },
+  {
+   "id": "dawn-66",
+   "title": "Be Grateful",
+   "body": "Coba ingat apa yang sudah Allah berikan sampai hari ini. Rawat kesehatanmu dan jangan menunda kewajiban."
+  },
+  {
+   "id": "dawn-67",
+   "title": "Be Grateful",
+   "body": "Coba ingat apa yang sudah Allah berikan sampai hari ini. Kerjakan sesuatu yang bermanfaat hari ini."
+  },
+  {
+   "id": "dawn-68",
+   "title": "Be Grateful",
+   "body": "Coba ingat apa yang sudah Allah berikan sampai hari ini. Semoga hari ini kamu lebih sabar dan lebih bertanggung jawab."
+  },
+  {
+   "id": "dawn-69",
+   "title": "Be Grateful",
+   "body": "Coba ingat apa yang sudah Allah berikan sampai hari ini. Syukuri yang sudah ada tanpa berhenti berusaha."
+  },
+  {
+   "id": "dawn-70",
+   "title": "Be Grateful",
+   "body": "Coba ingat apa yang sudah Allah berikan sampai hari ini. Jalani hari ini tanpa terus membandingkan hidupmu dengan orang lain."
+  },
+  {
+   "id": "dawn-71",
+   "title": "Be Grateful",
+   "body": "Jangan langsung mengeluh soal target yang belum tercapai. Ucapkan syukur, lalu lakukan pekerjaanmu dengan sungguh-sungguh."
+  },
+  {
+   "id": "dawn-72",
+   "title": "Be Grateful",
+   "body": "Jangan langsung mengeluh soal target yang belum tercapai. Semoga kamu bisa memanfaatkan waktu yang diberikan hari ini."
+  },
+  {
+   "id": "dawn-73",
+   "title": "Be Grateful",
+   "body": "Jangan langsung mengeluh soal target yang belum tercapai. Jangan lupa bersyukur atas hal sederhana yang sering kamu abaikan."
+  },
+  {
+   "id": "dawn-74",
+   "title": "Be Grateful",
+   "body": "Jangan langsung mengeluh soal target yang belum tercapai. Minta agar Allah menambah keberkahan, bukan hanya jumlah rezeki."
+  },
+  {
+   "id": "dawn-75",
+   "title": "Be Grateful",
+   "body": "Jangan langsung mengeluh soal target yang belum tercapai. Luangkan waktu untuk mendoakan orang yang sudah membantumu."
+  },
+  {
+   "id": "dawn-76",
+   "title": "Be Grateful",
+   "body": "Jangan langsung mengeluh soal target yang belum tercapai. Rawat kesehatanmu dan jangan menunda kewajiban."
+  },
+  {
+   "id": "dawn-77",
+   "title": "Be Grateful",
+   "body": "Jangan langsung mengeluh soal target yang belum tercapai. Kerjakan sesuatu yang bermanfaat hari ini."
+  },
+  {
+   "id": "dawn-78",
+   "title": "Be Grateful",
+   "body": "Jangan langsung mengeluh soal target yang belum tercapai. Semoga hari ini kamu lebih sabar dan lebih bertanggung jawab."
+  },
+  {
+   "id": "dawn-79",
+   "title": "Be Grateful",
+   "body": "Jangan langsung mengeluh soal target yang belum tercapai. Syukuri yang sudah ada tanpa berhenti berusaha."
+  },
+  {
+   "id": "dawn-80",
+   "title": "Be Grateful",
+   "body": "Jangan langsung mengeluh soal target yang belum tercapai. Jalani hari ini tanpa terus membandingkan hidupmu dengan orang lain."
+  },
+  {
+   "id": "dawn-81",
+   "title": "Be Grateful",
+   "body": "Sebelum memikirkan pemasukan, syukuri dulu kesehatan dan kesempatan hari ini. Ucapkan syukur, lalu lakukan pekerjaanmu dengan sungguh-sungguh."
+  },
+  {
+   "id": "dawn-82",
+   "title": "Be Grateful",
+   "body": "Sebelum memikirkan pemasukan, syukuri dulu kesehatan dan kesempatan hari ini. Semoga kamu bisa memanfaatkan waktu yang diberikan hari ini."
+  },
+  {
+   "id": "dawn-83",
+   "title": "Be Grateful",
+   "body": "Sebelum memikirkan pemasukan, syukuri dulu kesehatan dan kesempatan hari ini. Jangan lupa bersyukur atas hal sederhana yang sering kamu abaikan."
+  },
+  {
+   "id": "dawn-84",
+   "title": "Be Grateful",
+   "body": "Sebelum memikirkan pemasukan, syukuri dulu kesehatan dan kesempatan hari ini. Minta agar Allah menambah keberkahan, bukan hanya jumlah rezeki."
+  },
+  {
+   "id": "dawn-85",
+   "title": "Be Grateful",
+   "body": "Sebelum memikirkan pemasukan, syukuri dulu kesehatan dan kesempatan hari ini. Luangkan waktu untuk mendoakan orang yang sudah membantumu."
+  },
+  {
+   "id": "dawn-86",
+   "title": "Be Grateful",
+   "body": "Sebelum memikirkan pemasukan, syukuri dulu kesehatan dan kesempatan hari ini. Rawat kesehatanmu dan jangan menunda kewajiban."
+  },
+  {
+   "id": "dawn-87",
+   "title": "Be Grateful",
+   "body": "Sebelum memikirkan pemasukan, syukuri dulu kesehatan dan kesempatan hari ini. Kerjakan sesuatu yang bermanfaat hari ini."
+  },
+  {
+   "id": "dawn-88",
+   "title": "Be Grateful",
+   "body": "Sebelum memikirkan pemasukan, syukuri dulu kesehatan dan kesempatan hari ini. Semoga hari ini kamu lebih sabar dan lebih bertanggung jawab."
+  },
+  {
+   "id": "dawn-89",
+   "title": "Be Grateful",
+   "body": "Sebelum memikirkan pemasukan, syukuri dulu kesehatan dan kesempatan hari ini. Syukuri yang sudah ada tanpa berhenti berusaha."
+  },
+  {
+   "id": "dawn-90",
+   "title": "Be Grateful",
+   "body": "Sebelum memikirkan pemasukan, syukuri dulu kesehatan dan kesempatan hari ini. Jalani hari ini tanpa terus membandingkan hidupmu dengan orang lain."
+  },
+  {
+   "id": "dawn-91",
+   "title": "Be Grateful",
+   "body": "Kalau kemarin kurang baik, hari ini masih bisa mencoba lagi. Ucapkan syukur, lalu lakukan pekerjaanmu dengan sungguh-sungguh."
+  },
+  {
+   "id": "dawn-92",
+   "title": "Be Grateful",
+   "body": "Kalau kemarin kurang baik, hari ini masih bisa mencoba lagi. Semoga kamu bisa memanfaatkan waktu yang diberikan hari ini."
+  },
+  {
+   "id": "dawn-93",
+   "title": "Be Grateful",
+   "body": "Kalau kemarin kurang baik, hari ini masih bisa mencoba lagi. Jangan lupa bersyukur atas hal sederhana yang sering kamu abaikan."
+  },
+  {
+   "id": "dawn-94",
+   "title": "Be Grateful",
+   "body": "Kalau kemarin kurang baik, hari ini masih bisa mencoba lagi. Minta agar Allah menambah keberkahan, bukan hanya jumlah rezeki."
+  },
+  {
+   "id": "dawn-95",
+   "title": "Be Grateful",
+   "body": "Kalau kemarin kurang baik, hari ini masih bisa mencoba lagi. Luangkan waktu untuk mendoakan orang yang sudah membantumu."
+  },
+  {
+   "id": "dawn-96",
+   "title": "Be Grateful",
+   "body": "Kalau kemarin kurang baik, hari ini masih bisa mencoba lagi. Rawat kesehatanmu dan jangan menunda kewajiban."
+  },
+  {
+   "id": "dawn-97",
+   "title": "Be Grateful",
+   "body": "Kalau kemarin kurang baik, hari ini masih bisa mencoba lagi. Kerjakan sesuatu yang bermanfaat hari ini."
+  },
+  {
+   "id": "dawn-98",
+   "title": "Be Grateful",
+   "body": "Kalau kemarin kurang baik, hari ini masih bisa mencoba lagi. Semoga hari ini kamu lebih sabar dan lebih bertanggung jawab."
+  },
+  {
+   "id": "dawn-99",
+   "title": "Be Grateful",
+   "body": "Kalau kemarin kurang baik, hari ini masih bisa mencoba lagi. Syukuri yang sudah ada tanpa berhenti berusaha."
+  },
+  {
+   "id": "dawn-100",
+   "title": "Be Grateful",
+   "body": "Kalau kemarin kurang baik, hari ini masih bisa mencoba lagi. Jalani hari ini tanpa terus membandingkan hidupmu dengan orang lain."
+  },
+  {
+   "id": "dawn-101",
+   "title": "Good Intentions",
+   "body": "Sebelum bekerja, coba ingat kenapa kamu ingin punya penghasilan sendiri. Berdoa agar Allah memudahkan usaha yang halal."
+  },
+  {
+   "id": "dawn-102",
+   "title": "Good Intentions",
+   "body": "Sebelum bekerja, coba ingat kenapa kamu ingin punya penghasilan sendiri. Jaga kepercayaan orang yang bekerja sama denganmu."
+  },
+  {
+   "id": "dawn-103",
+   "title": "Good Intentions",
+   "body": "Sebelum bekerja, coba ingat kenapa kamu ingin punya penghasilan sendiri. Usahakan hasil pekerjaan yang benar-benar bermanfaat untuk klien."
+  },
+  {
+   "id": "dawn-104",
+   "title": "Good Intentions",
+   "body": "Sebelum bekerja, coba ingat kenapa kamu ingin punya penghasilan sendiri. Tepati janji yang sudah kamu buat kepada orang lain."
+  },
+  {
+   "id": "dawn-105",
+   "title": "Good Intentions",
+   "body": "Sebelum bekerja, coba ingat kenapa kamu ingin punya penghasilan sendiri. Jangan mengambil pekerjaan yang belum sanggup kamu selesaikan."
+  },
+  {
+   "id": "dawn-106",
+   "title": "Good Intentions",
+   "body": "Sebelum bekerja, coba ingat kenapa kamu ingin punya penghasilan sendiri. Semoga Allah memberi rezeki yang cukup dan berkah."
+  },
+  {
+   "id": "dawn-107",
+   "title": "Good Intentions",
+   "body": "Sebelum bekerja, coba ingat kenapa kamu ingin punya penghasilan sendiri. Prioritaskan kewajiban dan pekerjaan yang memang perlu diselesaikan."
+  },
+  {
+   "id": "dawn-108",
+   "title": "Good Intentions",
+   "body": "Sebelum bekerja, coba ingat kenapa kamu ingin punya penghasilan sendiri. Jaga ucapan dan sikapmu ketika nanti menghadapi masalah."
+  },
+  {
+   "id": "dawn-109",
+   "title": "Good Intentions",
+   "body": "Sebelum bekerja, coba ingat kenapa kamu ingin punya penghasilan sendiri. Jangan lupa menyisihkan waktu untuk ibadah."
+  },
+  {
+   "id": "dawn-110",
+   "title": "Good Intentions",
+   "body": "Sebelum bekerja, coba ingat kenapa kamu ingin punya penghasilan sendiri. Kerjakan yang bisa kamu lakukan hari ini tanpa merugikan orang lain."
+  },
+  {
+   "id": "dawn-111",
+   "title": "Good Intentions",
+   "body": "Niatkan hari ini untuk bekerja dengan jujur. Berdoa agar Allah memudahkan usaha yang halal."
+  },
+  {
+   "id": "dawn-112",
+   "title": "Good Intentions",
+   "body": "Niatkan hari ini untuk bekerja dengan jujur. Jaga kepercayaan orang yang bekerja sama denganmu."
+  },
+  {
+   "id": "dawn-113",
+   "title": "Good Intentions",
+   "body": "Niatkan hari ini untuk bekerja dengan jujur. Usahakan hasil pekerjaan yang benar-benar bermanfaat untuk klien."
+  },
+  {
+   "id": "dawn-114",
+   "title": "Good Intentions",
+   "body": "Niatkan hari ini untuk bekerja dengan jujur. Tepati janji yang sudah kamu buat kepada orang lain."
+  },
+  {
+   "id": "dawn-115",
+   "title": "Good Intentions",
+   "body": "Niatkan hari ini untuk bekerja dengan jujur. Jangan mengambil pekerjaan yang belum sanggup kamu selesaikan."
+  },
+  {
+   "id": "dawn-116",
+   "title": "Good Intentions",
+   "body": "Niatkan hari ini untuk bekerja dengan jujur. Semoga Allah memberi rezeki yang cukup dan berkah."
+  },
+  {
+   "id": "dawn-117",
+   "title": "Good Intentions",
+   "body": "Niatkan hari ini untuk bekerja dengan jujur. Prioritaskan kewajiban dan pekerjaan yang memang perlu diselesaikan."
+  },
+  {
+   "id": "dawn-118",
+   "title": "Good Intentions",
+   "body": "Niatkan hari ini untuk bekerja dengan jujur. Jaga ucapan dan sikapmu ketika nanti menghadapi masalah."
+  },
+  {
+   "id": "dawn-119",
+   "title": "Good Intentions",
+   "body": "Niatkan hari ini untuk bekerja dengan jujur. Jangan lupa menyisihkan waktu untuk ibadah."
+  },
+  {
+   "id": "dawn-120",
+   "title": "Good Intentions",
+   "body": "Niatkan hari ini untuk bekerja dengan jujur. Kerjakan yang bisa kamu lakukan hari ini tanpa merugikan orang lain."
+  },
+  {
+   "id": "dawn-121",
+   "title": "Good Intentions",
+   "body": "Kamu bisa mencari uang sekaligus membantu orang lewat pekerjaanmu. Berdoa agar Allah memudahkan usaha yang halal."
+  },
+  {
+   "id": "dawn-122",
+   "title": "Good Intentions",
+   "body": "Kamu bisa mencari uang sekaligus membantu orang lewat pekerjaanmu. Jaga kepercayaan orang yang bekerja sama denganmu."
+  },
+  {
+   "id": "dawn-123",
+   "title": "Good Intentions",
+   "body": "Kamu bisa mencari uang sekaligus membantu orang lewat pekerjaanmu. Usahakan hasil pekerjaan yang benar-benar bermanfaat untuk klien."
+  },
+  {
+   "id": "dawn-124",
+   "title": "Good Intentions",
+   "body": "Kamu bisa mencari uang sekaligus membantu orang lewat pekerjaanmu. Tepati janji yang sudah kamu buat kepada orang lain."
+  },
+  {
+   "id": "dawn-125",
+   "title": "Good Intentions",
+   "body": "Kamu bisa mencari uang sekaligus membantu orang lewat pekerjaanmu. Jangan mengambil pekerjaan yang belum sanggup kamu selesaikan."
+  },
+  {
+   "id": "dawn-126",
+   "title": "Good Intentions",
+   "body": "Kamu bisa mencari uang sekaligus membantu orang lewat pekerjaanmu. Semoga Allah memberi rezeki yang cukup dan berkah."
+  },
+  {
+   "id": "dawn-127",
+   "title": "Good Intentions",
+   "body": "Kamu bisa mencari uang sekaligus membantu orang lewat pekerjaanmu. Prioritaskan kewajiban dan pekerjaan yang memang perlu diselesaikan."
+  },
+  {
+   "id": "dawn-128",
+   "title": "Good Intentions",
+   "body": "Kamu bisa mencari uang sekaligus membantu orang lewat pekerjaanmu. Jaga ucapan dan sikapmu ketika nanti menghadapi masalah."
+  },
+  {
+   "id": "dawn-129",
+   "title": "Good Intentions",
+   "body": "Kamu bisa mencari uang sekaligus membantu orang lewat pekerjaanmu. Jangan lupa menyisihkan waktu untuk ibadah."
+  },
+  {
+   "id": "dawn-130",
+   "title": "Good Intentions",
+   "body": "Kamu bisa mencari uang sekaligus membantu orang lewat pekerjaanmu. Kerjakan yang bisa kamu lakukan hari ini tanpa merugikan orang lain."
+  },
+  {
+   "id": "dawn-131",
+   "title": "Good Intentions",
+   "body": "Jangan sampai target penghasilan membuatmu mengabaikan tanggung jawab. Berdoa agar Allah memudahkan usaha yang halal."
+  },
+  {
+   "id": "dawn-132",
+   "title": "Good Intentions",
+   "body": "Jangan sampai target penghasilan membuatmu mengabaikan tanggung jawab. Jaga kepercayaan orang yang bekerja sama denganmu."
+  },
+  {
+   "id": "dawn-133",
+   "title": "Good Intentions",
+   "body": "Jangan sampai target penghasilan membuatmu mengabaikan tanggung jawab. Usahakan hasil pekerjaan yang benar-benar bermanfaat untuk klien."
+  },
+  {
+   "id": "dawn-134",
+   "title": "Good Intentions",
+   "body": "Jangan sampai target penghasilan membuatmu mengabaikan tanggung jawab. Tepati janji yang sudah kamu buat kepada orang lain."
+  },
+  {
+   "id": "dawn-135",
+   "title": "Good Intentions",
+   "body": "Jangan sampai target penghasilan membuatmu mengabaikan tanggung jawab. Jangan mengambil pekerjaan yang belum sanggup kamu selesaikan."
+  },
+  {
+   "id": "dawn-136",
+   "title": "Good Intentions",
+   "body": "Jangan sampai target penghasilan membuatmu mengabaikan tanggung jawab. Semoga Allah memberi rezeki yang cukup dan berkah."
+  },
+  {
+   "id": "dawn-137",
+   "title": "Good Intentions",
+   "body": "Jangan sampai target penghasilan membuatmu mengabaikan tanggung jawab. Prioritaskan kewajiban dan pekerjaan yang memang perlu diselesaikan."
+  },
+  {
+   "id": "dawn-138",
+   "title": "Good Intentions",
+   "body": "Jangan sampai target penghasilan membuatmu mengabaikan tanggung jawab. Jaga ucapan dan sikapmu ketika nanti menghadapi masalah."
+  },
+  {
+   "id": "dawn-139",
+   "title": "Good Intentions",
+   "body": "Jangan sampai target penghasilan membuatmu mengabaikan tanggung jawab. Jangan lupa menyisihkan waktu untuk ibadah."
+  },
+  {
+   "id": "dawn-140",
+   "title": "Good Intentions",
+   "body": "Jangan sampai target penghasilan membuatmu mengabaikan tanggung jawab. Kerjakan yang bisa kamu lakukan hari ini tanpa merugikan orang lain."
+  },
+  {
+   "id": "dawn-141",
+   "title": "Good Intentions",
+   "body": "Pagi ini, tentukan niat yang baik sebelum mulai beraktivitas. Berdoa agar Allah memudahkan usaha yang halal."
+  },
+  {
+   "id": "dawn-142",
+   "title": "Good Intentions",
+   "body": "Pagi ini, tentukan niat yang baik sebelum mulai beraktivitas. Jaga kepercayaan orang yang bekerja sama denganmu."
+  },
+  {
+   "id": "dawn-143",
+   "title": "Good Intentions",
+   "body": "Pagi ini, tentukan niat yang baik sebelum mulai beraktivitas. Usahakan hasil pekerjaan yang benar-benar bermanfaat untuk klien."
+  },
+  {
+   "id": "dawn-144",
+   "title": "Good Intentions",
+   "body": "Pagi ini, tentukan niat yang baik sebelum mulai beraktivitas. Tepati janji yang sudah kamu buat kepada orang lain."
+  },
+  {
+   "id": "dawn-145",
+   "title": "Good Intentions",
+   "body": "Pagi ini, tentukan niat yang baik sebelum mulai beraktivitas. Jangan mengambil pekerjaan yang belum sanggup kamu selesaikan."
+  },
+  {
+   "id": "dawn-146",
+   "title": "Good Intentions",
+   "body": "Pagi ini, tentukan niat yang baik sebelum mulai beraktivitas. Semoga Allah memberi rezeki yang cukup dan berkah."
+  },
+  {
+   "id": "dawn-147",
+   "title": "Good Intentions",
+   "body": "Pagi ini, tentukan niat yang baik sebelum mulai beraktivitas. Prioritaskan kewajiban dan pekerjaan yang memang perlu diselesaikan."
+  },
+  {
+   "id": "dawn-148",
+   "title": "Good Intentions",
+   "body": "Pagi ini, tentukan niat yang baik sebelum mulai beraktivitas. Jaga ucapan dan sikapmu ketika nanti menghadapi masalah."
+  },
+  {
+   "id": "dawn-149",
+   "title": "Good Intentions",
+   "body": "Pagi ini, tentukan niat yang baik sebelum mulai beraktivitas. Jangan lupa menyisihkan waktu untuk ibadah."
+  },
+  {
+   "id": "dawn-150",
+   "title": "Good Intentions",
+   "body": "Pagi ini, tentukan niat yang baik sebelum mulai beraktivitas. Kerjakan yang bisa kamu lakukan hari ini tanpa merugikan orang lain."
+  },
+  {
+   "id": "dawn-151",
+   "title": "Pray and Prepare",
+   "body": "Udah tahu apa yang harus kamu kerjakan hari ini? Pilih tiga tugas penting yang bisa diselesaikan hari ini."
+  },
+  {
+   "id": "dawn-152",
+   "title": "Pray and Prepare",
+   "body": "Udah tahu apa yang harus kamu kerjakan hari ini? Siapkan kebutuhan shooting atau kerja sebelum berangkat."
+  },
+  {
+   "id": "dawn-153",
+   "title": "Pray and Prepare",
+   "body": "Udah tahu apa yang harus kamu kerjakan hari ini? Cek deadline terdekat supaya nggak ada yang terlupa."
+  },
+  {
+   "id": "dawn-154",
+   "title": "Pray and Prepare",
+   "body": "Udah tahu apa yang harus kamu kerjakan hari ini? Pastikan ada waktu untuk salat, makan, dan istirahat."
+  },
+  {
+   "id": "dawn-155",
+   "title": "Pray and Prepare",
+   "body": "Udah tahu apa yang harus kamu kerjakan hari ini? Mulai dari pekerjaan yang paling penting, bukan yang paling mudah."
+  },
+  {
+   "id": "dawn-156",
+   "title": "Pray and Prepare",
+   "body": "Udah tahu apa yang harus kamu kerjakan hari ini? Kalau ada janji dengan klien, pastikan jadwalnya jelas."
+  },
+  {
+   "id": "dawn-157",
+   "title": "Pray and Prepare",
+   "body": "Udah tahu apa yang harus kamu kerjakan hari ini? Siapkan diri dan jangan menghabiskan pagi untuk scrolling."
+  },
+  {
+   "id": "dawn-158",
+   "title": "Pray and Prepare",
+   "body": "Udah tahu apa yang harus kamu kerjakan hari ini? Atur target yang sesuai dengan waktu dan kemampuanmu."
+  },
+  {
+   "id": "dawn-159",
+   "title": "Pray and Prepare",
+   "body": "Udah tahu apa yang harus kamu kerjakan hari ini? Berdoa agar diberi kemudahan, lalu kerjakan rencanamu."
+  },
+  {
+   "id": "dawn-160",
+   "title": "Pray and Prepare",
+   "body": "Udah tahu apa yang harus kamu kerjakan hari ini? Cukup buat rencana sederhana yang benar-benar bisa dijalankan."
+  },
+  {
+   "id": "dawn-161",
+   "title": "Pray and Prepare",
+   "body": "Kalau jadwal hari ini padat, susun prioritas setelah ibadah. Pilih tiga tugas penting yang bisa diselesaikan hari ini."
+  },
+  {
+   "id": "dawn-162",
+   "title": "Pray and Prepare",
+   "body": "Kalau jadwal hari ini padat, susun prioritas setelah ibadah. Siapkan kebutuhan shooting atau kerja sebelum berangkat."
+  },
+  {
+   "id": "dawn-163",
+   "title": "Pray and Prepare",
+   "body": "Kalau jadwal hari ini padat, susun prioritas setelah ibadah. Cek deadline terdekat supaya nggak ada yang terlupa."
+  },
+  {
+   "id": "dawn-164",
+   "title": "Pray and Prepare",
+   "body": "Kalau jadwal hari ini padat, susun prioritas setelah ibadah. Pastikan ada waktu untuk salat, makan, dan istirahat."
+  },
+  {
+   "id": "dawn-165",
+   "title": "Pray and Prepare",
+   "body": "Kalau jadwal hari ini padat, susun prioritas setelah ibadah. Mulai dari pekerjaan yang paling penting, bukan yang paling mudah."
+  },
+  {
+   "id": "dawn-166",
+   "title": "Pray and Prepare",
+   "body": "Kalau jadwal hari ini padat, susun prioritas setelah ibadah. Kalau ada janji dengan klien, pastikan jadwalnya jelas."
+  },
+  {
+   "id": "dawn-167",
+   "title": "Pray and Prepare",
+   "body": "Kalau jadwal hari ini padat, susun prioritas setelah ibadah. Siapkan diri dan jangan menghabiskan pagi untuk scrolling."
+  },
+  {
+   "id": "dawn-168",
+   "title": "Pray and Prepare",
+   "body": "Kalau jadwal hari ini padat, susun prioritas setelah ibadah. Atur target yang sesuai dengan waktu dan kemampuanmu."
+  },
+  {
+   "id": "dawn-169",
+   "title": "Pray and Prepare",
+   "body": "Kalau jadwal hari ini padat, susun prioritas setelah ibadah. Berdoa agar diberi kemudahan, lalu kerjakan rencanamu."
+  },
+  {
+   "id": "dawn-170",
+   "title": "Pray and Prepare",
+   "body": "Kalau jadwal hari ini padat, susun prioritas setelah ibadah. Cukup buat rencana sederhana yang benar-benar bisa dijalankan."
+  },
+  {
+   "id": "dawn-171",
+   "title": "Pray and Prepare",
+   "body": "Jangan mulai pagi dengan memikirkan semua masalah sekaligus. Pilih tiga tugas penting yang bisa diselesaikan hari ini."
+  },
+  {
+   "id": "dawn-172",
+   "title": "Pray and Prepare",
+   "body": "Jangan mulai pagi dengan memikirkan semua masalah sekaligus. Siapkan kebutuhan shooting atau kerja sebelum berangkat."
+  },
+  {
+   "id": "dawn-173",
+   "title": "Pray and Prepare",
+   "body": "Jangan mulai pagi dengan memikirkan semua masalah sekaligus. Cek deadline terdekat supaya nggak ada yang terlupa."
+  },
+  {
+   "id": "dawn-174",
+   "title": "Pray and Prepare",
+   "body": "Jangan mulai pagi dengan memikirkan semua masalah sekaligus. Pastikan ada waktu untuk salat, makan, dan istirahat."
+  },
+  {
+   "id": "dawn-175",
+   "title": "Pray and Prepare",
+   "body": "Jangan mulai pagi dengan memikirkan semua masalah sekaligus. Mulai dari pekerjaan yang paling penting, bukan yang paling mudah."
+  },
+  {
+   "id": "dawn-176",
+   "title": "Pray and Prepare",
+   "body": "Jangan mulai pagi dengan memikirkan semua masalah sekaligus. Kalau ada janji dengan klien, pastikan jadwalnya jelas."
+  },
+  {
+   "id": "dawn-177",
+   "title": "Pray and Prepare",
+   "body": "Jangan mulai pagi dengan memikirkan semua masalah sekaligus. Siapkan diri dan jangan menghabiskan pagi untuk scrolling."
+  },
+  {
+   "id": "dawn-178",
+   "title": "Pray and Prepare",
+   "body": "Jangan mulai pagi dengan memikirkan semua masalah sekaligus. Atur target yang sesuai dengan waktu dan kemampuanmu."
+  },
+  {
+   "id": "dawn-179",
+   "title": "Pray and Prepare",
+   "body": "Jangan mulai pagi dengan memikirkan semua masalah sekaligus. Berdoa agar diberi kemudahan, lalu kerjakan rencanamu."
+  },
+  {
+   "id": "dawn-180",
+   "title": "Pray and Prepare",
+   "body": "Jangan mulai pagi dengan memikirkan semua masalah sekaligus. Cukup buat rencana sederhana yang benar-benar bisa dijalankan."
+  },
+  {
+   "id": "dawn-181",
+   "title": "Pray and Prepare",
+   "body": "Setelah berdoa, cek jadwal dan tanggung jawabmu hari ini. Pilih tiga tugas penting yang bisa diselesaikan hari ini."
+  },
+  {
+   "id": "dawn-182",
+   "title": "Pray and Prepare",
+   "body": "Setelah berdoa, cek jadwal dan tanggung jawabmu hari ini. Siapkan kebutuhan shooting atau kerja sebelum berangkat."
+  },
+  {
+   "id": "dawn-183",
+   "title": "Pray and Prepare",
+   "body": "Setelah berdoa, cek jadwal dan tanggung jawabmu hari ini. Cek deadline terdekat supaya nggak ada yang terlupa."
+  },
+  {
+   "id": "dawn-184",
+   "title": "Pray and Prepare",
+   "body": "Setelah berdoa, cek jadwal dan tanggung jawabmu hari ini. Pastikan ada waktu untuk salat, makan, dan istirahat."
+  },
+  {
+   "id": "dawn-185",
+   "title": "Pray and Prepare",
+   "body": "Setelah berdoa, cek jadwal dan tanggung jawabmu hari ini. Mulai dari pekerjaan yang paling penting, bukan yang paling mudah."
+  },
+  {
+   "id": "dawn-186",
+   "title": "Pray and Prepare",
+   "body": "Setelah berdoa, cek jadwal dan tanggung jawabmu hari ini. Kalau ada janji dengan klien, pastikan jadwalnya jelas."
+  },
+  {
+   "id": "dawn-187",
+   "title": "Pray and Prepare",
+   "body": "Setelah berdoa, cek jadwal dan tanggung jawabmu hari ini. Siapkan diri dan jangan menghabiskan pagi untuk scrolling."
+  },
+  {
+   "id": "dawn-188",
+   "title": "Pray and Prepare",
+   "body": "Setelah berdoa, cek jadwal dan tanggung jawabmu hari ini. Atur target yang sesuai dengan waktu dan kemampuanmu."
+  },
+  {
+   "id": "dawn-189",
+   "title": "Pray and Prepare",
+   "body": "Setelah berdoa, cek jadwal dan tanggung jawabmu hari ini. Berdoa agar diberi kemudahan, lalu kerjakan rencanamu."
+  },
+  {
+   "id": "dawn-190",
+   "title": "Pray and Prepare",
+   "body": "Setelah berdoa, cek jadwal dan tanggung jawabmu hari ini. Cukup buat rencana sederhana yang benar-benar bisa dijalankan."
+  },
+  {
+   "id": "dawn-191",
+   "title": "Pray and Prepare",
+   "body": "Kalau masih bingung mulai dari mana, gunakan waktu pagi untuk menentukan prioritas. Pilih tiga tugas penting yang bisa diselesaikan hari ini."
+  },
+  {
+   "id": "dawn-192",
+   "title": "Pray and Prepare",
+   "body": "Kalau masih bingung mulai dari mana, gunakan waktu pagi untuk menentukan prioritas. Siapkan kebutuhan shooting atau kerja sebelum berangkat."
+  },
+  {
+   "id": "dawn-193",
+   "title": "Pray and Prepare",
+   "body": "Kalau masih bingung mulai dari mana, gunakan waktu pagi untuk menentukan prioritas. Cek deadline terdekat supaya nggak ada yang terlupa."
+  },
+  {
+   "id": "dawn-194",
+   "title": "Pray and Prepare",
+   "body": "Kalau masih bingung mulai dari mana, gunakan waktu pagi untuk menentukan prioritas. Pastikan ada waktu untuk salat, makan, dan istirahat."
+  },
+  {
+   "id": "dawn-195",
+   "title": "Pray and Prepare",
+   "body": "Kalau masih bingung mulai dari mana, gunakan waktu pagi untuk menentukan prioritas. Mulai dari pekerjaan yang paling penting, bukan yang paling mudah."
+  },
+  {
+   "id": "dawn-196",
+   "title": "Pray and Prepare",
+   "body": "Kalau masih bingung mulai dari mana, gunakan waktu pagi untuk menentukan prioritas. Kalau ada janji dengan klien, pastikan jadwalnya jelas."
+  },
+  {
+   "id": "dawn-197",
+   "title": "Pray and Prepare",
+   "body": "Kalau masih bingung mulai dari mana, gunakan waktu pagi untuk menentukan prioritas. Siapkan diri dan jangan menghabiskan pagi untuk scrolling."
+  },
+  {
+   "id": "dawn-198",
+   "title": "Pray and Prepare",
+   "body": "Kalau masih bingung mulai dari mana, gunakan waktu pagi untuk menentukan prioritas. Atur target yang sesuai dengan waktu dan kemampuanmu."
+  },
+  {
+   "id": "dawn-199",
+   "title": "Pray and Prepare",
+   "body": "Kalau masih bingung mulai dari mana, gunakan waktu pagi untuk menentukan prioritas. Berdoa agar diberi kemudahan, lalu kerjakan rencanamu."
+  },
+  {
+   "id": "dawn-200",
+   "title": "Pray and Prepare",
+   "body": "Kalau masih bingung mulai dari mana, gunakan waktu pagi untuk menentukan prioritas. Cukup buat rencana sederhana yang benar-benar bisa dijalankan."
+  },
+  {
+   "id": "dawn-201",
+   "title": "Trust Allah",
+   "body": "Kalau ada urusan yang bikin khawatir sejak bangun, sampaikan dalam doa. Minta pertolongan Allah dan kerjakan yang masih bisa kamu lakukan."
+  },
+  {
+   "id": "dawn-202",
+   "title": "Trust Allah",
+   "body": "Kalau ada urusan yang bikin khawatir sejak bangun, sampaikan dalam doa. Jaga ibadahmu dan jangan terburu-buru mengambil keputusan."
+  },
+  {
+   "id": "dawn-203",
+   "title": "Trust Allah",
+   "body": "Kalau ada urusan yang bikin khawatir sejak bangun, sampaikan dalam doa. Semoga Allah memberi kemudahan dalam urusan yang sedang kamu hadapi."
+  },
+  {
+   "id": "dawn-204",
+   "title": "Trust Allah",
+   "body": "Kalau ada urusan yang bikin khawatir sejak bangun, sampaikan dalam doa. Kalau ada masalah, cari solusi setelah pikiran lebih tenang."
+  },
+  {
+   "id": "dawn-205",
+   "title": "Trust Allah",
+   "body": "Kalau ada urusan yang bikin khawatir sejak bangun, sampaikan dalam doa. Fokus pada kewajibanmu hari ini, bukan kemungkinan buruk yang belum terjadi."
+  },
+  {
+   "id": "dawn-206",
+   "title": "Trust Allah",
+   "body": "Kalau ada urusan yang bikin khawatir sejak bangun, sampaikan dalam doa. Berusaha dengan jujur, lalu serahkan hasilnya kepada Allah."
+  },
+  {
+   "id": "dawn-207",
+   "title": "Trust Allah",
+   "body": "Kalau ada urusan yang bikin khawatir sejak bangun, sampaikan dalam doa. Jangan lupa berdoa untuk kesehatan dan keselamatan orang terdekat."
+  },
+  {
+   "id": "dawn-208",
+   "title": "Trust Allah",
+   "body": "Kalau ada urusan yang bikin khawatir sejak bangun, sampaikan dalam doa. Hadapi setiap urusan sesuai waktunya."
+  },
+  {
+   "id": "dawn-209",
+   "title": "Trust Allah",
+   "body": "Kalau ada urusan yang bikin khawatir sejak bangun, sampaikan dalam doa. Kalau butuh bantuan, jangan ragu meminta saran kepada orang yang kamu percaya."
+  },
+  {
+   "id": "dawn-210",
+   "title": "Trust Allah",
+   "body": "Kalau ada urusan yang bikin khawatir sejak bangun, sampaikan dalam doa. Semoga hari ini kamu diberi kesabaran dan keputusan yang baik."
+  },
+  {
+   "id": "dawn-211",
+   "title": "Trust Allah",
+   "body": "Kamu nggak harus tahu hasil dari semua usahamu hari ini. Minta pertolongan Allah dan kerjakan yang masih bisa kamu lakukan."
+  },
+  {
+   "id": "dawn-212",
+   "title": "Trust Allah",
+   "body": "Kamu nggak harus tahu hasil dari semua usahamu hari ini. Jaga ibadahmu dan jangan terburu-buru mengambil keputusan."
+  },
+  {
+   "id": "dawn-213",
+   "title": "Trust Allah",
+   "body": "Kamu nggak harus tahu hasil dari semua usahamu hari ini. Semoga Allah memberi kemudahan dalam urusan yang sedang kamu hadapi."
+  },
+  {
+   "id": "dawn-214",
+   "title": "Trust Allah",
+   "body": "Kamu nggak harus tahu hasil dari semua usahamu hari ini. Kalau ada masalah, cari solusi setelah pikiran lebih tenang."
+  },
+  {
+   "id": "dawn-215",
+   "title": "Trust Allah",
+   "body": "Kamu nggak harus tahu hasil dari semua usahamu hari ini. Fokus pada kewajibanmu hari ini, bukan kemungkinan buruk yang belum terjadi."
+  },
+  {
+   "id": "dawn-216",
+   "title": "Trust Allah",
+   "body": "Kamu nggak harus tahu hasil dari semua usahamu hari ini. Berusaha dengan jujur, lalu serahkan hasilnya kepada Allah."
+  },
+  {
+   "id": "dawn-217",
+   "title": "Trust Allah",
+   "body": "Kamu nggak harus tahu hasil dari semua usahamu hari ini. Jangan lupa berdoa untuk kesehatan dan keselamatan orang terdekat."
+  },
+  {
+   "id": "dawn-218",
+   "title": "Trust Allah",
+   "body": "Kamu nggak harus tahu hasil dari semua usahamu hari ini. Hadapi setiap urusan sesuai waktunya."
+  },
+  {
+   "id": "dawn-219",
+   "title": "Trust Allah",
+   "body": "Kamu nggak harus tahu hasil dari semua usahamu hari ini. Kalau butuh bantuan, jangan ragu meminta saran kepada orang yang kamu percaya."
+  },
+  {
+   "id": "dawn-220",
+   "title": "Trust Allah",
+   "body": "Kamu nggak harus tahu hasil dari semua usahamu hari ini. Semoga hari ini kamu diberi kesabaran dan keputusan yang baik."
+  },
+  {
+   "id": "dawn-221",
+   "title": "Trust Allah",
+   "body": "Kalau kemarin belum dapat hasil, jangan langsung berhenti berusaha. Minta pertolongan Allah dan kerjakan yang masih bisa kamu lakukan."
+  },
+  {
+   "id": "dawn-222",
+   "title": "Trust Allah",
+   "body": "Kalau kemarin belum dapat hasil, jangan langsung berhenti berusaha. Jaga ibadahmu dan jangan terburu-buru mengambil keputusan."
+  },
+  {
+   "id": "dawn-223",
+   "title": "Trust Allah",
+   "body": "Kalau kemarin belum dapat hasil, jangan langsung berhenti berusaha. Semoga Allah memberi kemudahan dalam urusan yang sedang kamu hadapi."
+  },
+  {
+   "id": "dawn-224",
+   "title": "Trust Allah",
+   "body": "Kalau kemarin belum dapat hasil, jangan langsung berhenti berusaha. Kalau ada masalah, cari solusi setelah pikiran lebih tenang."
+  },
+  {
+   "id": "dawn-225",
+   "title": "Trust Allah",
+   "body": "Kalau kemarin belum dapat hasil, jangan langsung berhenti berusaha. Fokus pada kewajibanmu hari ini, bukan kemungkinan buruk yang belum terjadi."
+  },
+  {
+   "id": "dawn-226",
+   "title": "Trust Allah",
+   "body": "Kalau kemarin belum dapat hasil, jangan langsung berhenti berusaha. Berusaha dengan jujur, lalu serahkan hasilnya kepada Allah."
+  },
+  {
+   "id": "dawn-227",
+   "title": "Trust Allah",
+   "body": "Kalau kemarin belum dapat hasil, jangan langsung berhenti berusaha. Jangan lupa berdoa untuk kesehatan dan keselamatan orang terdekat."
+  },
+  {
+   "id": "dawn-228",
+   "title": "Trust Allah",
+   "body": "Kalau kemarin belum dapat hasil, jangan langsung berhenti berusaha. Hadapi setiap urusan sesuai waktunya."
+  },
+  {
+   "id": "dawn-229",
+   "title": "Trust Allah",
+   "body": "Kalau kemarin belum dapat hasil, jangan langsung berhenti berusaha. Kalau butuh bantuan, jangan ragu meminta saran kepada orang yang kamu percaya."
+  },
+  {
+   "id": "dawn-230",
+   "title": "Trust Allah",
+   "body": "Kalau kemarin belum dapat hasil, jangan langsung berhenti berusaha. Semoga hari ini kamu diberi kesabaran dan keputusan yang baik."
+  },
+  {
+   "id": "dawn-231",
+   "title": "Trust Allah",
+   "body": "Belum semua rencanamu akan berjalan sesuai harapan. Minta pertolongan Allah dan kerjakan yang masih bisa kamu lakukan."
+  },
+  {
+   "id": "dawn-232",
+   "title": "Trust Allah",
+   "body": "Belum semua rencanamu akan berjalan sesuai harapan. Jaga ibadahmu dan jangan terburu-buru mengambil keputusan."
+  },
+  {
+   "id": "dawn-233",
+   "title": "Trust Allah",
+   "body": "Belum semua rencanamu akan berjalan sesuai harapan. Semoga Allah memberi kemudahan dalam urusan yang sedang kamu hadapi."
+  },
+  {
+   "id": "dawn-234",
+   "title": "Trust Allah",
+   "body": "Belum semua rencanamu akan berjalan sesuai harapan. Kalau ada masalah, cari solusi setelah pikiran lebih tenang."
+  },
+  {
+   "id": "dawn-235",
+   "title": "Trust Allah",
+   "body": "Belum semua rencanamu akan berjalan sesuai harapan. Fokus pada kewajibanmu hari ini, bukan kemungkinan buruk yang belum terjadi."
+  },
+  {
+   "id": "dawn-236",
+   "title": "Trust Allah",
+   "body": "Belum semua rencanamu akan berjalan sesuai harapan. Berusaha dengan jujur, lalu serahkan hasilnya kepada Allah."
+  },
+  {
+   "id": "dawn-237",
+   "title": "Trust Allah",
+   "body": "Belum semua rencanamu akan berjalan sesuai harapan. Jangan lupa berdoa untuk kesehatan dan keselamatan orang terdekat."
+  },
+  {
+   "id": "dawn-238",
+   "title": "Trust Allah",
+   "body": "Belum semua rencanamu akan berjalan sesuai harapan. Hadapi setiap urusan sesuai waktunya."
+  },
+  {
+   "id": "dawn-239",
+   "title": "Trust Allah",
+   "body": "Belum semua rencanamu akan berjalan sesuai harapan. Kalau butuh bantuan, jangan ragu meminta saran kepada orang yang kamu percaya."
+  },
+  {
+   "id": "dawn-240",
+   "title": "Trust Allah",
+   "body": "Belum semua rencanamu akan berjalan sesuai harapan. Semoga hari ini kamu diberi kesabaran dan keputusan yang baik."
+  },
+  {
+   "id": "dawn-241",
+   "title": "Trust Allah",
+   "body": "Ada hal yang bisa kamu usahakan dan ada yang memang di luar kendalimu. Minta pertolongan Allah dan kerjakan yang masih bisa kamu lakukan."
+  },
+  {
+   "id": "dawn-242",
+   "title": "Trust Allah",
+   "body": "Ada hal yang bisa kamu usahakan dan ada yang memang di luar kendalimu. Jaga ibadahmu dan jangan terburu-buru mengambil keputusan."
+  },
+  {
+   "id": "dawn-243",
+   "title": "Trust Allah",
+   "body": "Ada hal yang bisa kamu usahakan dan ada yang memang di luar kendalimu. Semoga Allah memberi kemudahan dalam urusan yang sedang kamu hadapi."
+  },
+  {
+   "id": "dawn-244",
+   "title": "Trust Allah",
+   "body": "Ada hal yang bisa kamu usahakan dan ada yang memang di luar kendalimu. Kalau ada masalah, cari solusi setelah pikiran lebih tenang."
+  },
+  {
+   "id": "dawn-245",
+   "title": "Trust Allah",
+   "body": "Ada hal yang bisa kamu usahakan dan ada yang memang di luar kendalimu. Fokus pada kewajibanmu hari ini, bukan kemungkinan buruk yang belum terjadi."
+  },
+  {
+   "id": "dawn-246",
+   "title": "Trust Allah",
+   "body": "Ada hal yang bisa kamu usahakan dan ada yang memang di luar kendalimu. Berusaha dengan jujur, lalu serahkan hasilnya kepada Allah."
+  },
+  {
+   "id": "dawn-247",
+   "title": "Trust Allah",
+   "body": "Ada hal yang bisa kamu usahakan dan ada yang memang di luar kendalimu. Jangan lupa berdoa untuk kesehatan dan keselamatan orang terdekat."
+  },
+  {
+   "id": "dawn-248",
+   "title": "Trust Allah",
+   "body": "Ada hal yang bisa kamu usahakan dan ada yang memang di luar kendalimu. Hadapi setiap urusan sesuai waktunya."
+  },
+  {
+   "id": "dawn-249",
+   "title": "Trust Allah",
+   "body": "Ada hal yang bisa kamu usahakan dan ada yang memang di luar kendalimu. Kalau butuh bantuan, jangan ragu meminta saran kepada orang yang kamu percaya."
+  },
+  {
+   "id": "dawn-250",
+   "title": "Trust Allah",
+   "body": "Ada hal yang bisa kamu usahakan dan ada yang memang di luar kendalimu. Semoga hari ini kamu diberi kesabaran dan keputusan yang baik."
+  }
+ ],
+ "seven": [
+  {
+   "id": "seven-1",
+   "title": "Remember Your Why",
+   "body": "Masih banyak mimpi yang ingin kamu wujudkan dan seseorang yang ingin kamu bahagiakan. Kerja keras hari ini, tapi tetap jaga kesehatan dan ibadahmu."
+  },
+  {
+   "id": "seven-2",
+   "title": "Remember Your Why",
+   "body": "Masih banyak mimpi yang ingin kamu wujudkan dan seseorang yang ingin kamu bahagiakan. Selesaikan pekerjaan yang sudah kamu rencanakan pagi ini."
+  },
+  {
+   "id": "seven-3",
+   "title": "Remember Your Why",
+   "body": "Masih banyak mimpi yang ingin kamu wujudkan dan seseorang yang ingin kamu bahagiakan. Jangan menunda pekerjaan yang sebenarnya bisa kamu mulai sekarang."
+  },
+  {
+   "id": "seven-4",
+   "title": "Remember Your Why",
+   "body": "Masih banyak mimpi yang ingin kamu wujudkan dan seseorang yang ingin kamu bahagiakan. Usahakan ada progres yang bisa kamu lihat sebelum hari ini selesai."
+  },
+  {
+   "id": "seven-5",
+   "title": "Remember Your Why",
+   "body": "Masih banyak mimpi yang ingin kamu wujudkan dan seseorang yang ingin kamu bahagiakan. Kalau belum tahu caranya, belajar dan coba satu cara yang masuk akal."
+  },
+  {
+   "id": "seven-6",
+   "title": "Remember Your Why",
+   "body": "Masih banyak mimpi yang ingin kamu wujudkan dan seseorang yang ingin kamu bahagiakan. Jaga komitmen yang sudah kamu buat untuk dirimu sendiri."
+  },
+  {
+   "id": "seven-7",
+   "title": "Remember Your Why",
+   "body": "Masih banyak mimpi yang ingin kamu wujudkan dan seseorang yang ingin kamu bahagiakan. Gunakan waktu yang kamu punya untuk sesuatu yang mendekatkanmu pada tujuan."
+  },
+  {
+   "id": "seven-8",
+   "title": "Remember Your Why",
+   "body": "Masih banyak mimpi yang ingin kamu wujudkan dan seseorang yang ingin kamu bahagiakan. Nggak perlu membuktikan apa pun ke orang lain. Fokus pada tujuanmu sendiri."
+  },
+  {
+   "id": "seven-9",
+   "title": "Remember Your Why",
+   "body": "Masih banyak mimpi yang ingin kamu wujudkan dan seseorang yang ingin kamu bahagiakan. Semoga usaha hari ini membantu kamu mencapai kehidupan yang kamu inginkan."
+  },
+  {
+   "id": "seven-10",
+   "title": "Remember Your Why",
+   "body": "Masih banyak mimpi yang ingin kamu wujudkan dan seseorang yang ingin kamu bahagiakan. Jangan lupa, orang yang kamu sayangi juga membutuhkan waktu dan perhatianmu."
+  },
+  {
+   "id": "seven-11",
+   "title": "Remember Your Why",
+   "body": "Kamu ingin memperbaiki hidupmu dan membantu orang-orang yang kamu sayangi. Kerja keras hari ini, tapi tetap jaga kesehatan dan ibadahmu."
+  },
+  {
+   "id": "seven-12",
+   "title": "Remember Your Why",
+   "body": "Kamu ingin memperbaiki hidupmu dan membantu orang-orang yang kamu sayangi. Selesaikan pekerjaan yang sudah kamu rencanakan pagi ini."
+  },
+  {
+   "id": "seven-13",
+   "title": "Remember Your Why",
+   "body": "Kamu ingin memperbaiki hidupmu dan membantu orang-orang yang kamu sayangi. Jangan menunda pekerjaan yang sebenarnya bisa kamu mulai sekarang."
+  },
+  {
+   "id": "seven-14",
+   "title": "Remember Your Why",
+   "body": "Kamu ingin memperbaiki hidupmu dan membantu orang-orang yang kamu sayangi. Usahakan ada progres yang bisa kamu lihat sebelum hari ini selesai."
+  },
+  {
+   "id": "seven-15",
+   "title": "Remember Your Why",
+   "body": "Kamu ingin memperbaiki hidupmu dan membantu orang-orang yang kamu sayangi. Kalau belum tahu caranya, belajar dan coba satu cara yang masuk akal."
+  },
+  {
+   "id": "seven-16",
+   "title": "Remember Your Why",
+   "body": "Kamu ingin memperbaiki hidupmu dan membantu orang-orang yang kamu sayangi. Jaga komitmen yang sudah kamu buat untuk dirimu sendiri."
+  },
+  {
+   "id": "seven-17",
+   "title": "Remember Your Why",
+   "body": "Kamu ingin memperbaiki hidupmu dan membantu orang-orang yang kamu sayangi. Gunakan waktu yang kamu punya untuk sesuatu yang mendekatkanmu pada tujuan."
+  },
+  {
+   "id": "seven-18",
+   "title": "Remember Your Why",
+   "body": "Kamu ingin memperbaiki hidupmu dan membantu orang-orang yang kamu sayangi. Nggak perlu membuktikan apa pun ke orang lain. Fokus pada tujuanmu sendiri."
+  },
+  {
+   "id": "seven-19",
+   "title": "Remember Your Why",
+   "body": "Kamu ingin memperbaiki hidupmu dan membantu orang-orang yang kamu sayangi. Semoga usaha hari ini membantu kamu mencapai kehidupan yang kamu inginkan."
+  },
+  {
+   "id": "seven-20",
+   "title": "Remember Your Why",
+   "body": "Kamu ingin memperbaiki hidupmu dan membantu orang-orang yang kamu sayangi. Jangan lupa, orang yang kamu sayangi juga membutuhkan waktu dan perhatianmu."
+  },
+  {
+   "id": "seven-21",
+   "title": "Remember Your Why",
+   "body": "Ingat lagi alasan kamu ingin punya penghasilan yang lebih baik. Kerja keras hari ini, tapi tetap jaga kesehatan dan ibadahmu."
+  },
+  {
+   "id": "seven-22",
+   "title": "Remember Your Why",
+   "body": "Ingat lagi alasan kamu ingin punya penghasilan yang lebih baik. Selesaikan pekerjaan yang sudah kamu rencanakan pagi ini."
+  },
+  {
+   "id": "seven-23",
+   "title": "Remember Your Why",
+   "body": "Ingat lagi alasan kamu ingin punya penghasilan yang lebih baik. Jangan menunda pekerjaan yang sebenarnya bisa kamu mulai sekarang."
+  },
+  {
+   "id": "seven-24",
+   "title": "Remember Your Why",
+   "body": "Ingat lagi alasan kamu ingin punya penghasilan yang lebih baik. Usahakan ada progres yang bisa kamu lihat sebelum hari ini selesai."
+  },
+  {
+   "id": "seven-25",
+   "title": "Remember Your Why",
+   "body": "Ingat lagi alasan kamu ingin punya penghasilan yang lebih baik. Kalau belum tahu caranya, belajar dan coba satu cara yang masuk akal."
+  },
+  {
+   "id": "seven-26",
+   "title": "Remember Your Why",
+   "body": "Ingat lagi alasan kamu ingin punya penghasilan yang lebih baik. Jaga komitmen yang sudah kamu buat untuk dirimu sendiri."
+  },
+  {
+   "id": "seven-27",
+   "title": "Remember Your Why",
+   "body": "Ingat lagi alasan kamu ingin punya penghasilan yang lebih baik. Gunakan waktu yang kamu punya untuk sesuatu yang mendekatkanmu pada tujuan."
+  },
+  {
+   "id": "seven-28",
+   "title": "Remember Your Why",
+   "body": "Ingat lagi alasan kamu ingin punya penghasilan yang lebih baik. Nggak perlu membuktikan apa pun ke orang lain. Fokus pada tujuanmu sendiri."
+  },
+  {
+   "id": "seven-29",
+   "title": "Remember Your Why",
+   "body": "Ingat lagi alasan kamu ingin punya penghasilan yang lebih baik. Semoga usaha hari ini membantu kamu mencapai kehidupan yang kamu inginkan."
+  },
+  {
+   "id": "seven-30",
+   "title": "Remember Your Why",
+   "body": "Ingat lagi alasan kamu ingin punya penghasilan yang lebih baik. Jangan lupa, orang yang kamu sayangi juga membutuhkan waktu dan perhatianmu."
+  },
+  {
+   "id": "seven-31",
+   "title": "Remember Your Why",
+   "body": "Orang yang kamu sayangi juga menjadi salah satu alasan kamu ingin berhasil. Kerja keras hari ini, tapi tetap jaga kesehatan dan ibadahmu."
+  },
+  {
+   "id": "seven-32",
+   "title": "Remember Your Why",
+   "body": "Orang yang kamu sayangi juga menjadi salah satu alasan kamu ingin berhasil. Selesaikan pekerjaan yang sudah kamu rencanakan pagi ini."
+  },
+  {
+   "id": "seven-33",
+   "title": "Remember Your Why",
+   "body": "Orang yang kamu sayangi juga menjadi salah satu alasan kamu ingin berhasil. Jangan menunda pekerjaan yang sebenarnya bisa kamu mulai sekarang."
+  },
+  {
+   "id": "seven-34",
+   "title": "Remember Your Why",
+   "body": "Orang yang kamu sayangi juga menjadi salah satu alasan kamu ingin berhasil. Usahakan ada progres yang bisa kamu lihat sebelum hari ini selesai."
+  },
+  {
+   "id": "seven-35",
+   "title": "Remember Your Why",
+   "body": "Orang yang kamu sayangi juga menjadi salah satu alasan kamu ingin berhasil. Kalau belum tahu caranya, belajar dan coba satu cara yang masuk akal."
+  },
+  {
+   "id": "seven-36",
+   "title": "Remember Your Why",
+   "body": "Orang yang kamu sayangi juga menjadi salah satu alasan kamu ingin berhasil. Jaga komitmen yang sudah kamu buat untuk dirimu sendiri."
+  },
+  {
+   "id": "seven-37",
+   "title": "Remember Your Why",
+   "body": "Orang yang kamu sayangi juga menjadi salah satu alasan kamu ingin berhasil. Gunakan waktu yang kamu punya untuk sesuatu yang mendekatkanmu pada tujuan."
+  },
+  {
+   "id": "seven-38",
+   "title": "Remember Your Why",
+   "body": "Orang yang kamu sayangi juga menjadi salah satu alasan kamu ingin berhasil. Nggak perlu membuktikan apa pun ke orang lain. Fokus pada tujuanmu sendiri."
+  },
+  {
+   "id": "seven-39",
+   "title": "Remember Your Why",
+   "body": "Orang yang kamu sayangi juga menjadi salah satu alasan kamu ingin berhasil. Semoga usaha hari ini membantu kamu mencapai kehidupan yang kamu inginkan."
+  },
+  {
+   "id": "seven-40",
+   "title": "Remember Your Why",
+   "body": "Orang yang kamu sayangi juga menjadi salah satu alasan kamu ingin berhasil. Jangan lupa, orang yang kamu sayangi juga membutuhkan waktu dan perhatianmu."
+  },
+  {
+   "id": "seven-41",
+   "title": "Remember Your Why",
+   "body": "Kamu punya tujuan yang penting, bukan sekadar ingin terlihat sukses. Kerja keras hari ini, tapi tetap jaga kesehatan dan ibadahmu."
+  },
+  {
+   "id": "seven-42",
+   "title": "Remember Your Why",
+   "body": "Kamu punya tujuan yang penting, bukan sekadar ingin terlihat sukses. Selesaikan pekerjaan yang sudah kamu rencanakan pagi ini."
+  },
+  {
+   "id": "seven-43",
+   "title": "Remember Your Why",
+   "body": "Kamu punya tujuan yang penting, bukan sekadar ingin terlihat sukses. Jangan menunda pekerjaan yang sebenarnya bisa kamu mulai sekarang."
+  },
+  {
+   "id": "seven-44",
+   "title": "Remember Your Why",
+   "body": "Kamu punya tujuan yang penting, bukan sekadar ingin terlihat sukses. Usahakan ada progres yang bisa kamu lihat sebelum hari ini selesai."
+  },
+  {
+   "id": "seven-45",
+   "title": "Remember Your Why",
+   "body": "Kamu punya tujuan yang penting, bukan sekadar ingin terlihat sukses. Kalau belum tahu caranya, belajar dan coba satu cara yang masuk akal."
+  },
+  {
+   "id": "seven-46",
+   "title": "Remember Your Why",
+   "body": "Kamu punya tujuan yang penting, bukan sekadar ingin terlihat sukses. Jaga komitmen yang sudah kamu buat untuk dirimu sendiri."
+  },
+  {
+   "id": "seven-47",
+   "title": "Remember Your Why",
+   "body": "Kamu punya tujuan yang penting, bukan sekadar ingin terlihat sukses. Gunakan waktu yang kamu punya untuk sesuatu yang mendekatkanmu pada tujuan."
+  },
+  {
+   "id": "seven-48",
+   "title": "Remember Your Why",
+   "body": "Kamu punya tujuan yang penting, bukan sekadar ingin terlihat sukses. Nggak perlu membuktikan apa pun ke orang lain. Fokus pada tujuanmu sendiri."
+  },
+  {
+   "id": "seven-49",
+   "title": "Remember Your Why",
+   "body": "Kamu punya tujuan yang penting, bukan sekadar ingin terlihat sukses. Semoga usaha hari ini membantu kamu mencapai kehidupan yang kamu inginkan."
+  },
+  {
+   "id": "seven-50",
+   "title": "Remember Your Why",
+   "body": "Kamu punya tujuan yang penting, bukan sekadar ingin terlihat sukses. Jangan lupa, orang yang kamu sayangi juga membutuhkan waktu dan perhatianmu."
+  },
+  {
+   "id": "seven-51",
+   "title": "Keep Your Promise",
+   "body": "Kamu pernah berjanji pada diri sendiri untuk lebih konsisten. Hari ini, mulai dengan satu pekerjaan yang selama ini kamu tunda."
+  },
+  {
+   "id": "seven-52",
+   "title": "Keep Your Promise",
+   "body": "Kamu pernah berjanji pada diri sendiri untuk lebih konsisten. Catat apa yang ingin kamu selesaikan dan cek hasilnya nanti malam."
+  },
+  {
+   "id": "seven-53",
+   "title": "Keep Your Promise",
+   "body": "Kamu pernah berjanji pada diri sendiri untuk lebih konsisten. Kurangi waktu yang habis untuk kegiatan yang nggak penting."
+  },
+  {
+   "id": "seven-54",
+   "title": "Keep Your Promise",
+   "body": "Kamu pernah berjanji pada diri sendiri untuk lebih konsisten. Buktikan komitmenmu lewat pekerjaan yang benar-benar selesai."
+  },
+  {
+   "id": "seven-55",
+   "title": "Keep Your Promise",
+   "body": "Kamu pernah berjanji pada diri sendiri untuk lebih konsisten. Mulai tepat waktu tanpa menunggu motivasi datang."
+  },
+  {
+   "id": "seven-56",
+   "title": "Keep Your Promise",
+   "body": "Kamu pernah berjanji pada diri sendiri untuk lebih konsisten. Kalau rencanamu terlalu berat, sesuaikan dan tetap kerjakan."
+  },
+  {
+   "id": "seven-57",
+   "title": "Keep Your Promise",
+   "body": "Kamu pernah berjanji pada diri sendiri untuk lebih konsisten. Jangan batalkan seluruh rencana cuma karena satu hal meleset."
+  },
+  {
+   "id": "seven-58",
+   "title": "Keep Your Promise",
+   "body": "Kamu pernah berjanji pada diri sendiri untuk lebih konsisten. Kerjakan tugas utama sebelum sibuk dengan hal lain."
+  },
+  {
+   "id": "seven-59",
+   "title": "Keep Your Promise",
+   "body": "Kamu pernah berjanji pada diri sendiri untuk lebih konsisten. Berikan waktu yang cukup untuk belajar dan memperbaiki kualitas pekerjaan."
+  },
+  {
+   "id": "seven-60",
+   "title": "Keep Your Promise",
+   "body": "Kamu pernah berjanji pada diri sendiri untuk lebih konsisten. Jadikan konsistensi sebagai kebiasaan, bukan keputusan yang diulang setiap pagi."
+  },
+  {
+   "id": "seven-61",
+   "title": "Keep Your Promise",
+   "body": "Targetmu nggak akan tercapai kalau cuma dipikirkan setiap pagi. Hari ini, mulai dengan satu pekerjaan yang selama ini kamu tunda."
+  },
+  {
+   "id": "seven-62",
+   "title": "Keep Your Promise",
+   "body": "Targetmu nggak akan tercapai kalau cuma dipikirkan setiap pagi. Catat apa yang ingin kamu selesaikan dan cek hasilnya nanti malam."
+  },
+  {
+   "id": "seven-63",
+   "title": "Keep Your Promise",
+   "body": "Targetmu nggak akan tercapai kalau cuma dipikirkan setiap pagi. Kurangi waktu yang habis untuk kegiatan yang nggak penting."
+  },
+  {
+   "id": "seven-64",
+   "title": "Keep Your Promise",
+   "body": "Targetmu nggak akan tercapai kalau cuma dipikirkan setiap pagi. Buktikan komitmenmu lewat pekerjaan yang benar-benar selesai."
+  },
+  {
+   "id": "seven-65",
+   "title": "Keep Your Promise",
+   "body": "Targetmu nggak akan tercapai kalau cuma dipikirkan setiap pagi. Mulai tepat waktu tanpa menunggu motivasi datang."
+  },
+  {
+   "id": "seven-66",
+   "title": "Keep Your Promise",
+   "body": "Targetmu nggak akan tercapai kalau cuma dipikirkan setiap pagi. Kalau rencanamu terlalu berat, sesuaikan dan tetap kerjakan."
+  },
+  {
+   "id": "seven-67",
+   "title": "Keep Your Promise",
+   "body": "Targetmu nggak akan tercapai kalau cuma dipikirkan setiap pagi. Jangan batalkan seluruh rencana cuma karena satu hal meleset."
+  },
+  {
+   "id": "seven-68",
+   "title": "Keep Your Promise",
+   "body": "Targetmu nggak akan tercapai kalau cuma dipikirkan setiap pagi. Kerjakan tugas utama sebelum sibuk dengan hal lain."
+  },
+  {
+   "id": "seven-69",
+   "title": "Keep Your Promise",
+   "body": "Targetmu nggak akan tercapai kalau cuma dipikirkan setiap pagi. Berikan waktu yang cukup untuk belajar dan memperbaiki kualitas pekerjaan."
+  },
+  {
+   "id": "seven-70",
+   "title": "Keep Your Promise",
+   "body": "Targetmu nggak akan tercapai kalau cuma dipikirkan setiap pagi. Jadikan konsistensi sebagai kebiasaan, bukan keputusan yang diulang setiap pagi."
+  },
+  {
+   "id": "seven-71",
+   "title": "Keep Your Promise",
+   "body": "Keinginan untuk hidup lebih baik perlu disertai kebiasaan yang baik. Hari ini, mulai dengan satu pekerjaan yang selama ini kamu tunda."
+  },
+  {
+   "id": "seven-72",
+   "title": "Keep Your Promise",
+   "body": "Keinginan untuk hidup lebih baik perlu disertai kebiasaan yang baik. Catat apa yang ingin kamu selesaikan dan cek hasilnya nanti malam."
+  },
+  {
+   "id": "seven-73",
+   "title": "Keep Your Promise",
+   "body": "Keinginan untuk hidup lebih baik perlu disertai kebiasaan yang baik. Kurangi waktu yang habis untuk kegiatan yang nggak penting."
+  },
+  {
+   "id": "seven-74",
+   "title": "Keep Your Promise",
+   "body": "Keinginan untuk hidup lebih baik perlu disertai kebiasaan yang baik. Buktikan komitmenmu lewat pekerjaan yang benar-benar selesai."
+  },
+  {
+   "id": "seven-75",
+   "title": "Keep Your Promise",
+   "body": "Keinginan untuk hidup lebih baik perlu disertai kebiasaan yang baik. Mulai tepat waktu tanpa menunggu motivasi datang."
+  },
+  {
+   "id": "seven-76",
+   "title": "Keep Your Promise",
+   "body": "Keinginan untuk hidup lebih baik perlu disertai kebiasaan yang baik. Kalau rencanamu terlalu berat, sesuaikan dan tetap kerjakan."
+  },
+  {
+   "id": "seven-77",
+   "title": "Keep Your Promise",
+   "body": "Keinginan untuk hidup lebih baik perlu disertai kebiasaan yang baik. Jangan batalkan seluruh rencana cuma karena satu hal meleset."
+  },
+  {
+   "id": "seven-78",
+   "title": "Keep Your Promise",
+   "body": "Keinginan untuk hidup lebih baik perlu disertai kebiasaan yang baik. Kerjakan tugas utama sebelum sibuk dengan hal lain."
+  },
+  {
+   "id": "seven-79",
+   "title": "Keep Your Promise",
+   "body": "Keinginan untuk hidup lebih baik perlu disertai kebiasaan yang baik. Berikan waktu yang cukup untuk belajar dan memperbaiki kualitas pekerjaan."
+  },
+  {
+   "id": "seven-80",
+   "title": "Keep Your Promise",
+   "body": "Keinginan untuk hidup lebih baik perlu disertai kebiasaan yang baik. Jadikan konsistensi sebagai kebiasaan, bukan keputusan yang diulang setiap pagi."
+  },
+  {
+   "id": "seven-81",
+   "title": "Keep Your Promise",
+   "body": "Jangan buat target baru kalau target lama belum pernah benar-benar dikerjakan. Hari ini, mulai dengan satu pekerjaan yang selama ini kamu tunda."
+  },
+  {
+   "id": "seven-82",
+   "title": "Keep Your Promise",
+   "body": "Jangan buat target baru kalau target lama belum pernah benar-benar dikerjakan. Catat apa yang ingin kamu selesaikan dan cek hasilnya nanti malam."
+  },
+  {
+   "id": "seven-83",
+   "title": "Keep Your Promise",
+   "body": "Jangan buat target baru kalau target lama belum pernah benar-benar dikerjakan. Kurangi waktu yang habis untuk kegiatan yang nggak penting."
+  },
+  {
+   "id": "seven-84",
+   "title": "Keep Your Promise",
+   "body": "Jangan buat target baru kalau target lama belum pernah benar-benar dikerjakan. Buktikan komitmenmu lewat pekerjaan yang benar-benar selesai."
+  },
+  {
+   "id": "seven-85",
+   "title": "Keep Your Promise",
+   "body": "Jangan buat target baru kalau target lama belum pernah benar-benar dikerjakan. Mulai tepat waktu tanpa menunggu motivasi datang."
+  },
+  {
+   "id": "seven-86",
+   "title": "Keep Your Promise",
+   "body": "Jangan buat target baru kalau target lama belum pernah benar-benar dikerjakan. Kalau rencanamu terlalu berat, sesuaikan dan tetap kerjakan."
+  },
+  {
+   "id": "seven-87",
+   "title": "Keep Your Promise",
+   "body": "Jangan buat target baru kalau target lama belum pernah benar-benar dikerjakan. Jangan batalkan seluruh rencana cuma karena satu hal meleset."
+  },
+  {
+   "id": "seven-88",
+   "title": "Keep Your Promise",
+   "body": "Jangan buat target baru kalau target lama belum pernah benar-benar dikerjakan. Kerjakan tugas utama sebelum sibuk dengan hal lain."
+  },
+  {
+   "id": "seven-89",
+   "title": "Keep Your Promise",
+   "body": "Jangan buat target baru kalau target lama belum pernah benar-benar dikerjakan. Berikan waktu yang cukup untuk belajar dan memperbaiki kualitas pekerjaan."
+  },
+  {
+   "id": "seven-90",
+   "title": "Keep Your Promise",
+   "body": "Jangan buat target baru kalau target lama belum pernah benar-benar dikerjakan. Jadikan konsistensi sebagai kebiasaan, bukan keputusan yang diulang setiap pagi."
+  },
+  {
+   "id": "seven-91",
+   "title": "Keep Your Promise",
+   "body": "Kamu sudah tahu beberapa kebiasaan yang perlu diperbaiki. Hari ini, mulai dengan satu pekerjaan yang selama ini kamu tunda."
+  },
+  {
+   "id": "seven-92",
+   "title": "Keep Your Promise",
+   "body": "Kamu sudah tahu beberapa kebiasaan yang perlu diperbaiki. Catat apa yang ingin kamu selesaikan dan cek hasilnya nanti malam."
+  },
+  {
+   "id": "seven-93",
+   "title": "Keep Your Promise",
+   "body": "Kamu sudah tahu beberapa kebiasaan yang perlu diperbaiki. Kurangi waktu yang habis untuk kegiatan yang nggak penting."
+  },
+  {
+   "id": "seven-94",
+   "title": "Keep Your Promise",
+   "body": "Kamu sudah tahu beberapa kebiasaan yang perlu diperbaiki. Buktikan komitmenmu lewat pekerjaan yang benar-benar selesai."
+  },
+  {
+   "id": "seven-95",
+   "title": "Keep Your Promise",
+   "body": "Kamu sudah tahu beberapa kebiasaan yang perlu diperbaiki. Mulai tepat waktu tanpa menunggu motivasi datang."
+  },
+  {
+   "id": "seven-96",
+   "title": "Keep Your Promise",
+   "body": "Kamu sudah tahu beberapa kebiasaan yang perlu diperbaiki. Kalau rencanamu terlalu berat, sesuaikan dan tetap kerjakan."
+  },
+  {
+   "id": "seven-97",
+   "title": "Keep Your Promise",
+   "body": "Kamu sudah tahu beberapa kebiasaan yang perlu diperbaiki. Jangan batalkan seluruh rencana cuma karena satu hal meleset."
+  },
+  {
+   "id": "seven-98",
+   "title": "Keep Your Promise",
+   "body": "Kamu sudah tahu beberapa kebiasaan yang perlu diperbaiki. Kerjakan tugas utama sebelum sibuk dengan hal lain."
+  },
+  {
+   "id": "seven-99",
+   "title": "Keep Your Promise",
+   "body": "Kamu sudah tahu beberapa kebiasaan yang perlu diperbaiki. Berikan waktu yang cukup untuk belajar dan memperbaiki kualitas pekerjaan."
+  },
+  {
+   "id": "seven-100",
+   "title": "Keep Your Promise",
+   "body": "Kamu sudah tahu beberapa kebiasaan yang perlu diperbaiki. Jadikan konsistensi sebagai kebiasaan, bukan keputusan yang diulang setiap pagi."
+  },
+  {
+   "id": "seven-101",
+   "title": "For Your Loved Ones",
+   "body": "Kalau kamu ingin membahagiakan keluarga, usahakan juga untuk hadir dan mendengarkan mereka. Kerjakan tanggung jawabmu hari ini dengan sungguh-sungguh."
+  },
+  {
+   "id": "seven-102",
+   "title": "For Your Loved Ones",
+   "body": "Kalau kamu ingin membahagiakan keluarga, usahakan juga untuk hadir dan mendengarkan mereka. Tepati janji yang kamu buat, baik dalam pekerjaan maupun kehidupan pribadi."
+  },
+  {
+   "id": "seven-103",
+   "title": "For Your Loved Ones",
+   "body": "Kalau kamu ingin membahagiakan keluarga, usahakan juga untuk hadir dan mendengarkan mereka. Kelola waktu supaya pekerjaan dan hubunganmu sama-sama terjaga."
+  },
+  {
+   "id": "seven-104",
+   "title": "For Your Loved Ones",
+   "body": "Kalau kamu ingin membahagiakan keluarga, usahakan juga untuk hadir dan mendengarkan mereka. Doakan mereka dan lakukan hal yang bisa kamu bantu sekarang."
+  },
+  {
+   "id": "seven-105",
+   "title": "For Your Loved Ones",
+   "body": "Kalau kamu ingin membahagiakan keluarga, usahakan juga untuk hadir dan mendengarkan mereka. Usahakan penghasilan yang halal dan pengeluaran yang terencana."
+  },
+  {
+   "id": "seven-106",
+   "title": "For Your Loved Ones",
+   "body": "Kalau kamu ingin membahagiakan keluarga, usahakan juga untuk hadir dan mendengarkan mereka. Jangan abaikan kesehatan demi mengejar target finansial."
+  },
+  {
+   "id": "seven-107",
+   "title": "For Your Loved Ones",
+   "body": "Kalau kamu ingin membahagiakan keluarga, usahakan juga untuk hadir dan mendengarkan mereka. Kalau sedang sibuk, tetap sempatkan memberi kabar."
+  },
+  {
+   "id": "seven-108",
+   "title": "For Your Loved Ones",
+   "body": "Kalau kamu ingin membahagiakan keluarga, usahakan juga untuk hadir dan mendengarkan mereka. Terus tingkatkan kemampuanmu supaya bisa memberi manfaat lebih banyak."
+  },
+  {
+   "id": "seven-109",
+   "title": "For Your Loved Ones",
+   "body": "Kalau kamu ingin membahagiakan keluarga, usahakan juga untuk hadir dan mendengarkan mereka. Jangan jadikan tekanan pekerjaan alasan untuk memperlakukan mereka dengan buruk."
+  },
+  {
+   "id": "seven-110",
+   "title": "For Your Loved Ones",
+   "body": "Kalau kamu ingin membahagiakan keluarga, usahakan juga untuk hadir dan mendengarkan mereka. Semoga usaha yang kamu lakukan hari ini membawa kebaikan untuk kalian."
+  },
+  {
+   "id": "seven-111",
+   "title": "For Your Loved Ones",
+   "body": "Ada orang yang ingin kamu bantu ketika kemampuan finansialmu sudah lebih baik. Kerjakan tanggung jawabmu hari ini dengan sungguh-sungguh."
+  },
+  {
+   "id": "seven-112",
+   "title": "For Your Loved Ones",
+   "body": "Ada orang yang ingin kamu bantu ketika kemampuan finansialmu sudah lebih baik. Tepati janji yang kamu buat, baik dalam pekerjaan maupun kehidupan pribadi."
+  },
+  {
+   "id": "seven-113",
+   "title": "For Your Loved Ones",
+   "body": "Ada orang yang ingin kamu bantu ketika kemampuan finansialmu sudah lebih baik. Kelola waktu supaya pekerjaan dan hubunganmu sama-sama terjaga."
+  },
+  {
+   "id": "seven-114",
+   "title": "For Your Loved Ones",
+   "body": "Ada orang yang ingin kamu bantu ketika kemampuan finansialmu sudah lebih baik. Doakan mereka dan lakukan hal yang bisa kamu bantu sekarang."
+  },
+  {
+   "id": "seven-115",
+   "title": "For Your Loved Ones",
+   "body": "Ada orang yang ingin kamu bantu ketika kemampuan finansialmu sudah lebih baik. Usahakan penghasilan yang halal dan pengeluaran yang terencana."
+  },
+  {
+   "id": "seven-116",
+   "title": "For Your Loved Ones",
+   "body": "Ada orang yang ingin kamu bantu ketika kemampuan finansialmu sudah lebih baik. Jangan abaikan kesehatan demi mengejar target finansial."
+  },
+  {
+   "id": "seven-117",
+   "title": "For Your Loved Ones",
+   "body": "Ada orang yang ingin kamu bantu ketika kemampuan finansialmu sudah lebih baik. Kalau sedang sibuk, tetap sempatkan memberi kabar."
+  },
+  {
+   "id": "seven-118",
+   "title": "For Your Loved Ones",
+   "body": "Ada orang yang ingin kamu bantu ketika kemampuan finansialmu sudah lebih baik. Terus tingkatkan kemampuanmu supaya bisa memberi manfaat lebih banyak."
+  },
+  {
+   "id": "seven-119",
+   "title": "For Your Loved Ones",
+   "body": "Ada orang yang ingin kamu bantu ketika kemampuan finansialmu sudah lebih baik. Jangan jadikan tekanan pekerjaan alasan untuk memperlakukan mereka dengan buruk."
+  },
+  {
+   "id": "seven-120",
+   "title": "For Your Loved Ones",
+   "body": "Ada orang yang ingin kamu bantu ketika kemampuan finansialmu sudah lebih baik. Semoga usaha yang kamu lakukan hari ini membawa kebaikan untuk kalian."
+  },
+  {
+   "id": "seven-121",
+   "title": "For Your Loved Ones",
+   "body": "Kamu ingin suatu hari bisa memenuhi kebutuhan orang yang kamu sayangi. Kerjakan tanggung jawabmu hari ini dengan sungguh-sungguh."
+  },
+  {
+   "id": "seven-122",
+   "title": "For Your Loved Ones",
+   "body": "Kamu ingin suatu hari bisa memenuhi kebutuhan orang yang kamu sayangi. Tepati janji yang kamu buat, baik dalam pekerjaan maupun kehidupan pribadi."
+  },
+  {
+   "id": "seven-123",
+   "title": "For Your Loved Ones",
+   "body": "Kamu ingin suatu hari bisa memenuhi kebutuhan orang yang kamu sayangi. Kelola waktu supaya pekerjaan dan hubunganmu sama-sama terjaga."
+  },
+  {
+   "id": "seven-124",
+   "title": "For Your Loved Ones",
+   "body": "Kamu ingin suatu hari bisa memenuhi kebutuhan orang yang kamu sayangi. Doakan mereka dan lakukan hal yang bisa kamu bantu sekarang."
+  },
+  {
+   "id": "seven-125",
+   "title": "For Your Loved Ones",
+   "body": "Kamu ingin suatu hari bisa memenuhi kebutuhan orang yang kamu sayangi. Usahakan penghasilan yang halal dan pengeluaran yang terencana."
+  },
+  {
+   "id": "seven-126",
+   "title": "For Your Loved Ones",
+   "body": "Kamu ingin suatu hari bisa memenuhi kebutuhan orang yang kamu sayangi. Jangan abaikan kesehatan demi mengejar target finansial."
+  },
+  {
+   "id": "seven-127",
+   "title": "For Your Loved Ones",
+   "body": "Kamu ingin suatu hari bisa memenuhi kebutuhan orang yang kamu sayangi. Kalau sedang sibuk, tetap sempatkan memberi kabar."
+  },
+  {
+   "id": "seven-128",
+   "title": "For Your Loved Ones",
+   "body": "Kamu ingin suatu hari bisa memenuhi kebutuhan orang yang kamu sayangi. Terus tingkatkan kemampuanmu supaya bisa memberi manfaat lebih banyak."
+  },
+  {
+   "id": "seven-129",
+   "title": "For Your Loved Ones",
+   "body": "Kamu ingin suatu hari bisa memenuhi kebutuhan orang yang kamu sayangi. Jangan jadikan tekanan pekerjaan alasan untuk memperlakukan mereka dengan buruk."
+  },
+  {
+   "id": "seven-130",
+   "title": "For Your Loved Ones",
+   "body": "Kamu ingin suatu hari bisa memenuhi kebutuhan orang yang kamu sayangi. Semoga usaha yang kamu lakukan hari ini membawa kebaikan untuk kalian."
+  },
+  {
+   "id": "seven-131",
+   "title": "For Your Loved Ones",
+   "body": "Keinginan membuat orang tersayang lebih bahagia adalah alasan yang baik untuk berusaha. Kerjakan tanggung jawabmu hari ini dengan sungguh-sungguh."
+  },
+  {
+   "id": "seven-132",
+   "title": "For Your Loved Ones",
+   "body": "Keinginan membuat orang tersayang lebih bahagia adalah alasan yang baik untuk berusaha. Tepati janji yang kamu buat, baik dalam pekerjaan maupun kehidupan pribadi."
+  },
+  {
+   "id": "seven-133",
+   "title": "For Your Loved Ones",
+   "body": "Keinginan membuat orang tersayang lebih bahagia adalah alasan yang baik untuk berusaha. Kelola waktu supaya pekerjaan dan hubunganmu sama-sama terjaga."
+  },
+  {
+   "id": "seven-134",
+   "title": "For Your Loved Ones",
+   "body": "Keinginan membuat orang tersayang lebih bahagia adalah alasan yang baik untuk berusaha. Doakan mereka dan lakukan hal yang bisa kamu bantu sekarang."
+  },
+  {
+   "id": "seven-135",
+   "title": "For Your Loved Ones",
+   "body": "Keinginan membuat orang tersayang lebih bahagia adalah alasan yang baik untuk berusaha. Usahakan penghasilan yang halal dan pengeluaran yang terencana."
+  },
+  {
+   "id": "seven-136",
+   "title": "For Your Loved Ones",
+   "body": "Keinginan membuat orang tersayang lebih bahagia adalah alasan yang baik untuk berusaha. Jangan abaikan kesehatan demi mengejar target finansial."
+  },
+  {
+   "id": "seven-137",
+   "title": "For Your Loved Ones",
+   "body": "Keinginan membuat orang tersayang lebih bahagia adalah alasan yang baik untuk berusaha. Kalau sedang sibuk, tetap sempatkan memberi kabar."
+  },
+  {
+   "id": "seven-138",
+   "title": "For Your Loved Ones",
+   "body": "Keinginan membuat orang tersayang lebih bahagia adalah alasan yang baik untuk berusaha. Terus tingkatkan kemampuanmu supaya bisa memberi manfaat lebih banyak."
+  },
+  {
+   "id": "seven-139",
+   "title": "For Your Loved Ones",
+   "body": "Keinginan membuat orang tersayang lebih bahagia adalah alasan yang baik untuk berusaha. Jangan jadikan tekanan pekerjaan alasan untuk memperlakukan mereka dengan buruk."
+  },
+  {
+   "id": "seven-140",
+   "title": "For Your Loved Ones",
+   "body": "Keinginan membuat orang tersayang lebih bahagia adalah alasan yang baik untuk berusaha. Semoga usaha yang kamu lakukan hari ini membawa kebaikan untuk kalian."
+  },
+  {
+   "id": "seven-141",
+   "title": "For Your Loved Ones",
+   "body": "Kamu nggak harus menunggu sukses untuk memperlakukan orang tersayang dengan baik. Kerjakan tanggung jawabmu hari ini dengan sungguh-sungguh."
+  },
+  {
+   "id": "seven-142",
+   "title": "For Your Loved Ones",
+   "body": "Kamu nggak harus menunggu sukses untuk memperlakukan orang tersayang dengan baik. Tepati janji yang kamu buat, baik dalam pekerjaan maupun kehidupan pribadi."
+  },
+  {
+   "id": "seven-143",
+   "title": "For Your Loved Ones",
+   "body": "Kamu nggak harus menunggu sukses untuk memperlakukan orang tersayang dengan baik. Kelola waktu supaya pekerjaan dan hubunganmu sama-sama terjaga."
+  },
+  {
+   "id": "seven-144",
+   "title": "For Your Loved Ones",
+   "body": "Kamu nggak harus menunggu sukses untuk memperlakukan orang tersayang dengan baik. Doakan mereka dan lakukan hal yang bisa kamu bantu sekarang."
+  },
+  {
+   "id": "seven-145",
+   "title": "For Your Loved Ones",
+   "body": "Kamu nggak harus menunggu sukses untuk memperlakukan orang tersayang dengan baik. Usahakan penghasilan yang halal dan pengeluaran yang terencana."
+  },
+  {
+   "id": "seven-146",
+   "title": "For Your Loved Ones",
+   "body": "Kamu nggak harus menunggu sukses untuk memperlakukan orang tersayang dengan baik. Jangan abaikan kesehatan demi mengejar target finansial."
+  },
+  {
+   "id": "seven-147",
+   "title": "For Your Loved Ones",
+   "body": "Kamu nggak harus menunggu sukses untuk memperlakukan orang tersayang dengan baik. Kalau sedang sibuk, tetap sempatkan memberi kabar."
+  },
+  {
+   "id": "seven-148",
+   "title": "For Your Loved Ones",
+   "body": "Kamu nggak harus menunggu sukses untuk memperlakukan orang tersayang dengan baik. Terus tingkatkan kemampuanmu supaya bisa memberi manfaat lebih banyak."
+  },
+  {
+   "id": "seven-149",
+   "title": "For Your Loved Ones",
+   "body": "Kamu nggak harus menunggu sukses untuk memperlakukan orang tersayang dengan baik. Jangan jadikan tekanan pekerjaan alasan untuk memperlakukan mereka dengan buruk."
+  },
+  {
+   "id": "seven-150",
+   "title": "For Your Loved Ones",
+   "body": "Kamu nggak harus menunggu sukses untuk memperlakukan orang tersayang dengan baik. Semoga usaha yang kamu lakukan hari ini membawa kebaikan untuk kalian."
+  },
+  {
+   "id": "seven-151",
+   "title": "Build Your Future",
+   "body": "Kamu ingin punya lebih banyak pilihan dalam hidup beberapa tahun ke depan. Pilih satu kemampuan yang perlu kamu latih lebih serius."
+  },
+  {
+   "id": "seven-152",
+   "title": "Build Your Future",
+   "body": "Kamu ingin punya lebih banyak pilihan dalam hidup beberapa tahun ke depan. Kerjakan proyek yang bisa menambah pengalaman dan portofolio."
+  },
+  {
+   "id": "seven-153",
+   "title": "Build Your Future",
+   "body": "Kamu ingin punya lebih banyak pilihan dalam hidup beberapa tahun ke depan. Jangan malu menawarkan jasa yang memang sudah mampu kamu kerjakan."
+  },
+  {
+   "id": "seven-154",
+   "title": "Build Your Future",
+   "body": "Kamu ingin punya lebih banyak pilihan dalam hidup beberapa tahun ke depan. Catat pemasukan dan pengeluaran supaya kamu tahu kondisi keuanganmu."
+  },
+  {
+   "id": "seven-155",
+   "title": "Build Your Future",
+   "body": "Kamu ingin punya lebih banyak pilihan dalam hidup beberapa tahun ke depan. Gunakan waktu luang untuk belajar hal yang relevan dengan tujuanmu."
+  },
+  {
+   "id": "seven-156",
+   "title": "Build Your Future",
+   "body": "Kamu ingin punya lebih banyak pilihan dalam hidup beberapa tahun ke depan. Ambil keputusan berdasarkan kebutuhan, bukan karena ingin mengikuti orang lain."
+  },
+  {
+   "id": "seven-157",
+   "title": "Build Your Future",
+   "body": "Kamu ingin punya lebih banyak pilihan dalam hidup beberapa tahun ke depan. Fokus pada kualitas pekerjaan dan kepercayaan klien."
+  },
+  {
+   "id": "seven-158",
+   "title": "Build Your Future",
+   "body": "Kamu ingin punya lebih banyak pilihan dalam hidup beberapa tahun ke depan. Tentukan target yang jelas untuk hari ini, lalu evaluasi hasilnya."
+  },
+  {
+   "id": "seven-159",
+   "title": "Build Your Future",
+   "body": "Kamu ingin punya lebih banyak pilihan dalam hidup beberapa tahun ke depan. Jaga keseimbangan antara mencari penghasilan dan meningkatkan kemampuan."
+  },
+  {
+   "id": "seven-160",
+   "title": "Build Your Future",
+   "body": "Kamu ingin punya lebih banyak pilihan dalam hidup beberapa tahun ke depan. Semoga kamu bisa mencapai tujuanmu dengan cara yang baik."
+  },
+  {
+   "id": "seven-161",
+   "title": "Build Your Future",
+   "body": "Kalau ingin penghasilan meningkat, kemampuanmu juga perlu terus ditingkatkan. Pilih satu kemampuan yang perlu kamu latih lebih serius."
+  },
+  {
+   "id": "seven-162",
+   "title": "Build Your Future",
+   "body": "Kalau ingin penghasilan meningkat, kemampuanmu juga perlu terus ditingkatkan. Kerjakan proyek yang bisa menambah pengalaman dan portofolio."
+  },
+  {
+   "id": "seven-163",
+   "title": "Build Your Future",
+   "body": "Kalau ingin penghasilan meningkat, kemampuanmu juga perlu terus ditingkatkan. Jangan malu menawarkan jasa yang memang sudah mampu kamu kerjakan."
+  },
+  {
+   "id": "seven-164",
+   "title": "Build Your Future",
+   "body": "Kalau ingin penghasilan meningkat, kemampuanmu juga perlu terus ditingkatkan. Catat pemasukan dan pengeluaran supaya kamu tahu kondisi keuanganmu."
+  },
+  {
+   "id": "seven-165",
+   "title": "Build Your Future",
+   "body": "Kalau ingin penghasilan meningkat, kemampuanmu juga perlu terus ditingkatkan. Gunakan waktu luang untuk belajar hal yang relevan dengan tujuanmu."
+  },
+  {
+   "id": "seven-166",
+   "title": "Build Your Future",
+   "body": "Kalau ingin penghasilan meningkat, kemampuanmu juga perlu terus ditingkatkan. Ambil keputusan berdasarkan kebutuhan, bukan karena ingin mengikuti orang lain."
+  },
+  {
+   "id": "seven-167",
+   "title": "Build Your Future",
+   "body": "Kalau ingin penghasilan meningkat, kemampuanmu juga perlu terus ditingkatkan. Fokus pada kualitas pekerjaan dan kepercayaan klien."
+  },
+  {
+   "id": "seven-168",
+   "title": "Build Your Future",
+   "body": "Kalau ingin penghasilan meningkat, kemampuanmu juga perlu terus ditingkatkan. Tentukan target yang jelas untuk hari ini, lalu evaluasi hasilnya."
+  },
+  {
+   "id": "seven-169",
+   "title": "Build Your Future",
+   "body": "Kalau ingin penghasilan meningkat, kemampuanmu juga perlu terus ditingkatkan. Jaga keseimbangan antara mencari penghasilan dan meningkatkan kemampuan."
+  },
+  {
+   "id": "seven-170",
+   "title": "Build Your Future",
+   "body": "Kalau ingin penghasilan meningkat, kemampuanmu juga perlu terus ditingkatkan. Semoga kamu bisa mencapai tujuanmu dengan cara yang baik."
+  },
+  {
+   "id": "seven-171",
+   "title": "Build Your Future",
+   "body": "Kamu sedang belajar menjadi content creator dan membangun usaha sendiri. Pilih satu kemampuan yang perlu kamu latih lebih serius."
+  },
+  {
+   "id": "seven-172",
+   "title": "Build Your Future",
+   "body": "Kamu sedang belajar menjadi content creator dan membangun usaha sendiri. Kerjakan proyek yang bisa menambah pengalaman dan portofolio."
+  },
+  {
+   "id": "seven-173",
+   "title": "Build Your Future",
+   "body": "Kamu sedang belajar menjadi content creator dan membangun usaha sendiri. Jangan malu menawarkan jasa yang memang sudah mampu kamu kerjakan."
+  },
+  {
+   "id": "seven-174",
+   "title": "Build Your Future",
+   "body": "Kamu sedang belajar menjadi content creator dan membangun usaha sendiri. Catat pemasukan dan pengeluaran supaya kamu tahu kondisi keuanganmu."
+  },
+  {
+   "id": "seven-175",
+   "title": "Build Your Future",
+   "body": "Kamu sedang belajar menjadi content creator dan membangun usaha sendiri. Gunakan waktu luang untuk belajar hal yang relevan dengan tujuanmu."
+  },
+  {
+   "id": "seven-176",
+   "title": "Build Your Future",
+   "body": "Kamu sedang belajar menjadi content creator dan membangun usaha sendiri. Ambil keputusan berdasarkan kebutuhan, bukan karena ingin mengikuti orang lain."
+  },
+  {
+   "id": "seven-177",
+   "title": "Build Your Future",
+   "body": "Kamu sedang belajar menjadi content creator dan membangun usaha sendiri. Fokus pada kualitas pekerjaan dan kepercayaan klien."
+  },
+  {
+   "id": "seven-178",
+   "title": "Build Your Future",
+   "body": "Kamu sedang belajar menjadi content creator dan membangun usaha sendiri. Tentukan target yang jelas untuk hari ini, lalu evaluasi hasilnya."
+  },
+  {
+   "id": "seven-179",
+   "title": "Build Your Future",
+   "body": "Kamu sedang belajar menjadi content creator dan membangun usaha sendiri. Jaga keseimbangan antara mencari penghasilan dan meningkatkan kemampuan."
+  },
+  {
+   "id": "seven-180",
+   "title": "Build Your Future",
+   "body": "Kamu sedang belajar menjadi content creator dan membangun usaha sendiri. Semoga kamu bisa mencapai tujuanmu dengan cara yang baik."
+  },
+  {
+   "id": "seven-181",
+   "title": "Build Your Future",
+   "body": "Masa depan yang kamu inginkan membutuhkan keputusan yang baik mulai sekarang. Pilih satu kemampuan yang perlu kamu latih lebih serius."
+  },
+  {
+   "id": "seven-182",
+   "title": "Build Your Future",
+   "body": "Masa depan yang kamu inginkan membutuhkan keputusan yang baik mulai sekarang. Kerjakan proyek yang bisa menambah pengalaman dan portofolio."
+  },
+  {
+   "id": "seven-183",
+   "title": "Build Your Future",
+   "body": "Masa depan yang kamu inginkan membutuhkan keputusan yang baik mulai sekarang. Jangan malu menawarkan jasa yang memang sudah mampu kamu kerjakan."
+  },
+  {
+   "id": "seven-184",
+   "title": "Build Your Future",
+   "body": "Masa depan yang kamu inginkan membutuhkan keputusan yang baik mulai sekarang. Catat pemasukan dan pengeluaran supaya kamu tahu kondisi keuanganmu."
+  },
+  {
+   "id": "seven-185",
+   "title": "Build Your Future",
+   "body": "Masa depan yang kamu inginkan membutuhkan keputusan yang baik mulai sekarang. Gunakan waktu luang untuk belajar hal yang relevan dengan tujuanmu."
+  },
+  {
+   "id": "seven-186",
+   "title": "Build Your Future",
+   "body": "Masa depan yang kamu inginkan membutuhkan keputusan yang baik mulai sekarang. Ambil keputusan berdasarkan kebutuhan, bukan karena ingin mengikuti orang lain."
+  },
+  {
+   "id": "seven-187",
+   "title": "Build Your Future",
+   "body": "Masa depan yang kamu inginkan membutuhkan keputusan yang baik mulai sekarang. Fokus pada kualitas pekerjaan dan kepercayaan klien."
+  },
+  {
+   "id": "seven-188",
+   "title": "Build Your Future",
+   "body": "Masa depan yang kamu inginkan membutuhkan keputusan yang baik mulai sekarang. Tentukan target yang jelas untuk hari ini, lalu evaluasi hasilnya."
+  },
+  {
+   "id": "seven-189",
+   "title": "Build Your Future",
+   "body": "Masa depan yang kamu inginkan membutuhkan keputusan yang baik mulai sekarang. Jaga keseimbangan antara mencari penghasilan dan meningkatkan kemampuan."
+  },
+  {
+   "id": "seven-190",
+   "title": "Build Your Future",
+   "body": "Masa depan yang kamu inginkan membutuhkan keputusan yang baik mulai sekarang. Semoga kamu bisa mencapai tujuanmu dengan cara yang baik."
+  },
+  {
+   "id": "seven-191",
+   "title": "Build Your Future",
+   "body": "Usia dan waktu yang kamu punya hari ini bisa digunakan untuk belajar dan bekerja. Pilih satu kemampuan yang perlu kamu latih lebih serius."
+  },
+  {
+   "id": "seven-192",
+   "title": "Build Your Future",
+   "body": "Usia dan waktu yang kamu punya hari ini bisa digunakan untuk belajar dan bekerja. Kerjakan proyek yang bisa menambah pengalaman dan portofolio."
+  },
+  {
+   "id": "seven-193",
+   "title": "Build Your Future",
+   "body": "Usia dan waktu yang kamu punya hari ini bisa digunakan untuk belajar dan bekerja. Jangan malu menawarkan jasa yang memang sudah mampu kamu kerjakan."
+  },
+  {
+   "id": "seven-194",
+   "title": "Build Your Future",
+   "body": "Usia dan waktu yang kamu punya hari ini bisa digunakan untuk belajar dan bekerja. Catat pemasukan dan pengeluaran supaya kamu tahu kondisi keuanganmu."
+  },
+  {
+   "id": "seven-195",
+   "title": "Build Your Future",
+   "body": "Usia dan waktu yang kamu punya hari ini bisa digunakan untuk belajar dan bekerja. Gunakan waktu luang untuk belajar hal yang relevan dengan tujuanmu."
+  },
+  {
+   "id": "seven-196",
+   "title": "Build Your Future",
+   "body": "Usia dan waktu yang kamu punya hari ini bisa digunakan untuk belajar dan bekerja. Ambil keputusan berdasarkan kebutuhan, bukan karena ingin mengikuti orang lain."
+  },
+  {
+   "id": "seven-197",
+   "title": "Build Your Future",
+   "body": "Usia dan waktu yang kamu punya hari ini bisa digunakan untuk belajar dan bekerja. Fokus pada kualitas pekerjaan dan kepercayaan klien."
+  },
+  {
+   "id": "seven-198",
+   "title": "Build Your Future",
+   "body": "Usia dan waktu yang kamu punya hari ini bisa digunakan untuk belajar dan bekerja. Tentukan target yang jelas untuk hari ini, lalu evaluasi hasilnya."
+  },
+  {
+   "id": "seven-199",
+   "title": "Build Your Future",
+   "body": "Usia dan waktu yang kamu punya hari ini bisa digunakan untuk belajar dan bekerja. Jaga keseimbangan antara mencari penghasilan dan meningkatkan kemampuan."
+  },
+  {
+   "id": "seven-200",
+   "title": "Build Your Future",
+   "body": "Usia dan waktu yang kamu punya hari ini bisa digunakan untuk belajar dan bekerja. Semoga kamu bisa mencapai tujuanmu dengan cara yang baik."
+  },
+  {
+   "id": "seven-201",
+   "title": "Keep Trying",
+   "body": "Kalau kemarin belum berhasil, bukan berarti hari ini juga akan gagal. Evaluasi apa yang kurang, lalu coba lagi dengan pendekatan berbeda."
+  },
+  {
+   "id": "seven-202",
+   "title": "Keep Trying",
+   "body": "Kalau kemarin belum berhasil, bukan berarti hari ini juga akan gagal. Kalau ada masukan dari klien, gunakan untuk memperbaiki pekerjaan."
+  },
+  {
+   "id": "seven-203",
+   "title": "Keep Trying",
+   "body": "Kalau kemarin belum berhasil, bukan berarti hari ini juga akan gagal. Mulai pagi ini dengan target yang realistis dan terukur."
+  },
+  {
+   "id": "seven-204",
+   "title": "Keep Trying",
+   "body": "Kalau kemarin belum berhasil, bukan berarti hari ini juga akan gagal. Jangan terus memikirkan kesalahan yang sudah bisa kamu perbaiki."
+  },
+  {
+   "id": "seven-205",
+   "title": "Keep Trying",
+   "body": "Kalau kemarin belum berhasil, bukan berarti hari ini juga akan gagal. Mintalah saran kalau ada hal yang belum kamu pahami."
+  },
+  {
+   "id": "seven-206",
+   "title": "Keep Trying",
+   "body": "Kalau kemarin belum berhasil, bukan berarti hari ini juga akan gagal. Gunakan pengalaman sebelumnya untuk menentukan tindakan hari ini."
+  },
+  {
+   "id": "seven-207",
+   "title": "Keep Trying",
+   "body": "Kalau kemarin belum berhasil, bukan berarti hari ini juga akan gagal. Jangan bandingkan prosesmu dengan hasil akhir orang lain."
+  },
+  {
+   "id": "seven-208",
+   "title": "Keep Trying",
+   "body": "Kalau kemarin belum berhasil, bukan berarti hari ini juga akan gagal. Kalau capek, istirahat secukupnya lalu lanjut sesuai kemampuan."
+  },
+  {
+   "id": "seven-209",
+   "title": "Keep Trying",
+   "body": "Kalau kemarin belum berhasil, bukan berarti hari ini juga akan gagal. Selama masih bisa mencoba, jangan abaikan kesempatan yang ada."
+  },
+  {
+   "id": "seven-210",
+   "title": "Keep Trying",
+   "body": "Kalau kemarin belum berhasil, bukan berarti hari ini juga akan gagal. Semoga Allah memudahkan usahamu dan memberi hasil yang baik."
+  },
+  {
+   "id": "seven-211",
+   "title": "Keep Trying",
+   "body": "Jangan berhenti hanya karena belum mendapatkan respons yang kamu harapkan. Evaluasi apa yang kurang, lalu coba lagi dengan pendekatan berbeda."
+  },
+  {
+   "id": "seven-212",
+   "title": "Keep Trying",
+   "body": "Jangan berhenti hanya karena belum mendapatkan respons yang kamu harapkan. Kalau ada masukan dari klien, gunakan untuk memperbaiki pekerjaan."
+  },
+  {
+   "id": "seven-213",
+   "title": "Keep Trying",
+   "body": "Jangan berhenti hanya karena belum mendapatkan respons yang kamu harapkan. Mulai pagi ini dengan target yang realistis dan terukur."
+  },
+  {
+   "id": "seven-214",
+   "title": "Keep Trying",
+   "body": "Jangan berhenti hanya karena belum mendapatkan respons yang kamu harapkan. Jangan terus memikirkan kesalahan yang sudah bisa kamu perbaiki."
+  },
+  {
+   "id": "seven-215",
+   "title": "Keep Trying",
+   "body": "Jangan berhenti hanya karena belum mendapatkan respons yang kamu harapkan. Mintalah saran kalau ada hal yang belum kamu pahami."
+  },
+  {
+   "id": "seven-216",
+   "title": "Keep Trying",
+   "body": "Jangan berhenti hanya karena belum mendapatkan respons yang kamu harapkan. Gunakan pengalaman sebelumnya untuk menentukan tindakan hari ini."
+  },
+  {
+   "id": "seven-217",
+   "title": "Keep Trying",
+   "body": "Jangan berhenti hanya karena belum mendapatkan respons yang kamu harapkan. Jangan bandingkan prosesmu dengan hasil akhir orang lain."
+  },
+  {
+   "id": "seven-218",
+   "title": "Keep Trying",
+   "body": "Jangan berhenti hanya karena belum mendapatkan respons yang kamu harapkan. Kalau capek, istirahat secukupnya lalu lanjut sesuai kemampuan."
+  },
+  {
+   "id": "seven-219",
+   "title": "Keep Trying",
+   "body": "Jangan berhenti hanya karena belum mendapatkan respons yang kamu harapkan. Selama masih bisa mencoba, jangan abaikan kesempatan yang ada."
+  },
+  {
+   "id": "seven-220",
+   "title": "Keep Trying",
+   "body": "Jangan berhenti hanya karena belum mendapatkan respons yang kamu harapkan. Semoga Allah memudahkan usahamu dan memberi hasil yang baik."
+  },
+  {
+   "id": "seven-221",
+   "title": "Keep Trying",
+   "body": "Kalau masih ada kesempatan untuk memperbaiki cara kerja, manfaatkan. Evaluasi apa yang kurang, lalu coba lagi dengan pendekatan berbeda."
+  },
+  {
+   "id": "seven-222",
+   "title": "Keep Trying",
+   "body": "Kalau masih ada kesempatan untuk memperbaiki cara kerja, manfaatkan. Kalau ada masukan dari klien, gunakan untuk memperbaiki pekerjaan."
+  },
+  {
+   "id": "seven-223",
+   "title": "Keep Trying",
+   "body": "Kalau masih ada kesempatan untuk memperbaiki cara kerja, manfaatkan. Mulai pagi ini dengan target yang realistis dan terukur."
+  },
+  {
+   "id": "seven-224",
+   "title": "Keep Trying",
+   "body": "Kalau masih ada kesempatan untuk memperbaiki cara kerja, manfaatkan. Jangan terus memikirkan kesalahan yang sudah bisa kamu perbaiki."
+  },
+  {
+   "id": "seven-225",
+   "title": "Keep Trying",
+   "body": "Kalau masih ada kesempatan untuk memperbaiki cara kerja, manfaatkan. Mintalah saran kalau ada hal yang belum kamu pahami."
+  },
+  {
+   "id": "seven-226",
+   "title": "Keep Trying",
+   "body": "Kalau masih ada kesempatan untuk memperbaiki cara kerja, manfaatkan. Gunakan pengalaman sebelumnya untuk menentukan tindakan hari ini."
+  },
+  {
+   "id": "seven-227",
+   "title": "Keep Trying",
+   "body": "Kalau masih ada kesempatan untuk memperbaiki cara kerja, manfaatkan. Jangan bandingkan prosesmu dengan hasil akhir orang lain."
+  },
+  {
+   "id": "seven-228",
+   "title": "Keep Trying",
+   "body": "Kalau masih ada kesempatan untuk memperbaiki cara kerja, manfaatkan. Kalau capek, istirahat secukupnya lalu lanjut sesuai kemampuan."
+  },
+  {
+   "id": "seven-229",
+   "title": "Keep Trying",
+   "body": "Kalau masih ada kesempatan untuk memperbaiki cara kerja, manfaatkan. Selama masih bisa mencoba, jangan abaikan kesempatan yang ada."
+  },
+  {
+   "id": "seven-230",
+   "title": "Keep Trying",
+   "body": "Kalau masih ada kesempatan untuk memperbaiki cara kerja, manfaatkan. Semoga Allah memudahkan usahamu dan memberi hasil yang baik."
+  },
+  {
+   "id": "seven-231",
+   "title": "Keep Trying",
+   "body": "Nggak semua pekerjaan langsung menghasilkan uang atau perhatian. Evaluasi apa yang kurang, lalu coba lagi dengan pendekatan berbeda."
+  },
+  {
+   "id": "seven-232",
+   "title": "Keep Trying",
+   "body": "Nggak semua pekerjaan langsung menghasilkan uang atau perhatian. Kalau ada masukan dari klien, gunakan untuk memperbaiki pekerjaan."
+  },
+  {
+   "id": "seven-233",
+   "title": "Keep Trying",
+   "body": "Nggak semua pekerjaan langsung menghasilkan uang atau perhatian. Mulai pagi ini dengan target yang realistis dan terukur."
+  },
+  {
+   "id": "seven-234",
+   "title": "Keep Trying",
+   "body": "Nggak semua pekerjaan langsung menghasilkan uang atau perhatian. Jangan terus memikirkan kesalahan yang sudah bisa kamu perbaiki."
+  },
+  {
+   "id": "seven-235",
+   "title": "Keep Trying",
+   "body": "Nggak semua pekerjaan langsung menghasilkan uang atau perhatian. Mintalah saran kalau ada hal yang belum kamu pahami."
+  },
+  {
+   "id": "seven-236",
+   "title": "Keep Trying",
+   "body": "Nggak semua pekerjaan langsung menghasilkan uang atau perhatian. Gunakan pengalaman sebelumnya untuk menentukan tindakan hari ini."
+  },
+  {
+   "id": "seven-237",
+   "title": "Keep Trying",
+   "body": "Nggak semua pekerjaan langsung menghasilkan uang atau perhatian. Jangan bandingkan prosesmu dengan hasil akhir orang lain."
+  },
+  {
+   "id": "seven-238",
+   "title": "Keep Trying",
+   "body": "Nggak semua pekerjaan langsung menghasilkan uang atau perhatian. Kalau capek, istirahat secukupnya lalu lanjut sesuai kemampuan."
+  },
+  {
+   "id": "seven-239",
+   "title": "Keep Trying",
+   "body": "Nggak semua pekerjaan langsung menghasilkan uang atau perhatian. Selama masih bisa mencoba, jangan abaikan kesempatan yang ada."
+  },
+  {
+   "id": "seven-240",
+   "title": "Keep Trying",
+   "body": "Nggak semua pekerjaan langsung menghasilkan uang atau perhatian. Semoga Allah memudahkan usahamu dan memberi hasil yang baik."
+  },
+  {
+   "id": "seven-241",
+   "title": "Keep Trying",
+   "body": "Kalau kamu merasa tertinggal, fokus dulu pada hal yang bisa diperbaiki. Evaluasi apa yang kurang, lalu coba lagi dengan pendekatan berbeda."
+  },
+  {
+   "id": "seven-242",
+   "title": "Keep Trying",
+   "body": "Kalau kamu merasa tertinggal, fokus dulu pada hal yang bisa diperbaiki. Kalau ada masukan dari klien, gunakan untuk memperbaiki pekerjaan."
+  },
+  {
+   "id": "seven-243",
+   "title": "Keep Trying",
+   "body": "Kalau kamu merasa tertinggal, fokus dulu pada hal yang bisa diperbaiki. Mulai pagi ini dengan target yang realistis dan terukur."
+  },
+  {
+   "id": "seven-244",
+   "title": "Keep Trying",
+   "body": "Kalau kamu merasa tertinggal, fokus dulu pada hal yang bisa diperbaiki. Jangan terus memikirkan kesalahan yang sudah bisa kamu perbaiki."
+  },
+  {
+   "id": "seven-245",
+   "title": "Keep Trying",
+   "body": "Kalau kamu merasa tertinggal, fokus dulu pada hal yang bisa diperbaiki. Mintalah saran kalau ada hal yang belum kamu pahami."
+  },
+  {
+   "id": "seven-246",
+   "title": "Keep Trying",
+   "body": "Kalau kamu merasa tertinggal, fokus dulu pada hal yang bisa diperbaiki. Gunakan pengalaman sebelumnya untuk menentukan tindakan hari ini."
+  },
+  {
+   "id": "seven-247",
+   "title": "Keep Trying",
+   "body": "Kalau kamu merasa tertinggal, fokus dulu pada hal yang bisa diperbaiki. Jangan bandingkan prosesmu dengan hasil akhir orang lain."
+  },
+  {
+   "id": "seven-248",
+   "title": "Keep Trying",
+   "body": "Kalau kamu merasa tertinggal, fokus dulu pada hal yang bisa diperbaiki. Kalau capek, istirahat secukupnya lalu lanjut sesuai kemampuan."
+  },
+  {
+   "id": "seven-249",
+   "title": "Keep Trying",
+   "body": "Kalau kamu merasa tertinggal, fokus dulu pada hal yang bisa diperbaiki. Selama masih bisa mencoba, jangan abaikan kesempatan yang ada."
+  },
+  {
+   "id": "seven-250",
+   "title": "Keep Trying",
+   "body": "Kalau kamu merasa tertinggal, fokus dulu pada hal yang bisa diperbaiki. Semoga Allah memudahkan usahamu dan memberi hasil yang baik."
+  }
+ ],
+ "morning": [
+  {
+   "id": "morning-1",
+   "title": "Stay Focused",
+   "body": "Udah mulai kerja atau masih buka aplikasi yang nggak perlu? Matikan notifikasi yang nggak mendesak selama 30 menit."
+  },
+  {
+   "id": "morning-2",
+   "title": "Stay Focused",
+   "body": "Udah mulai kerja atau masih buka aplikasi yang nggak perlu? Pilih satu tugas dan kerjakan tanpa membuka media sosial."
+  },
+  {
+   "id": "morning-3",
+   "title": "Stay Focused",
+   "body": "Udah mulai kerja atau masih buka aplikasi yang nggak perlu? Taruh HP sebentar kalau pekerjaanmu nggak memerlukannya."
+  },
+  {
+   "id": "morning-4",
+   "title": "Stay Focused",
+   "body": "Udah mulai kerja atau masih buka aplikasi yang nggak perlu? Gunakan timer 25 menit, lalu istirahat 5 menit."
+  },
+  {
+   "id": "morning-5",
+   "title": "Stay Focused",
+   "body": "Udah mulai kerja atau masih buka aplikasi yang nggak perlu? Cek pesan setelah tugas utama selesai."
+  },
+  {
+   "id": "morning-6",
+   "title": "Stay Focused",
+   "body": "Udah mulai kerja atau masih buka aplikasi yang nggak perlu? Tutup tab yang nggak ada hubungannya dengan pekerjaan."
+  },
+  {
+   "id": "morning-7",
+   "title": "Stay Focused",
+   "body": "Udah mulai kerja atau masih buka aplikasi yang nggak perlu? Catat gangguan yang paling sering bikin kamu kehilangan fokus."
+  },
+  {
+   "id": "morning-8",
+   "title": "Stay Focused",
+   "body": "Udah mulai kerja atau masih buka aplikasi yang nggak perlu? Selesaikan satu bagian sebelum mengambil tugas baru."
+  },
+  {
+   "id": "morning-9",
+   "title": "Stay Focused",
+   "body": "Udah mulai kerja atau masih buka aplikasi yang nggak perlu? Jangan buka aplikasi hiburan sampai target pagi ini selesai."
+  },
+  {
+   "id": "morning-10",
+   "title": "Stay Focused",
+   "body": "Udah mulai kerja atau masih buka aplikasi yang nggak perlu? Evaluasi hasil pekerjaanmu setelah satu sesi fokus."
+  },
+  {
+   "id": "morning-11",
+   "title": "Stay Focused",
+   "body": "Berapa lama waktu yang udah habis buat scrolling pagi ini? Matikan notifikasi yang nggak mendesak selama 30 menit."
+  },
+  {
+   "id": "morning-12",
+   "title": "Stay Focused",
+   "body": "Berapa lama waktu yang udah habis buat scrolling pagi ini? Pilih satu tugas dan kerjakan tanpa membuka media sosial."
+  },
+  {
+   "id": "morning-13",
+   "title": "Stay Focused",
+   "body": "Berapa lama waktu yang udah habis buat scrolling pagi ini? Taruh HP sebentar kalau pekerjaanmu nggak memerlukannya."
+  },
+  {
+   "id": "morning-14",
+   "title": "Stay Focused",
+   "body": "Berapa lama waktu yang udah habis buat scrolling pagi ini? Gunakan timer 25 menit, lalu istirahat 5 menit."
+  },
+  {
+   "id": "morning-15",
+   "title": "Stay Focused",
+   "body": "Berapa lama waktu yang udah habis buat scrolling pagi ini? Cek pesan setelah tugas utama selesai."
+  },
+  {
+   "id": "morning-16",
+   "title": "Stay Focused",
+   "body": "Berapa lama waktu yang udah habis buat scrolling pagi ini? Tutup tab yang nggak ada hubungannya dengan pekerjaan."
+  },
+  {
+   "id": "morning-17",
+   "title": "Stay Focused",
+   "body": "Berapa lama waktu yang udah habis buat scrolling pagi ini? Catat gangguan yang paling sering bikin kamu kehilangan fokus."
+  },
+  {
+   "id": "morning-18",
+   "title": "Stay Focused",
+   "body": "Berapa lama waktu yang udah habis buat scrolling pagi ini? Selesaikan satu bagian sebelum mengambil tugas baru."
+  },
+  {
+   "id": "morning-19",
+   "title": "Stay Focused",
+   "body": "Berapa lama waktu yang udah habis buat scrolling pagi ini? Jangan buka aplikasi hiburan sampai target pagi ini selesai."
+  },
+  {
+   "id": "morning-20",
+   "title": "Stay Focused",
+   "body": "Berapa lama waktu yang udah habis buat scrolling pagi ini? Evaluasi hasil pekerjaanmu setelah satu sesi fokus."
+  },
+  {
+   "id": "morning-21",
+   "title": "Stay Focused",
+   "body": "Kalau perhatianmu sering teralihkan, coba atur lingkungan kerja. Matikan notifikasi yang nggak mendesak selama 30 menit."
+  },
+  {
+   "id": "morning-22",
+   "title": "Stay Focused",
+   "body": "Kalau perhatianmu sering teralihkan, coba atur lingkungan kerja. Pilih satu tugas dan kerjakan tanpa membuka media sosial."
+  },
+  {
+   "id": "morning-23",
+   "title": "Stay Focused",
+   "body": "Kalau perhatianmu sering teralihkan, coba atur lingkungan kerja. Taruh HP sebentar kalau pekerjaanmu nggak memerlukannya."
+  },
+  {
+   "id": "morning-24",
+   "title": "Stay Focused",
+   "body": "Kalau perhatianmu sering teralihkan, coba atur lingkungan kerja. Gunakan timer 25 menit, lalu istirahat 5 menit."
+  },
+  {
+   "id": "morning-25",
+   "title": "Stay Focused",
+   "body": "Kalau perhatianmu sering teralihkan, coba atur lingkungan kerja. Cek pesan setelah tugas utama selesai."
+  },
+  {
+   "id": "morning-26",
+   "title": "Stay Focused",
+   "body": "Kalau perhatianmu sering teralihkan, coba atur lingkungan kerja. Tutup tab yang nggak ada hubungannya dengan pekerjaan."
+  },
+  {
+   "id": "morning-27",
+   "title": "Stay Focused",
+   "body": "Kalau perhatianmu sering teralihkan, coba atur lingkungan kerja. Catat gangguan yang paling sering bikin kamu kehilangan fokus."
+  },
+  {
+   "id": "morning-28",
+   "title": "Stay Focused",
+   "body": "Kalau perhatianmu sering teralihkan, coba atur lingkungan kerja. Selesaikan satu bagian sebelum mengambil tugas baru."
+  },
+  {
+   "id": "morning-29",
+   "title": "Stay Focused",
+   "body": "Kalau perhatianmu sering teralihkan, coba atur lingkungan kerja. Jangan buka aplikasi hiburan sampai target pagi ini selesai."
+  },
+  {
+   "id": "morning-30",
+   "title": "Stay Focused",
+   "body": "Kalau perhatianmu sering teralihkan, coba atur lingkungan kerja. Evaluasi hasil pekerjaanmu setelah satu sesi fokus."
+  },
+  {
+   "id": "morning-31",
+   "title": "Stay Focused",
+   "body": "Jangan pindah tugas terus kalau tugas sebelumnya belum selesai. Matikan notifikasi yang nggak mendesak selama 30 menit."
+  },
+  {
+   "id": "morning-32",
+   "title": "Stay Focused",
+   "body": "Jangan pindah tugas terus kalau tugas sebelumnya belum selesai. Pilih satu tugas dan kerjakan tanpa membuka media sosial."
+  },
+  {
+   "id": "morning-33",
+   "title": "Stay Focused",
+   "body": "Jangan pindah tugas terus kalau tugas sebelumnya belum selesai. Taruh HP sebentar kalau pekerjaanmu nggak memerlukannya."
+  },
+  {
+   "id": "morning-34",
+   "title": "Stay Focused",
+   "body": "Jangan pindah tugas terus kalau tugas sebelumnya belum selesai. Gunakan timer 25 menit, lalu istirahat 5 menit."
+  },
+  {
+   "id": "morning-35",
+   "title": "Stay Focused",
+   "body": "Jangan pindah tugas terus kalau tugas sebelumnya belum selesai. Cek pesan setelah tugas utama selesai."
+  },
+  {
+   "id": "morning-36",
+   "title": "Stay Focused",
+   "body": "Jangan pindah tugas terus kalau tugas sebelumnya belum selesai. Tutup tab yang nggak ada hubungannya dengan pekerjaan."
+  },
+  {
+   "id": "morning-37",
+   "title": "Stay Focused",
+   "body": "Jangan pindah tugas terus kalau tugas sebelumnya belum selesai. Catat gangguan yang paling sering bikin kamu kehilangan fokus."
+  },
+  {
+   "id": "morning-38",
+   "title": "Stay Focused",
+   "body": "Jangan pindah tugas terus kalau tugas sebelumnya belum selesai. Selesaikan satu bagian sebelum mengambil tugas baru."
+  },
+  {
+   "id": "morning-39",
+   "title": "Stay Focused",
+   "body": "Jangan pindah tugas terus kalau tugas sebelumnya belum selesai. Jangan buka aplikasi hiburan sampai target pagi ini selesai."
+  },
+  {
+   "id": "morning-40",
+   "title": "Stay Focused",
+   "body": "Jangan pindah tugas terus kalau tugas sebelumnya belum selesai. Evaluasi hasil pekerjaanmu setelah satu sesi fokus."
+  },
+  {
+   "id": "morning-41",
+   "title": "Stay Focused",
+   "body": "Pagi ini, cek apakah kamu sedang mengerjakan hal yang benar-benar penting. Matikan notifikasi yang nggak mendesak selama 30 menit."
+  },
+  {
+   "id": "morning-42",
+   "title": "Stay Focused",
+   "body": "Pagi ini, cek apakah kamu sedang mengerjakan hal yang benar-benar penting. Pilih satu tugas dan kerjakan tanpa membuka media sosial."
+  },
+  {
+   "id": "morning-43",
+   "title": "Stay Focused",
+   "body": "Pagi ini, cek apakah kamu sedang mengerjakan hal yang benar-benar penting. Taruh HP sebentar kalau pekerjaanmu nggak memerlukannya."
+  },
+  {
+   "id": "morning-44",
+   "title": "Stay Focused",
+   "body": "Pagi ini, cek apakah kamu sedang mengerjakan hal yang benar-benar penting. Gunakan timer 25 menit, lalu istirahat 5 menit."
+  },
+  {
+   "id": "morning-45",
+   "title": "Stay Focused",
+   "body": "Pagi ini, cek apakah kamu sedang mengerjakan hal yang benar-benar penting. Cek pesan setelah tugas utama selesai."
+  },
+  {
+   "id": "morning-46",
+   "title": "Stay Focused",
+   "body": "Pagi ini, cek apakah kamu sedang mengerjakan hal yang benar-benar penting. Tutup tab yang nggak ada hubungannya dengan pekerjaan."
+  },
+  {
+   "id": "morning-47",
+   "title": "Stay Focused",
+   "body": "Pagi ini, cek apakah kamu sedang mengerjakan hal yang benar-benar penting. Catat gangguan yang paling sering bikin kamu kehilangan fokus."
+  },
+  {
+   "id": "morning-48",
+   "title": "Stay Focused",
+   "body": "Pagi ini, cek apakah kamu sedang mengerjakan hal yang benar-benar penting. Selesaikan satu bagian sebelum mengambil tugas baru."
+  },
+  {
+   "id": "morning-49",
+   "title": "Stay Focused",
+   "body": "Pagi ini, cek apakah kamu sedang mengerjakan hal yang benar-benar penting. Jangan buka aplikasi hiburan sampai target pagi ini selesai."
+  },
+  {
+   "id": "morning-50",
+   "title": "Stay Focused",
+   "body": "Pagi ini, cek apakah kamu sedang mengerjakan hal yang benar-benar penting. Evaluasi hasil pekerjaanmu setelah satu sesi fokus."
+  },
+  {
+   "id": "morning-51",
+   "title": "Start Now",
+   "body": "Ada tugas yang masih kamu tunda sampai sekarang? Kerjakan selama sepuluh menit tanpa menuntut hasil sempurna."
+  },
+  {
+   "id": "morning-52",
+   "title": "Start Now",
+   "body": "Ada tugas yang masih kamu tunda sampai sekarang? Tentukan apa yang perlu selesai dalam 30 menit ke depan."
+  },
+  {
+   "id": "morning-53",
+   "title": "Start Now",
+   "body": "Ada tugas yang masih kamu tunda sampai sekarang? Siapkan file dan alat yang dibutuhkan, lalu langsung mulai."
+  },
+  {
+   "id": "morning-54",
+   "title": "Start Now",
+   "body": "Ada tugas yang masih kamu tunda sampai sekarang? Kalau mentok, tulis pertanyaan spesifik yang perlu dijawab."
+  },
+  {
+   "id": "morning-55",
+   "title": "Start Now",
+   "body": "Ada tugas yang masih kamu tunda sampai sekarang? Buat versi awal sebelum menghabiskan waktu untuk merapikannya."
+  },
+  {
+   "id": "morning-56",
+   "title": "Start Now",
+   "body": "Ada tugas yang masih kamu tunda sampai sekarang? Pilih langkah yang bisa dilakukan tanpa menunggu orang lain."
+  },
+  {
+   "id": "morning-57",
+   "title": "Start Now",
+   "body": "Ada tugas yang masih kamu tunda sampai sekarang? Kalau selesai satu bagian, lanjutkan ke bagian berikutnya."
+  },
+  {
+   "id": "morning-58",
+   "title": "Start Now",
+   "body": "Ada tugas yang masih kamu tunda sampai sekarang? Catat progresnya supaya kamu tahu apa yang sudah dikerjakan."
+  },
+  {
+   "id": "morning-59",
+   "title": "Start Now",
+   "body": "Ada tugas yang masih kamu tunda sampai sekarang? Jangan ubah seluruh rencana hanya karena belum tahu satu detail."
+  },
+  {
+   "id": "morning-60",
+   "title": "Start Now",
+   "body": "Ada tugas yang masih kamu tunda sampai sekarang? Gunakan waktu sebelum makan siang untuk membuat progres nyata."
+  },
+  {
+   "id": "morning-61",
+   "title": "Start Now",
+   "body": "Kalau masih nunggu mood, coba mulai dari bagian yang mudah. Kerjakan selama sepuluh menit tanpa menuntut hasil sempurna."
+  },
+  {
+   "id": "morning-62",
+   "title": "Start Now",
+   "body": "Kalau masih nunggu mood, coba mulai dari bagian yang mudah. Tentukan apa yang perlu selesai dalam 30 menit ke depan."
+  },
+  {
+   "id": "morning-63",
+   "title": "Start Now",
+   "body": "Kalau masih nunggu mood, coba mulai dari bagian yang mudah. Siapkan file dan alat yang dibutuhkan, lalu langsung mulai."
+  },
+  {
+   "id": "morning-64",
+   "title": "Start Now",
+   "body": "Kalau masih nunggu mood, coba mulai dari bagian yang mudah. Kalau mentok, tulis pertanyaan spesifik yang perlu dijawab."
+  },
+  {
+   "id": "morning-65",
+   "title": "Start Now",
+   "body": "Kalau masih nunggu mood, coba mulai dari bagian yang mudah. Buat versi awal sebelum menghabiskan waktu untuk merapikannya."
+  },
+  {
+   "id": "morning-66",
+   "title": "Start Now",
+   "body": "Kalau masih nunggu mood, coba mulai dari bagian yang mudah. Pilih langkah yang bisa dilakukan tanpa menunggu orang lain."
+  },
+  {
+   "id": "morning-67",
+   "title": "Start Now",
+   "body": "Kalau masih nunggu mood, coba mulai dari bagian yang mudah. Kalau selesai satu bagian, lanjutkan ke bagian berikutnya."
+  },
+  {
+   "id": "morning-68",
+   "title": "Start Now",
+   "body": "Kalau masih nunggu mood, coba mulai dari bagian yang mudah. Catat progresnya supaya kamu tahu apa yang sudah dikerjakan."
+  },
+  {
+   "id": "morning-69",
+   "title": "Start Now",
+   "body": "Kalau masih nunggu mood, coba mulai dari bagian yang mudah. Jangan ubah seluruh rencana hanya karena belum tahu satu detail."
+  },
+  {
+   "id": "morning-70",
+   "title": "Start Now",
+   "body": "Kalau masih nunggu mood, coba mulai dari bagian yang mudah. Gunakan waktu sebelum makan siang untuk membuat progres nyata."
+  },
+  {
+   "id": "morning-71",
+   "title": "Start Now",
+   "body": "Jangan habiskan waktu pagi cuma buat memikirkan cara memulai. Kerjakan selama sepuluh menit tanpa menuntut hasil sempurna."
+  },
+  {
+   "id": "morning-72",
+   "title": "Start Now",
+   "body": "Jangan habiskan waktu pagi cuma buat memikirkan cara memulai. Tentukan apa yang perlu selesai dalam 30 menit ke depan."
+  },
+  {
+   "id": "morning-73",
+   "title": "Start Now",
+   "body": "Jangan habiskan waktu pagi cuma buat memikirkan cara memulai. Siapkan file dan alat yang dibutuhkan, lalu langsung mulai."
+  },
+  {
+   "id": "morning-74",
+   "title": "Start Now",
+   "body": "Jangan habiskan waktu pagi cuma buat memikirkan cara memulai. Kalau mentok, tulis pertanyaan spesifik yang perlu dijawab."
+  },
+  {
+   "id": "morning-75",
+   "title": "Start Now",
+   "body": "Jangan habiskan waktu pagi cuma buat memikirkan cara memulai. Buat versi awal sebelum menghabiskan waktu untuk merapikannya."
+  },
+  {
+   "id": "morning-76",
+   "title": "Start Now",
+   "body": "Jangan habiskan waktu pagi cuma buat memikirkan cara memulai. Pilih langkah yang bisa dilakukan tanpa menunggu orang lain."
+  },
+  {
+   "id": "morning-77",
+   "title": "Start Now",
+   "body": "Jangan habiskan waktu pagi cuma buat memikirkan cara memulai. Kalau selesai satu bagian, lanjutkan ke bagian berikutnya."
+  },
+  {
+   "id": "morning-78",
+   "title": "Start Now",
+   "body": "Jangan habiskan waktu pagi cuma buat memikirkan cara memulai. Catat progresnya supaya kamu tahu apa yang sudah dikerjakan."
+  },
+  {
+   "id": "morning-79",
+   "title": "Start Now",
+   "body": "Jangan habiskan waktu pagi cuma buat memikirkan cara memulai. Jangan ubah seluruh rencana hanya karena belum tahu satu detail."
+  },
+  {
+   "id": "morning-80",
+   "title": "Start Now",
+   "body": "Jangan habiskan waktu pagi cuma buat memikirkan cara memulai. Gunakan waktu sebelum makan siang untuk membuat progres nyata."
+  },
+  {
+   "id": "morning-81",
+   "title": "Start Now",
+   "body": "Kalau tugas terasa besar, tentukan satu bagian yang bisa dikerjakan sekarang. Kerjakan selama sepuluh menit tanpa menuntut hasil sempurna."
+  },
+  {
+   "id": "morning-82",
+   "title": "Start Now",
+   "body": "Kalau tugas terasa besar, tentukan satu bagian yang bisa dikerjakan sekarang. Tentukan apa yang perlu selesai dalam 30 menit ke depan."
+  },
+  {
+   "id": "morning-83",
+   "title": "Start Now",
+   "body": "Kalau tugas terasa besar, tentukan satu bagian yang bisa dikerjakan sekarang. Siapkan file dan alat yang dibutuhkan, lalu langsung mulai."
+  },
+  {
+   "id": "morning-84",
+   "title": "Start Now",
+   "body": "Kalau tugas terasa besar, tentukan satu bagian yang bisa dikerjakan sekarang. Kalau mentok, tulis pertanyaan spesifik yang perlu dijawab."
+  },
+  {
+   "id": "morning-85",
+   "title": "Start Now",
+   "body": "Kalau tugas terasa besar, tentukan satu bagian yang bisa dikerjakan sekarang. Buat versi awal sebelum menghabiskan waktu untuk merapikannya."
+  },
+  {
+   "id": "morning-86",
+   "title": "Start Now",
+   "body": "Kalau tugas terasa besar, tentukan satu bagian yang bisa dikerjakan sekarang. Pilih langkah yang bisa dilakukan tanpa menunggu orang lain."
+  },
+  {
+   "id": "morning-87",
+   "title": "Start Now",
+   "body": "Kalau tugas terasa besar, tentukan satu bagian yang bisa dikerjakan sekarang. Kalau selesai satu bagian, lanjutkan ke bagian berikutnya."
+  },
+  {
+   "id": "morning-88",
+   "title": "Start Now",
+   "body": "Kalau tugas terasa besar, tentukan satu bagian yang bisa dikerjakan sekarang. Catat progresnya supaya kamu tahu apa yang sudah dikerjakan."
+  },
+  {
+   "id": "morning-89",
+   "title": "Start Now",
+   "body": "Kalau tugas terasa besar, tentukan satu bagian yang bisa dikerjakan sekarang. Jangan ubah seluruh rencana hanya karena belum tahu satu detail."
+  },
+  {
+   "id": "morning-90",
+   "title": "Start Now",
+   "body": "Kalau tugas terasa besar, tentukan satu bagian yang bisa dikerjakan sekarang. Gunakan waktu sebelum makan siang untuk membuat progres nyata."
+  },
+  {
+   "id": "morning-91",
+   "title": "Start Now",
+   "body": "Coba cek daftar pekerjaan dan pilih yang paling sering kamu tunda. Kerjakan selama sepuluh menit tanpa menuntut hasil sempurna."
+  },
+  {
+   "id": "morning-92",
+   "title": "Start Now",
+   "body": "Coba cek daftar pekerjaan dan pilih yang paling sering kamu tunda. Tentukan apa yang perlu selesai dalam 30 menit ke depan."
+  },
+  {
+   "id": "morning-93",
+   "title": "Start Now",
+   "body": "Coba cek daftar pekerjaan dan pilih yang paling sering kamu tunda. Siapkan file dan alat yang dibutuhkan, lalu langsung mulai."
+  },
+  {
+   "id": "morning-94",
+   "title": "Start Now",
+   "body": "Coba cek daftar pekerjaan dan pilih yang paling sering kamu tunda. Kalau mentok, tulis pertanyaan spesifik yang perlu dijawab."
+  },
+  {
+   "id": "morning-95",
+   "title": "Start Now",
+   "body": "Coba cek daftar pekerjaan dan pilih yang paling sering kamu tunda. Buat versi awal sebelum menghabiskan waktu untuk merapikannya."
+  },
+  {
+   "id": "morning-96",
+   "title": "Start Now",
+   "body": "Coba cek daftar pekerjaan dan pilih yang paling sering kamu tunda. Pilih langkah yang bisa dilakukan tanpa menunggu orang lain."
+  },
+  {
+   "id": "morning-97",
+   "title": "Start Now",
+   "body": "Coba cek daftar pekerjaan dan pilih yang paling sering kamu tunda. Kalau selesai satu bagian, lanjutkan ke bagian berikutnya."
+  },
+  {
+   "id": "morning-98",
+   "title": "Start Now",
+   "body": "Coba cek daftar pekerjaan dan pilih yang paling sering kamu tunda. Catat progresnya supaya kamu tahu apa yang sudah dikerjakan."
+  },
+  {
+   "id": "morning-99",
+   "title": "Start Now",
+   "body": "Coba cek daftar pekerjaan dan pilih yang paling sering kamu tunda. Jangan ubah seluruh rencana hanya karena belum tahu satu detail."
+  },
+  {
+   "id": "morning-100",
+   "title": "Start Now",
+   "body": "Coba cek daftar pekerjaan dan pilih yang paling sering kamu tunda. Gunakan waktu sebelum makan siang untuk membuat progres nyata."
+  },
+  {
+   "id": "morning-101",
+   "title": "Create Today",
+   "body": "Udah ada konten yang dikerjakan hari ini? Cek script dan pastikan setiap kalimat punya tujuan."
+  },
+  {
+   "id": "morning-102",
+   "title": "Create Today",
+   "body": "Udah ada konten yang dikerjakan hari ini? Siapkan shot list sebelum mulai merekam."
+  },
+  {
+   "id": "morning-103",
+   "title": "Create Today",
+   "body": "Udah ada konten yang dikerjakan hari ini? Latih cara penyampaian supaya terdengar lebih natural."
+  },
+  {
+   "id": "morning-104",
+   "title": "Create Today",
+   "body": "Udah ada konten yang dikerjakan hari ini? Rekam satu versi percobaan dan evaluasi hasilnya."
+  },
+  {
+   "id": "morning-105",
+   "title": "Create Today",
+   "body": "Udah ada konten yang dikerjakan hari ini? Cek apakah hook sudah jelas dalam tiga detik pertama."
+  },
+  {
+   "id": "morning-106",
+   "title": "Create Today",
+   "body": "Udah ada konten yang dikerjakan hari ini? Pastikan pencahayaan dan suara cukup baik sebelum shooting."
+  },
+  {
+   "id": "morning-107",
+   "title": "Create Today",
+   "body": "Udah ada konten yang dikerjakan hari ini? Gunakan referensi seperlunya, lalu buat versi sesuai gayamu sendiri."
+  },
+  {
+   "id": "morning-108",
+   "title": "Create Today",
+   "body": "Udah ada konten yang dikerjakan hari ini? Cek pacing dan subtitle pada video yang sedang diedit."
+  },
+  {
+   "id": "morning-109",
+   "title": "Create Today",
+   "body": "Udah ada konten yang dikerjakan hari ini? Pastikan CTA sesuai dengan tujuan kontennya."
+  },
+  {
+   "id": "morning-110",
+   "title": "Create Today",
+   "body": "Udah ada konten yang dikerjakan hari ini? Jangan lupa cek jadwal posting di dashboard."
+  },
+  {
+   "id": "morning-111",
+   "title": "Create Today",
+   "body": "Coba cek ide yang paling siap untuk diproduksi. Cek script dan pastikan setiap kalimat punya tujuan."
+  },
+  {
+   "id": "morning-112",
+   "title": "Create Today",
+   "body": "Coba cek ide yang paling siap untuk diproduksi. Siapkan shot list sebelum mulai merekam."
+  },
+  {
+   "id": "morning-113",
+   "title": "Create Today",
+   "body": "Coba cek ide yang paling siap untuk diproduksi. Latih cara penyampaian supaya terdengar lebih natural."
+  },
+  {
+   "id": "morning-114",
+   "title": "Create Today",
+   "body": "Coba cek ide yang paling siap untuk diproduksi. Rekam satu versi percobaan dan evaluasi hasilnya."
+  },
+  {
+   "id": "morning-115",
+   "title": "Create Today",
+   "body": "Coba cek ide yang paling siap untuk diproduksi. Cek apakah hook sudah jelas dalam tiga detik pertama."
+  },
+  {
+   "id": "morning-116",
+   "title": "Create Today",
+   "body": "Coba cek ide yang paling siap untuk diproduksi. Pastikan pencahayaan dan suara cukup baik sebelum shooting."
+  },
+  {
+   "id": "morning-117",
+   "title": "Create Today",
+   "body": "Coba cek ide yang paling siap untuk diproduksi. Gunakan referensi seperlunya, lalu buat versi sesuai gayamu sendiri."
+  },
+  {
+   "id": "morning-118",
+   "title": "Create Today",
+   "body": "Coba cek ide yang paling siap untuk diproduksi. Cek pacing dan subtitle pada video yang sedang diedit."
+  },
+  {
+   "id": "morning-119",
+   "title": "Create Today",
+   "body": "Coba cek ide yang paling siap untuk diproduksi. Pastikan CTA sesuai dengan tujuan kontennya."
+  },
+  {
+   "id": "morning-120",
+   "title": "Create Today",
+   "body": "Coba cek ide yang paling siap untuk diproduksi. Jangan lupa cek jadwal posting di dashboard."
+  },
+  {
+   "id": "morning-121",
+   "title": "Create Today",
+   "body": "Kalau punya jadwal shooting, pastikan persiapannya sudah selesai. Cek script dan pastikan setiap kalimat punya tujuan."
+  },
+  {
+   "id": "morning-122",
+   "title": "Create Today",
+   "body": "Kalau punya jadwal shooting, pastikan persiapannya sudah selesai. Siapkan shot list sebelum mulai merekam."
+  },
+  {
+   "id": "morning-123",
+   "title": "Create Today",
+   "body": "Kalau punya jadwal shooting, pastikan persiapannya sudah selesai. Latih cara penyampaian supaya terdengar lebih natural."
+  },
+  {
+   "id": "morning-124",
+   "title": "Create Today",
+   "body": "Kalau punya jadwal shooting, pastikan persiapannya sudah selesai. Rekam satu versi percobaan dan evaluasi hasilnya."
+  },
+  {
+   "id": "morning-125",
+   "title": "Create Today",
+   "body": "Kalau punya jadwal shooting, pastikan persiapannya sudah selesai. Cek apakah hook sudah jelas dalam tiga detik pertama."
+  },
+  {
+   "id": "morning-126",
+   "title": "Create Today",
+   "body": "Kalau punya jadwal shooting, pastikan persiapannya sudah selesai. Pastikan pencahayaan dan suara cukup baik sebelum shooting."
+  },
+  {
+   "id": "morning-127",
+   "title": "Create Today",
+   "body": "Kalau punya jadwal shooting, pastikan persiapannya sudah selesai. Gunakan referensi seperlunya, lalu buat versi sesuai gayamu sendiri."
+  },
+  {
+   "id": "morning-128",
+   "title": "Create Today",
+   "body": "Kalau punya jadwal shooting, pastikan persiapannya sudah selesai. Cek pacing dan subtitle pada video yang sedang diedit."
+  },
+  {
+   "id": "morning-129",
+   "title": "Create Today",
+   "body": "Kalau punya jadwal shooting, pastikan persiapannya sudah selesai. Pastikan CTA sesuai dengan tujuan kontennya."
+  },
+  {
+   "id": "morning-130",
+   "title": "Create Today",
+   "body": "Kalau punya jadwal shooting, pastikan persiapannya sudah selesai. Jangan lupa cek jadwal posting di dashboard."
+  },
+  {
+   "id": "morning-131",
+   "title": "Create Today",
+   "body": "Jangan cuma melihat referensi konten tanpa mencoba membuat sesuatu. Cek script dan pastikan setiap kalimat punya tujuan."
+  },
+  {
+   "id": "morning-132",
+   "title": "Create Today",
+   "body": "Jangan cuma melihat referensi konten tanpa mencoba membuat sesuatu. Siapkan shot list sebelum mulai merekam."
+  },
+  {
+   "id": "morning-133",
+   "title": "Create Today",
+   "body": "Jangan cuma melihat referensi konten tanpa mencoba membuat sesuatu. Latih cara penyampaian supaya terdengar lebih natural."
+  },
+  {
+   "id": "morning-134",
+   "title": "Create Today",
+   "body": "Jangan cuma melihat referensi konten tanpa mencoba membuat sesuatu. Rekam satu versi percobaan dan evaluasi hasilnya."
+  },
+  {
+   "id": "morning-135",
+   "title": "Create Today",
+   "body": "Jangan cuma melihat referensi konten tanpa mencoba membuat sesuatu. Cek apakah hook sudah jelas dalam tiga detik pertama."
+  },
+  {
+   "id": "morning-136",
+   "title": "Create Today",
+   "body": "Jangan cuma melihat referensi konten tanpa mencoba membuat sesuatu. Pastikan pencahayaan dan suara cukup baik sebelum shooting."
+  },
+  {
+   "id": "morning-137",
+   "title": "Create Today",
+   "body": "Jangan cuma melihat referensi konten tanpa mencoba membuat sesuatu. Gunakan referensi seperlunya, lalu buat versi sesuai gayamu sendiri."
+  },
+  {
+   "id": "morning-138",
+   "title": "Create Today",
+   "body": "Jangan cuma melihat referensi konten tanpa mencoba membuat sesuatu. Cek pacing dan subtitle pada video yang sedang diedit."
+  },
+  {
+   "id": "morning-139",
+   "title": "Create Today",
+   "body": "Jangan cuma melihat referensi konten tanpa mencoba membuat sesuatu. Pastikan CTA sesuai dengan tujuan kontennya."
+  },
+  {
+   "id": "morning-140",
+   "title": "Create Today",
+   "body": "Jangan cuma melihat referensi konten tanpa mencoba membuat sesuatu. Jangan lupa cek jadwal posting di dashboard."
+  },
+  {
+   "id": "morning-141",
+   "title": "Create Today",
+   "body": "Kalau ingin meningkatkan kualitas konten, pilih satu bagian untuk dilatih. Cek script dan pastikan setiap kalimat punya tujuan."
+  },
+  {
+   "id": "morning-142",
+   "title": "Create Today",
+   "body": "Kalau ingin meningkatkan kualitas konten, pilih satu bagian untuk dilatih. Siapkan shot list sebelum mulai merekam."
+  },
+  {
+   "id": "morning-143",
+   "title": "Create Today",
+   "body": "Kalau ingin meningkatkan kualitas konten, pilih satu bagian untuk dilatih. Latih cara penyampaian supaya terdengar lebih natural."
+  },
+  {
+   "id": "morning-144",
+   "title": "Create Today",
+   "body": "Kalau ingin meningkatkan kualitas konten, pilih satu bagian untuk dilatih. Rekam satu versi percobaan dan evaluasi hasilnya."
+  },
+  {
+   "id": "morning-145",
+   "title": "Create Today",
+   "body": "Kalau ingin meningkatkan kualitas konten, pilih satu bagian untuk dilatih. Cek apakah hook sudah jelas dalam tiga detik pertama."
+  },
+  {
+   "id": "morning-146",
+   "title": "Create Today",
+   "body": "Kalau ingin meningkatkan kualitas konten, pilih satu bagian untuk dilatih. Pastikan pencahayaan dan suara cukup baik sebelum shooting."
+  },
+  {
+   "id": "morning-147",
+   "title": "Create Today",
+   "body": "Kalau ingin meningkatkan kualitas konten, pilih satu bagian untuk dilatih. Gunakan referensi seperlunya, lalu buat versi sesuai gayamu sendiri."
+  },
+  {
+   "id": "morning-148",
+   "title": "Create Today",
+   "body": "Kalau ingin meningkatkan kualitas konten, pilih satu bagian untuk dilatih. Cek pacing dan subtitle pada video yang sedang diedit."
+  },
+  {
+   "id": "morning-149",
+   "title": "Create Today",
+   "body": "Kalau ingin meningkatkan kualitas konten, pilih satu bagian untuk dilatih. Pastikan CTA sesuai dengan tujuan kontennya."
+  },
+  {
+   "id": "morning-150",
+   "title": "Create Today",
+   "body": "Kalau ingin meningkatkan kualitas konten, pilih satu bagian untuk dilatih. Jangan lupa cek jadwal posting di dashboard."
+  },
+  {
+   "id": "morning-151",
+   "title": "Set Priorities",
+   "body": "Udah cek deadline pekerjaan hari ini? Urutkan tugas berdasarkan deadline dan dampaknya."
+  },
+  {
+   "id": "morning-152",
+   "title": "Set Priorities",
+   "body": "Udah cek deadline pekerjaan hari ini? Tentukan perkiraan waktu untuk masing-masing tugas utama."
+  },
+  {
+   "id": "morning-153",
+   "title": "Set Priorities",
+   "body": "Udah cek deadline pekerjaan hari ini? Selesaikan pekerjaan yang sudah dijanjikan kepada klien terlebih dahulu."
+  },
+  {
+   "id": "morning-154",
+   "title": "Set Priorities",
+   "body": "Udah cek deadline pekerjaan hari ini? Kalau target terlalu banyak, pilih tiga yang paling penting."
+  },
+  {
+   "id": "morning-155",
+   "title": "Set Priorities",
+   "body": "Udah cek deadline pekerjaan hari ini? Cek apakah ada tugas yang membutuhkan jawaban dari orang lain."
+  },
+  {
+   "id": "morning-156",
+   "title": "Set Priorities",
+   "body": "Udah cek deadline pekerjaan hari ini? Jadwalkan waktu khusus untuk pekerjaan yang membutuhkan fokus."
+  },
+  {
+   "id": "morning-157",
+   "title": "Set Priorities",
+   "body": "Udah cek deadline pekerjaan hari ini? Tandai tugas yang benar-benar sudah selesai di checklist."
+  },
+  {
+   "id": "morning-158",
+   "title": "Set Priorities",
+   "body": "Udah cek deadline pekerjaan hari ini? Jangan menambah pekerjaan baru sebelum mengecek kapasitas hari ini."
+  },
+  {
+   "id": "morning-159",
+   "title": "Set Priorities",
+   "body": "Udah cek deadline pekerjaan hari ini? Atur waktu istirahat supaya pekerjaan tetap berkualitas."
+  },
+  {
+   "id": "morning-160",
+   "title": "Set Priorities",
+   "body": "Udah cek deadline pekerjaan hari ini? Periksa lagi progres sebelum jam 12."
+  },
+  {
+   "id": "morning-161",
+   "title": "Set Priorities",
+   "body": "Apa satu pekerjaan yang paling penting untuk diselesaikan sebelum siang? Urutkan tugas berdasarkan deadline dan dampaknya."
+  },
+  {
+   "id": "morning-162",
+   "title": "Set Priorities",
+   "body": "Apa satu pekerjaan yang paling penting untuk diselesaikan sebelum siang? Tentukan perkiraan waktu untuk masing-masing tugas utama."
+  },
+  {
+   "id": "morning-163",
+   "title": "Set Priorities",
+   "body": "Apa satu pekerjaan yang paling penting untuk diselesaikan sebelum siang? Selesaikan pekerjaan yang sudah dijanjikan kepada klien terlebih dahulu."
+  },
+  {
+   "id": "morning-164",
+   "title": "Set Priorities",
+   "body": "Apa satu pekerjaan yang paling penting untuk diselesaikan sebelum siang? Kalau target terlalu banyak, pilih tiga yang paling penting."
+  },
+  {
+   "id": "morning-165",
+   "title": "Set Priorities",
+   "body": "Apa satu pekerjaan yang paling penting untuk diselesaikan sebelum siang? Cek apakah ada tugas yang membutuhkan jawaban dari orang lain."
+  },
+  {
+   "id": "morning-166",
+   "title": "Set Priorities",
+   "body": "Apa satu pekerjaan yang paling penting untuk diselesaikan sebelum siang? Jadwalkan waktu khusus untuk pekerjaan yang membutuhkan fokus."
+  },
+  {
+   "id": "morning-167",
+   "title": "Set Priorities",
+   "body": "Apa satu pekerjaan yang paling penting untuk diselesaikan sebelum siang? Tandai tugas yang benar-benar sudah selesai di checklist."
+  },
+  {
+   "id": "morning-168",
+   "title": "Set Priorities",
+   "body": "Apa satu pekerjaan yang paling penting untuk diselesaikan sebelum siang? Jangan menambah pekerjaan baru sebelum mengecek kapasitas hari ini."
+  },
+  {
+   "id": "morning-169",
+   "title": "Set Priorities",
+   "body": "Apa satu pekerjaan yang paling penting untuk diselesaikan sebelum siang? Atur waktu istirahat supaya pekerjaan tetap berkualitas."
+  },
+  {
+   "id": "morning-170",
+   "title": "Set Priorities",
+   "body": "Apa satu pekerjaan yang paling penting untuk diselesaikan sebelum siang? Periksa lagi progres sebelum jam 12."
+  },
+  {
+   "id": "morning-171",
+   "title": "Set Priorities",
+   "body": "Kalau banyak tugas sekaligus, jangan kerjakan semuanya bersamaan. Urutkan tugas berdasarkan deadline dan dampaknya."
+  },
+  {
+   "id": "morning-172",
+   "title": "Set Priorities",
+   "body": "Kalau banyak tugas sekaligus, jangan kerjakan semuanya bersamaan. Tentukan perkiraan waktu untuk masing-masing tugas utama."
+  },
+  {
+   "id": "morning-173",
+   "title": "Set Priorities",
+   "body": "Kalau banyak tugas sekaligus, jangan kerjakan semuanya bersamaan. Selesaikan pekerjaan yang sudah dijanjikan kepada klien terlebih dahulu."
+  },
+  {
+   "id": "morning-174",
+   "title": "Set Priorities",
+   "body": "Kalau banyak tugas sekaligus, jangan kerjakan semuanya bersamaan. Kalau target terlalu banyak, pilih tiga yang paling penting."
+  },
+  {
+   "id": "morning-175",
+   "title": "Set Priorities",
+   "body": "Kalau banyak tugas sekaligus, jangan kerjakan semuanya bersamaan. Cek apakah ada tugas yang membutuhkan jawaban dari orang lain."
+  },
+  {
+   "id": "morning-176",
+   "title": "Set Priorities",
+   "body": "Kalau banyak tugas sekaligus, jangan kerjakan semuanya bersamaan. Jadwalkan waktu khusus untuk pekerjaan yang membutuhkan fokus."
+  },
+  {
+   "id": "morning-177",
+   "title": "Set Priorities",
+   "body": "Kalau banyak tugas sekaligus, jangan kerjakan semuanya bersamaan. Tandai tugas yang benar-benar sudah selesai di checklist."
+  },
+  {
+   "id": "morning-178",
+   "title": "Set Priorities",
+   "body": "Kalau banyak tugas sekaligus, jangan kerjakan semuanya bersamaan. Jangan menambah pekerjaan baru sebelum mengecek kapasitas hari ini."
+  },
+  {
+   "id": "morning-179",
+   "title": "Set Priorities",
+   "body": "Kalau banyak tugas sekaligus, jangan kerjakan semuanya bersamaan. Atur waktu istirahat supaya pekerjaan tetap berkualitas."
+  },
+  {
+   "id": "morning-180",
+   "title": "Set Priorities",
+   "body": "Kalau banyak tugas sekaligus, jangan kerjakan semuanya bersamaan. Periksa lagi progres sebelum jam 12."
+  },
+  {
+   "id": "morning-181",
+   "title": "Set Priorities",
+   "body": "Jangan habiskan pagi untuk pekerjaan kecil kalau ada deadline dekat. Urutkan tugas berdasarkan deadline dan dampaknya."
+  },
+  {
+   "id": "morning-182",
+   "title": "Set Priorities",
+   "body": "Jangan habiskan pagi untuk pekerjaan kecil kalau ada deadline dekat. Tentukan perkiraan waktu untuk masing-masing tugas utama."
+  },
+  {
+   "id": "morning-183",
+   "title": "Set Priorities",
+   "body": "Jangan habiskan pagi untuk pekerjaan kecil kalau ada deadline dekat. Selesaikan pekerjaan yang sudah dijanjikan kepada klien terlebih dahulu."
+  },
+  {
+   "id": "morning-184",
+   "title": "Set Priorities",
+   "body": "Jangan habiskan pagi untuk pekerjaan kecil kalau ada deadline dekat. Kalau target terlalu banyak, pilih tiga yang paling penting."
+  },
+  {
+   "id": "morning-185",
+   "title": "Set Priorities",
+   "body": "Jangan habiskan pagi untuk pekerjaan kecil kalau ada deadline dekat. Cek apakah ada tugas yang membutuhkan jawaban dari orang lain."
+  },
+  {
+   "id": "morning-186",
+   "title": "Set Priorities",
+   "body": "Jangan habiskan pagi untuk pekerjaan kecil kalau ada deadline dekat. Jadwalkan waktu khusus untuk pekerjaan yang membutuhkan fokus."
+  },
+  {
+   "id": "morning-187",
+   "title": "Set Priorities",
+   "body": "Jangan habiskan pagi untuk pekerjaan kecil kalau ada deadline dekat. Tandai tugas yang benar-benar sudah selesai di checklist."
+  },
+  {
+   "id": "morning-188",
+   "title": "Set Priorities",
+   "body": "Jangan habiskan pagi untuk pekerjaan kecil kalau ada deadline dekat. Jangan menambah pekerjaan baru sebelum mengecek kapasitas hari ini."
+  },
+  {
+   "id": "morning-189",
+   "title": "Set Priorities",
+   "body": "Jangan habiskan pagi untuk pekerjaan kecil kalau ada deadline dekat. Atur waktu istirahat supaya pekerjaan tetap berkualitas."
+  },
+  {
+   "id": "morning-190",
+   "title": "Set Priorities",
+   "body": "Jangan habiskan pagi untuk pekerjaan kecil kalau ada deadline dekat. Periksa lagi progres sebelum jam 12."
+  },
+  {
+   "id": "morning-191",
+   "title": "Set Priorities",
+   "body": "Coba bedakan pekerjaan mendesak dengan pekerjaan yang bisa dijadwalkan nanti. Urutkan tugas berdasarkan deadline dan dampaknya."
+  },
+  {
+   "id": "morning-192",
+   "title": "Set Priorities",
+   "body": "Coba bedakan pekerjaan mendesak dengan pekerjaan yang bisa dijadwalkan nanti. Tentukan perkiraan waktu untuk masing-masing tugas utama."
+  },
+  {
+   "id": "morning-193",
+   "title": "Set Priorities",
+   "body": "Coba bedakan pekerjaan mendesak dengan pekerjaan yang bisa dijadwalkan nanti. Selesaikan pekerjaan yang sudah dijanjikan kepada klien terlebih dahulu."
+  },
+  {
+   "id": "morning-194",
+   "title": "Set Priorities",
+   "body": "Coba bedakan pekerjaan mendesak dengan pekerjaan yang bisa dijadwalkan nanti. Kalau target terlalu banyak, pilih tiga yang paling penting."
+  },
+  {
+   "id": "morning-195",
+   "title": "Set Priorities",
+   "body": "Coba bedakan pekerjaan mendesak dengan pekerjaan yang bisa dijadwalkan nanti. Cek apakah ada tugas yang membutuhkan jawaban dari orang lain."
+  },
+  {
+   "id": "morning-196",
+   "title": "Set Priorities",
+   "body": "Coba bedakan pekerjaan mendesak dengan pekerjaan yang bisa dijadwalkan nanti. Jadwalkan waktu khusus untuk pekerjaan yang membutuhkan fokus."
+  },
+  {
+   "id": "morning-197",
+   "title": "Set Priorities",
+   "body": "Coba bedakan pekerjaan mendesak dengan pekerjaan yang bisa dijadwalkan nanti. Tandai tugas yang benar-benar sudah selesai di checklist."
+  },
+  {
+   "id": "morning-198",
+   "title": "Set Priorities",
+   "body": "Coba bedakan pekerjaan mendesak dengan pekerjaan yang bisa dijadwalkan nanti. Jangan menambah pekerjaan baru sebelum mengecek kapasitas hari ini."
+  },
+  {
+   "id": "morning-199",
+   "title": "Set Priorities",
+   "body": "Coba bedakan pekerjaan mendesak dengan pekerjaan yang bisa dijadwalkan nanti. Atur waktu istirahat supaya pekerjaan tetap berkualitas."
+  },
+  {
+   "id": "morning-200",
+   "title": "Set Priorities",
+   "body": "Coba bedakan pekerjaan mendesak dengan pekerjaan yang bisa dijadwalkan nanti. Periksa lagi progres sebelum jam 12."
+  },
+  {
+   "id": "morning-201",
+   "title": "Learn Something",
+   "body": "Keahlian apa yang ingin kamu tingkatkan hari ini? Luangkan 20 menit untuk latihan yang hasilnya bisa kamu evaluasi."
+  },
+  {
+   "id": "morning-202",
+   "title": "Learn Something",
+   "body": "Keahlian apa yang ingin kamu tingkatkan hari ini? Cari satu tutorial yang benar-benar menjawab kebutuhanmu."
+  },
+  {
+   "id": "morning-203",
+   "title": "Learn Something",
+   "body": "Keahlian apa yang ingin kamu tingkatkan hari ini? Praktikkan teknik baru pada proyek kecil sebelum dipakai untuk klien."
+  },
+  {
+   "id": "morning-204",
+   "title": "Learn Something",
+   "body": "Keahlian apa yang ingin kamu tingkatkan hari ini? Bandingkan hasil latihanmu dengan hasil sebelumnya."
+  },
+  {
+   "id": "morning-205",
+   "title": "Learn Something",
+   "body": "Keahlian apa yang ingin kamu tingkatkan hari ini? Catat cara kerja yang lebih cepat dan tetap menghasilkan kualitas baik."
+  },
+  {
+   "id": "morning-206",
+   "title": "Learn Something",
+   "body": "Keahlian apa yang ingin kamu tingkatkan hari ini? Kalau ada istilah yang belum dipahami, cari penjelasannya."
+  },
+  {
+   "id": "morning-207",
+   "title": "Learn Something",
+   "body": "Keahlian apa yang ingin kamu tingkatkan hari ini? Gunakan alat yang sudah ada untuk menyelesaikan satu latihan."
+  },
+  {
+   "id": "morning-208",
+   "title": "Learn Something",
+   "body": "Keahlian apa yang ingin kamu tingkatkan hari ini? Minta masukan spesifik dari orang yang memahami bidang tersebut."
+  },
+  {
+   "id": "morning-209",
+   "title": "Learn Something",
+   "body": "Keahlian apa yang ingin kamu tingkatkan hari ini? Perbaiki satu kekurangan dulu sebelum mempelajari hal lain."
+  },
+  {
+   "id": "morning-210",
+   "title": "Learn Something",
+   "body": "Keahlian apa yang ingin kamu tingkatkan hari ini? Simpan hasil latihan yang layak dijadikan portofolio."
+  },
+  {
+   "id": "morning-211",
+   "title": "Learn Something",
+   "body": "Kalau ada bagian pekerjaan yang sering bikin kesulitan, coba pelajari penyebabnya. Luangkan 20 menit untuk latihan yang hasilnya bisa kamu evaluasi."
+  },
+  {
+   "id": "morning-212",
+   "title": "Learn Something",
+   "body": "Kalau ada bagian pekerjaan yang sering bikin kesulitan, coba pelajari penyebabnya. Cari satu tutorial yang benar-benar menjawab kebutuhanmu."
+  },
+  {
+   "id": "morning-213",
+   "title": "Learn Something",
+   "body": "Kalau ada bagian pekerjaan yang sering bikin kesulitan, coba pelajari penyebabnya. Praktikkan teknik baru pada proyek kecil sebelum dipakai untuk klien."
+  },
+  {
+   "id": "morning-214",
+   "title": "Learn Something",
+   "body": "Kalau ada bagian pekerjaan yang sering bikin kesulitan, coba pelajari penyebabnya. Bandingkan hasil latihanmu dengan hasil sebelumnya."
+  },
+  {
+   "id": "morning-215",
+   "title": "Learn Something",
+   "body": "Kalau ada bagian pekerjaan yang sering bikin kesulitan, coba pelajari penyebabnya. Catat cara kerja yang lebih cepat dan tetap menghasilkan kualitas baik."
+  },
+  {
+   "id": "morning-216",
+   "title": "Learn Something",
+   "body": "Kalau ada bagian pekerjaan yang sering bikin kesulitan, coba pelajari penyebabnya. Kalau ada istilah yang belum dipahami, cari penjelasannya."
+  },
+  {
+   "id": "morning-217",
+   "title": "Learn Something",
+   "body": "Kalau ada bagian pekerjaan yang sering bikin kesulitan, coba pelajari penyebabnya. Gunakan alat yang sudah ada untuk menyelesaikan satu latihan."
+  },
+  {
+   "id": "morning-218",
+   "title": "Learn Something",
+   "body": "Kalau ada bagian pekerjaan yang sering bikin kesulitan, coba pelajari penyebabnya. Minta masukan spesifik dari orang yang memahami bidang tersebut."
+  },
+  {
+   "id": "morning-219",
+   "title": "Learn Something",
+   "body": "Kalau ada bagian pekerjaan yang sering bikin kesulitan, coba pelajari penyebabnya. Perbaiki satu kekurangan dulu sebelum mempelajari hal lain."
+  },
+  {
+   "id": "morning-220",
+   "title": "Learn Something",
+   "body": "Kalau ada bagian pekerjaan yang sering bikin kesulitan, coba pelajari penyebabnya. Simpan hasil latihan yang layak dijadikan portofolio."
+  },
+  {
+   "id": "morning-221",
+   "title": "Learn Something",
+   "body": "Jangan cuma menyimpan tutorial tanpa pernah mencoba. Luangkan 20 menit untuk latihan yang hasilnya bisa kamu evaluasi."
+  },
+  {
+   "id": "morning-222",
+   "title": "Learn Something",
+   "body": "Jangan cuma menyimpan tutorial tanpa pernah mencoba. Cari satu tutorial yang benar-benar menjawab kebutuhanmu."
+  },
+  {
+   "id": "morning-223",
+   "title": "Learn Something",
+   "body": "Jangan cuma menyimpan tutorial tanpa pernah mencoba. Praktikkan teknik baru pada proyek kecil sebelum dipakai untuk klien."
+  },
+  {
+   "id": "morning-224",
+   "title": "Learn Something",
+   "body": "Jangan cuma menyimpan tutorial tanpa pernah mencoba. Bandingkan hasil latihanmu dengan hasil sebelumnya."
+  },
+  {
+   "id": "morning-225",
+   "title": "Learn Something",
+   "body": "Jangan cuma menyimpan tutorial tanpa pernah mencoba. Catat cara kerja yang lebih cepat dan tetap menghasilkan kualitas baik."
+  },
+  {
+   "id": "morning-226",
+   "title": "Learn Something",
+   "body": "Jangan cuma menyimpan tutorial tanpa pernah mencoba. Kalau ada istilah yang belum dipahami, cari penjelasannya."
+  },
+  {
+   "id": "morning-227",
+   "title": "Learn Something",
+   "body": "Jangan cuma menyimpan tutorial tanpa pernah mencoba. Gunakan alat yang sudah ada untuk menyelesaikan satu latihan."
+  },
+  {
+   "id": "morning-228",
+   "title": "Learn Something",
+   "body": "Jangan cuma menyimpan tutorial tanpa pernah mencoba. Minta masukan spesifik dari orang yang memahami bidang tersebut."
+  },
+  {
+   "id": "morning-229",
+   "title": "Learn Something",
+   "body": "Jangan cuma menyimpan tutorial tanpa pernah mencoba. Perbaiki satu kekurangan dulu sebelum mempelajari hal lain."
+  },
+  {
+   "id": "morning-230",
+   "title": "Learn Something",
+   "body": "Jangan cuma menyimpan tutorial tanpa pernah mencoba. Simpan hasil latihan yang layak dijadikan portofolio."
+  },
+  {
+   "id": "morning-231",
+   "title": "Learn Something",
+   "body": "Kamu bisa meningkatkan kemampuan tanpa harus membeli alat baru. Luangkan 20 menit untuk latihan yang hasilnya bisa kamu evaluasi."
+  },
+  {
+   "id": "morning-232",
+   "title": "Learn Something",
+   "body": "Kamu bisa meningkatkan kemampuan tanpa harus membeli alat baru. Cari satu tutorial yang benar-benar menjawab kebutuhanmu."
+  },
+  {
+   "id": "morning-233",
+   "title": "Learn Something",
+   "body": "Kamu bisa meningkatkan kemampuan tanpa harus membeli alat baru. Praktikkan teknik baru pada proyek kecil sebelum dipakai untuk klien."
+  },
+  {
+   "id": "morning-234",
+   "title": "Learn Something",
+   "body": "Kamu bisa meningkatkan kemampuan tanpa harus membeli alat baru. Bandingkan hasil latihanmu dengan hasil sebelumnya."
+  },
+  {
+   "id": "morning-235",
+   "title": "Learn Something",
+   "body": "Kamu bisa meningkatkan kemampuan tanpa harus membeli alat baru. Catat cara kerja yang lebih cepat dan tetap menghasilkan kualitas baik."
+  },
+  {
+   "id": "morning-236",
+   "title": "Learn Something",
+   "body": "Kamu bisa meningkatkan kemampuan tanpa harus membeli alat baru. Kalau ada istilah yang belum dipahami, cari penjelasannya."
+  },
+  {
+   "id": "morning-237",
+   "title": "Learn Something",
+   "body": "Kamu bisa meningkatkan kemampuan tanpa harus membeli alat baru. Gunakan alat yang sudah ada untuk menyelesaikan satu latihan."
+  },
+  {
+   "id": "morning-238",
+   "title": "Learn Something",
+   "body": "Kamu bisa meningkatkan kemampuan tanpa harus membeli alat baru. Minta masukan spesifik dari orang yang memahami bidang tersebut."
+  },
+  {
+   "id": "morning-239",
+   "title": "Learn Something",
+   "body": "Kamu bisa meningkatkan kemampuan tanpa harus membeli alat baru. Perbaiki satu kekurangan dulu sebelum mempelajari hal lain."
+  },
+  {
+   "id": "morning-240",
+   "title": "Learn Something",
+   "body": "Kamu bisa meningkatkan kemampuan tanpa harus membeli alat baru. Simpan hasil latihan yang layak dijadikan portofolio."
+  },
+  {
+   "id": "morning-241",
+   "title": "Learn Something",
+   "body": "Coba ingat satu kesalahan teknis yang sering terjadi saat membuat konten. Luangkan 20 menit untuk latihan yang hasilnya bisa kamu evaluasi."
+  },
+  {
+   "id": "morning-242",
+   "title": "Learn Something",
+   "body": "Coba ingat satu kesalahan teknis yang sering terjadi saat membuat konten. Cari satu tutorial yang benar-benar menjawab kebutuhanmu."
+  },
+  {
+   "id": "morning-243",
+   "title": "Learn Something",
+   "body": "Coba ingat satu kesalahan teknis yang sering terjadi saat membuat konten. Praktikkan teknik baru pada proyek kecil sebelum dipakai untuk klien."
+  },
+  {
+   "id": "morning-244",
+   "title": "Learn Something",
+   "body": "Coba ingat satu kesalahan teknis yang sering terjadi saat membuat konten. Bandingkan hasil latihanmu dengan hasil sebelumnya."
+  },
+  {
+   "id": "morning-245",
+   "title": "Learn Something",
+   "body": "Coba ingat satu kesalahan teknis yang sering terjadi saat membuat konten. Catat cara kerja yang lebih cepat dan tetap menghasilkan kualitas baik."
+  },
+  {
+   "id": "morning-246",
+   "title": "Learn Something",
+   "body": "Coba ingat satu kesalahan teknis yang sering terjadi saat membuat konten. Kalau ada istilah yang belum dipahami, cari penjelasannya."
+  },
+  {
+   "id": "morning-247",
+   "title": "Learn Something",
+   "body": "Coba ingat satu kesalahan teknis yang sering terjadi saat membuat konten. Gunakan alat yang sudah ada untuk menyelesaikan satu latihan."
+  },
+  {
+   "id": "morning-248",
+   "title": "Learn Something",
+   "body": "Coba ingat satu kesalahan teknis yang sering terjadi saat membuat konten. Minta masukan spesifik dari orang yang memahami bidang tersebut."
+  },
+  {
+   "id": "morning-249",
+   "title": "Learn Something",
+   "body": "Coba ingat satu kesalahan teknis yang sering terjadi saat membuat konten. Perbaiki satu kekurangan dulu sebelum mempelajari hal lain."
+  },
+  {
+   "id": "morning-250",
+   "title": "Learn Something",
+   "body": "Coba ingat satu kesalahan teknis yang sering terjadi saat membuat konten. Simpan hasil latihan yang layak dijadikan portofolio."
+  }
+ ],
+ "noon": [
+  {
+   "id": "noon-1",
+   "title": "Check Your Income",
+   "body": "Hari ini udah dapat berapa? Target Rp100.000 udah tercapai belum? Catat angkanya, lalu tentukan tindakan yang paling realistis untuk siang ini."
+  },
+  {
+   "id": "noon-2",
+   "title": "Check Your Income",
+   "body": "Hari ini udah dapat berapa? Target Rp100.000 udah tercapai belum? Kalau belum mencapai target, cek apakah ada pekerjaan berbayar yang bisa diselesaikan."
+  },
+  {
+   "id": "noon-3",
+   "title": "Check Your Income",
+   "body": "Hari ini udah dapat berapa? Target Rp100.000 udah tercapai belum? Coba lihat apakah ada pembayaran yang perlu ditindaklanjuti."
+  },
+  {
+   "id": "noon-4",
+   "title": "Check Your Income",
+   "body": "Hari ini udah dapat berapa? Target Rp100.000 udah tercapai belum? Luangkan waktu khusus untuk mencari klien setelah makan siang."
+  },
+  {
+   "id": "noon-5",
+   "title": "Check Your Income",
+   "body": "Hari ini udah dapat berapa? Target Rp100.000 udah tercapai belum? Evaluasi pekerjaan mana yang sudah menghasilkan dan mana yang belum."
+  },
+  {
+   "id": "noon-6",
+   "title": "Check Your Income",
+   "body": "Hari ini udah dapat berapa? Target Rp100.000 udah tercapai belum? Jangan ambil pekerjaan yang merugikan hanya demi memenuhi target harian."
+  },
+  {
+   "id": "noon-7",
+   "title": "Check Your Income",
+   "body": "Hari ini udah dapat berapa? Target Rp100.000 udah tercapai belum? Pastikan harga jasamu menutup waktu dan biaya yang diperlukan."
+  },
+  {
+   "id": "noon-8",
+   "title": "Check Your Income",
+   "body": "Hari ini udah dapat berapa? Target Rp100.000 udah tercapai belum? Kalau belum ada pemasukan, pilih satu peluang yang sesuai kemampuanmu."
+  },
+  {
+   "id": "noon-9",
+   "title": "Check Your Income",
+   "body": "Hari ini udah dapat berapa? Target Rp100.000 udah tercapai belum? Kalau target sudah tercapai, tetap kelola uang dan pekerjaan dengan baik."
+  },
+  {
+   "id": "noon-10",
+   "title": "Check Your Income",
+   "body": "Hari ini udah dapat berapa? Target Rp100.000 udah tercapai belum? Catat hasilnya supaya besok kamu bisa mengevaluasi cara mencari pemasukan."
+  },
+  {
+   "id": "noon-11",
+   "title": "Check Your Income",
+   "body": "Udah jam 12. Coba cek berapa uang yang benar-benar masuk hari ini. Catat angkanya, lalu tentukan tindakan yang paling realistis untuk siang ini."
+  },
+  {
+   "id": "noon-12",
+   "title": "Check Your Income",
+   "body": "Udah jam 12. Coba cek berapa uang yang benar-benar masuk hari ini. Kalau belum mencapai target, cek apakah ada pekerjaan berbayar yang bisa diselesaikan."
+  },
+  {
+   "id": "noon-13",
+   "title": "Check Your Income",
+   "body": "Udah jam 12. Coba cek berapa uang yang benar-benar masuk hari ini. Coba lihat apakah ada pembayaran yang perlu ditindaklanjuti."
+  },
+  {
+   "id": "noon-14",
+   "title": "Check Your Income",
+   "body": "Udah jam 12. Coba cek berapa uang yang benar-benar masuk hari ini. Luangkan waktu khusus untuk mencari klien setelah makan siang."
+  },
+  {
+   "id": "noon-15",
+   "title": "Check Your Income",
+   "body": "Udah jam 12. Coba cek berapa uang yang benar-benar masuk hari ini. Evaluasi pekerjaan mana yang sudah menghasilkan dan mana yang belum."
+  },
+  {
+   "id": "noon-16",
+   "title": "Check Your Income",
+   "body": "Udah jam 12. Coba cek berapa uang yang benar-benar masuk hari ini. Jangan ambil pekerjaan yang merugikan hanya demi memenuhi target harian."
+  },
+  {
+   "id": "noon-17",
+   "title": "Check Your Income",
+   "body": "Udah jam 12. Coba cek berapa uang yang benar-benar masuk hari ini. Pastikan harga jasamu menutup waktu dan biaya yang diperlukan."
+  },
+  {
+   "id": "noon-18",
+   "title": "Check Your Income",
+   "body": "Udah jam 12. Coba cek berapa uang yang benar-benar masuk hari ini. Kalau belum ada pemasukan, pilih satu peluang yang sesuai kemampuanmu."
+  },
+  {
+   "id": "noon-19",
+   "title": "Check Your Income",
+   "body": "Udah jam 12. Coba cek berapa uang yang benar-benar masuk hari ini. Kalau target sudah tercapai, tetap kelola uang dan pekerjaan dengan baik."
+  },
+  {
+   "id": "noon-20",
+   "title": "Check Your Income",
+   "body": "Udah jam 12. Coba cek berapa uang yang benar-benar masuk hari ini. Catat hasilnya supaya besok kamu bisa mengevaluasi cara mencari pemasukan."
+  },
+  {
+   "id": "noon-21",
+   "title": "Check Your Income",
+   "body": "Jangan cuma hitung calon deal. Berapa pemasukan yang sudah diterima? Catat angkanya, lalu tentukan tindakan yang paling realistis untuk siang ini."
+  },
+  {
+   "id": "noon-22",
+   "title": "Check Your Income",
+   "body": "Jangan cuma hitung calon deal. Berapa pemasukan yang sudah diterima? Kalau belum mencapai target, cek apakah ada pekerjaan berbayar yang bisa diselesaikan."
+  },
+  {
+   "id": "noon-23",
+   "title": "Check Your Income",
+   "body": "Jangan cuma hitung calon deal. Berapa pemasukan yang sudah diterima? Coba lihat apakah ada pembayaran yang perlu ditindaklanjuti."
+  },
+  {
+   "id": "noon-24",
+   "title": "Check Your Income",
+   "body": "Jangan cuma hitung calon deal. Berapa pemasukan yang sudah diterima? Luangkan waktu khusus untuk mencari klien setelah makan siang."
+  },
+  {
+   "id": "noon-25",
+   "title": "Check Your Income",
+   "body": "Jangan cuma hitung calon deal. Berapa pemasukan yang sudah diterima? Evaluasi pekerjaan mana yang sudah menghasilkan dan mana yang belum."
+  },
+  {
+   "id": "noon-26",
+   "title": "Check Your Income",
+   "body": "Jangan cuma hitung calon deal. Berapa pemasukan yang sudah diterima? Jangan ambil pekerjaan yang merugikan hanya demi memenuhi target harian."
+  },
+  {
+   "id": "noon-27",
+   "title": "Check Your Income",
+   "body": "Jangan cuma hitung calon deal. Berapa pemasukan yang sudah diterima? Pastikan harga jasamu menutup waktu dan biaya yang diperlukan."
+  },
+  {
+   "id": "noon-28",
+   "title": "Check Your Income",
+   "body": "Jangan cuma hitung calon deal. Berapa pemasukan yang sudah diterima? Kalau belum ada pemasukan, pilih satu peluang yang sesuai kemampuanmu."
+  },
+  {
+   "id": "noon-29",
+   "title": "Check Your Income",
+   "body": "Jangan cuma hitung calon deal. Berapa pemasukan yang sudah diterima? Kalau target sudah tercapai, tetap kelola uang dan pekerjaan dengan baik."
+  },
+  {
+   "id": "noon-30",
+   "title": "Check Your Income",
+   "body": "Jangan cuma hitung calon deal. Berapa pemasukan yang sudah diterima? Catat hasilnya supaya besok kamu bisa mengevaluasi cara mencari pemasukan."
+  },
+  {
+   "id": "noon-31",
+   "title": "Check Your Income",
+   "body": "Setengah hari sudah lewat. Gimana progres target penghasilanmu? Catat angkanya, lalu tentukan tindakan yang paling realistis untuk siang ini."
+  },
+  {
+   "id": "noon-32",
+   "title": "Check Your Income",
+   "body": "Setengah hari sudah lewat. Gimana progres target penghasilanmu? Kalau belum mencapai target, cek apakah ada pekerjaan berbayar yang bisa diselesaikan."
+  },
+  {
+   "id": "noon-33",
+   "title": "Check Your Income",
+   "body": "Setengah hari sudah lewat. Gimana progres target penghasilanmu? Coba lihat apakah ada pembayaran yang perlu ditindaklanjuti."
+  },
+  {
+   "id": "noon-34",
+   "title": "Check Your Income",
+   "body": "Setengah hari sudah lewat. Gimana progres target penghasilanmu? Luangkan waktu khusus untuk mencari klien setelah makan siang."
+  },
+  {
+   "id": "noon-35",
+   "title": "Check Your Income",
+   "body": "Setengah hari sudah lewat. Gimana progres target penghasilanmu? Evaluasi pekerjaan mana yang sudah menghasilkan dan mana yang belum."
+  },
+  {
+   "id": "noon-36",
+   "title": "Check Your Income",
+   "body": "Setengah hari sudah lewat. Gimana progres target penghasilanmu? Jangan ambil pekerjaan yang merugikan hanya demi memenuhi target harian."
+  },
+  {
+   "id": "noon-37",
+   "title": "Check Your Income",
+   "body": "Setengah hari sudah lewat. Gimana progres target penghasilanmu? Pastikan harga jasamu menutup waktu dan biaya yang diperlukan."
+  },
+  {
+   "id": "noon-38",
+   "title": "Check Your Income",
+   "body": "Setengah hari sudah lewat. Gimana progres target penghasilanmu? Kalau belum ada pemasukan, pilih satu peluang yang sesuai kemampuanmu."
+  },
+  {
+   "id": "noon-39",
+   "title": "Check Your Income",
+   "body": "Setengah hari sudah lewat. Gimana progres target penghasilanmu? Kalau target sudah tercapai, tetap kelola uang dan pekerjaan dengan baik."
+  },
+  {
+   "id": "noon-40",
+   "title": "Check Your Income",
+   "body": "Setengah hari sudah lewat. Gimana progres target penghasilanmu? Catat hasilnya supaya besok kamu bisa mengevaluasi cara mencari pemasukan."
+  },
+  {
+   "id": "noon-41",
+   "title": "Check Your Income",
+   "body": "Berapa pemasukan dan pengeluaranmu sejak pagi? Catat angkanya, lalu tentukan tindakan yang paling realistis untuk siang ini."
+  },
+  {
+   "id": "noon-42",
+   "title": "Check Your Income",
+   "body": "Berapa pemasukan dan pengeluaranmu sejak pagi? Kalau belum mencapai target, cek apakah ada pekerjaan berbayar yang bisa diselesaikan."
+  },
+  {
+   "id": "noon-43",
+   "title": "Check Your Income",
+   "body": "Berapa pemasukan dan pengeluaranmu sejak pagi? Coba lihat apakah ada pembayaran yang perlu ditindaklanjuti."
+  },
+  {
+   "id": "noon-44",
+   "title": "Check Your Income",
+   "body": "Berapa pemasukan dan pengeluaranmu sejak pagi? Luangkan waktu khusus untuk mencari klien setelah makan siang."
+  },
+  {
+   "id": "noon-45",
+   "title": "Check Your Income",
+   "body": "Berapa pemasukan dan pengeluaranmu sejak pagi? Evaluasi pekerjaan mana yang sudah menghasilkan dan mana yang belum."
+  },
+  {
+   "id": "noon-46",
+   "title": "Check Your Income",
+   "body": "Berapa pemasukan dan pengeluaranmu sejak pagi? Jangan ambil pekerjaan yang merugikan hanya demi memenuhi target harian."
+  },
+  {
+   "id": "noon-47",
+   "title": "Check Your Income",
+   "body": "Berapa pemasukan dan pengeluaranmu sejak pagi? Pastikan harga jasamu menutup waktu dan biaya yang diperlukan."
+  },
+  {
+   "id": "noon-48",
+   "title": "Check Your Income",
+   "body": "Berapa pemasukan dan pengeluaranmu sejak pagi? Kalau belum ada pemasukan, pilih satu peluang yang sesuai kemampuanmu."
+  },
+  {
+   "id": "noon-49",
+   "title": "Check Your Income",
+   "body": "Berapa pemasukan dan pengeluaranmu sejak pagi? Kalau target sudah tercapai, tetap kelola uang dan pekerjaan dengan baik."
+  },
+  {
+   "id": "noon-50",
+   "title": "Check Your Income",
+   "body": "Berapa pemasukan dan pengeluaranmu sejak pagi? Catat hasilnya supaya besok kamu bisa mengevaluasi cara mencari pemasukan."
+  },
+  {
+   "id": "noon-51",
+   "title": "Find Clients",
+   "body": "Udah berapa calon klien yang kamu hubungi hari ini? Hubungi tiga bisnis yang sesuai dengan layananmu."
+  },
+  {
+   "id": "noon-52",
+   "title": "Find Clients",
+   "body": "Udah berapa calon klien yang kamu hubungi hari ini? Kirim penawaran personal, jangan pakai pesan massal yang sama."
+  },
+  {
+   "id": "noon-53",
+   "title": "Find Clients",
+   "body": "Udah berapa calon klien yang kamu hubungi hari ini? Pilih calon klien yang punya kebutuhan jelas dan bisa kamu bantu."
+  },
+  {
+   "id": "noon-54",
+   "title": "Find Clients",
+   "body": "Udah berapa calon klien yang kamu hubungi hari ini? Siapkan contoh hasil kerja yang relevan sebelum menghubungi mereka."
+  },
+  {
+   "id": "noon-55",
+   "title": "Find Clients",
+   "body": "Udah berapa calon klien yang kamu hubungi hari ini? Tanyakan dulu kebutuhan mereka sebelum menawarkan paket."
+  },
+  {
+   "id": "noon-56",
+   "title": "Find Clients",
+   "body": "Udah berapa calon klien yang kamu hubungi hari ini? Catat siapa yang sudah dihubungi supaya nggak mengirim pesan berulang."
+  },
+  {
+   "id": "noon-57",
+   "title": "Find Clients",
+   "body": "Udah berapa calon klien yang kamu hubungi hari ini? Jelaskan manfaat jasa dengan singkat dan mudah dipahami."
+  },
+  {
+   "id": "noon-58",
+   "title": "Find Clients",
+   "body": "Udah berapa calon klien yang kamu hubungi hari ini? Cari bisnis yang belum memiliki website atau konten yang memadai."
+  },
+  {
+   "id": "noon-59",
+   "title": "Find Clients",
+   "body": "Udah berapa calon klien yang kamu hubungi hari ini? Kalau sudah ada balasan, tanggapi dengan jelas dan sopan."
+  },
+  {
+   "id": "noon-60",
+   "title": "Find Clients",
+   "body": "Udah berapa calon klien yang kamu hubungi hari ini? Usahakan ada satu percakapan bisnis baru hari ini."
+  },
+  {
+   "id": "noon-61",
+   "title": "Find Clients",
+   "body": "Jangan cuma nunggu orang DM duluan kalau kamu sedang butuh klien. Hubungi tiga bisnis yang sesuai dengan layananmu."
+  },
+  {
+   "id": "noon-62",
+   "title": "Find Clients",
+   "body": "Jangan cuma nunggu orang DM duluan kalau kamu sedang butuh klien. Kirim penawaran personal, jangan pakai pesan massal yang sama."
+  },
+  {
+   "id": "noon-63",
+   "title": "Find Clients",
+   "body": "Jangan cuma nunggu orang DM duluan kalau kamu sedang butuh klien. Pilih calon klien yang punya kebutuhan jelas dan bisa kamu bantu."
+  },
+  {
+   "id": "noon-64",
+   "title": "Find Clients",
+   "body": "Jangan cuma nunggu orang DM duluan kalau kamu sedang butuh klien. Siapkan contoh hasil kerja yang relevan sebelum menghubungi mereka."
+  },
+  {
+   "id": "noon-65",
+   "title": "Find Clients",
+   "body": "Jangan cuma nunggu orang DM duluan kalau kamu sedang butuh klien. Tanyakan dulu kebutuhan mereka sebelum menawarkan paket."
+  },
+  {
+   "id": "noon-66",
+   "title": "Find Clients",
+   "body": "Jangan cuma nunggu orang DM duluan kalau kamu sedang butuh klien. Catat siapa yang sudah dihubungi supaya nggak mengirim pesan berulang."
+  },
+  {
+   "id": "noon-67",
+   "title": "Find Clients",
+   "body": "Jangan cuma nunggu orang DM duluan kalau kamu sedang butuh klien. Jelaskan manfaat jasa dengan singkat dan mudah dipahami."
+  },
+  {
+   "id": "noon-68",
+   "title": "Find Clients",
+   "body": "Jangan cuma nunggu orang DM duluan kalau kamu sedang butuh klien. Cari bisnis yang belum memiliki website atau konten yang memadai."
+  },
+  {
+   "id": "noon-69",
+   "title": "Find Clients",
+   "body": "Jangan cuma nunggu orang DM duluan kalau kamu sedang butuh klien. Kalau sudah ada balasan, tanggapi dengan jelas dan sopan."
+  },
+  {
+   "id": "noon-70",
+   "title": "Find Clients",
+   "body": "Jangan cuma nunggu orang DM duluan kalau kamu sedang butuh klien. Usahakan ada satu percakapan bisnis baru hari ini."
+  },
+  {
+   "id": "noon-71",
+   "title": "Find Clients",
+   "body": "Ada bisnis di sekitarmu yang membutuhkan bantuan konten atau website? Hubungi tiga bisnis yang sesuai dengan layananmu."
+  },
+  {
+   "id": "noon-72",
+   "title": "Find Clients",
+   "body": "Ada bisnis di sekitarmu yang membutuhkan bantuan konten atau website? Kirim penawaran personal, jangan pakai pesan massal yang sama."
+  },
+  {
+   "id": "noon-73",
+   "title": "Find Clients",
+   "body": "Ada bisnis di sekitarmu yang membutuhkan bantuan konten atau website? Pilih calon klien yang punya kebutuhan jelas dan bisa kamu bantu."
+  },
+  {
+   "id": "noon-74",
+   "title": "Find Clients",
+   "body": "Ada bisnis di sekitarmu yang membutuhkan bantuan konten atau website? Siapkan contoh hasil kerja yang relevan sebelum menghubungi mereka."
+  },
+  {
+   "id": "noon-75",
+   "title": "Find Clients",
+   "body": "Ada bisnis di sekitarmu yang membutuhkan bantuan konten atau website? Tanyakan dulu kebutuhan mereka sebelum menawarkan paket."
+  },
+  {
+   "id": "noon-76",
+   "title": "Find Clients",
+   "body": "Ada bisnis di sekitarmu yang membutuhkan bantuan konten atau website? Catat siapa yang sudah dihubungi supaya nggak mengirim pesan berulang."
+  },
+  {
+   "id": "noon-77",
+   "title": "Find Clients",
+   "body": "Ada bisnis di sekitarmu yang membutuhkan bantuan konten atau website? Jelaskan manfaat jasa dengan singkat dan mudah dipahami."
+  },
+  {
+   "id": "noon-78",
+   "title": "Find Clients",
+   "body": "Ada bisnis di sekitarmu yang membutuhkan bantuan konten atau website? Cari bisnis yang belum memiliki website atau konten yang memadai."
+  },
+  {
+   "id": "noon-79",
+   "title": "Find Clients",
+   "body": "Ada bisnis di sekitarmu yang membutuhkan bantuan konten atau website? Kalau sudah ada balasan, tanggapi dengan jelas dan sopan."
+  },
+  {
+   "id": "noon-80",
+   "title": "Find Clients",
+   "body": "Ada bisnis di sekitarmu yang membutuhkan bantuan konten atau website? Usahakan ada satu percakapan bisnis baru hari ini."
+  },
+  {
+   "id": "noon-81",
+   "title": "Find Clients",
+   "body": "Coba cek apakah sudah ada calon klien baru sejak pagi. Hubungi tiga bisnis yang sesuai dengan layananmu."
+  },
+  {
+   "id": "noon-82",
+   "title": "Find Clients",
+   "body": "Coba cek apakah sudah ada calon klien baru sejak pagi. Kirim penawaran personal, jangan pakai pesan massal yang sama."
+  },
+  {
+   "id": "noon-83",
+   "title": "Find Clients",
+   "body": "Coba cek apakah sudah ada calon klien baru sejak pagi. Pilih calon klien yang punya kebutuhan jelas dan bisa kamu bantu."
+  },
+  {
+   "id": "noon-84",
+   "title": "Find Clients",
+   "body": "Coba cek apakah sudah ada calon klien baru sejak pagi. Siapkan contoh hasil kerja yang relevan sebelum menghubungi mereka."
+  },
+  {
+   "id": "noon-85",
+   "title": "Find Clients",
+   "body": "Coba cek apakah sudah ada calon klien baru sejak pagi. Tanyakan dulu kebutuhan mereka sebelum menawarkan paket."
+  },
+  {
+   "id": "noon-86",
+   "title": "Find Clients",
+   "body": "Coba cek apakah sudah ada calon klien baru sejak pagi. Catat siapa yang sudah dihubungi supaya nggak mengirim pesan berulang."
+  },
+  {
+   "id": "noon-87",
+   "title": "Find Clients",
+   "body": "Coba cek apakah sudah ada calon klien baru sejak pagi. Jelaskan manfaat jasa dengan singkat dan mudah dipahami."
+  },
+  {
+   "id": "noon-88",
+   "title": "Find Clients",
+   "body": "Coba cek apakah sudah ada calon klien baru sejak pagi. Cari bisnis yang belum memiliki website atau konten yang memadai."
+  },
+  {
+   "id": "noon-89",
+   "title": "Find Clients",
+   "body": "Coba cek apakah sudah ada calon klien baru sejak pagi. Kalau sudah ada balasan, tanggapi dengan jelas dan sopan."
+  },
+  {
+   "id": "noon-90",
+   "title": "Find Clients",
+   "body": "Coba cek apakah sudah ada calon klien baru sejak pagi. Usahakan ada satu percakapan bisnis baru hari ini."
+  },
+  {
+   "id": "noon-91",
+   "title": "Find Clients",
+   "body": "Kalau belum dapat proyek, sisihkan waktu siang ini khusus untuk cari klien. Hubungi tiga bisnis yang sesuai dengan layananmu."
+  },
+  {
+   "id": "noon-92",
+   "title": "Find Clients",
+   "body": "Kalau belum dapat proyek, sisihkan waktu siang ini khusus untuk cari klien. Kirim penawaran personal, jangan pakai pesan massal yang sama."
+  },
+  {
+   "id": "noon-93",
+   "title": "Find Clients",
+   "body": "Kalau belum dapat proyek, sisihkan waktu siang ini khusus untuk cari klien. Pilih calon klien yang punya kebutuhan jelas dan bisa kamu bantu."
+  },
+  {
+   "id": "noon-94",
+   "title": "Find Clients",
+   "body": "Kalau belum dapat proyek, sisihkan waktu siang ini khusus untuk cari klien. Siapkan contoh hasil kerja yang relevan sebelum menghubungi mereka."
+  },
+  {
+   "id": "noon-95",
+   "title": "Find Clients",
+   "body": "Kalau belum dapat proyek, sisihkan waktu siang ini khusus untuk cari klien. Tanyakan dulu kebutuhan mereka sebelum menawarkan paket."
+  },
+  {
+   "id": "noon-96",
+   "title": "Find Clients",
+   "body": "Kalau belum dapat proyek, sisihkan waktu siang ini khusus untuk cari klien. Catat siapa yang sudah dihubungi supaya nggak mengirim pesan berulang."
+  },
+  {
+   "id": "noon-97",
+   "title": "Find Clients",
+   "body": "Kalau belum dapat proyek, sisihkan waktu siang ini khusus untuk cari klien. Jelaskan manfaat jasa dengan singkat dan mudah dipahami."
+  },
+  {
+   "id": "noon-98",
+   "title": "Find Clients",
+   "body": "Kalau belum dapat proyek, sisihkan waktu siang ini khusus untuk cari klien. Cari bisnis yang belum memiliki website atau konten yang memadai."
+  },
+  {
+   "id": "noon-99",
+   "title": "Find Clients",
+   "body": "Kalau belum dapat proyek, sisihkan waktu siang ini khusus untuk cari klien. Kalau sudah ada balasan, tanggapi dengan jelas dan sopan."
+  },
+  {
+   "id": "noon-100",
+   "title": "Find Clients",
+   "body": "Kalau belum dapat proyek, sisihkan waktu siang ini khusus untuk cari klien. Usahakan ada satu percakapan bisnis baru hari ini."
+  },
+  {
+   "id": "noon-101",
+   "title": "Follow Up",
+   "body": "Ada calon klien yang pernah tanya harga tapi belum membalas? Kirim follow up singkat dan tanyakan apakah mereka masih membutuhkan bantuan."
+  },
+  {
+   "id": "noon-102",
+   "title": "Follow Up",
+   "body": "Ada calon klien yang pernah tanya harga tapi belum membalas? Kalau sudah beberapa kali nggak dibalas, jangan terus mengirim pesan."
+  },
+  {
+   "id": "noon-103",
+   "title": "Follow Up",
+   "body": "Ada calon klien yang pernah tanya harga tapi belum membalas? Pastikan informasi harga dan hasil pekerjaan mudah dipahami."
+  },
+  {
+   "id": "noon-104",
+   "title": "Follow Up",
+   "body": "Ada calon klien yang pernah tanya harga tapi belum membalas? Tawarkan jawaban untuk hal yang belum jelas, bukan sekadar menagih keputusan."
+  },
+  {
+   "id": "noon-105",
+   "title": "Follow Up",
+   "body": "Ada calon klien yang pernah tanya harga tapi belum membalas? Catat hasil follow up dan jadwalkan tindak lanjut yang wajar."
+  },
+  {
+   "id": "noon-106",
+   "title": "Follow Up",
+   "body": "Ada calon klien yang pernah tanya harga tapi belum membalas? Kalau mereka belum siap, tanyakan kapan waktu yang tepat untuk menghubungi lagi."
+  },
+  {
+   "id": "noon-107",
+   "title": "Follow Up",
+   "body": "Ada calon klien yang pernah tanya harga tapi belum membalas? Jangan menjanjikan hasil yang belum bisa dipastikan."
+  },
+  {
+   "id": "noon-108",
+   "title": "Follow Up",
+   "body": "Ada calon klien yang pernah tanya harga tapi belum membalas? Jika sudah disepakati, kirim rincian pekerjaan secara tertulis."
+  },
+  {
+   "id": "noon-109",
+   "title": "Follow Up",
+   "body": "Ada calon klien yang pernah tanya harga tapi belum membalas? Prioritaskan calon klien yang memang menunjukkan minat."
+  },
+  {
+   "id": "noon-110",
+   "title": "Follow Up",
+   "body": "Ada calon klien yang pernah tanya harga tapi belum membalas? Gunakan respons mereka untuk memperbaiki penawaran berikutnya."
+  },
+  {
+   "id": "noon-111",
+   "title": "Follow Up",
+   "body": "Cek lagi penawaran yang sudah dikirim beberapa hari terakhir. Kirim follow up singkat dan tanyakan apakah mereka masih membutuhkan bantuan."
+  },
+  {
+   "id": "noon-112",
+   "title": "Follow Up",
+   "body": "Cek lagi penawaran yang sudah dikirim beberapa hari terakhir. Kalau sudah beberapa kali nggak dibalas, jangan terus mengirim pesan."
+  },
+  {
+   "id": "noon-113",
+   "title": "Follow Up",
+   "body": "Cek lagi penawaran yang sudah dikirim beberapa hari terakhir. Pastikan informasi harga dan hasil pekerjaan mudah dipahami."
+  },
+  {
+   "id": "noon-114",
+   "title": "Follow Up",
+   "body": "Cek lagi penawaran yang sudah dikirim beberapa hari terakhir. Tawarkan jawaban untuk hal yang belum jelas, bukan sekadar menagih keputusan."
+  },
+  {
+   "id": "noon-115",
+   "title": "Follow Up",
+   "body": "Cek lagi penawaran yang sudah dikirim beberapa hari terakhir. Catat hasil follow up dan jadwalkan tindak lanjut yang wajar."
+  },
+  {
+   "id": "noon-116",
+   "title": "Follow Up",
+   "body": "Cek lagi penawaran yang sudah dikirim beberapa hari terakhir. Kalau mereka belum siap, tanyakan kapan waktu yang tepat untuk menghubungi lagi."
+  },
+  {
+   "id": "noon-117",
+   "title": "Follow Up",
+   "body": "Cek lagi penawaran yang sudah dikirim beberapa hari terakhir. Jangan menjanjikan hasil yang belum bisa dipastikan."
+  },
+  {
+   "id": "noon-118",
+   "title": "Follow Up",
+   "body": "Cek lagi penawaran yang sudah dikirim beberapa hari terakhir. Jika sudah disepakati, kirim rincian pekerjaan secara tertulis."
+  },
+  {
+   "id": "noon-119",
+   "title": "Follow Up",
+   "body": "Cek lagi penawaran yang sudah dikirim beberapa hari terakhir. Prioritaskan calon klien yang memang menunjukkan minat."
+  },
+  {
+   "id": "noon-120",
+   "title": "Follow Up",
+   "body": "Cek lagi penawaran yang sudah dikirim beberapa hari terakhir. Gunakan respons mereka untuk memperbaiki penawaran berikutnya."
+  },
+  {
+   "id": "noon-121",
+   "title": "Follow Up",
+   "body": "Kalau ada percakapan bisnis yang belum selesai, coba lanjutkan. Kirim follow up singkat dan tanyakan apakah mereka masih membutuhkan bantuan."
+  },
+  {
+   "id": "noon-122",
+   "title": "Follow Up",
+   "body": "Kalau ada percakapan bisnis yang belum selesai, coba lanjutkan. Kalau sudah beberapa kali nggak dibalas, jangan terus mengirim pesan."
+  },
+  {
+   "id": "noon-123",
+   "title": "Follow Up",
+   "body": "Kalau ada percakapan bisnis yang belum selesai, coba lanjutkan. Pastikan informasi harga dan hasil pekerjaan mudah dipahami."
+  },
+  {
+   "id": "noon-124",
+   "title": "Follow Up",
+   "body": "Kalau ada percakapan bisnis yang belum selesai, coba lanjutkan. Tawarkan jawaban untuk hal yang belum jelas, bukan sekadar menagih keputusan."
+  },
+  {
+   "id": "noon-125",
+   "title": "Follow Up",
+   "body": "Kalau ada percakapan bisnis yang belum selesai, coba lanjutkan. Catat hasil follow up dan jadwalkan tindak lanjut yang wajar."
+  },
+  {
+   "id": "noon-126",
+   "title": "Follow Up",
+   "body": "Kalau ada percakapan bisnis yang belum selesai, coba lanjutkan. Kalau mereka belum siap, tanyakan kapan waktu yang tepat untuk menghubungi lagi."
+  },
+  {
+   "id": "noon-127",
+   "title": "Follow Up",
+   "body": "Kalau ada percakapan bisnis yang belum selesai, coba lanjutkan. Jangan menjanjikan hasil yang belum bisa dipastikan."
+  },
+  {
+   "id": "noon-128",
+   "title": "Follow Up",
+   "body": "Kalau ada percakapan bisnis yang belum selesai, coba lanjutkan. Jika sudah disepakati, kirim rincian pekerjaan secara tertulis."
+  },
+  {
+   "id": "noon-129",
+   "title": "Follow Up",
+   "body": "Kalau ada percakapan bisnis yang belum selesai, coba lanjutkan. Prioritaskan calon klien yang memang menunjukkan minat."
+  },
+  {
+   "id": "noon-130",
+   "title": "Follow Up",
+   "body": "Kalau ada percakapan bisnis yang belum selesai, coba lanjutkan. Gunakan respons mereka untuk memperbaiki penawaran berikutnya."
+  },
+  {
+   "id": "noon-131",
+   "title": "Follow Up",
+   "body": "Udah berapa penawaran yang mendapat respons sampai siang ini? Kirim follow up singkat dan tanyakan apakah mereka masih membutuhkan bantuan."
+  },
+  {
+   "id": "noon-132",
+   "title": "Follow Up",
+   "body": "Udah berapa penawaran yang mendapat respons sampai siang ini? Kalau sudah beberapa kali nggak dibalas, jangan terus mengirim pesan."
+  },
+  {
+   "id": "noon-133",
+   "title": "Follow Up",
+   "body": "Udah berapa penawaran yang mendapat respons sampai siang ini? Pastikan informasi harga dan hasil pekerjaan mudah dipahami."
+  },
+  {
+   "id": "noon-134",
+   "title": "Follow Up",
+   "body": "Udah berapa penawaran yang mendapat respons sampai siang ini? Tawarkan jawaban untuk hal yang belum jelas, bukan sekadar menagih keputusan."
+  },
+  {
+   "id": "noon-135",
+   "title": "Follow Up",
+   "body": "Udah berapa penawaran yang mendapat respons sampai siang ini? Catat hasil follow up dan jadwalkan tindak lanjut yang wajar."
+  },
+  {
+   "id": "noon-136",
+   "title": "Follow Up",
+   "body": "Udah berapa penawaran yang mendapat respons sampai siang ini? Kalau mereka belum siap, tanyakan kapan waktu yang tepat untuk menghubungi lagi."
+  },
+  {
+   "id": "noon-137",
+   "title": "Follow Up",
+   "body": "Udah berapa penawaran yang mendapat respons sampai siang ini? Jangan menjanjikan hasil yang belum bisa dipastikan."
+  },
+  {
+   "id": "noon-138",
+   "title": "Follow Up",
+   "body": "Udah berapa penawaran yang mendapat respons sampai siang ini? Jika sudah disepakati, kirim rincian pekerjaan secara tertulis."
+  },
+  {
+   "id": "noon-139",
+   "title": "Follow Up",
+   "body": "Udah berapa penawaran yang mendapat respons sampai siang ini? Prioritaskan calon klien yang memang menunjukkan minat."
+  },
+  {
+   "id": "noon-140",
+   "title": "Follow Up",
+   "body": "Udah berapa penawaran yang mendapat respons sampai siang ini? Gunakan respons mereka untuk memperbaiki penawaran berikutnya."
+  },
+  {
+   "id": "noon-141",
+   "title": "Follow Up",
+   "body": "Ada klien yang masih mempertimbangkan paket atau jadwal pekerjaan? Kirim follow up singkat dan tanyakan apakah mereka masih membutuhkan bantuan."
+  },
+  {
+   "id": "noon-142",
+   "title": "Follow Up",
+   "body": "Ada klien yang masih mempertimbangkan paket atau jadwal pekerjaan? Kalau sudah beberapa kali nggak dibalas, jangan terus mengirim pesan."
+  },
+  {
+   "id": "noon-143",
+   "title": "Follow Up",
+   "body": "Ada klien yang masih mempertimbangkan paket atau jadwal pekerjaan? Pastikan informasi harga dan hasil pekerjaan mudah dipahami."
+  },
+  {
+   "id": "noon-144",
+   "title": "Follow Up",
+   "body": "Ada klien yang masih mempertimbangkan paket atau jadwal pekerjaan? Tawarkan jawaban untuk hal yang belum jelas, bukan sekadar menagih keputusan."
+  },
+  {
+   "id": "noon-145",
+   "title": "Follow Up",
+   "body": "Ada klien yang masih mempertimbangkan paket atau jadwal pekerjaan? Catat hasil follow up dan jadwalkan tindak lanjut yang wajar."
+  },
+  {
+   "id": "noon-146",
+   "title": "Follow Up",
+   "body": "Ada klien yang masih mempertimbangkan paket atau jadwal pekerjaan? Kalau mereka belum siap, tanyakan kapan waktu yang tepat untuk menghubungi lagi."
+  },
+  {
+   "id": "noon-147",
+   "title": "Follow Up",
+   "body": "Ada klien yang masih mempertimbangkan paket atau jadwal pekerjaan? Jangan menjanjikan hasil yang belum bisa dipastikan."
+  },
+  {
+   "id": "noon-148",
+   "title": "Follow Up",
+   "body": "Ada klien yang masih mempertimbangkan paket atau jadwal pekerjaan? Jika sudah disepakati, kirim rincian pekerjaan secara tertulis."
+  },
+  {
+   "id": "noon-149",
+   "title": "Follow Up",
+   "body": "Ada klien yang masih mempertimbangkan paket atau jadwal pekerjaan? Prioritaskan calon klien yang memang menunjukkan minat."
+  },
+  {
+   "id": "noon-150",
+   "title": "Follow Up",
+   "body": "Ada klien yang masih mempertimbangkan paket atau jadwal pekerjaan? Gunakan respons mereka untuk memperbaiki penawaran berikutnya."
+  },
+  {
+   "id": "noon-151",
+   "title": "Make an Offer",
+   "body": "Kalau ingin dapat proyek, apakah orang sudah tahu jasa apa yang kamu tawarkan? Jelaskan hasil, harga, waktu pengerjaan, dan batas revisinya."
+  },
+  {
+   "id": "noon-152",
+   "title": "Make an Offer",
+   "body": "Kalau ingin dapat proyek, apakah orang sudah tahu jasa apa yang kamu tawarkan? Sesuaikan contoh portofolio dengan jenis usaha calon klien."
+  },
+  {
+   "id": "noon-153",
+   "title": "Make an Offer",
+   "body": "Kalau ingin dapat proyek, apakah orang sudah tahu jasa apa yang kamu tawarkan? Pastikan penawaranmu tidak lebih panjang dari yang diperlukan."
+  },
+  {
+   "id": "noon-154",
+   "title": "Make an Offer",
+   "body": "Kalau ingin dapat proyek, apakah orang sudah tahu jasa apa yang kamu tawarkan? Tanyakan kebutuhan klien sebelum menentukan harga akhir."
+  },
+  {
+   "id": "noon-155",
+   "title": "Make an Offer",
+   "body": "Kalau ingin dapat proyek, apakah orang sudah tahu jasa apa yang kamu tawarkan? Jangan turunkan harga tanpa menghitung biaya dan waktu."
+  },
+  {
+   "id": "noon-156",
+   "title": "Make an Offer",
+   "body": "Kalau ingin dapat proyek, apakah orang sudah tahu jasa apa yang kamu tawarkan? Cantumkan cara menghubungimu yang mudah."
+  },
+  {
+   "id": "noon-157",
+   "title": "Make an Offer",
+   "body": "Kalau ingin dapat proyek, apakah orang sudah tahu jasa apa yang kamu tawarkan? Kalau ada paket, jelaskan perbedaannya tanpa membuat orang bingung."
+  },
+  {
+   "id": "noon-158",
+   "title": "Make an Offer",
+   "body": "Kalau ingin dapat proyek, apakah orang sudah tahu jasa apa yang kamu tawarkan? Pastikan ruang lingkup pekerjaan disetujui sebelum mulai."
+  },
+  {
+   "id": "noon-159",
+   "title": "Make an Offer",
+   "body": "Kalau ingin dapat proyek, apakah orang sudah tahu jasa apa yang kamu tawarkan? Gunakan bahasa yang mudah dipahami pemilik usaha."
+  },
+  {
+   "id": "noon-160",
+   "title": "Make an Offer",
+   "body": "Kalau ingin dapat proyek, apakah orang sudah tahu jasa apa yang kamu tawarkan? Kirim penawaran ke calon klien yang memang relevan hari ini."
+  },
+  {
+   "id": "noon-161",
+   "title": "Make an Offer",
+   "body": "Udah siap dengan harga dan contoh hasil pekerjaanmu? Jelaskan hasil, harga, waktu pengerjaan, dan batas revisinya."
+  },
+  {
+   "id": "noon-162",
+   "title": "Make an Offer",
+   "body": "Udah siap dengan harga dan contoh hasil pekerjaanmu? Sesuaikan contoh portofolio dengan jenis usaha calon klien."
+  },
+  {
+   "id": "noon-163",
+   "title": "Make an Offer",
+   "body": "Udah siap dengan harga dan contoh hasil pekerjaanmu? Pastikan penawaranmu tidak lebih panjang dari yang diperlukan."
+  },
+  {
+   "id": "noon-164",
+   "title": "Make an Offer",
+   "body": "Udah siap dengan harga dan contoh hasil pekerjaanmu? Tanyakan kebutuhan klien sebelum menentukan harga akhir."
+  },
+  {
+   "id": "noon-165",
+   "title": "Make an Offer",
+   "body": "Udah siap dengan harga dan contoh hasil pekerjaanmu? Jangan turunkan harga tanpa menghitung biaya dan waktu."
+  },
+  {
+   "id": "noon-166",
+   "title": "Make an Offer",
+   "body": "Udah siap dengan harga dan contoh hasil pekerjaanmu? Cantumkan cara menghubungimu yang mudah."
+  },
+  {
+   "id": "noon-167",
+   "title": "Make an Offer",
+   "body": "Udah siap dengan harga dan contoh hasil pekerjaanmu? Kalau ada paket, jelaskan perbedaannya tanpa membuat orang bingung."
+  },
+  {
+   "id": "noon-168",
+   "title": "Make an Offer",
+   "body": "Udah siap dengan harga dan contoh hasil pekerjaanmu? Pastikan ruang lingkup pekerjaan disetujui sebelum mulai."
+  },
+  {
+   "id": "noon-169",
+   "title": "Make an Offer",
+   "body": "Udah siap dengan harga dan contoh hasil pekerjaanmu? Gunakan bahasa yang mudah dipahami pemilik usaha."
+  },
+  {
+   "id": "noon-170",
+   "title": "Make an Offer",
+   "body": "Udah siap dengan harga dan contoh hasil pekerjaanmu? Kirim penawaran ke calon klien yang memang relevan hari ini."
+  },
+  {
+   "id": "noon-171",
+   "title": "Make an Offer",
+   "body": "Jangan cuma bilang bisa bikin konten. Jelaskan apa yang akan klien dapat. Jelaskan hasil, harga, waktu pengerjaan, dan batas revisinya."
+  },
+  {
+   "id": "noon-172",
+   "title": "Make an Offer",
+   "body": "Jangan cuma bilang bisa bikin konten. Jelaskan apa yang akan klien dapat. Sesuaikan contoh portofolio dengan jenis usaha calon klien."
+  },
+  {
+   "id": "noon-173",
+   "title": "Make an Offer",
+   "body": "Jangan cuma bilang bisa bikin konten. Jelaskan apa yang akan klien dapat. Pastikan penawaranmu tidak lebih panjang dari yang diperlukan."
+  },
+  {
+   "id": "noon-174",
+   "title": "Make an Offer",
+   "body": "Jangan cuma bilang bisa bikin konten. Jelaskan apa yang akan klien dapat. Tanyakan kebutuhan klien sebelum menentukan harga akhir."
+  },
+  {
+   "id": "noon-175",
+   "title": "Make an Offer",
+   "body": "Jangan cuma bilang bisa bikin konten. Jelaskan apa yang akan klien dapat. Jangan turunkan harga tanpa menghitung biaya dan waktu."
+  },
+  {
+   "id": "noon-176",
+   "title": "Make an Offer",
+   "body": "Jangan cuma bilang bisa bikin konten. Jelaskan apa yang akan klien dapat. Cantumkan cara menghubungimu yang mudah."
+  },
+  {
+   "id": "noon-177",
+   "title": "Make an Offer",
+   "body": "Jangan cuma bilang bisa bikin konten. Jelaskan apa yang akan klien dapat. Kalau ada paket, jelaskan perbedaannya tanpa membuat orang bingung."
+  },
+  {
+   "id": "noon-178",
+   "title": "Make an Offer",
+   "body": "Jangan cuma bilang bisa bikin konten. Jelaskan apa yang akan klien dapat. Pastikan ruang lingkup pekerjaan disetujui sebelum mulai."
+  },
+  {
+   "id": "noon-179",
+   "title": "Make an Offer",
+   "body": "Jangan cuma bilang bisa bikin konten. Jelaskan apa yang akan klien dapat. Gunakan bahasa yang mudah dipahami pemilik usaha."
+  },
+  {
+   "id": "noon-180",
+   "title": "Make an Offer",
+   "body": "Jangan cuma bilang bisa bikin konten. Jelaskan apa yang akan klien dapat. Kirim penawaran ke calon klien yang memang relevan hari ini."
+  },
+  {
+   "id": "noon-181",
+   "title": "Make an Offer",
+   "body": "Kalau penawaran belum menarik respons, coba cek apakah manfaatnya jelas. Jelaskan hasil, harga, waktu pengerjaan, dan batas revisinya."
+  },
+  {
+   "id": "noon-182",
+   "title": "Make an Offer",
+   "body": "Kalau penawaran belum menarik respons, coba cek apakah manfaatnya jelas. Sesuaikan contoh portofolio dengan jenis usaha calon klien."
+  },
+  {
+   "id": "noon-183",
+   "title": "Make an Offer",
+   "body": "Kalau penawaran belum menarik respons, coba cek apakah manfaatnya jelas. Pastikan penawaranmu tidak lebih panjang dari yang diperlukan."
+  },
+  {
+   "id": "noon-184",
+   "title": "Make an Offer",
+   "body": "Kalau penawaran belum menarik respons, coba cek apakah manfaatnya jelas. Tanyakan kebutuhan klien sebelum menentukan harga akhir."
+  },
+  {
+   "id": "noon-185",
+   "title": "Make an Offer",
+   "body": "Kalau penawaran belum menarik respons, coba cek apakah manfaatnya jelas. Jangan turunkan harga tanpa menghitung biaya dan waktu."
+  },
+  {
+   "id": "noon-186",
+   "title": "Make an Offer",
+   "body": "Kalau penawaran belum menarik respons, coba cek apakah manfaatnya jelas. Cantumkan cara menghubungimu yang mudah."
+  },
+  {
+   "id": "noon-187",
+   "title": "Make an Offer",
+   "body": "Kalau penawaran belum menarik respons, coba cek apakah manfaatnya jelas. Kalau ada paket, jelaskan perbedaannya tanpa membuat orang bingung."
+  },
+  {
+   "id": "noon-188",
+   "title": "Make an Offer",
+   "body": "Kalau penawaran belum menarik respons, coba cek apakah manfaatnya jelas. Pastikan ruang lingkup pekerjaan disetujui sebelum mulai."
+  },
+  {
+   "id": "noon-189",
+   "title": "Make an Offer",
+   "body": "Kalau penawaran belum menarik respons, coba cek apakah manfaatnya jelas. Gunakan bahasa yang mudah dipahami pemilik usaha."
+  },
+  {
+   "id": "noon-190",
+   "title": "Make an Offer",
+   "body": "Kalau penawaran belum menarik respons, coba cek apakah manfaatnya jelas. Kirim penawaran ke calon klien yang memang relevan hari ini."
+  },
+  {
+   "id": "noon-191",
+   "title": "Make an Offer",
+   "body": "Pilih satu layanan yang sanggup kamu kerjakan dengan kualitas baik minggu ini. Jelaskan hasil, harga, waktu pengerjaan, dan batas revisinya."
+  },
+  {
+   "id": "noon-192",
+   "title": "Make an Offer",
+   "body": "Pilih satu layanan yang sanggup kamu kerjakan dengan kualitas baik minggu ini. Sesuaikan contoh portofolio dengan jenis usaha calon klien."
+  },
+  {
+   "id": "noon-193",
+   "title": "Make an Offer",
+   "body": "Pilih satu layanan yang sanggup kamu kerjakan dengan kualitas baik minggu ini. Pastikan penawaranmu tidak lebih panjang dari yang diperlukan."
+  },
+  {
+   "id": "noon-194",
+   "title": "Make an Offer",
+   "body": "Pilih satu layanan yang sanggup kamu kerjakan dengan kualitas baik minggu ini. Tanyakan kebutuhan klien sebelum menentukan harga akhir."
+  },
+  {
+   "id": "noon-195",
+   "title": "Make an Offer",
+   "body": "Pilih satu layanan yang sanggup kamu kerjakan dengan kualitas baik minggu ini. Jangan turunkan harga tanpa menghitung biaya dan waktu."
+  },
+  {
+   "id": "noon-196",
+   "title": "Make an Offer",
+   "body": "Pilih satu layanan yang sanggup kamu kerjakan dengan kualitas baik minggu ini. Cantumkan cara menghubungimu yang mudah."
+  },
+  {
+   "id": "noon-197",
+   "title": "Make an Offer",
+   "body": "Pilih satu layanan yang sanggup kamu kerjakan dengan kualitas baik minggu ini. Kalau ada paket, jelaskan perbedaannya tanpa membuat orang bingung."
+  },
+  {
+   "id": "noon-198",
+   "title": "Make an Offer",
+   "body": "Pilih satu layanan yang sanggup kamu kerjakan dengan kualitas baik minggu ini. Pastikan ruang lingkup pekerjaan disetujui sebelum mulai."
+  },
+  {
+   "id": "noon-199",
+   "title": "Make an Offer",
+   "body": "Pilih satu layanan yang sanggup kamu kerjakan dengan kualitas baik minggu ini. Gunakan bahasa yang mudah dipahami pemilik usaha."
+  },
+  {
+   "id": "noon-200",
+   "title": "Make an Offer",
+   "body": "Pilih satu layanan yang sanggup kamu kerjakan dengan kualitas baik minggu ini. Kirim penawaran ke calon klien yang memang relevan hari ini."
+  },
+  {
+   "id": "noon-201",
+   "title": "Track Your Business",
+   "body": "Coba cek, kegiatanmu sejak pagi membantu menghasilkan uang atau belum? Catat jumlah penawaran, balasan, deal, dan uang yang masuk."
+  },
+  {
+   "id": "noon-202",
+   "title": "Track Your Business",
+   "body": "Coba cek, kegiatanmu sejak pagi membantu menghasilkan uang atau belum? Cek invoice yang belum dibayar dan hubungi klien secara sopan jika jatuh tempo."
+  },
+  {
+   "id": "noon-203",
+   "title": "Track Your Business",
+   "body": "Coba cek, kegiatanmu sejak pagi membantu menghasilkan uang atau belum? Pisahkan biaya operasional dari pemasukan pribadi."
+  },
+  {
+   "id": "noon-204",
+   "title": "Track Your Business",
+   "body": "Coba cek, kegiatanmu sejak pagi membantu menghasilkan uang atau belum? Tentukan satu tindakan penjualan yang perlu diselesaikan sebelum sore."
+  },
+  {
+   "id": "noon-205",
+   "title": "Track Your Business",
+   "body": "Coba cek, kegiatanmu sejak pagi membantu menghasilkan uang atau belum? Evaluasi jasa mana yang paling sering mendapatkan respons."
+  },
+  {
+   "id": "noon-206",
+   "title": "Track Your Business",
+   "body": "Coba cek, kegiatanmu sejak pagi membantu menghasilkan uang atau belum? Perbarui portofolio dengan hasil terbaru yang sudah boleh dipublikasikan."
+  },
+  {
+   "id": "noon-207",
+   "title": "Track Your Business",
+   "body": "Coba cek, kegiatanmu sejak pagi membantu menghasilkan uang atau belum? Jadwalkan waktu untuk mencari prospek tanpa mengganggu pekerjaan klien."
+  },
+  {
+   "id": "noon-208",
+   "title": "Track Your Business",
+   "body": "Coba cek, kegiatanmu sejak pagi membantu menghasilkan uang atau belum? Jangan abaikan kualitas hasil demi menambah jumlah proyek."
+  },
+  {
+   "id": "noon-209",
+   "title": "Track Your Business",
+   "body": "Coba cek, kegiatanmu sejak pagi membantu menghasilkan uang atau belum? Cek apakah ada klien lama yang membutuhkan layanan tambahan."
+  },
+  {
+   "id": "noon-210",
+   "title": "Track Your Business",
+   "body": "Coba cek, kegiatanmu sejak pagi membantu menghasilkan uang atau belum? Catat hal yang perlu diperbaiki dalam cara menawarkan jasa."
+  },
+  {
+   "id": "noon-211",
+   "title": "Track Your Business",
+   "body": "Kalau ada proyek berjalan, pastikan pembayaran dan deadline sudah dicatat. Catat jumlah penawaran, balasan, deal, dan uang yang masuk."
+  },
+  {
+   "id": "noon-212",
+   "title": "Track Your Business",
+   "body": "Kalau ada proyek berjalan, pastikan pembayaran dan deadline sudah dicatat. Cek invoice yang belum dibayar dan hubungi klien secara sopan jika jatuh tempo."
+  },
+  {
+   "id": "noon-213",
+   "title": "Track Your Business",
+   "body": "Kalau ada proyek berjalan, pastikan pembayaran dan deadline sudah dicatat. Pisahkan biaya operasional dari pemasukan pribadi."
+  },
+  {
+   "id": "noon-214",
+   "title": "Track Your Business",
+   "body": "Kalau ada proyek berjalan, pastikan pembayaran dan deadline sudah dicatat. Tentukan satu tindakan penjualan yang perlu diselesaikan sebelum sore."
+  },
+  {
+   "id": "noon-215",
+   "title": "Track Your Business",
+   "body": "Kalau ada proyek berjalan, pastikan pembayaran dan deadline sudah dicatat. Evaluasi jasa mana yang paling sering mendapatkan respons."
+  },
+  {
+   "id": "noon-216",
+   "title": "Track Your Business",
+   "body": "Kalau ada proyek berjalan, pastikan pembayaran dan deadline sudah dicatat. Perbarui portofolio dengan hasil terbaru yang sudah boleh dipublikasikan."
+  },
+  {
+   "id": "noon-217",
+   "title": "Track Your Business",
+   "body": "Kalau ada proyek berjalan, pastikan pembayaran dan deadline sudah dicatat. Jadwalkan waktu untuk mencari prospek tanpa mengganggu pekerjaan klien."
+  },
+  {
+   "id": "noon-218",
+   "title": "Track Your Business",
+   "body": "Kalau ada proyek berjalan, pastikan pembayaran dan deadline sudah dicatat. Jangan abaikan kualitas hasil demi menambah jumlah proyek."
+  },
+  {
+   "id": "noon-219",
+   "title": "Track Your Business",
+   "body": "Kalau ada proyek berjalan, pastikan pembayaran dan deadline sudah dicatat. Cek apakah ada klien lama yang membutuhkan layanan tambahan."
+  },
+  {
+   "id": "noon-220",
+   "title": "Track Your Business",
+   "body": "Kalau ada proyek berjalan, pastikan pembayaran dan deadline sudah dicatat. Catat hal yang perlu diperbaiki dalam cara menawarkan jasa."
+  },
+  {
+   "id": "noon-221",
+   "title": "Track Your Business",
+   "body": "Udah tahu berapa calon klien yang masih perlu dihubungi? Catat jumlah penawaran, balasan, deal, dan uang yang masuk."
+  },
+  {
+   "id": "noon-222",
+   "title": "Track Your Business",
+   "body": "Udah tahu berapa calon klien yang masih perlu dihubungi? Cek invoice yang belum dibayar dan hubungi klien secara sopan jika jatuh tempo."
+  },
+  {
+   "id": "noon-223",
+   "title": "Track Your Business",
+   "body": "Udah tahu berapa calon klien yang masih perlu dihubungi? Pisahkan biaya operasional dari pemasukan pribadi."
+  },
+  {
+   "id": "noon-224",
+   "title": "Track Your Business",
+   "body": "Udah tahu berapa calon klien yang masih perlu dihubungi? Tentukan satu tindakan penjualan yang perlu diselesaikan sebelum sore."
+  },
+  {
+   "id": "noon-225",
+   "title": "Track Your Business",
+   "body": "Udah tahu berapa calon klien yang masih perlu dihubungi? Evaluasi jasa mana yang paling sering mendapatkan respons."
+  },
+  {
+   "id": "noon-226",
+   "title": "Track Your Business",
+   "body": "Udah tahu berapa calon klien yang masih perlu dihubungi? Perbarui portofolio dengan hasil terbaru yang sudah boleh dipublikasikan."
+  },
+  {
+   "id": "noon-227",
+   "title": "Track Your Business",
+   "body": "Udah tahu berapa calon klien yang masih perlu dihubungi? Jadwalkan waktu untuk mencari prospek tanpa mengganggu pekerjaan klien."
+  },
+  {
+   "id": "noon-228",
+   "title": "Track Your Business",
+   "body": "Udah tahu berapa calon klien yang masih perlu dihubungi? Jangan abaikan kualitas hasil demi menambah jumlah proyek."
+  },
+  {
+   "id": "noon-229",
+   "title": "Track Your Business",
+   "body": "Udah tahu berapa calon klien yang masih perlu dihubungi? Cek apakah ada klien lama yang membutuhkan layanan tambahan."
+  },
+  {
+   "id": "noon-230",
+   "title": "Track Your Business",
+   "body": "Udah tahu berapa calon klien yang masih perlu dihubungi? Catat hal yang perlu diperbaiki dalam cara menawarkan jasa."
+  },
+  {
+   "id": "noon-231",
+   "title": "Track Your Business",
+   "body": "Jangan cuma merasa sibuk. Cek hasil pekerjaan dan penjualan hari ini. Catat jumlah penawaran, balasan, deal, dan uang yang masuk."
+  },
+  {
+   "id": "noon-232",
+   "title": "Track Your Business",
+   "body": "Jangan cuma merasa sibuk. Cek hasil pekerjaan dan penjualan hari ini. Cek invoice yang belum dibayar dan hubungi klien secara sopan jika jatuh tempo."
+  },
+  {
+   "id": "noon-233",
+   "title": "Track Your Business",
+   "body": "Jangan cuma merasa sibuk. Cek hasil pekerjaan dan penjualan hari ini. Pisahkan biaya operasional dari pemasukan pribadi."
+  },
+  {
+   "id": "noon-234",
+   "title": "Track Your Business",
+   "body": "Jangan cuma merasa sibuk. Cek hasil pekerjaan dan penjualan hari ini. Tentukan satu tindakan penjualan yang perlu diselesaikan sebelum sore."
+  },
+  {
+   "id": "noon-235",
+   "title": "Track Your Business",
+   "body": "Jangan cuma merasa sibuk. Cek hasil pekerjaan dan penjualan hari ini. Evaluasi jasa mana yang paling sering mendapatkan respons."
+  },
+  {
+   "id": "noon-236",
+   "title": "Track Your Business",
+   "body": "Jangan cuma merasa sibuk. Cek hasil pekerjaan dan penjualan hari ini. Perbarui portofolio dengan hasil terbaru yang sudah boleh dipublikasikan."
+  },
+  {
+   "id": "noon-237",
+   "title": "Track Your Business",
+   "body": "Jangan cuma merasa sibuk. Cek hasil pekerjaan dan penjualan hari ini. Jadwalkan waktu untuk mencari prospek tanpa mengganggu pekerjaan klien."
+  },
+  {
+   "id": "noon-238",
+   "title": "Track Your Business",
+   "body": "Jangan cuma merasa sibuk. Cek hasil pekerjaan dan penjualan hari ini. Jangan abaikan kualitas hasil demi menambah jumlah proyek."
+  },
+  {
+   "id": "noon-239",
+   "title": "Track Your Business",
+   "body": "Jangan cuma merasa sibuk. Cek hasil pekerjaan dan penjualan hari ini. Cek apakah ada klien lama yang membutuhkan layanan tambahan."
+  },
+  {
+   "id": "noon-240",
+   "title": "Track Your Business",
+   "body": "Jangan cuma merasa sibuk. Cek hasil pekerjaan dan penjualan hari ini. Catat hal yang perlu diperbaiki dalam cara menawarkan jasa."
+  },
+  {
+   "id": "noon-241",
+   "title": "Track Your Business",
+   "body": "Kalau target pemasukan belum tercapai, evaluasi proses mencari klien. Catat jumlah penawaran, balasan, deal, dan uang yang masuk."
+  },
+  {
+   "id": "noon-242",
+   "title": "Track Your Business",
+   "body": "Kalau target pemasukan belum tercapai, evaluasi proses mencari klien. Cek invoice yang belum dibayar dan hubungi klien secara sopan jika jatuh tempo."
+  },
+  {
+   "id": "noon-243",
+   "title": "Track Your Business",
+   "body": "Kalau target pemasukan belum tercapai, evaluasi proses mencari klien. Pisahkan biaya operasional dari pemasukan pribadi."
+  },
+  {
+   "id": "noon-244",
+   "title": "Track Your Business",
+   "body": "Kalau target pemasukan belum tercapai, evaluasi proses mencari klien. Tentukan satu tindakan penjualan yang perlu diselesaikan sebelum sore."
+  },
+  {
+   "id": "noon-245",
+   "title": "Track Your Business",
+   "body": "Kalau target pemasukan belum tercapai, evaluasi proses mencari klien. Evaluasi jasa mana yang paling sering mendapatkan respons."
+  },
+  {
+   "id": "noon-246",
+   "title": "Track Your Business",
+   "body": "Kalau target pemasukan belum tercapai, evaluasi proses mencari klien. Perbarui portofolio dengan hasil terbaru yang sudah boleh dipublikasikan."
+  },
+  {
+   "id": "noon-247",
+   "title": "Track Your Business",
+   "body": "Kalau target pemasukan belum tercapai, evaluasi proses mencari klien. Jadwalkan waktu untuk mencari prospek tanpa mengganggu pekerjaan klien."
+  },
+  {
+   "id": "noon-248",
+   "title": "Track Your Business",
+   "body": "Kalau target pemasukan belum tercapai, evaluasi proses mencari klien. Jangan abaikan kualitas hasil demi menambah jumlah proyek."
+  },
+  {
+   "id": "noon-249",
+   "title": "Track Your Business",
+   "body": "Kalau target pemasukan belum tercapai, evaluasi proses mencari klien. Cek apakah ada klien lama yang membutuhkan layanan tambahan."
+  },
+  {
+   "id": "noon-250",
+   "title": "Track Your Business",
+   "body": "Kalau target pemasukan belum tercapai, evaluasi proses mencari klien. Catat hal yang perlu diperbaiki dalam cara menawarkan jasa."
+  }
+ ],
+ "afternoon": [
+  {
+   "id": "afternoon-1",
+   "title": "Finish Your Work",
+   "body": "Udah berapa tugas yang selesai hari ini? Pilih satu pekerjaan yang bisa benar-benar selesai hari ini."
+  },
+  {
+   "id": "afternoon-2",
+   "title": "Finish Your Work",
+   "body": "Udah berapa tugas yang selesai hari ini? Kalau nggak cukup waktu, susun ulang jadwal secara realistis."
+  },
+  {
+   "id": "afternoon-3",
+   "title": "Finish Your Work",
+   "body": "Udah berapa tugas yang selesai hari ini? Hubungi klien lebih awal kalau ada kendala deadline."
+  },
+  {
+   "id": "afternoon-4",
+   "title": "Finish Your Work",
+   "body": "Udah berapa tugas yang selesai hari ini? Cek hasil pekerjaan sebelum mengirimnya."
+  },
+  {
+   "id": "afternoon-5",
+   "title": "Finish Your Work",
+   "body": "Udah berapa tugas yang selesai hari ini? Tandai tugas yang sudah selesai di dashboard."
+  },
+  {
+   "id": "afternoon-6",
+   "title": "Finish Your Work",
+   "body": "Udah berapa tugas yang selesai hari ini? Rapikan file proyek supaya mudah dilanjutkan besok."
+  },
+  {
+   "id": "afternoon-7",
+   "title": "Finish Your Work",
+   "body": "Udah berapa tugas yang selesai hari ini? Kerjakan bagian yang dibutuhkan orang lain terlebih dahulu."
+  },
+  {
+   "id": "afternoon-8",
+   "title": "Finish Your Work",
+   "body": "Udah berapa tugas yang selesai hari ini? Jangan menunda pekerjaan kecil yang bisa diselesaikan dalam lima menit."
+  },
+  {
+   "id": "afternoon-9",
+   "title": "Finish Your Work",
+   "body": "Udah berapa tugas yang selesai hari ini? Catat alasan tugas tertunda supaya bisa diperbaiki."
+  },
+  {
+   "id": "afternoon-10",
+   "title": "Finish Your Work",
+   "body": "Udah berapa tugas yang selesai hari ini? Pastikan jadwal shooting dan posting berikutnya sudah jelas."
+  },
+  {
+   "id": "afternoon-11",
+   "title": "Finish Your Work",
+   "body": "Masih ada pekerjaan penting yang belum selesai sebelum sore? Pilih satu pekerjaan yang bisa benar-benar selesai hari ini."
+  },
+  {
+   "id": "afternoon-12",
+   "title": "Finish Your Work",
+   "body": "Masih ada pekerjaan penting yang belum selesai sebelum sore? Kalau nggak cukup waktu, susun ulang jadwal secara realistis."
+  },
+  {
+   "id": "afternoon-13",
+   "title": "Finish Your Work",
+   "body": "Masih ada pekerjaan penting yang belum selesai sebelum sore? Hubungi klien lebih awal kalau ada kendala deadline."
+  },
+  {
+   "id": "afternoon-14",
+   "title": "Finish Your Work",
+   "body": "Masih ada pekerjaan penting yang belum selesai sebelum sore? Cek hasil pekerjaan sebelum mengirimnya."
+  },
+  {
+   "id": "afternoon-15",
+   "title": "Finish Your Work",
+   "body": "Masih ada pekerjaan penting yang belum selesai sebelum sore? Tandai tugas yang sudah selesai di dashboard."
+  },
+  {
+   "id": "afternoon-16",
+   "title": "Finish Your Work",
+   "body": "Masih ada pekerjaan penting yang belum selesai sebelum sore? Rapikan file proyek supaya mudah dilanjutkan besok."
+  },
+  {
+   "id": "afternoon-17",
+   "title": "Finish Your Work",
+   "body": "Masih ada pekerjaan penting yang belum selesai sebelum sore? Kerjakan bagian yang dibutuhkan orang lain terlebih dahulu."
+  },
+  {
+   "id": "afternoon-18",
+   "title": "Finish Your Work",
+   "body": "Masih ada pekerjaan penting yang belum selesai sebelum sore? Jangan menunda pekerjaan kecil yang bisa diselesaikan dalam lima menit."
+  },
+  {
+   "id": "afternoon-19",
+   "title": "Finish Your Work",
+   "body": "Masih ada pekerjaan penting yang belum selesai sebelum sore? Catat alasan tugas tertunda supaya bisa diperbaiki."
+  },
+  {
+   "id": "afternoon-20",
+   "title": "Finish Your Work",
+   "body": "Masih ada pekerjaan penting yang belum selesai sebelum sore? Pastikan jadwal shooting dan posting berikutnya sudah jelas."
+  },
+  {
+   "id": "afternoon-21",
+   "title": "Finish Your Work",
+   "body": "Coba cek deadline terdekat sebelum lanjut ke tugas lain. Pilih satu pekerjaan yang bisa benar-benar selesai hari ini."
+  },
+  {
+   "id": "afternoon-22",
+   "title": "Finish Your Work",
+   "body": "Coba cek deadline terdekat sebelum lanjut ke tugas lain. Kalau nggak cukup waktu, susun ulang jadwal secara realistis."
+  },
+  {
+   "id": "afternoon-23",
+   "title": "Finish Your Work",
+   "body": "Coba cek deadline terdekat sebelum lanjut ke tugas lain. Hubungi klien lebih awal kalau ada kendala deadline."
+  },
+  {
+   "id": "afternoon-24",
+   "title": "Finish Your Work",
+   "body": "Coba cek deadline terdekat sebelum lanjut ke tugas lain. Cek hasil pekerjaan sebelum mengirimnya."
+  },
+  {
+   "id": "afternoon-25",
+   "title": "Finish Your Work",
+   "body": "Coba cek deadline terdekat sebelum lanjut ke tugas lain. Tandai tugas yang sudah selesai di dashboard."
+  },
+  {
+   "id": "afternoon-26",
+   "title": "Finish Your Work",
+   "body": "Coba cek deadline terdekat sebelum lanjut ke tugas lain. Rapikan file proyek supaya mudah dilanjutkan besok."
+  },
+  {
+   "id": "afternoon-27",
+   "title": "Finish Your Work",
+   "body": "Coba cek deadline terdekat sebelum lanjut ke tugas lain. Kerjakan bagian yang dibutuhkan orang lain terlebih dahulu."
+  },
+  {
+   "id": "afternoon-28",
+   "title": "Finish Your Work",
+   "body": "Coba cek deadline terdekat sebelum lanjut ke tugas lain. Jangan menunda pekerjaan kecil yang bisa diselesaikan dalam lima menit."
+  },
+  {
+   "id": "afternoon-29",
+   "title": "Finish Your Work",
+   "body": "Coba cek deadline terdekat sebelum lanjut ke tugas lain. Catat alasan tugas tertunda supaya bisa diperbaiki."
+  },
+  {
+   "id": "afternoon-30",
+   "title": "Finish Your Work",
+   "body": "Coba cek deadline terdekat sebelum lanjut ke tugas lain. Pastikan jadwal shooting dan posting berikutnya sudah jelas."
+  },
+  {
+   "id": "afternoon-31",
+   "title": "Finish Your Work",
+   "body": "Kalau sebagian rencana hari ini belum dikerjakan, tentukan prioritas lagi. Pilih satu pekerjaan yang bisa benar-benar selesai hari ini."
+  },
+  {
+   "id": "afternoon-32",
+   "title": "Finish Your Work",
+   "body": "Kalau sebagian rencana hari ini belum dikerjakan, tentukan prioritas lagi. Kalau nggak cukup waktu, susun ulang jadwal secara realistis."
+  },
+  {
+   "id": "afternoon-33",
+   "title": "Finish Your Work",
+   "body": "Kalau sebagian rencana hari ini belum dikerjakan, tentukan prioritas lagi. Hubungi klien lebih awal kalau ada kendala deadline."
+  },
+  {
+   "id": "afternoon-34",
+   "title": "Finish Your Work",
+   "body": "Kalau sebagian rencana hari ini belum dikerjakan, tentukan prioritas lagi. Cek hasil pekerjaan sebelum mengirimnya."
+  },
+  {
+   "id": "afternoon-35",
+   "title": "Finish Your Work",
+   "body": "Kalau sebagian rencana hari ini belum dikerjakan, tentukan prioritas lagi. Tandai tugas yang sudah selesai di dashboard."
+  },
+  {
+   "id": "afternoon-36",
+   "title": "Finish Your Work",
+   "body": "Kalau sebagian rencana hari ini belum dikerjakan, tentukan prioritas lagi. Rapikan file proyek supaya mudah dilanjutkan besok."
+  },
+  {
+   "id": "afternoon-37",
+   "title": "Finish Your Work",
+   "body": "Kalau sebagian rencana hari ini belum dikerjakan, tentukan prioritas lagi. Kerjakan bagian yang dibutuhkan orang lain terlebih dahulu."
+  },
+  {
+   "id": "afternoon-38",
+   "title": "Finish Your Work",
+   "body": "Kalau sebagian rencana hari ini belum dikerjakan, tentukan prioritas lagi. Jangan menunda pekerjaan kecil yang bisa diselesaikan dalam lima menit."
+  },
+  {
+   "id": "afternoon-39",
+   "title": "Finish Your Work",
+   "body": "Kalau sebagian rencana hari ini belum dikerjakan, tentukan prioritas lagi. Catat alasan tugas tertunda supaya bisa diperbaiki."
+  },
+  {
+   "id": "afternoon-40",
+   "title": "Finish Your Work",
+   "body": "Kalau sebagian rencana hari ini belum dikerjakan, tentukan prioritas lagi. Pastikan jadwal shooting dan posting berikutnya sudah jelas."
+  },
+  {
+   "id": "afternoon-41",
+   "title": "Finish Your Work",
+   "body": "Jangan langsung menambah tugas baru kalau masih ada pekerjaan utama. Pilih satu pekerjaan yang bisa benar-benar selesai hari ini."
+  },
+  {
+   "id": "afternoon-42",
+   "title": "Finish Your Work",
+   "body": "Jangan langsung menambah tugas baru kalau masih ada pekerjaan utama. Kalau nggak cukup waktu, susun ulang jadwal secara realistis."
+  },
+  {
+   "id": "afternoon-43",
+   "title": "Finish Your Work",
+   "body": "Jangan langsung menambah tugas baru kalau masih ada pekerjaan utama. Hubungi klien lebih awal kalau ada kendala deadline."
+  },
+  {
+   "id": "afternoon-44",
+   "title": "Finish Your Work",
+   "body": "Jangan langsung menambah tugas baru kalau masih ada pekerjaan utama. Cek hasil pekerjaan sebelum mengirimnya."
+  },
+  {
+   "id": "afternoon-45",
+   "title": "Finish Your Work",
+   "body": "Jangan langsung menambah tugas baru kalau masih ada pekerjaan utama. Tandai tugas yang sudah selesai di dashboard."
+  },
+  {
+   "id": "afternoon-46",
+   "title": "Finish Your Work",
+   "body": "Jangan langsung menambah tugas baru kalau masih ada pekerjaan utama. Rapikan file proyek supaya mudah dilanjutkan besok."
+  },
+  {
+   "id": "afternoon-47",
+   "title": "Finish Your Work",
+   "body": "Jangan langsung menambah tugas baru kalau masih ada pekerjaan utama. Kerjakan bagian yang dibutuhkan orang lain terlebih dahulu."
+  },
+  {
+   "id": "afternoon-48",
+   "title": "Finish Your Work",
+   "body": "Jangan langsung menambah tugas baru kalau masih ada pekerjaan utama. Jangan menunda pekerjaan kecil yang bisa diselesaikan dalam lima menit."
+  },
+  {
+   "id": "afternoon-49",
+   "title": "Finish Your Work",
+   "body": "Jangan langsung menambah tugas baru kalau masih ada pekerjaan utama. Catat alasan tugas tertunda supaya bisa diperbaiki."
+  },
+  {
+   "id": "afternoon-50",
+   "title": "Finish Your Work",
+   "body": "Jangan langsung menambah tugas baru kalau masih ada pekerjaan utama. Pastikan jadwal shooting dan posting berikutnya sudah jelas."
+  },
+  {
+   "id": "afternoon-51",
+   "title": "Take a Break",
+   "body": "Udah makan dan minum dengan cukup hari ini? Berhenti sepuluh menit, minum, lalu tentukan apakah sanggup lanjut."
+  },
+  {
+   "id": "afternoon-52",
+   "title": "Take a Break",
+   "body": "Udah makan dan minum dengan cukup hari ini? Jangan menunda makan hanya karena sedang mengejar target."
+  },
+  {
+   "id": "afternoon-53",
+   "title": "Take a Break",
+   "body": "Udah makan dan minum dengan cukup hari ini? Coba berdiri dan bergerak sebentar."
+  },
+  {
+   "id": "afternoon-54",
+   "title": "Take a Break",
+   "body": "Udah makan dan minum dengan cukup hari ini? Istirahat tanpa terus membaca pesan pekerjaan."
+  },
+  {
+   "id": "afternoon-55",
+   "title": "Take a Break",
+   "body": "Udah makan dan minum dengan cukup hari ini? Kalau tenaga belum cukup, sesuaikan jumlah tugas yang tersisa."
+  },
+  {
+   "id": "afternoon-56",
+   "title": "Take a Break",
+   "body": "Udah makan dan minum dengan cukup hari ini? Ambil jeda sebelum membuat keputusan penting."
+  },
+  {
+   "id": "afternoon-57",
+   "title": "Take a Break",
+   "body": "Udah makan dan minum dengan cukup hari ini? Atur posisi duduk dan pencahayaan supaya lebih nyaman."
+  },
+  {
+   "id": "afternoon-58",
+   "title": "Take a Break",
+   "body": "Udah makan dan minum dengan cukup hari ini? Kalau masih pusing atau nggak sehat, prioritaskan kesehatan."
+  },
+  {
+   "id": "afternoon-59",
+   "title": "Take a Break",
+   "body": "Udah makan dan minum dengan cukup hari ini? Setelah istirahat, lanjutkan pekerjaan yang paling penting jika mampu."
+  },
+  {
+   "id": "afternoon-60",
+   "title": "Take a Break",
+   "body": "Udah makan dan minum dengan cukup hari ini? Jaga waktu istirahat agar besok tetap bisa beraktivitas."
+  },
+  {
+   "id": "afternoon-61",
+   "title": "Take a Break",
+   "body": "Kalau mulai capek, jangan paksa kerja tanpa istirahat. Berhenti sepuluh menit, minum, lalu tentukan apakah sanggup lanjut."
+  },
+  {
+   "id": "afternoon-62",
+   "title": "Take a Break",
+   "body": "Kalau mulai capek, jangan paksa kerja tanpa istirahat. Jangan menunda makan hanya karena sedang mengejar target."
+  },
+  {
+   "id": "afternoon-63",
+   "title": "Take a Break",
+   "body": "Kalau mulai capek, jangan paksa kerja tanpa istirahat. Coba berdiri dan bergerak sebentar."
+  },
+  {
+   "id": "afternoon-64",
+   "title": "Take a Break",
+   "body": "Kalau mulai capek, jangan paksa kerja tanpa istirahat. Istirahat tanpa terus membaca pesan pekerjaan."
+  },
+  {
+   "id": "afternoon-65",
+   "title": "Take a Break",
+   "body": "Kalau mulai capek, jangan paksa kerja tanpa istirahat. Kalau tenaga belum cukup, sesuaikan jumlah tugas yang tersisa."
+  },
+  {
+   "id": "afternoon-66",
+   "title": "Take a Break",
+   "body": "Kalau mulai capek, jangan paksa kerja tanpa istirahat. Ambil jeda sebelum membuat keputusan penting."
+  },
+  {
+   "id": "afternoon-67",
+   "title": "Take a Break",
+   "body": "Kalau mulai capek, jangan paksa kerja tanpa istirahat. Atur posisi duduk dan pencahayaan supaya lebih nyaman."
+  },
+  {
+   "id": "afternoon-68",
+   "title": "Take a Break",
+   "body": "Kalau mulai capek, jangan paksa kerja tanpa istirahat. Kalau masih pusing atau nggak sehat, prioritaskan kesehatan."
+  },
+  {
+   "id": "afternoon-69",
+   "title": "Take a Break",
+   "body": "Kalau mulai capek, jangan paksa kerja tanpa istirahat. Setelah istirahat, lanjutkan pekerjaan yang paling penting jika mampu."
+  },
+  {
+   "id": "afternoon-70",
+   "title": "Take a Break",
+   "body": "Kalau mulai capek, jangan paksa kerja tanpa istirahat. Jaga waktu istirahat agar besok tetap bisa beraktivitas."
+  },
+  {
+   "id": "afternoon-71",
+   "title": "Take a Break",
+   "body": "Kalau sudah lama menatap layar, ambil jeda sebentar. Berhenti sepuluh menit, minum, lalu tentukan apakah sanggup lanjut."
+  },
+  {
+   "id": "afternoon-72",
+   "title": "Take a Break",
+   "body": "Kalau sudah lama menatap layar, ambil jeda sebentar. Jangan menunda makan hanya karena sedang mengejar target."
+  },
+  {
+   "id": "afternoon-73",
+   "title": "Take a Break",
+   "body": "Kalau sudah lama menatap layar, ambil jeda sebentar. Coba berdiri dan bergerak sebentar."
+  },
+  {
+   "id": "afternoon-74",
+   "title": "Take a Break",
+   "body": "Kalau sudah lama menatap layar, ambil jeda sebentar. Istirahat tanpa terus membaca pesan pekerjaan."
+  },
+  {
+   "id": "afternoon-75",
+   "title": "Take a Break",
+   "body": "Kalau sudah lama menatap layar, ambil jeda sebentar. Kalau tenaga belum cukup, sesuaikan jumlah tugas yang tersisa."
+  },
+  {
+   "id": "afternoon-76",
+   "title": "Take a Break",
+   "body": "Kalau sudah lama menatap layar, ambil jeda sebentar. Ambil jeda sebelum membuat keputusan penting."
+  },
+  {
+   "id": "afternoon-77",
+   "title": "Take a Break",
+   "body": "Kalau sudah lama menatap layar, ambil jeda sebentar. Atur posisi duduk dan pencahayaan supaya lebih nyaman."
+  },
+  {
+   "id": "afternoon-78",
+   "title": "Take a Break",
+   "body": "Kalau sudah lama menatap layar, ambil jeda sebentar. Kalau masih pusing atau nggak sehat, prioritaskan kesehatan."
+  },
+  {
+   "id": "afternoon-79",
+   "title": "Take a Break",
+   "body": "Kalau sudah lama menatap layar, ambil jeda sebentar. Setelah istirahat, lanjutkan pekerjaan yang paling penting jika mampu."
+  },
+  {
+   "id": "afternoon-80",
+   "title": "Take a Break",
+   "body": "Kalau sudah lama menatap layar, ambil jeda sebentar. Jaga waktu istirahat agar besok tetap bisa beraktivitas."
+  },
+  {
+   "id": "afternoon-81",
+   "title": "Take a Break",
+   "body": "Kualitas pekerjaan bisa menurun kalau kamu terlalu lelah. Berhenti sepuluh menit, minum, lalu tentukan apakah sanggup lanjut."
+  },
+  {
+   "id": "afternoon-82",
+   "title": "Take a Break",
+   "body": "Kualitas pekerjaan bisa menurun kalau kamu terlalu lelah. Jangan menunda makan hanya karena sedang mengejar target."
+  },
+  {
+   "id": "afternoon-83",
+   "title": "Take a Break",
+   "body": "Kualitas pekerjaan bisa menurun kalau kamu terlalu lelah. Coba berdiri dan bergerak sebentar."
+  },
+  {
+   "id": "afternoon-84",
+   "title": "Take a Break",
+   "body": "Kualitas pekerjaan bisa menurun kalau kamu terlalu lelah. Istirahat tanpa terus membaca pesan pekerjaan."
+  },
+  {
+   "id": "afternoon-85",
+   "title": "Take a Break",
+   "body": "Kualitas pekerjaan bisa menurun kalau kamu terlalu lelah. Kalau tenaga belum cukup, sesuaikan jumlah tugas yang tersisa."
+  },
+  {
+   "id": "afternoon-86",
+   "title": "Take a Break",
+   "body": "Kualitas pekerjaan bisa menurun kalau kamu terlalu lelah. Ambil jeda sebelum membuat keputusan penting."
+  },
+  {
+   "id": "afternoon-87",
+   "title": "Take a Break",
+   "body": "Kualitas pekerjaan bisa menurun kalau kamu terlalu lelah. Atur posisi duduk dan pencahayaan supaya lebih nyaman."
+  },
+  {
+   "id": "afternoon-88",
+   "title": "Take a Break",
+   "body": "Kualitas pekerjaan bisa menurun kalau kamu terlalu lelah. Kalau masih pusing atau nggak sehat, prioritaskan kesehatan."
+  },
+  {
+   "id": "afternoon-89",
+   "title": "Take a Break",
+   "body": "Kualitas pekerjaan bisa menurun kalau kamu terlalu lelah. Setelah istirahat, lanjutkan pekerjaan yang paling penting jika mampu."
+  },
+  {
+   "id": "afternoon-90",
+   "title": "Take a Break",
+   "body": "Kualitas pekerjaan bisa menurun kalau kamu terlalu lelah. Jaga waktu istirahat agar besok tetap bisa beraktivitas."
+  },
+  {
+   "id": "afternoon-91",
+   "title": "Take a Break",
+   "body": "Kalau konsentrasi menurun, cek apakah kamu perlu istirahat. Berhenti sepuluh menit, minum, lalu tentukan apakah sanggup lanjut."
+  },
+  {
+   "id": "afternoon-92",
+   "title": "Take a Break",
+   "body": "Kalau konsentrasi menurun, cek apakah kamu perlu istirahat. Jangan menunda makan hanya karena sedang mengejar target."
+  },
+  {
+   "id": "afternoon-93",
+   "title": "Take a Break",
+   "body": "Kalau konsentrasi menurun, cek apakah kamu perlu istirahat. Coba berdiri dan bergerak sebentar."
+  },
+  {
+   "id": "afternoon-94",
+   "title": "Take a Break",
+   "body": "Kalau konsentrasi menurun, cek apakah kamu perlu istirahat. Istirahat tanpa terus membaca pesan pekerjaan."
+  },
+  {
+   "id": "afternoon-95",
+   "title": "Take a Break",
+   "body": "Kalau konsentrasi menurun, cek apakah kamu perlu istirahat. Kalau tenaga belum cukup, sesuaikan jumlah tugas yang tersisa."
+  },
+  {
+   "id": "afternoon-96",
+   "title": "Take a Break",
+   "body": "Kalau konsentrasi menurun, cek apakah kamu perlu istirahat. Ambil jeda sebelum membuat keputusan penting."
+  },
+  {
+   "id": "afternoon-97",
+   "title": "Take a Break",
+   "body": "Kalau konsentrasi menurun, cek apakah kamu perlu istirahat. Atur posisi duduk dan pencahayaan supaya lebih nyaman."
+  },
+  {
+   "id": "afternoon-98",
+   "title": "Take a Break",
+   "body": "Kalau konsentrasi menurun, cek apakah kamu perlu istirahat. Kalau masih pusing atau nggak sehat, prioritaskan kesehatan."
+  },
+  {
+   "id": "afternoon-99",
+   "title": "Take a Break",
+   "body": "Kalau konsentrasi menurun, cek apakah kamu perlu istirahat. Setelah istirahat, lanjutkan pekerjaan yang paling penting jika mampu."
+  },
+  {
+   "id": "afternoon-100",
+   "title": "Take a Break",
+   "body": "Kalau konsentrasi menurun, cek apakah kamu perlu istirahat. Jaga waktu istirahat agar besok tetap bisa beraktivitas."
+  },
+  {
+   "id": "afternoon-101",
+   "title": "Improve Your Content",
+   "body": "Kalau ada video yang belum selesai, cek lagi bagian yang kurang. Cek apakah pesan utama video bisa dipahami penonton."
+  },
+  {
+   "id": "afternoon-102",
+   "title": "Improve Your Content",
+   "body": "Kalau ada video yang belum selesai, cek lagi bagian yang kurang. Perhatikan suara, pencahayaan, subtitle, dan pacing."
+  },
+  {
+   "id": "afternoon-103",
+   "title": "Improve Your Content",
+   "body": "Kalau ada video yang belum selesai, cek lagi bagian yang kurang. Hapus bagian yang tidak menambah informasi atau konteks."
+  },
+  {
+   "id": "afternoon-104",
+   "title": "Improve Your Content",
+   "body": "Kalau ada video yang belum selesai, cek lagi bagian yang kurang. Pastikan ukuran video sesuai dengan platform tujuan."
+  },
+  {
+   "id": "afternoon-105",
+   "title": "Improve Your Content",
+   "body": "Kalau ada video yang belum selesai, cek lagi bagian yang kurang. Gunakan masukan yang relevan untuk memperbaiki video berikutnya."
+  },
+  {
+   "id": "afternoon-106",
+   "title": "Improve Your Content",
+   "body": "Kalau ada video yang belum selesai, cek lagi bagian yang kurang. Catat teknik editing yang membuat hasil lebih baik."
+  },
+  {
+   "id": "afternoon-107",
+   "title": "Improve Your Content",
+   "body": "Kalau ada video yang belum selesai, cek lagi bagian yang kurang. Kalau sudah sesuai brief, jangan terus merevisi tanpa alasan."
+  },
+  {
+   "id": "afternoon-108",
+   "title": "Improve Your Content",
+   "body": "Kalau ada video yang belum selesai, cek lagi bagian yang kurang. Cek apakah caption dan CTA sesuai dengan tujuan konten."
+  },
+  {
+   "id": "afternoon-109",
+   "title": "Improve Your Content",
+   "body": "Kalau ada video yang belum selesai, cek lagi bagian yang kurang. Simpan file final dengan nama yang mudah dicari."
+  },
+  {
+   "id": "afternoon-110",
+   "title": "Improve Your Content",
+   "body": "Kalau ada video yang belum selesai, cek lagi bagian yang kurang. Pastikan jadwal posting yang sudah disepakati tidak terlewat."
+  },
+  {
+   "id": "afternoon-111",
+   "title": "Improve Your Content",
+   "body": "Udah lihat hasil konten terbaru tanpa terburu-buru? Cek apakah pesan utama video bisa dipahami penonton."
+  },
+  {
+   "id": "afternoon-112",
+   "title": "Improve Your Content",
+   "body": "Udah lihat hasil konten terbaru tanpa terburu-buru? Perhatikan suara, pencahayaan, subtitle, dan pacing."
+  },
+  {
+   "id": "afternoon-113",
+   "title": "Improve Your Content",
+   "body": "Udah lihat hasil konten terbaru tanpa terburu-buru? Hapus bagian yang tidak menambah informasi atau konteks."
+  },
+  {
+   "id": "afternoon-114",
+   "title": "Improve Your Content",
+   "body": "Udah lihat hasil konten terbaru tanpa terburu-buru? Pastikan ukuran video sesuai dengan platform tujuan."
+  },
+  {
+   "id": "afternoon-115",
+   "title": "Improve Your Content",
+   "body": "Udah lihat hasil konten terbaru tanpa terburu-buru? Gunakan masukan yang relevan untuk memperbaiki video berikutnya."
+  },
+  {
+   "id": "afternoon-116",
+   "title": "Improve Your Content",
+   "body": "Udah lihat hasil konten terbaru tanpa terburu-buru? Catat teknik editing yang membuat hasil lebih baik."
+  },
+  {
+   "id": "afternoon-117",
+   "title": "Improve Your Content",
+   "body": "Udah lihat hasil konten terbaru tanpa terburu-buru? Kalau sudah sesuai brief, jangan terus merevisi tanpa alasan."
+  },
+  {
+   "id": "afternoon-118",
+   "title": "Improve Your Content",
+   "body": "Udah lihat hasil konten terbaru tanpa terburu-buru? Cek apakah caption dan CTA sesuai dengan tujuan konten."
+  },
+  {
+   "id": "afternoon-119",
+   "title": "Improve Your Content",
+   "body": "Udah lihat hasil konten terbaru tanpa terburu-buru? Simpan file final dengan nama yang mudah dicari."
+  },
+  {
+   "id": "afternoon-120",
+   "title": "Improve Your Content",
+   "body": "Udah lihat hasil konten terbaru tanpa terburu-buru? Pastikan jadwal posting yang sudah disepakati tidak terlewat."
+  },
+  {
+   "id": "afternoon-121",
+   "title": "Improve Your Content",
+   "body": "Jangan nilai konten cuma dari jumlah views. Cek apakah pesan utama video bisa dipahami penonton."
+  },
+  {
+   "id": "afternoon-122",
+   "title": "Improve Your Content",
+   "body": "Jangan nilai konten cuma dari jumlah views. Perhatikan suara, pencahayaan, subtitle, dan pacing."
+  },
+  {
+   "id": "afternoon-123",
+   "title": "Improve Your Content",
+   "body": "Jangan nilai konten cuma dari jumlah views. Hapus bagian yang tidak menambah informasi atau konteks."
+  },
+  {
+   "id": "afternoon-124",
+   "title": "Improve Your Content",
+   "body": "Jangan nilai konten cuma dari jumlah views. Pastikan ukuran video sesuai dengan platform tujuan."
+  },
+  {
+   "id": "afternoon-125",
+   "title": "Improve Your Content",
+   "body": "Jangan nilai konten cuma dari jumlah views. Gunakan masukan yang relevan untuk memperbaiki video berikutnya."
+  },
+  {
+   "id": "afternoon-126",
+   "title": "Improve Your Content",
+   "body": "Jangan nilai konten cuma dari jumlah views. Catat teknik editing yang membuat hasil lebih baik."
+  },
+  {
+   "id": "afternoon-127",
+   "title": "Improve Your Content",
+   "body": "Jangan nilai konten cuma dari jumlah views. Kalau sudah sesuai brief, jangan terus merevisi tanpa alasan."
+  },
+  {
+   "id": "afternoon-128",
+   "title": "Improve Your Content",
+   "body": "Jangan nilai konten cuma dari jumlah views. Cek apakah caption dan CTA sesuai dengan tujuan konten."
+  },
+  {
+   "id": "afternoon-129",
+   "title": "Improve Your Content",
+   "body": "Jangan nilai konten cuma dari jumlah views. Simpan file final dengan nama yang mudah dicari."
+  },
+  {
+   "id": "afternoon-130",
+   "title": "Improve Your Content",
+   "body": "Jangan nilai konten cuma dari jumlah views. Pastikan jadwal posting yang sudah disepakati tidak terlewat."
+  },
+  {
+   "id": "afternoon-131",
+   "title": "Improve Your Content",
+   "body": "Kalau editing terasa lama, coba evaluasi cara kerja yang digunakan. Cek apakah pesan utama video bisa dipahami penonton."
+  },
+  {
+   "id": "afternoon-132",
+   "title": "Improve Your Content",
+   "body": "Kalau editing terasa lama, coba evaluasi cara kerja yang digunakan. Perhatikan suara, pencahayaan, subtitle, dan pacing."
+  },
+  {
+   "id": "afternoon-133",
+   "title": "Improve Your Content",
+   "body": "Kalau editing terasa lama, coba evaluasi cara kerja yang digunakan. Hapus bagian yang tidak menambah informasi atau konteks."
+  },
+  {
+   "id": "afternoon-134",
+   "title": "Improve Your Content",
+   "body": "Kalau editing terasa lama, coba evaluasi cara kerja yang digunakan. Pastikan ukuran video sesuai dengan platform tujuan."
+  },
+  {
+   "id": "afternoon-135",
+   "title": "Improve Your Content",
+   "body": "Kalau editing terasa lama, coba evaluasi cara kerja yang digunakan. Gunakan masukan yang relevan untuk memperbaiki video berikutnya."
+  },
+  {
+   "id": "afternoon-136",
+   "title": "Improve Your Content",
+   "body": "Kalau editing terasa lama, coba evaluasi cara kerja yang digunakan. Catat teknik editing yang membuat hasil lebih baik."
+  },
+  {
+   "id": "afternoon-137",
+   "title": "Improve Your Content",
+   "body": "Kalau editing terasa lama, coba evaluasi cara kerja yang digunakan. Kalau sudah sesuai brief, jangan terus merevisi tanpa alasan."
+  },
+  {
+   "id": "afternoon-138",
+   "title": "Improve Your Content",
+   "body": "Kalau editing terasa lama, coba evaluasi cara kerja yang digunakan. Cek apakah caption dan CTA sesuai dengan tujuan konten."
+  },
+  {
+   "id": "afternoon-139",
+   "title": "Improve Your Content",
+   "body": "Kalau editing terasa lama, coba evaluasi cara kerja yang digunakan. Simpan file final dengan nama yang mudah dicari."
+  },
+  {
+   "id": "afternoon-140",
+   "title": "Improve Your Content",
+   "body": "Kalau editing terasa lama, coba evaluasi cara kerja yang digunakan. Pastikan jadwal posting yang sudah disepakati tidak terlewat."
+  },
+  {
+   "id": "afternoon-141",
+   "title": "Improve Your Content",
+   "body": "Kalau sudah punya footage, pastikan ada konsep yang jelas sebelum mengedit. Cek apakah pesan utama video bisa dipahami penonton."
+  },
+  {
+   "id": "afternoon-142",
+   "title": "Improve Your Content",
+   "body": "Kalau sudah punya footage, pastikan ada konsep yang jelas sebelum mengedit. Perhatikan suara, pencahayaan, subtitle, dan pacing."
+  },
+  {
+   "id": "afternoon-143",
+   "title": "Improve Your Content",
+   "body": "Kalau sudah punya footage, pastikan ada konsep yang jelas sebelum mengedit. Hapus bagian yang tidak menambah informasi atau konteks."
+  },
+  {
+   "id": "afternoon-144",
+   "title": "Improve Your Content",
+   "body": "Kalau sudah punya footage, pastikan ada konsep yang jelas sebelum mengedit. Pastikan ukuran video sesuai dengan platform tujuan."
+  },
+  {
+   "id": "afternoon-145",
+   "title": "Improve Your Content",
+   "body": "Kalau sudah punya footage, pastikan ada konsep yang jelas sebelum mengedit. Gunakan masukan yang relevan untuk memperbaiki video berikutnya."
+  },
+  {
+   "id": "afternoon-146",
+   "title": "Improve Your Content",
+   "body": "Kalau sudah punya footage, pastikan ada konsep yang jelas sebelum mengedit. Catat teknik editing yang membuat hasil lebih baik."
+  },
+  {
+   "id": "afternoon-147",
+   "title": "Improve Your Content",
+   "body": "Kalau sudah punya footage, pastikan ada konsep yang jelas sebelum mengedit. Kalau sudah sesuai brief, jangan terus merevisi tanpa alasan."
+  },
+  {
+   "id": "afternoon-148",
+   "title": "Improve Your Content",
+   "body": "Kalau sudah punya footage, pastikan ada konsep yang jelas sebelum mengedit. Cek apakah caption dan CTA sesuai dengan tujuan konten."
+  },
+  {
+   "id": "afternoon-149",
+   "title": "Improve Your Content",
+   "body": "Kalau sudah punya footage, pastikan ada konsep yang jelas sebelum mengedit. Simpan file final dengan nama yang mudah dicari."
+  },
+  {
+   "id": "afternoon-150",
+   "title": "Improve Your Content",
+   "body": "Kalau sudah punya footage, pastikan ada konsep yang jelas sebelum mengedit. Pastikan jadwal posting yang sudah disepakati tidak terlewat."
+  },
+  {
+   "id": "afternoon-151",
+   "title": "Review Your Day",
+   "body": "Apa yang berjalan baik sejak pagi? Tulis satu hal yang perlu kamu lakukan berbeda besok."
+  },
+  {
+   "id": "afternoon-152",
+   "title": "Review Your Day",
+   "body": "Apa yang berjalan baik sejak pagi? Catat tugas yang belum selesai dan alasan sebenarnya."
+  },
+  {
+   "id": "afternoon-153",
+   "title": "Review Your Day",
+   "body": "Apa yang berjalan baik sejak pagi? Cek apakah target awal memang sesuai dengan waktu yang tersedia."
+  },
+  {
+   "id": "afternoon-154",
+   "title": "Review Your Day",
+   "body": "Apa yang berjalan baik sejak pagi? Evaluasi tanpa menyalahkan diri sendiri secara berlebihan."
+  },
+  {
+   "id": "afternoon-155",
+   "title": "Review Your Day",
+   "body": "Apa yang berjalan baik sejak pagi? Kalau metode kerja kurang efektif, coba metode yang lebih sederhana."
+  },
+  {
+   "id": "afternoon-156",
+   "title": "Review Your Day",
+   "body": "Apa yang berjalan baik sejak pagi? Jangan lupakan pekerjaan yang sudah berhasil kamu selesaikan."
+  },
+  {
+   "id": "afternoon-157",
+   "title": "Review Your Day",
+   "body": "Apa yang berjalan baik sejak pagi? Gunakan hasil hari ini untuk membuat rencana besok yang lebih jelas."
+  },
+  {
+   "id": "afternoon-158",
+   "title": "Review Your Day",
+   "body": "Apa yang berjalan baik sejak pagi? Kalau ada kesalahan komunikasi, perbaiki sebelum menutup pekerjaan."
+  },
+  {
+   "id": "afternoon-159",
+   "title": "Review Your Day",
+   "body": "Apa yang berjalan baik sejak pagi? Pastikan ada waktu untuk menyelesaikan kewajiban yang tersisa."
+  },
+  {
+   "id": "afternoon-160",
+   "title": "Review Your Day",
+   "body": "Apa yang berjalan baik sejak pagi? Pilih perubahan kecil yang bisa kamu praktikkan mulai sekarang."
+  },
+  {
+   "id": "afternoon-161",
+   "title": "Review Your Day",
+   "body": "Kalau ada target yang belum tercapai, coba pahami penyebabnya. Tulis satu hal yang perlu kamu lakukan berbeda besok."
+  },
+  {
+   "id": "afternoon-162",
+   "title": "Review Your Day",
+   "body": "Kalau ada target yang belum tercapai, coba pahami penyebabnya. Catat tugas yang belum selesai dan alasan sebenarnya."
+  },
+  {
+   "id": "afternoon-163",
+   "title": "Review Your Day",
+   "body": "Kalau ada target yang belum tercapai, coba pahami penyebabnya. Cek apakah target awal memang sesuai dengan waktu yang tersedia."
+  },
+  {
+   "id": "afternoon-164",
+   "title": "Review Your Day",
+   "body": "Kalau ada target yang belum tercapai, coba pahami penyebabnya. Evaluasi tanpa menyalahkan diri sendiri secara berlebihan."
+  },
+  {
+   "id": "afternoon-165",
+   "title": "Review Your Day",
+   "body": "Kalau ada target yang belum tercapai, coba pahami penyebabnya. Kalau metode kerja kurang efektif, coba metode yang lebih sederhana."
+  },
+  {
+   "id": "afternoon-166",
+   "title": "Review Your Day",
+   "body": "Kalau ada target yang belum tercapai, coba pahami penyebabnya. Jangan lupakan pekerjaan yang sudah berhasil kamu selesaikan."
+  },
+  {
+   "id": "afternoon-167",
+   "title": "Review Your Day",
+   "body": "Kalau ada target yang belum tercapai, coba pahami penyebabnya. Gunakan hasil hari ini untuk membuat rencana besok yang lebih jelas."
+  },
+  {
+   "id": "afternoon-168",
+   "title": "Review Your Day",
+   "body": "Kalau ada target yang belum tercapai, coba pahami penyebabnya. Kalau ada kesalahan komunikasi, perbaiki sebelum menutup pekerjaan."
+  },
+  {
+   "id": "afternoon-169",
+   "title": "Review Your Day",
+   "body": "Kalau ada target yang belum tercapai, coba pahami penyebabnya. Pastikan ada waktu untuk menyelesaikan kewajiban yang tersisa."
+  },
+  {
+   "id": "afternoon-170",
+   "title": "Review Your Day",
+   "body": "Kalau ada target yang belum tercapai, coba pahami penyebabnya. Pilih perubahan kecil yang bisa kamu praktikkan mulai sekarang."
+  },
+  {
+   "id": "afternoon-171",
+   "title": "Review Your Day",
+   "body": "Jangan langsung menganggap hari ini gagal hanya karena satu pekerjaan tertunda. Tulis satu hal yang perlu kamu lakukan berbeda besok."
+  },
+  {
+   "id": "afternoon-172",
+   "title": "Review Your Day",
+   "body": "Jangan langsung menganggap hari ini gagal hanya karena satu pekerjaan tertunda. Catat tugas yang belum selesai dan alasan sebenarnya."
+  },
+  {
+   "id": "afternoon-173",
+   "title": "Review Your Day",
+   "body": "Jangan langsung menganggap hari ini gagal hanya karena satu pekerjaan tertunda. Cek apakah target awal memang sesuai dengan waktu yang tersedia."
+  },
+  {
+   "id": "afternoon-174",
+   "title": "Review Your Day",
+   "body": "Jangan langsung menganggap hari ini gagal hanya karena satu pekerjaan tertunda. Evaluasi tanpa menyalahkan diri sendiri secara berlebihan."
+  },
+  {
+   "id": "afternoon-175",
+   "title": "Review Your Day",
+   "body": "Jangan langsung menganggap hari ini gagal hanya karena satu pekerjaan tertunda. Kalau metode kerja kurang efektif, coba metode yang lebih sederhana."
+  },
+  {
+   "id": "afternoon-176",
+   "title": "Review Your Day",
+   "body": "Jangan langsung menganggap hari ini gagal hanya karena satu pekerjaan tertunda. Jangan lupakan pekerjaan yang sudah berhasil kamu selesaikan."
+  },
+  {
+   "id": "afternoon-177",
+   "title": "Review Your Day",
+   "body": "Jangan langsung menganggap hari ini gagal hanya karena satu pekerjaan tertunda. Gunakan hasil hari ini untuk membuat rencana besok yang lebih jelas."
+  },
+  {
+   "id": "afternoon-178",
+   "title": "Review Your Day",
+   "body": "Jangan langsung menganggap hari ini gagal hanya karena satu pekerjaan tertunda. Kalau ada kesalahan komunikasi, perbaiki sebelum menutup pekerjaan."
+  },
+  {
+   "id": "afternoon-179",
+   "title": "Review Your Day",
+   "body": "Jangan langsung menganggap hari ini gagal hanya karena satu pekerjaan tertunda. Pastikan ada waktu untuk menyelesaikan kewajiban yang tersisa."
+  },
+  {
+   "id": "afternoon-180",
+   "title": "Review Your Day",
+   "body": "Jangan langsung menganggap hari ini gagal hanya karena satu pekerjaan tertunda. Pilih perubahan kecil yang bisa kamu praktikkan mulai sekarang."
+  },
+  {
+   "id": "afternoon-181",
+   "title": "Review Your Day",
+   "body": "Coba lihat kembali waktu yang kamu gunakan hari ini. Tulis satu hal yang perlu kamu lakukan berbeda besok."
+  },
+  {
+   "id": "afternoon-182",
+   "title": "Review Your Day",
+   "body": "Coba lihat kembali waktu yang kamu gunakan hari ini. Catat tugas yang belum selesai dan alasan sebenarnya."
+  },
+  {
+   "id": "afternoon-183",
+   "title": "Review Your Day",
+   "body": "Coba lihat kembali waktu yang kamu gunakan hari ini. Cek apakah target awal memang sesuai dengan waktu yang tersedia."
+  },
+  {
+   "id": "afternoon-184",
+   "title": "Review Your Day",
+   "body": "Coba lihat kembali waktu yang kamu gunakan hari ini. Evaluasi tanpa menyalahkan diri sendiri secara berlebihan."
+  },
+  {
+   "id": "afternoon-185",
+   "title": "Review Your Day",
+   "body": "Coba lihat kembali waktu yang kamu gunakan hari ini. Kalau metode kerja kurang efektif, coba metode yang lebih sederhana."
+  },
+  {
+   "id": "afternoon-186",
+   "title": "Review Your Day",
+   "body": "Coba lihat kembali waktu yang kamu gunakan hari ini. Jangan lupakan pekerjaan yang sudah berhasil kamu selesaikan."
+  },
+  {
+   "id": "afternoon-187",
+   "title": "Review Your Day",
+   "body": "Coba lihat kembali waktu yang kamu gunakan hari ini. Gunakan hasil hari ini untuk membuat rencana besok yang lebih jelas."
+  },
+  {
+   "id": "afternoon-188",
+   "title": "Review Your Day",
+   "body": "Coba lihat kembali waktu yang kamu gunakan hari ini. Kalau ada kesalahan komunikasi, perbaiki sebelum menutup pekerjaan."
+  },
+  {
+   "id": "afternoon-189",
+   "title": "Review Your Day",
+   "body": "Coba lihat kembali waktu yang kamu gunakan hari ini. Pastikan ada waktu untuk menyelesaikan kewajiban yang tersisa."
+  },
+  {
+   "id": "afternoon-190",
+   "title": "Review Your Day",
+   "body": "Coba lihat kembali waktu yang kamu gunakan hari ini. Pilih perubahan kecil yang bisa kamu praktikkan mulai sekarang."
+  },
+  {
+   "id": "afternoon-191",
+   "title": "Review Your Day",
+   "body": "Ada keputusan yang perlu diperbaiki sebelum hari ini selesai? Tulis satu hal yang perlu kamu lakukan berbeda besok."
+  },
+  {
+   "id": "afternoon-192",
+   "title": "Review Your Day",
+   "body": "Ada keputusan yang perlu diperbaiki sebelum hari ini selesai? Catat tugas yang belum selesai dan alasan sebenarnya."
+  },
+  {
+   "id": "afternoon-193",
+   "title": "Review Your Day",
+   "body": "Ada keputusan yang perlu diperbaiki sebelum hari ini selesai? Cek apakah target awal memang sesuai dengan waktu yang tersedia."
+  },
+  {
+   "id": "afternoon-194",
+   "title": "Review Your Day",
+   "body": "Ada keputusan yang perlu diperbaiki sebelum hari ini selesai? Evaluasi tanpa menyalahkan diri sendiri secara berlebihan."
+  },
+  {
+   "id": "afternoon-195",
+   "title": "Review Your Day",
+   "body": "Ada keputusan yang perlu diperbaiki sebelum hari ini selesai? Kalau metode kerja kurang efektif, coba metode yang lebih sederhana."
+  },
+  {
+   "id": "afternoon-196",
+   "title": "Review Your Day",
+   "body": "Ada keputusan yang perlu diperbaiki sebelum hari ini selesai? Jangan lupakan pekerjaan yang sudah berhasil kamu selesaikan."
+  },
+  {
+   "id": "afternoon-197",
+   "title": "Review Your Day",
+   "body": "Ada keputusan yang perlu diperbaiki sebelum hari ini selesai? Gunakan hasil hari ini untuk membuat rencana besok yang lebih jelas."
+  },
+  {
+   "id": "afternoon-198",
+   "title": "Review Your Day",
+   "body": "Ada keputusan yang perlu diperbaiki sebelum hari ini selesai? Kalau ada kesalahan komunikasi, perbaiki sebelum menutup pekerjaan."
+  },
+  {
+   "id": "afternoon-199",
+   "title": "Review Your Day",
+   "body": "Ada keputusan yang perlu diperbaiki sebelum hari ini selesai? Pastikan ada waktu untuk menyelesaikan kewajiban yang tersisa."
+  },
+  {
+   "id": "afternoon-200",
+   "title": "Review Your Day",
+   "body": "Ada keputusan yang perlu diperbaiki sebelum hari ini selesai? Pilih perubahan kecil yang bisa kamu praktikkan mulai sekarang."
+  },
+  {
+   "id": "afternoon-201",
+   "title": "Keep Consistent",
+   "body": "Kalau hasil hari ini belum sesuai harapan, masih bisa diperbaiki. Kerjakan satu hal sesuai kemampuanmu sebelum mengakhiri hari."
+  },
+  {
+   "id": "afternoon-202",
+   "title": "Keep Consistent",
+   "body": "Kalau hasil hari ini belum sesuai harapan, masih bisa diperbaiki. Kalau perlu bantuan, tanyakan hal yang belum kamu pahami."
+  },
+  {
+   "id": "afternoon-203",
+   "title": "Keep Consistent",
+   "body": "Kalau hasil hari ini belum sesuai harapan, masih bisa diperbaiki. Tetap perhatikan kualitas dan jangan terburu-buru."
+  },
+  {
+   "id": "afternoon-204",
+   "title": "Keep Consistent",
+   "body": "Kalau hasil hari ini belum sesuai harapan, masih bisa diperbaiki. Sesuaikan target hari ini dengan kondisi yang sebenarnya."
+  },
+  {
+   "id": "afternoon-205",
+   "title": "Keep Consistent",
+   "body": "Kalau hasil hari ini belum sesuai harapan, masih bisa diperbaiki. Kalau ada kesalahan, tentukan satu perbaikan yang bisa dicoba."
+  },
+  {
+   "id": "afternoon-206",
+   "title": "Keep Consistent",
+   "body": "Kalau hasil hari ini belum sesuai harapan, masih bisa diperbaiki. Catat progres tanpa melebih-lebihkan hasilnya."
+  },
+  {
+   "id": "afternoon-207",
+   "title": "Keep Consistent",
+   "body": "Kalau hasil hari ini belum sesuai harapan, masih bisa diperbaiki. Jaga waktu makan, salat, dan istirahat."
+  },
+  {
+   "id": "afternoon-208",
+   "title": "Keep Consistent",
+   "body": "Kalau hasil hari ini belum sesuai harapan, masih bisa diperbaiki. Kalau punya waktu luang, gunakan untuk latihan yang relevan."
+  },
+  {
+   "id": "afternoon-209",
+   "title": "Keep Consistent",
+   "body": "Kalau hasil hari ini belum sesuai harapan, masih bisa diperbaiki. Jangan berhenti belajar hanya karena hasilnya belum terlihat."
+  },
+  {
+   "id": "afternoon-210",
+   "title": "Keep Consistent",
+   "body": "Kalau hasil hari ini belum sesuai harapan, masih bisa diperbaiki. Kalau sudah cukup bekerja, istirahat dan lanjutkan besok."
+  },
+  {
+   "id": "afternoon-211",
+   "title": "Keep Consistent",
+   "body": "Nggak perlu membuat semua pekerjaan sempurna dalam satu hari. Kerjakan satu hal sesuai kemampuanmu sebelum mengakhiri hari."
+  },
+  {
+   "id": "afternoon-212",
+   "title": "Keep Consistent",
+   "body": "Nggak perlu membuat semua pekerjaan sempurna dalam satu hari. Kalau perlu bantuan, tanyakan hal yang belum kamu pahami."
+  },
+  {
+   "id": "afternoon-213",
+   "title": "Keep Consistent",
+   "body": "Nggak perlu membuat semua pekerjaan sempurna dalam satu hari. Tetap perhatikan kualitas dan jangan terburu-buru."
+  },
+  {
+   "id": "afternoon-214",
+   "title": "Keep Consistent",
+   "body": "Nggak perlu membuat semua pekerjaan sempurna dalam satu hari. Sesuaikan target hari ini dengan kondisi yang sebenarnya."
+  },
+  {
+   "id": "afternoon-215",
+   "title": "Keep Consistent",
+   "body": "Nggak perlu membuat semua pekerjaan sempurna dalam satu hari. Kalau ada kesalahan, tentukan satu perbaikan yang bisa dicoba."
+  },
+  {
+   "id": "afternoon-216",
+   "title": "Keep Consistent",
+   "body": "Nggak perlu membuat semua pekerjaan sempurna dalam satu hari. Catat progres tanpa melebih-lebihkan hasilnya."
+  },
+  {
+   "id": "afternoon-217",
+   "title": "Keep Consistent",
+   "body": "Nggak perlu membuat semua pekerjaan sempurna dalam satu hari. Jaga waktu makan, salat, dan istirahat."
+  },
+  {
+   "id": "afternoon-218",
+   "title": "Keep Consistent",
+   "body": "Nggak perlu membuat semua pekerjaan sempurna dalam satu hari. Kalau punya waktu luang, gunakan untuk latihan yang relevan."
+  },
+  {
+   "id": "afternoon-219",
+   "title": "Keep Consistent",
+   "body": "Nggak perlu membuat semua pekerjaan sempurna dalam satu hari. Jangan berhenti belajar hanya karena hasilnya belum terlihat."
+  },
+  {
+   "id": "afternoon-220",
+   "title": "Keep Consistent",
+   "body": "Nggak perlu membuat semua pekerjaan sempurna dalam satu hari. Kalau sudah cukup bekerja, istirahat dan lanjutkan besok."
+  },
+  {
+   "id": "afternoon-221",
+   "title": "Keep Consistent",
+   "body": "Jangan habiskan sore membandingkan pencapaianmu dengan orang lain. Kerjakan satu hal sesuai kemampuanmu sebelum mengakhiri hari."
+  },
+  {
+   "id": "afternoon-222",
+   "title": "Keep Consistent",
+   "body": "Jangan habiskan sore membandingkan pencapaianmu dengan orang lain. Kalau perlu bantuan, tanyakan hal yang belum kamu pahami."
+  },
+  {
+   "id": "afternoon-223",
+   "title": "Keep Consistent",
+   "body": "Jangan habiskan sore membandingkan pencapaianmu dengan orang lain. Tetap perhatikan kualitas dan jangan terburu-buru."
+  },
+  {
+   "id": "afternoon-224",
+   "title": "Keep Consistent",
+   "body": "Jangan habiskan sore membandingkan pencapaianmu dengan orang lain. Sesuaikan target hari ini dengan kondisi yang sebenarnya."
+  },
+  {
+   "id": "afternoon-225",
+   "title": "Keep Consistent",
+   "body": "Jangan habiskan sore membandingkan pencapaianmu dengan orang lain. Kalau ada kesalahan, tentukan satu perbaikan yang bisa dicoba."
+  },
+  {
+   "id": "afternoon-226",
+   "title": "Keep Consistent",
+   "body": "Jangan habiskan sore membandingkan pencapaianmu dengan orang lain. Catat progres tanpa melebih-lebihkan hasilnya."
+  },
+  {
+   "id": "afternoon-227",
+   "title": "Keep Consistent",
+   "body": "Jangan habiskan sore membandingkan pencapaianmu dengan orang lain. Jaga waktu makan, salat, dan istirahat."
+  },
+  {
+   "id": "afternoon-228",
+   "title": "Keep Consistent",
+   "body": "Jangan habiskan sore membandingkan pencapaianmu dengan orang lain. Kalau punya waktu luang, gunakan untuk latihan yang relevan."
+  },
+  {
+   "id": "afternoon-229",
+   "title": "Keep Consistent",
+   "body": "Jangan habiskan sore membandingkan pencapaianmu dengan orang lain. Jangan berhenti belajar hanya karena hasilnya belum terlihat."
+  },
+  {
+   "id": "afternoon-230",
+   "title": "Keep Consistent",
+   "body": "Jangan habiskan sore membandingkan pencapaianmu dengan orang lain. Kalau sudah cukup bekerja, istirahat dan lanjutkan besok."
+  },
+  {
+   "id": "afternoon-231",
+   "title": "Keep Consistent",
+   "body": "Kalau motivasi berkurang, cek lagi komitmen yang sudah kamu buat. Kerjakan satu hal sesuai kemampuanmu sebelum mengakhiri hari."
+  },
+  {
+   "id": "afternoon-232",
+   "title": "Keep Consistent",
+   "body": "Kalau motivasi berkurang, cek lagi komitmen yang sudah kamu buat. Kalau perlu bantuan, tanyakan hal yang belum kamu pahami."
+  },
+  {
+   "id": "afternoon-233",
+   "title": "Keep Consistent",
+   "body": "Kalau motivasi berkurang, cek lagi komitmen yang sudah kamu buat. Tetap perhatikan kualitas dan jangan terburu-buru."
+  },
+  {
+   "id": "afternoon-234",
+   "title": "Keep Consistent",
+   "body": "Kalau motivasi berkurang, cek lagi komitmen yang sudah kamu buat. Sesuaikan target hari ini dengan kondisi yang sebenarnya."
+  },
+  {
+   "id": "afternoon-235",
+   "title": "Keep Consistent",
+   "body": "Kalau motivasi berkurang, cek lagi komitmen yang sudah kamu buat. Kalau ada kesalahan, tentukan satu perbaikan yang bisa dicoba."
+  },
+  {
+   "id": "afternoon-236",
+   "title": "Keep Consistent",
+   "body": "Kalau motivasi berkurang, cek lagi komitmen yang sudah kamu buat. Catat progres tanpa melebih-lebihkan hasilnya."
+  },
+  {
+   "id": "afternoon-237",
+   "title": "Keep Consistent",
+   "body": "Kalau motivasi berkurang, cek lagi komitmen yang sudah kamu buat. Jaga waktu makan, salat, dan istirahat."
+  },
+  {
+   "id": "afternoon-238",
+   "title": "Keep Consistent",
+   "body": "Kalau motivasi berkurang, cek lagi komitmen yang sudah kamu buat. Kalau punya waktu luang, gunakan untuk latihan yang relevan."
+  },
+  {
+   "id": "afternoon-239",
+   "title": "Keep Consistent",
+   "body": "Kalau motivasi berkurang, cek lagi komitmen yang sudah kamu buat. Jangan berhenti belajar hanya karena hasilnya belum terlihat."
+  },
+  {
+   "id": "afternoon-240",
+   "title": "Keep Consistent",
+   "body": "Kalau motivasi berkurang, cek lagi komitmen yang sudah kamu buat. Kalau sudah cukup bekerja, istirahat dan lanjutkan besok."
+  },
+  {
+   "id": "afternoon-241",
+   "title": "Keep Consistent",
+   "body": "Kamu nggak harus selalu punya banyak pekerjaan untuk tetap belajar. Kerjakan satu hal sesuai kemampuanmu sebelum mengakhiri hari."
+  },
+  {
+   "id": "afternoon-242",
+   "title": "Keep Consistent",
+   "body": "Kamu nggak harus selalu punya banyak pekerjaan untuk tetap belajar. Kalau perlu bantuan, tanyakan hal yang belum kamu pahami."
+  },
+  {
+   "id": "afternoon-243",
+   "title": "Keep Consistent",
+   "body": "Kamu nggak harus selalu punya banyak pekerjaan untuk tetap belajar. Tetap perhatikan kualitas dan jangan terburu-buru."
+  },
+  {
+   "id": "afternoon-244",
+   "title": "Keep Consistent",
+   "body": "Kamu nggak harus selalu punya banyak pekerjaan untuk tetap belajar. Sesuaikan target hari ini dengan kondisi yang sebenarnya."
+  },
+  {
+   "id": "afternoon-245",
+   "title": "Keep Consistent",
+   "body": "Kamu nggak harus selalu punya banyak pekerjaan untuk tetap belajar. Kalau ada kesalahan, tentukan satu perbaikan yang bisa dicoba."
+  },
+  {
+   "id": "afternoon-246",
+   "title": "Keep Consistent",
+   "body": "Kamu nggak harus selalu punya banyak pekerjaan untuk tetap belajar. Catat progres tanpa melebih-lebihkan hasilnya."
+  },
+  {
+   "id": "afternoon-247",
+   "title": "Keep Consistent",
+   "body": "Kamu nggak harus selalu punya banyak pekerjaan untuk tetap belajar. Jaga waktu makan, salat, dan istirahat."
+  },
+  {
+   "id": "afternoon-248",
+   "title": "Keep Consistent",
+   "body": "Kamu nggak harus selalu punya banyak pekerjaan untuk tetap belajar. Kalau punya waktu luang, gunakan untuk latihan yang relevan."
+  },
+  {
+   "id": "afternoon-249",
+   "title": "Keep Consistent",
+   "body": "Kamu nggak harus selalu punya banyak pekerjaan untuk tetap belajar. Jangan berhenti belajar hanya karena hasilnya belum terlihat."
+  },
+  {
+   "id": "afternoon-250",
+   "title": "Keep Consistent",
+   "body": "Kamu nggak harus selalu punya banyak pekerjaan untuk tetap belajar. Kalau sudah cukup bekerja, istirahat dan lanjutkan besok."
+  }
+ ],
+ "night": [
+  {
+   "id": "night-1",
+   "title": "Rest Your Mind",
+   "body": "Udah malam. Pekerjaan yang masih tersisa bisa dilanjutkan besok. Jauhkan HP sebentar, berdoa, lalu tidur yang cukup."
+  },
+  {
+   "id": "night-2",
+   "title": "Rest Your Mind",
+   "body": "Udah malam. Pekerjaan yang masih tersisa bisa dilanjutkan besok. Catat pekerjaan yang belum selesai supaya nggak terus dipikirkan."
+  },
+  {
+   "id": "night-3",
+   "title": "Rest Your Mind",
+   "body": "Udah malam. Pekerjaan yang masih tersisa bisa dilanjutkan besok. Semoga Allah memberi kamu istirahat yang cukup malam ini."
+  },
+  {
+   "id": "night-4",
+   "title": "Rest Your Mind",
+   "body": "Udah malam. Pekerjaan yang masih tersisa bisa dilanjutkan besok. Jangan lanjut bekerja kalau tubuhmu sudah terlalu lelah."
+  },
+  {
+   "id": "night-5",
+   "title": "Rest Your Mind",
+   "body": "Udah malam. Pekerjaan yang masih tersisa bisa dilanjutkan besok. Atur alarm dan siapkan kebutuhan besok seperlunya."
+  },
+  {
+   "id": "night-6",
+   "title": "Rest Your Mind",
+   "body": "Udah malam. Pekerjaan yang masih tersisa bisa dilanjutkan besok. Luangkan waktu untuk menenangkan diri tanpa membaca pesan kerja."
+  },
+  {
+   "id": "night-7",
+   "title": "Rest Your Mind",
+   "body": "Udah malam. Pekerjaan yang masih tersisa bisa dilanjutkan besok. Kalau masih ada urusan, tentukan kapan akan dikerjakan besok."
+  },
+  {
+   "id": "night-8",
+   "title": "Rest Your Mind",
+   "body": "Udah malam. Pekerjaan yang masih tersisa bisa dilanjutkan besok. Jangan merasa bersalah karena memilih tidur tepat waktu."
+  },
+  {
+   "id": "night-9",
+   "title": "Rest Your Mind",
+   "body": "Udah malam. Pekerjaan yang masih tersisa bisa dilanjutkan besok. Semoga besok kamu bangun dengan sehat dan siap beraktivitas."
+  },
+  {
+   "id": "night-10",
+   "title": "Rest Your Mind",
+   "body": "Udah malam. Pekerjaan yang masih tersisa bisa dilanjutkan besok. Berdoa sebelum tidur dan serahkan hasil usahamu kepada Allah."
+  },
+  {
+   "id": "night-11",
+   "title": "Rest Your Mind",
+   "body": "Setelah beraktivitas seharian, kamu perlu waktu untuk beristirahat. Jauhkan HP sebentar, berdoa, lalu tidur yang cukup."
+  },
+  {
+   "id": "night-12",
+   "title": "Rest Your Mind",
+   "body": "Setelah beraktivitas seharian, kamu perlu waktu untuk beristirahat. Catat pekerjaan yang belum selesai supaya nggak terus dipikirkan."
+  },
+  {
+   "id": "night-13",
+   "title": "Rest Your Mind",
+   "body": "Setelah beraktivitas seharian, kamu perlu waktu untuk beristirahat. Semoga Allah memberi kamu istirahat yang cukup malam ini."
+  },
+  {
+   "id": "night-14",
+   "title": "Rest Your Mind",
+   "body": "Setelah beraktivitas seharian, kamu perlu waktu untuk beristirahat. Jangan lanjut bekerja kalau tubuhmu sudah terlalu lelah."
+  },
+  {
+   "id": "night-15",
+   "title": "Rest Your Mind",
+   "body": "Setelah beraktivitas seharian, kamu perlu waktu untuk beristirahat. Atur alarm dan siapkan kebutuhan besok seperlunya."
+  },
+  {
+   "id": "night-16",
+   "title": "Rest Your Mind",
+   "body": "Setelah beraktivitas seharian, kamu perlu waktu untuk beristirahat. Luangkan waktu untuk menenangkan diri tanpa membaca pesan kerja."
+  },
+  {
+   "id": "night-17",
+   "title": "Rest Your Mind",
+   "body": "Setelah beraktivitas seharian, kamu perlu waktu untuk beristirahat. Kalau masih ada urusan, tentukan kapan akan dikerjakan besok."
+  },
+  {
+   "id": "night-18",
+   "title": "Rest Your Mind",
+   "body": "Setelah beraktivitas seharian, kamu perlu waktu untuk beristirahat. Jangan merasa bersalah karena memilih tidur tepat waktu."
+  },
+  {
+   "id": "night-19",
+   "title": "Rest Your Mind",
+   "body": "Setelah beraktivitas seharian, kamu perlu waktu untuk beristirahat. Semoga besok kamu bangun dengan sehat dan siap beraktivitas."
+  },
+  {
+   "id": "night-20",
+   "title": "Rest Your Mind",
+   "body": "Setelah beraktivitas seharian, kamu perlu waktu untuk beristirahat. Berdoa sebelum tidur dan serahkan hasil usahamu kepada Allah."
+  },
+  {
+   "id": "night-21",
+   "title": "Rest Your Mind",
+   "body": "Kalau pikiranmu masih sibuk dengan pekerjaan, coba berhenti dulu. Jauhkan HP sebentar, berdoa, lalu tidur yang cukup."
+  },
+  {
+   "id": "night-22",
+   "title": "Rest Your Mind",
+   "body": "Kalau pikiranmu masih sibuk dengan pekerjaan, coba berhenti dulu. Catat pekerjaan yang belum selesai supaya nggak terus dipikirkan."
+  },
+  {
+   "id": "night-23",
+   "title": "Rest Your Mind",
+   "body": "Kalau pikiranmu masih sibuk dengan pekerjaan, coba berhenti dulu. Semoga Allah memberi kamu istirahat yang cukup malam ini."
+  },
+  {
+   "id": "night-24",
+   "title": "Rest Your Mind",
+   "body": "Kalau pikiranmu masih sibuk dengan pekerjaan, coba berhenti dulu. Jangan lanjut bekerja kalau tubuhmu sudah terlalu lelah."
+  },
+  {
+   "id": "night-25",
+   "title": "Rest Your Mind",
+   "body": "Kalau pikiranmu masih sibuk dengan pekerjaan, coba berhenti dulu. Atur alarm dan siapkan kebutuhan besok seperlunya."
+  },
+  {
+   "id": "night-26",
+   "title": "Rest Your Mind",
+   "body": "Kalau pikiranmu masih sibuk dengan pekerjaan, coba berhenti dulu. Luangkan waktu untuk menenangkan diri tanpa membaca pesan kerja."
+  },
+  {
+   "id": "night-27",
+   "title": "Rest Your Mind",
+   "body": "Kalau pikiranmu masih sibuk dengan pekerjaan, coba berhenti dulu. Kalau masih ada urusan, tentukan kapan akan dikerjakan besok."
+  },
+  {
+   "id": "night-28",
+   "title": "Rest Your Mind",
+   "body": "Kalau pikiranmu masih sibuk dengan pekerjaan, coba berhenti dulu. Jangan merasa bersalah karena memilih tidur tepat waktu."
+  },
+  {
+   "id": "night-29",
+   "title": "Rest Your Mind",
+   "body": "Kalau pikiranmu masih sibuk dengan pekerjaan, coba berhenti dulu. Semoga besok kamu bangun dengan sehat dan siap beraktivitas."
+  },
+  {
+   "id": "night-30",
+   "title": "Rest Your Mind",
+   "body": "Kalau pikiranmu masih sibuk dengan pekerjaan, coba berhenti dulu. Berdoa sebelum tidur dan serahkan hasil usahamu kepada Allah."
+  },
+  {
+   "id": "night-31",
+   "title": "Rest Your Mind",
+   "body": "Nggak semua target harus selesai malam ini. Jauhkan HP sebentar, berdoa, lalu tidur yang cukup."
+  },
+  {
+   "id": "night-32",
+   "title": "Rest Your Mind",
+   "body": "Nggak semua target harus selesai malam ini. Catat pekerjaan yang belum selesai supaya nggak terus dipikirkan."
+  },
+  {
+   "id": "night-33",
+   "title": "Rest Your Mind",
+   "body": "Nggak semua target harus selesai malam ini. Semoga Allah memberi kamu istirahat yang cukup malam ini."
+  },
+  {
+   "id": "night-34",
+   "title": "Rest Your Mind",
+   "body": "Nggak semua target harus selesai malam ini. Jangan lanjut bekerja kalau tubuhmu sudah terlalu lelah."
+  },
+  {
+   "id": "night-35",
+   "title": "Rest Your Mind",
+   "body": "Nggak semua target harus selesai malam ini. Atur alarm dan siapkan kebutuhan besok seperlunya."
+  },
+  {
+   "id": "night-36",
+   "title": "Rest Your Mind",
+   "body": "Nggak semua target harus selesai malam ini. Luangkan waktu untuk menenangkan diri tanpa membaca pesan kerja."
+  },
+  {
+   "id": "night-37",
+   "title": "Rest Your Mind",
+   "body": "Nggak semua target harus selesai malam ini. Kalau masih ada urusan, tentukan kapan akan dikerjakan besok."
+  },
+  {
+   "id": "night-38",
+   "title": "Rest Your Mind",
+   "body": "Nggak semua target harus selesai malam ini. Jangan merasa bersalah karena memilih tidur tepat waktu."
+  },
+  {
+   "id": "night-39",
+   "title": "Rest Your Mind",
+   "body": "Nggak semua target harus selesai malam ini. Semoga besok kamu bangun dengan sehat dan siap beraktivitas."
+  },
+  {
+   "id": "night-40",
+   "title": "Rest Your Mind",
+   "body": "Nggak semua target harus selesai malam ini. Berdoa sebelum tidur dan serahkan hasil usahamu kepada Allah."
+  },
+  {
+   "id": "night-41",
+   "title": "Rest Your Mind",
+   "body": "Kamu sudah berusaha hari ini. Sekarang waktunya menjaga kesehatan. Jauhkan HP sebentar, berdoa, lalu tidur yang cukup."
+  },
+  {
+   "id": "night-42",
+   "title": "Rest Your Mind",
+   "body": "Kamu sudah berusaha hari ini. Sekarang waktunya menjaga kesehatan. Catat pekerjaan yang belum selesai supaya nggak terus dipikirkan."
+  },
+  {
+   "id": "night-43",
+   "title": "Rest Your Mind",
+   "body": "Kamu sudah berusaha hari ini. Sekarang waktunya menjaga kesehatan. Semoga Allah memberi kamu istirahat yang cukup malam ini."
+  },
+  {
+   "id": "night-44",
+   "title": "Rest Your Mind",
+   "body": "Kamu sudah berusaha hari ini. Sekarang waktunya menjaga kesehatan. Jangan lanjut bekerja kalau tubuhmu sudah terlalu lelah."
+  },
+  {
+   "id": "night-45",
+   "title": "Rest Your Mind",
+   "body": "Kamu sudah berusaha hari ini. Sekarang waktunya menjaga kesehatan. Atur alarm dan siapkan kebutuhan besok seperlunya."
+  },
+  {
+   "id": "night-46",
+   "title": "Rest Your Mind",
+   "body": "Kamu sudah berusaha hari ini. Sekarang waktunya menjaga kesehatan. Luangkan waktu untuk menenangkan diri tanpa membaca pesan kerja."
+  },
+  {
+   "id": "night-47",
+   "title": "Rest Your Mind",
+   "body": "Kamu sudah berusaha hari ini. Sekarang waktunya menjaga kesehatan. Kalau masih ada urusan, tentukan kapan akan dikerjakan besok."
+  },
+  {
+   "id": "night-48",
+   "title": "Rest Your Mind",
+   "body": "Kamu sudah berusaha hari ini. Sekarang waktunya menjaga kesehatan. Jangan merasa bersalah karena memilih tidur tepat waktu."
+  },
+  {
+   "id": "night-49",
+   "title": "Rest Your Mind",
+   "body": "Kamu sudah berusaha hari ini. Sekarang waktunya menjaga kesehatan. Semoga besok kamu bangun dengan sehat dan siap beraktivitas."
+  },
+  {
+   "id": "night-50",
+   "title": "Rest Your Mind",
+   "body": "Kamu sudah berusaha hari ini. Sekarang waktunya menjaga kesehatan. Berdoa sebelum tidur dan serahkan hasil usahamu kepada Allah."
+  },
+  {
+   "id": "night-51",
+   "title": "Be Kind to Yourself",
+   "body": "Kalau hari ini belum sesuai harapan, kamu masih bisa memperbaikinya besok. Catat satu pelajaran yang berguna, lalu cukupkan evaluasinya."
+  },
+  {
+   "id": "night-52",
+   "title": "Be Kind to Yourself",
+   "body": "Kalau hari ini belum sesuai harapan, kamu masih bisa memperbaikinya besok. Berdoa agar diberi kesempatan dan kemampuan untuk memperbaikinya."
+  },
+  {
+   "id": "night-53",
+   "title": "Be Kind to Yourself",
+   "body": "Kalau hari ini belum sesuai harapan, kamu masih bisa memperbaikinya besok. Jangan memaksakan diri menyelesaikan semua masalah sebelum tidur."
+  },
+  {
+   "id": "night-54",
+   "title": "Be Kind to Yourself",
+   "body": "Kalau hari ini belum sesuai harapan, kamu masih bisa memperbaikinya besok. Kalau butuh bantuan, rencanakan untuk menghubungi orang yang kamu percaya besok."
+  },
+  {
+   "id": "night-55",
+   "title": "Be Kind to Yourself",
+   "body": "Kalau hari ini belum sesuai harapan, kamu masih bisa memperbaikinya besok. Hargai juga usaha yang sudah kamu lakukan hari ini."
+  },
+  {
+   "id": "night-56",
+   "title": "Be Kind to Yourself",
+   "body": "Kalau hari ini belum sesuai harapan, kamu masih bisa memperbaikinya besok. Semoga Allah mengampuni kekuranganmu dan memudahkan urusanmu."
+  },
+  {
+   "id": "night-57",
+   "title": "Be Kind to Yourself",
+   "body": "Kalau hari ini belum sesuai harapan, kamu masih bisa memperbaikinya besok. Berikan waktu pada dirimu untuk tidur dengan tenang."
+  },
+  {
+   "id": "night-58",
+   "title": "Be Kind to Yourself",
+   "body": "Kalau hari ini belum sesuai harapan, kamu masih bisa memperbaikinya besok. Fokus pada perbaikan yang bisa kamu lakukan, bukan rasa bersalah."
+  },
+  {
+   "id": "night-59",
+   "title": "Be Kind to Yourself",
+   "body": "Kalau hari ini belum sesuai harapan, kamu masih bisa memperbaikinya besok. Besok, coba lagi dengan rencana yang lebih realistis."
+  },
+  {
+   "id": "night-60",
+   "title": "Be Kind to Yourself",
+   "body": "Kalau hari ini belum sesuai harapan, kamu masih bisa memperbaikinya besok. Jaga kesehatanmu supaya bisa menjalani hari berikutnya dengan baik."
+  },
+  {
+   "id": "night-61",
+   "title": "Be Kind to Yourself",
+   "body": "Target yang belum tercapai bukan alasan untuk terus menyalahkan diri sendiri. Catat satu pelajaran yang berguna, lalu cukupkan evaluasinya."
+  },
+  {
+   "id": "night-62",
+   "title": "Be Kind to Yourself",
+   "body": "Target yang belum tercapai bukan alasan untuk terus menyalahkan diri sendiri. Berdoa agar diberi kesempatan dan kemampuan untuk memperbaikinya."
+  },
+  {
+   "id": "night-63",
+   "title": "Be Kind to Yourself",
+   "body": "Target yang belum tercapai bukan alasan untuk terus menyalahkan diri sendiri. Jangan memaksakan diri menyelesaikan semua masalah sebelum tidur."
+  },
+  {
+   "id": "night-64",
+   "title": "Be Kind to Yourself",
+   "body": "Target yang belum tercapai bukan alasan untuk terus menyalahkan diri sendiri. Kalau butuh bantuan, rencanakan untuk menghubungi orang yang kamu percaya besok."
+  },
+  {
+   "id": "night-65",
+   "title": "Be Kind to Yourself",
+   "body": "Target yang belum tercapai bukan alasan untuk terus menyalahkan diri sendiri. Hargai juga usaha yang sudah kamu lakukan hari ini."
+  },
+  {
+   "id": "night-66",
+   "title": "Be Kind to Yourself",
+   "body": "Target yang belum tercapai bukan alasan untuk terus menyalahkan diri sendiri. Semoga Allah mengampuni kekuranganmu dan memudahkan urusanmu."
+  },
+  {
+   "id": "night-67",
+   "title": "Be Kind to Yourself",
+   "body": "Target yang belum tercapai bukan alasan untuk terus menyalahkan diri sendiri. Berikan waktu pada dirimu untuk tidur dengan tenang."
+  },
+  {
+   "id": "night-68",
+   "title": "Be Kind to Yourself",
+   "body": "Target yang belum tercapai bukan alasan untuk terus menyalahkan diri sendiri. Fokus pada perbaikan yang bisa kamu lakukan, bukan rasa bersalah."
+  },
+  {
+   "id": "night-69",
+   "title": "Be Kind to Yourself",
+   "body": "Target yang belum tercapai bukan alasan untuk terus menyalahkan diri sendiri. Besok, coba lagi dengan rencana yang lebih realistis."
+  },
+  {
+   "id": "night-70",
+   "title": "Be Kind to Yourself",
+   "body": "Target yang belum tercapai bukan alasan untuk terus menyalahkan diri sendiri. Jaga kesehatanmu supaya bisa menjalani hari berikutnya dengan baik."
+  },
+  {
+   "id": "night-71",
+   "title": "Be Kind to Yourself",
+   "body": "Kalau kamu membuat kesalahan hari ini, akui dan tentukan cara memperbaikinya. Catat satu pelajaran yang berguna, lalu cukupkan evaluasinya."
+  },
+  {
+   "id": "night-72",
+   "title": "Be Kind to Yourself",
+   "body": "Kalau kamu membuat kesalahan hari ini, akui dan tentukan cara memperbaikinya. Berdoa agar diberi kesempatan dan kemampuan untuk memperbaikinya."
+  },
+  {
+   "id": "night-73",
+   "title": "Be Kind to Yourself",
+   "body": "Kalau kamu membuat kesalahan hari ini, akui dan tentukan cara memperbaikinya. Jangan memaksakan diri menyelesaikan semua masalah sebelum tidur."
+  },
+  {
+   "id": "night-74",
+   "title": "Be Kind to Yourself",
+   "body": "Kalau kamu membuat kesalahan hari ini, akui dan tentukan cara memperbaikinya. Kalau butuh bantuan, rencanakan untuk menghubungi orang yang kamu percaya besok."
+  },
+  {
+   "id": "night-75",
+   "title": "Be Kind to Yourself",
+   "body": "Kalau kamu membuat kesalahan hari ini, akui dan tentukan cara memperbaikinya. Hargai juga usaha yang sudah kamu lakukan hari ini."
+  },
+  {
+   "id": "night-76",
+   "title": "Be Kind to Yourself",
+   "body": "Kalau kamu membuat kesalahan hari ini, akui dan tentukan cara memperbaikinya. Semoga Allah mengampuni kekuranganmu dan memudahkan urusanmu."
+  },
+  {
+   "id": "night-77",
+   "title": "Be Kind to Yourself",
+   "body": "Kalau kamu membuat kesalahan hari ini, akui dan tentukan cara memperbaikinya. Berikan waktu pada dirimu untuk tidur dengan tenang."
+  },
+  {
+   "id": "night-78",
+   "title": "Be Kind to Yourself",
+   "body": "Kalau kamu membuat kesalahan hari ini, akui dan tentukan cara memperbaikinya. Fokus pada perbaikan yang bisa kamu lakukan, bukan rasa bersalah."
+  },
+  {
+   "id": "night-79",
+   "title": "Be Kind to Yourself",
+   "body": "Kalau kamu membuat kesalahan hari ini, akui dan tentukan cara memperbaikinya. Besok, coba lagi dengan rencana yang lebih realistis."
+  },
+  {
+   "id": "night-80",
+   "title": "Be Kind to Yourself",
+   "body": "Kalau kamu membuat kesalahan hari ini, akui dan tentukan cara memperbaikinya. Jaga kesehatanmu supaya bisa menjalani hari berikutnya dengan baik."
+  },
+  {
+   "id": "night-81",
+   "title": "Be Kind to Yourself",
+   "body": "Jangan terus memikirkan hal yang sudah nggak bisa diubah malam ini. Catat satu pelajaran yang berguna, lalu cukupkan evaluasinya."
+  },
+  {
+   "id": "night-82",
+   "title": "Be Kind to Yourself",
+   "body": "Jangan terus memikirkan hal yang sudah nggak bisa diubah malam ini. Berdoa agar diberi kesempatan dan kemampuan untuk memperbaikinya."
+  },
+  {
+   "id": "night-83",
+   "title": "Be Kind to Yourself",
+   "body": "Jangan terus memikirkan hal yang sudah nggak bisa diubah malam ini. Jangan memaksakan diri menyelesaikan semua masalah sebelum tidur."
+  },
+  {
+   "id": "night-84",
+   "title": "Be Kind to Yourself",
+   "body": "Jangan terus memikirkan hal yang sudah nggak bisa diubah malam ini. Kalau butuh bantuan, rencanakan untuk menghubungi orang yang kamu percaya besok."
+  },
+  {
+   "id": "night-85",
+   "title": "Be Kind to Yourself",
+   "body": "Jangan terus memikirkan hal yang sudah nggak bisa diubah malam ini. Hargai juga usaha yang sudah kamu lakukan hari ini."
+  },
+  {
+   "id": "night-86",
+   "title": "Be Kind to Yourself",
+   "body": "Jangan terus memikirkan hal yang sudah nggak bisa diubah malam ini. Semoga Allah mengampuni kekuranganmu dan memudahkan urusanmu."
+  },
+  {
+   "id": "night-87",
+   "title": "Be Kind to Yourself",
+   "body": "Jangan terus memikirkan hal yang sudah nggak bisa diubah malam ini. Berikan waktu pada dirimu untuk tidur dengan tenang."
+  },
+  {
+   "id": "night-88",
+   "title": "Be Kind to Yourself",
+   "body": "Jangan terus memikirkan hal yang sudah nggak bisa diubah malam ini. Fokus pada perbaikan yang bisa kamu lakukan, bukan rasa bersalah."
+  },
+  {
+   "id": "night-89",
+   "title": "Be Kind to Yourself",
+   "body": "Jangan terus memikirkan hal yang sudah nggak bisa diubah malam ini. Besok, coba lagi dengan rencana yang lebih realistis."
+  },
+  {
+   "id": "night-90",
+   "title": "Be Kind to Yourself",
+   "body": "Jangan terus memikirkan hal yang sudah nggak bisa diubah malam ini. Jaga kesehatanmu supaya bisa menjalani hari berikutnya dengan baik."
+  },
+  {
+   "id": "night-91",
+   "title": "Be Kind to Yourself",
+   "body": "Kalau hari ini berat, nggak apa-apa untuk beristirahat lebih awal. Catat satu pelajaran yang berguna, lalu cukupkan evaluasinya."
+  },
+  {
+   "id": "night-92",
+   "title": "Be Kind to Yourself",
+   "body": "Kalau hari ini berat, nggak apa-apa untuk beristirahat lebih awal. Berdoa agar diberi kesempatan dan kemampuan untuk memperbaikinya."
+  },
+  {
+   "id": "night-93",
+   "title": "Be Kind to Yourself",
+   "body": "Kalau hari ini berat, nggak apa-apa untuk beristirahat lebih awal. Jangan memaksakan diri menyelesaikan semua masalah sebelum tidur."
+  },
+  {
+   "id": "night-94",
+   "title": "Be Kind to Yourself",
+   "body": "Kalau hari ini berat, nggak apa-apa untuk beristirahat lebih awal. Kalau butuh bantuan, rencanakan untuk menghubungi orang yang kamu percaya besok."
+  },
+  {
+   "id": "night-95",
+   "title": "Be Kind to Yourself",
+   "body": "Kalau hari ini berat, nggak apa-apa untuk beristirahat lebih awal. Hargai juga usaha yang sudah kamu lakukan hari ini."
+  },
+  {
+   "id": "night-96",
+   "title": "Be Kind to Yourself",
+   "body": "Kalau hari ini berat, nggak apa-apa untuk beristirahat lebih awal. Semoga Allah mengampuni kekuranganmu dan memudahkan urusanmu."
+  },
+  {
+   "id": "night-97",
+   "title": "Be Kind to Yourself",
+   "body": "Kalau hari ini berat, nggak apa-apa untuk beristirahat lebih awal. Berikan waktu pada dirimu untuk tidur dengan tenang."
+  },
+  {
+   "id": "night-98",
+   "title": "Be Kind to Yourself",
+   "body": "Kalau hari ini berat, nggak apa-apa untuk beristirahat lebih awal. Fokus pada perbaikan yang bisa kamu lakukan, bukan rasa bersalah."
+  },
+  {
+   "id": "night-99",
+   "title": "Be Kind to Yourself",
+   "body": "Kalau hari ini berat, nggak apa-apa untuk beristirahat lebih awal. Besok, coba lagi dengan rencana yang lebih realistis."
+  },
+  {
+   "id": "night-100",
+   "title": "Be Kind to Yourself",
+   "body": "Kalau hari ini berat, nggak apa-apa untuk beristirahat lebih awal. Jaga kesehatanmu supaya bisa menjalani hari berikutnya dengan baik."
+  },
+  {
+   "id": "night-101",
+   "title": "End with Gratitude",
+   "body": "Sebelum tidur, coba ingat satu hal baik yang terjadi hari ini. Ucapkan syukur kepada Allah dan jangan lupa doa sebelum tidur."
+  },
+  {
+   "id": "night-102",
+   "title": "End with Gratitude",
+   "body": "Sebelum tidur, coba ingat satu hal baik yang terjadi hari ini. Doakan kesehatan keluarga dan orang yang kamu sayangi."
+  },
+  {
+   "id": "night-103",
+   "title": "End with Gratitude",
+   "body": "Sebelum tidur, coba ingat satu hal baik yang terjadi hari ini. Semoga Allah menjaga apa yang sudah kamu miliki."
+  },
+  {
+   "id": "night-104",
+   "title": "End with Gratitude",
+   "body": "Sebelum tidur, coba ingat satu hal baik yang terjadi hari ini. Kalau ada kesempatan besok, sampaikan terima kasih kepada orang yang membantumu."
+  },
+  {
+   "id": "night-105",
+   "title": "End with Gratitude",
+   "body": "Sebelum tidur, coba ingat satu hal baik yang terjadi hari ini. Syukuri waktu dan kesehatan yang masih diberikan."
+  },
+  {
+   "id": "night-106",
+   "title": "End with Gratitude",
+   "body": "Sebelum tidur, coba ingat satu hal baik yang terjadi hari ini. Semoga kamu bisa menggunakan kesempatan besok dengan lebih baik."
+  },
+  {
+   "id": "night-107",
+   "title": "End with Gratitude",
+   "body": "Sebelum tidur, coba ingat satu hal baik yang terjadi hari ini. Jangan bandingkan kehidupanmu dengan kehidupan orang lain malam ini."
+  },
+  {
+   "id": "night-108",
+   "title": "End with Gratitude",
+   "body": "Sebelum tidur, coba ingat satu hal baik yang terjadi hari ini. Beristirahatlah tanpa terus mengevaluasi angka pemasukan."
+  },
+  {
+   "id": "night-109",
+   "title": "End with Gratitude",
+   "body": "Sebelum tidur, coba ingat satu hal baik yang terjadi hari ini. Semoga rezeki yang kamu peroleh hari ini bermanfaat dan berkah."
+  },
+  {
+   "id": "night-110",
+   "title": "End with Gratitude",
+   "body": "Sebelum tidur, coba ingat satu hal baik yang terjadi hari ini. Berdoa agar diberikan hati yang tenang dan tidur yang cukup."
+  },
+  {
+   "id": "night-111",
+   "title": "End with Gratitude",
+   "body": "Alhamdulillah, kamu sudah menjalani hari ini sampai selesai. Ucapkan syukur kepada Allah dan jangan lupa doa sebelum tidur."
+  },
+  {
+   "id": "night-112",
+   "title": "End with Gratitude",
+   "body": "Alhamdulillah, kamu sudah menjalani hari ini sampai selesai. Doakan kesehatan keluarga dan orang yang kamu sayangi."
+  },
+  {
+   "id": "night-113",
+   "title": "End with Gratitude",
+   "body": "Alhamdulillah, kamu sudah menjalani hari ini sampai selesai. Semoga Allah menjaga apa yang sudah kamu miliki."
+  },
+  {
+   "id": "night-114",
+   "title": "End with Gratitude",
+   "body": "Alhamdulillah, kamu sudah menjalani hari ini sampai selesai. Kalau ada kesempatan besok, sampaikan terima kasih kepada orang yang membantumu."
+  },
+  {
+   "id": "night-115",
+   "title": "End with Gratitude",
+   "body": "Alhamdulillah, kamu sudah menjalani hari ini sampai selesai. Syukuri waktu dan kesehatan yang masih diberikan."
+  },
+  {
+   "id": "night-116",
+   "title": "End with Gratitude",
+   "body": "Alhamdulillah, kamu sudah menjalani hari ini sampai selesai. Semoga kamu bisa menggunakan kesempatan besok dengan lebih baik."
+  },
+  {
+   "id": "night-117",
+   "title": "End with Gratitude",
+   "body": "Alhamdulillah, kamu sudah menjalani hari ini sampai selesai. Jangan bandingkan kehidupanmu dengan kehidupan orang lain malam ini."
+  },
+  {
+   "id": "night-118",
+   "title": "End with Gratitude",
+   "body": "Alhamdulillah, kamu sudah menjalani hari ini sampai selesai. Beristirahatlah tanpa terus mengevaluasi angka pemasukan."
+  },
+  {
+   "id": "night-119",
+   "title": "End with Gratitude",
+   "body": "Alhamdulillah, kamu sudah menjalani hari ini sampai selesai. Semoga rezeki yang kamu peroleh hari ini bermanfaat dan berkah."
+  },
+  {
+   "id": "night-120",
+   "title": "End with Gratitude",
+   "body": "Alhamdulillah, kamu sudah menjalani hari ini sampai selesai. Berdoa agar diberikan hati yang tenang dan tidur yang cukup."
+  },
+  {
+   "id": "night-121",
+   "title": "End with Gratitude",
+   "body": "Jangan cuma mengingat hal yang kurang dari hari ini. Ucapkan syukur kepada Allah dan jangan lupa doa sebelum tidur."
+  },
+  {
+   "id": "night-122",
+   "title": "End with Gratitude",
+   "body": "Jangan cuma mengingat hal yang kurang dari hari ini. Doakan kesehatan keluarga dan orang yang kamu sayangi."
+  },
+  {
+   "id": "night-123",
+   "title": "End with Gratitude",
+   "body": "Jangan cuma mengingat hal yang kurang dari hari ini. Semoga Allah menjaga apa yang sudah kamu miliki."
+  },
+  {
+   "id": "night-124",
+   "title": "End with Gratitude",
+   "body": "Jangan cuma mengingat hal yang kurang dari hari ini. Kalau ada kesempatan besok, sampaikan terima kasih kepada orang yang membantumu."
+  },
+  {
+   "id": "night-125",
+   "title": "End with Gratitude",
+   "body": "Jangan cuma mengingat hal yang kurang dari hari ini. Syukuri waktu dan kesehatan yang masih diberikan."
+  },
+  {
+   "id": "night-126",
+   "title": "End with Gratitude",
+   "body": "Jangan cuma mengingat hal yang kurang dari hari ini. Semoga kamu bisa menggunakan kesempatan besok dengan lebih baik."
+  },
+  {
+   "id": "night-127",
+   "title": "End with Gratitude",
+   "body": "Jangan cuma mengingat hal yang kurang dari hari ini. Jangan bandingkan kehidupanmu dengan kehidupan orang lain malam ini."
+  },
+  {
+   "id": "night-128",
+   "title": "End with Gratitude",
+   "body": "Jangan cuma mengingat hal yang kurang dari hari ini. Beristirahatlah tanpa terus mengevaluasi angka pemasukan."
+  },
+  {
+   "id": "night-129",
+   "title": "End with Gratitude",
+   "body": "Jangan cuma mengingat hal yang kurang dari hari ini. Semoga rezeki yang kamu peroleh hari ini bermanfaat dan berkah."
+  },
+  {
+   "id": "night-130",
+   "title": "End with Gratitude",
+   "body": "Jangan cuma mengingat hal yang kurang dari hari ini. Berdoa agar diberikan hati yang tenang dan tidur yang cukup."
+  },
+  {
+   "id": "night-131",
+   "title": "End with Gratitude",
+   "body": "Kalau ada orang yang membantumu hari ini, ingat kebaikan mereka. Ucapkan syukur kepada Allah dan jangan lupa doa sebelum tidur."
+  },
+  {
+   "id": "night-132",
+   "title": "End with Gratitude",
+   "body": "Kalau ada orang yang membantumu hari ini, ingat kebaikan mereka. Doakan kesehatan keluarga dan orang yang kamu sayangi."
+  },
+  {
+   "id": "night-133",
+   "title": "End with Gratitude",
+   "body": "Kalau ada orang yang membantumu hari ini, ingat kebaikan mereka. Semoga Allah menjaga apa yang sudah kamu miliki."
+  },
+  {
+   "id": "night-134",
+   "title": "End with Gratitude",
+   "body": "Kalau ada orang yang membantumu hari ini, ingat kebaikan mereka. Kalau ada kesempatan besok, sampaikan terima kasih kepada orang yang membantumu."
+  },
+  {
+   "id": "night-135",
+   "title": "End with Gratitude",
+   "body": "Kalau ada orang yang membantumu hari ini, ingat kebaikan mereka. Syukuri waktu dan kesehatan yang masih diberikan."
+  },
+  {
+   "id": "night-136",
+   "title": "End with Gratitude",
+   "body": "Kalau ada orang yang membantumu hari ini, ingat kebaikan mereka. Semoga kamu bisa menggunakan kesempatan besok dengan lebih baik."
+  },
+  {
+   "id": "night-137",
+   "title": "End with Gratitude",
+   "body": "Kalau ada orang yang membantumu hari ini, ingat kebaikan mereka. Jangan bandingkan kehidupanmu dengan kehidupan orang lain malam ini."
+  },
+  {
+   "id": "night-138",
+   "title": "End with Gratitude",
+   "body": "Kalau ada orang yang membantumu hari ini, ingat kebaikan mereka. Beristirahatlah tanpa terus mengevaluasi angka pemasukan."
+  },
+  {
+   "id": "night-139",
+   "title": "End with Gratitude",
+   "body": "Kalau ada orang yang membantumu hari ini, ingat kebaikan mereka. Semoga rezeki yang kamu peroleh hari ini bermanfaat dan berkah."
+  },
+  {
+   "id": "night-140",
+   "title": "End with Gratitude",
+   "body": "Kalau ada orang yang membantumu hari ini, ingat kebaikan mereka. Berdoa agar diberikan hati yang tenang dan tidur yang cukup."
+  },
+  {
+   "id": "night-141",
+   "title": "End with Gratitude",
+   "body": "Meski hasil hari ini belum besar, masih ada hal yang bisa disyukuri. Ucapkan syukur kepada Allah dan jangan lupa doa sebelum tidur."
+  },
+  {
+   "id": "night-142",
+   "title": "End with Gratitude",
+   "body": "Meski hasil hari ini belum besar, masih ada hal yang bisa disyukuri. Doakan kesehatan keluarga dan orang yang kamu sayangi."
+  },
+  {
+   "id": "night-143",
+   "title": "End with Gratitude",
+   "body": "Meski hasil hari ini belum besar, masih ada hal yang bisa disyukuri. Semoga Allah menjaga apa yang sudah kamu miliki."
+  },
+  {
+   "id": "night-144",
+   "title": "End with Gratitude",
+   "body": "Meski hasil hari ini belum besar, masih ada hal yang bisa disyukuri. Kalau ada kesempatan besok, sampaikan terima kasih kepada orang yang membantumu."
+  },
+  {
+   "id": "night-145",
+   "title": "End with Gratitude",
+   "body": "Meski hasil hari ini belum besar, masih ada hal yang bisa disyukuri. Syukuri waktu dan kesehatan yang masih diberikan."
+  },
+  {
+   "id": "night-146",
+   "title": "End with Gratitude",
+   "body": "Meski hasil hari ini belum besar, masih ada hal yang bisa disyukuri. Semoga kamu bisa menggunakan kesempatan besok dengan lebih baik."
+  },
+  {
+   "id": "night-147",
+   "title": "End with Gratitude",
+   "body": "Meski hasil hari ini belum besar, masih ada hal yang bisa disyukuri. Jangan bandingkan kehidupanmu dengan kehidupan orang lain malam ini."
+  },
+  {
+   "id": "night-148",
+   "title": "End with Gratitude",
+   "body": "Meski hasil hari ini belum besar, masih ada hal yang bisa disyukuri. Beristirahatlah tanpa terus mengevaluasi angka pemasukan."
+  },
+  {
+   "id": "night-149",
+   "title": "End with Gratitude",
+   "body": "Meski hasil hari ini belum besar, masih ada hal yang bisa disyukuri. Semoga rezeki yang kamu peroleh hari ini bermanfaat dan berkah."
+  },
+  {
+   "id": "night-150",
+   "title": "End with Gratitude",
+   "body": "Meski hasil hari ini belum besar, masih ada hal yang bisa disyukuri. Berdoa agar diberikan hati yang tenang dan tidur yang cukup."
+  },
+  {
+   "id": "night-151",
+   "title": "Prepare for Tomorrow",
+   "body": "Besok ada jadwal shooting, posting, atau pekerjaan penting? Tulis tiga prioritas besok, lalu tutup dashboard."
+  },
+  {
+   "id": "night-152",
+   "title": "Prepare for Tomorrow",
+   "body": "Besok ada jadwal shooting, posting, atau pekerjaan penting? Siapkan alat dan file yang dibutuhkan tanpa mulai pekerjaan baru."
+  },
+  {
+   "id": "night-153",
+   "title": "Prepare for Tomorrow",
+   "body": "Besok ada jadwal shooting, posting, atau pekerjaan penting? Cek alarm agar bisa bangun sesuai rencana."
+  },
+  {
+   "id": "night-154",
+   "title": "Prepare for Tomorrow",
+   "body": "Besok ada jadwal shooting, posting, atau pekerjaan penting? Pastikan jadwal klien sudah tercatat dengan benar."
+  },
+  {
+   "id": "night-155",
+   "title": "Prepare for Tomorrow",
+   "body": "Besok ada jadwal shooting, posting, atau pekerjaan penting? Catat tugas yang belum selesai, jangan dipikirkan terus."
+  },
+  {
+   "id": "night-156",
+   "title": "Prepare for Tomorrow",
+   "body": "Besok ada jadwal shooting, posting, atau pekerjaan penting? Kalau jadwal terlalu padat, susun ulang sesuai kemampuan."
+  },
+  {
+   "id": "night-157",
+   "title": "Prepare for Tomorrow",
+   "body": "Besok ada jadwal shooting, posting, atau pekerjaan penting? Sisakan waktu untuk salat, makan, dan istirahat besok."
+  },
+  {
+   "id": "night-158",
+   "title": "Prepare for Tomorrow",
+   "body": "Besok ada jadwal shooting, posting, atau pekerjaan penting? Setelah persiapan cukup, berdoa dan tidur."
+  },
+  {
+   "id": "night-159",
+   "title": "Prepare for Tomorrow",
+   "body": "Besok ada jadwal shooting, posting, atau pekerjaan penting? Jangan habiskan malam untuk membuat rencana yang terlalu rinci."
+  },
+  {
+   "id": "night-160",
+   "title": "Prepare for Tomorrow",
+   "body": "Besok ada jadwal shooting, posting, atau pekerjaan penting? Semoga besok Allah memudahkan semua urusanmu."
+  },
+  {
+   "id": "night-161",
+   "title": "Prepare for Tomorrow",
+   "body": "Sebelum tidur, cek sebentar apa yang perlu dilakukan besok. Tulis tiga prioritas besok, lalu tutup dashboard."
+  },
+  {
+   "id": "night-162",
+   "title": "Prepare for Tomorrow",
+   "body": "Sebelum tidur, cek sebentar apa yang perlu dilakukan besok. Siapkan alat dan file yang dibutuhkan tanpa mulai pekerjaan baru."
+  },
+  {
+   "id": "night-163",
+   "title": "Prepare for Tomorrow",
+   "body": "Sebelum tidur, cek sebentar apa yang perlu dilakukan besok. Cek alarm agar bisa bangun sesuai rencana."
+  },
+  {
+   "id": "night-164",
+   "title": "Prepare for Tomorrow",
+   "body": "Sebelum tidur, cek sebentar apa yang perlu dilakukan besok. Pastikan jadwal klien sudah tercatat dengan benar."
+  },
+  {
+   "id": "night-165",
+   "title": "Prepare for Tomorrow",
+   "body": "Sebelum tidur, cek sebentar apa yang perlu dilakukan besok. Catat tugas yang belum selesai, jangan dipikirkan terus."
+  },
+  {
+   "id": "night-166",
+   "title": "Prepare for Tomorrow",
+   "body": "Sebelum tidur, cek sebentar apa yang perlu dilakukan besok. Kalau jadwal terlalu padat, susun ulang sesuai kemampuan."
+  },
+  {
+   "id": "night-167",
+   "title": "Prepare for Tomorrow",
+   "body": "Sebelum tidur, cek sebentar apa yang perlu dilakukan besok. Sisakan waktu untuk salat, makan, dan istirahat besok."
+  },
+  {
+   "id": "night-168",
+   "title": "Prepare for Tomorrow",
+   "body": "Sebelum tidur, cek sebentar apa yang perlu dilakukan besok. Setelah persiapan cukup, berdoa dan tidur."
+  },
+  {
+   "id": "night-169",
+   "title": "Prepare for Tomorrow",
+   "body": "Sebelum tidur, cek sebentar apa yang perlu dilakukan besok. Jangan habiskan malam untuk membuat rencana yang terlalu rinci."
+  },
+  {
+   "id": "night-170",
+   "title": "Prepare for Tomorrow",
+   "body": "Sebelum tidur, cek sebentar apa yang perlu dilakukan besok. Semoga besok Allah memudahkan semua urusanmu."
+  },
+  {
+   "id": "night-171",
+   "title": "Prepare for Tomorrow",
+   "body": "Kalau jadwal besok padat, cukup siapkan kebutuhan yang penting malam ini. Tulis tiga prioritas besok, lalu tutup dashboard."
+  },
+  {
+   "id": "night-172",
+   "title": "Prepare for Tomorrow",
+   "body": "Kalau jadwal besok padat, cukup siapkan kebutuhan yang penting malam ini. Siapkan alat dan file yang dibutuhkan tanpa mulai pekerjaan baru."
+  },
+  {
+   "id": "night-173",
+   "title": "Prepare for Tomorrow",
+   "body": "Kalau jadwal besok padat, cukup siapkan kebutuhan yang penting malam ini. Cek alarm agar bisa bangun sesuai rencana."
+  },
+  {
+   "id": "night-174",
+   "title": "Prepare for Tomorrow",
+   "body": "Kalau jadwal besok padat, cukup siapkan kebutuhan yang penting malam ini. Pastikan jadwal klien sudah tercatat dengan benar."
+  },
+  {
+   "id": "night-175",
+   "title": "Prepare for Tomorrow",
+   "body": "Kalau jadwal besok padat, cukup siapkan kebutuhan yang penting malam ini. Catat tugas yang belum selesai, jangan dipikirkan terus."
+  },
+  {
+   "id": "night-176",
+   "title": "Prepare for Tomorrow",
+   "body": "Kalau jadwal besok padat, cukup siapkan kebutuhan yang penting malam ini. Kalau jadwal terlalu padat, susun ulang sesuai kemampuan."
+  },
+  {
+   "id": "night-177",
+   "title": "Prepare for Tomorrow",
+   "body": "Kalau jadwal besok padat, cukup siapkan kebutuhan yang penting malam ini. Sisakan waktu untuk salat, makan, dan istirahat besok."
+  },
+  {
+   "id": "night-178",
+   "title": "Prepare for Tomorrow",
+   "body": "Kalau jadwal besok padat, cukup siapkan kebutuhan yang penting malam ini. Setelah persiapan cukup, berdoa dan tidur."
+  },
+  {
+   "id": "night-179",
+   "title": "Prepare for Tomorrow",
+   "body": "Kalau jadwal besok padat, cukup siapkan kebutuhan yang penting malam ini. Jangan habiskan malam untuk membuat rencana yang terlalu rinci."
+  },
+  {
+   "id": "night-180",
+   "title": "Prepare for Tomorrow",
+   "body": "Kalau jadwal besok padat, cukup siapkan kebutuhan yang penting malam ini. Semoga besok Allah memudahkan semua urusanmu."
+  },
+  {
+   "id": "night-181",
+   "title": "Prepare for Tomorrow",
+   "body": "Ada pekerjaan yang perlu dilanjutkan pagi besok? Tulis tiga prioritas besok, lalu tutup dashboard."
+  },
+  {
+   "id": "night-182",
+   "title": "Prepare for Tomorrow",
+   "body": "Ada pekerjaan yang perlu dilanjutkan pagi besok? Siapkan alat dan file yang dibutuhkan tanpa mulai pekerjaan baru."
+  },
+  {
+   "id": "night-183",
+   "title": "Prepare for Tomorrow",
+   "body": "Ada pekerjaan yang perlu dilanjutkan pagi besok? Cek alarm agar bisa bangun sesuai rencana."
+  },
+  {
+   "id": "night-184",
+   "title": "Prepare for Tomorrow",
+   "body": "Ada pekerjaan yang perlu dilanjutkan pagi besok? Pastikan jadwal klien sudah tercatat dengan benar."
+  },
+  {
+   "id": "night-185",
+   "title": "Prepare for Tomorrow",
+   "body": "Ada pekerjaan yang perlu dilanjutkan pagi besok? Catat tugas yang belum selesai, jangan dipikirkan terus."
+  },
+  {
+   "id": "night-186",
+   "title": "Prepare for Tomorrow",
+   "body": "Ada pekerjaan yang perlu dilanjutkan pagi besok? Kalau jadwal terlalu padat, susun ulang sesuai kemampuan."
+  },
+  {
+   "id": "night-187",
+   "title": "Prepare for Tomorrow",
+   "body": "Ada pekerjaan yang perlu dilanjutkan pagi besok? Sisakan waktu untuk salat, makan, dan istirahat besok."
+  },
+  {
+   "id": "night-188",
+   "title": "Prepare for Tomorrow",
+   "body": "Ada pekerjaan yang perlu dilanjutkan pagi besok? Setelah persiapan cukup, berdoa dan tidur."
+  },
+  {
+   "id": "night-189",
+   "title": "Prepare for Tomorrow",
+   "body": "Ada pekerjaan yang perlu dilanjutkan pagi besok? Jangan habiskan malam untuk membuat rencana yang terlalu rinci."
+  },
+  {
+   "id": "night-190",
+   "title": "Prepare for Tomorrow",
+   "body": "Ada pekerjaan yang perlu dilanjutkan pagi besok? Semoga besok Allah memudahkan semua urusanmu."
+  },
+  {
+   "id": "night-191",
+   "title": "Prepare for Tomorrow",
+   "body": "Jangan sampai kamu susah tidur cuma karena takut lupa jadwal. Tulis tiga prioritas besok, lalu tutup dashboard."
+  },
+  {
+   "id": "night-192",
+   "title": "Prepare for Tomorrow",
+   "body": "Jangan sampai kamu susah tidur cuma karena takut lupa jadwal. Siapkan alat dan file yang dibutuhkan tanpa mulai pekerjaan baru."
+  },
+  {
+   "id": "night-193",
+   "title": "Prepare for Tomorrow",
+   "body": "Jangan sampai kamu susah tidur cuma karena takut lupa jadwal. Cek alarm agar bisa bangun sesuai rencana."
+  },
+  {
+   "id": "night-194",
+   "title": "Prepare for Tomorrow",
+   "body": "Jangan sampai kamu susah tidur cuma karena takut lupa jadwal. Pastikan jadwal klien sudah tercatat dengan benar."
+  },
+  {
+   "id": "night-195",
+   "title": "Prepare for Tomorrow",
+   "body": "Jangan sampai kamu susah tidur cuma karena takut lupa jadwal. Catat tugas yang belum selesai, jangan dipikirkan terus."
+  },
+  {
+   "id": "night-196",
+   "title": "Prepare for Tomorrow",
+   "body": "Jangan sampai kamu susah tidur cuma karena takut lupa jadwal. Kalau jadwal terlalu padat, susun ulang sesuai kemampuan."
+  },
+  {
+   "id": "night-197",
+   "title": "Prepare for Tomorrow",
+   "body": "Jangan sampai kamu susah tidur cuma karena takut lupa jadwal. Sisakan waktu untuk salat, makan, dan istirahat besok."
+  },
+  {
+   "id": "night-198",
+   "title": "Prepare for Tomorrow",
+   "body": "Jangan sampai kamu susah tidur cuma karena takut lupa jadwal. Setelah persiapan cukup, berdoa dan tidur."
+  },
+  {
+   "id": "night-199",
+   "title": "Prepare for Tomorrow",
+   "body": "Jangan sampai kamu susah tidur cuma karena takut lupa jadwal. Jangan habiskan malam untuk membuat rencana yang terlalu rinci."
+  },
+  {
+   "id": "night-200",
+   "title": "Prepare for Tomorrow",
+   "body": "Jangan sampai kamu susah tidur cuma karena takut lupa jadwal. Semoga besok Allah memudahkan semua urusanmu."
+  },
+  {
+   "id": "night-201",
+   "title": "Sleep in Peace",
+   "body": "Kalau masih khawatir soal uang atau pekerjaan, coba ingat apa yang bisa dan nggak bisa kamu kendalikan. Sampaikan kekhawatiranmu kepada Allah dalam doa."
+  },
+  {
+   "id": "night-202",
+   "title": "Sleep in Peace",
+   "body": "Kalau masih khawatir soal uang atau pekerjaan, coba ingat apa yang bisa dan nggak bisa kamu kendalikan. Semoga Allah menenangkan pikiranmu dan menjaga orang yang kamu sayangi."
+  },
+  {
+   "id": "night-203",
+   "title": "Sleep in Peace",
+   "body": "Kalau masih khawatir soal uang atau pekerjaan, coba ingat apa yang bisa dan nggak bisa kamu kendalikan. Kalau perlu, tulis hal yang mengganggu pikiran untuk dibahas besok."
+  },
+  {
+   "id": "night-204",
+   "title": "Sleep in Peace",
+   "body": "Kalau masih khawatir soal uang atau pekerjaan, coba ingat apa yang bisa dan nggak bisa kamu kendalikan. Berdoa sebelum tidur, lalu beri diri waktu untuk beristirahat."
+  },
+  {
+   "id": "night-205",
+   "title": "Sleep in Peace",
+   "body": "Kalau masih khawatir soal uang atau pekerjaan, coba ingat apa yang bisa dan nggak bisa kamu kendalikan. Jangan terus melihat layar kalau itu membuatmu semakin gelisah."
+  },
+  {
+   "id": "night-206",
+   "title": "Sleep in Peace",
+   "body": "Kalau masih khawatir soal uang atau pekerjaan, coba ingat apa yang bisa dan nggak bisa kamu kendalikan. Semoga besok kamu mendapat kemudahan dalam urusan yang sedang dihadapi."
+  },
+  {
+   "id": "night-207",
+   "title": "Sleep in Peace",
+   "body": "Kalau masih khawatir soal uang atau pekerjaan, coba ingat apa yang bisa dan nggak bisa kamu kendalikan. Kalau masalah terasa berat, kamu bisa mencari bantuan ketika sudah cukup istirahat."
+  },
+  {
+   "id": "night-208",
+   "title": "Sleep in Peace",
+   "body": "Kalau masih khawatir soal uang atau pekerjaan, coba ingat apa yang bisa dan nggak bisa kamu kendalikan. Maafkan kekurangan hari ini dan niatkan untuk memperbaikinya besok."
+  },
+  {
+   "id": "night-209",
+   "title": "Sleep in Peace",
+   "body": "Kalau masih khawatir soal uang atau pekerjaan, coba ingat apa yang bisa dan nggak bisa kamu kendalikan. Berhenti memeriksa target malam ini dan tidur sesuai waktumu."
+  },
+  {
+   "id": "night-210",
+   "title": "Sleep in Peace",
+   "body": "Kalau masih khawatir soal uang atau pekerjaan, coba ingat apa yang bisa dan nggak bisa kamu kendalikan. Semoga Allah memberi kesehatan, ketenangan, dan kesempatan untuk berusaha lagi."
+  },
+  {
+   "id": "night-211",
+   "title": "Sleep in Peace",
+   "body": "Kamu nggak perlu mencari jawaban untuk semua masalah malam ini. Sampaikan kekhawatiranmu kepada Allah dalam doa."
+  },
+  {
+   "id": "night-212",
+   "title": "Sleep in Peace",
+   "body": "Kamu nggak perlu mencari jawaban untuk semua masalah malam ini. Semoga Allah menenangkan pikiranmu dan menjaga orang yang kamu sayangi."
+  },
+  {
+   "id": "night-213",
+   "title": "Sleep in Peace",
+   "body": "Kamu nggak perlu mencari jawaban untuk semua masalah malam ini. Kalau perlu, tulis hal yang mengganggu pikiran untuk dibahas besok."
+  },
+  {
+   "id": "night-214",
+   "title": "Sleep in Peace",
+   "body": "Kamu nggak perlu mencari jawaban untuk semua masalah malam ini. Berdoa sebelum tidur, lalu beri diri waktu untuk beristirahat."
+  },
+  {
+   "id": "night-215",
+   "title": "Sleep in Peace",
+   "body": "Kamu nggak perlu mencari jawaban untuk semua masalah malam ini. Jangan terus melihat layar kalau itu membuatmu semakin gelisah."
+  },
+  {
+   "id": "night-216",
+   "title": "Sleep in Peace",
+   "body": "Kamu nggak perlu mencari jawaban untuk semua masalah malam ini. Semoga besok kamu mendapat kemudahan dalam urusan yang sedang dihadapi."
+  },
+  {
+   "id": "night-217",
+   "title": "Sleep in Peace",
+   "body": "Kamu nggak perlu mencari jawaban untuk semua masalah malam ini. Kalau masalah terasa berat, kamu bisa mencari bantuan ketika sudah cukup istirahat."
+  },
+  {
+   "id": "night-218",
+   "title": "Sleep in Peace",
+   "body": "Kamu nggak perlu mencari jawaban untuk semua masalah malam ini. Maafkan kekurangan hari ini dan niatkan untuk memperbaikinya besok."
+  },
+  {
+   "id": "night-219",
+   "title": "Sleep in Peace",
+   "body": "Kamu nggak perlu mencari jawaban untuk semua masalah malam ini. Berhenti memeriksa target malam ini dan tidur sesuai waktumu."
+  },
+  {
+   "id": "night-220",
+   "title": "Sleep in Peace",
+   "body": "Kamu nggak perlu mencari jawaban untuk semua masalah malam ini. Semoga Allah memberi kesehatan, ketenangan, dan kesempatan untuk berusaha lagi."
+  },
+  {
+   "id": "night-221",
+   "title": "Sleep in Peace",
+   "body": "Kalau ada hal yang membuatmu sedih hari ini, jangan paksa diri untuk segera merasa baik. Sampaikan kekhawatiranmu kepada Allah dalam doa."
+  },
+  {
+   "id": "night-222",
+   "title": "Sleep in Peace",
+   "body": "Kalau ada hal yang membuatmu sedih hari ini, jangan paksa diri untuk segera merasa baik. Semoga Allah menenangkan pikiranmu dan menjaga orang yang kamu sayangi."
+  },
+  {
+   "id": "night-223",
+   "title": "Sleep in Peace",
+   "body": "Kalau ada hal yang membuatmu sedih hari ini, jangan paksa diri untuk segera merasa baik. Kalau perlu, tulis hal yang mengganggu pikiran untuk dibahas besok."
+  },
+  {
+   "id": "night-224",
+   "title": "Sleep in Peace",
+   "body": "Kalau ada hal yang membuatmu sedih hari ini, jangan paksa diri untuk segera merasa baik. Berdoa sebelum tidur, lalu beri diri waktu untuk beristirahat."
+  },
+  {
+   "id": "night-225",
+   "title": "Sleep in Peace",
+   "body": "Kalau ada hal yang membuatmu sedih hari ini, jangan paksa diri untuk segera merasa baik. Jangan terus melihat layar kalau itu membuatmu semakin gelisah."
+  },
+  {
+   "id": "night-226",
+   "title": "Sleep in Peace",
+   "body": "Kalau ada hal yang membuatmu sedih hari ini, jangan paksa diri untuk segera merasa baik. Semoga besok kamu mendapat kemudahan dalam urusan yang sedang dihadapi."
+  },
+  {
+   "id": "night-227",
+   "title": "Sleep in Peace",
+   "body": "Kalau ada hal yang membuatmu sedih hari ini, jangan paksa diri untuk segera merasa baik. Kalau masalah terasa berat, kamu bisa mencari bantuan ketika sudah cukup istirahat."
+  },
+  {
+   "id": "night-228",
+   "title": "Sleep in Peace",
+   "body": "Kalau ada hal yang membuatmu sedih hari ini, jangan paksa diri untuk segera merasa baik. Maafkan kekurangan hari ini dan niatkan untuk memperbaikinya besok."
+  },
+  {
+   "id": "night-229",
+   "title": "Sleep in Peace",
+   "body": "Kalau ada hal yang membuatmu sedih hari ini, jangan paksa diri untuk segera merasa baik. Berhenti memeriksa target malam ini dan tidur sesuai waktumu."
+  },
+  {
+   "id": "night-230",
+   "title": "Sleep in Peace",
+   "body": "Kalau ada hal yang membuatmu sedih hari ini, jangan paksa diri untuk segera merasa baik. Semoga Allah memberi kesehatan, ketenangan, dan kesempatan untuk berusaha lagi."
+  },
+  {
+   "id": "night-231",
+   "title": "Sleep in Peace",
+   "body": "Keinginanmu untuk hidup lebih baik tetap penting, tapi tidur juga penting. Sampaikan kekhawatiranmu kepada Allah dalam doa."
+  },
+  {
+   "id": "night-232",
+   "title": "Sleep in Peace",
+   "body": "Keinginanmu untuk hidup lebih baik tetap penting, tapi tidur juga penting. Semoga Allah menenangkan pikiranmu dan menjaga orang yang kamu sayangi."
+  },
+  {
+   "id": "night-233",
+   "title": "Sleep in Peace",
+   "body": "Keinginanmu untuk hidup lebih baik tetap penting, tapi tidur juga penting. Kalau perlu, tulis hal yang mengganggu pikiran untuk dibahas besok."
+  },
+  {
+   "id": "night-234",
+   "title": "Sleep in Peace",
+   "body": "Keinginanmu untuk hidup lebih baik tetap penting, tapi tidur juga penting. Berdoa sebelum tidur, lalu beri diri waktu untuk beristirahat."
+  },
+  {
+   "id": "night-235",
+   "title": "Sleep in Peace",
+   "body": "Keinginanmu untuk hidup lebih baik tetap penting, tapi tidur juga penting. Jangan terus melihat layar kalau itu membuatmu semakin gelisah."
+  },
+  {
+   "id": "night-236",
+   "title": "Sleep in Peace",
+   "body": "Keinginanmu untuk hidup lebih baik tetap penting, tapi tidur juga penting. Semoga besok kamu mendapat kemudahan dalam urusan yang sedang dihadapi."
+  },
+  {
+   "id": "night-237",
+   "title": "Sleep in Peace",
+   "body": "Keinginanmu untuk hidup lebih baik tetap penting, tapi tidur juga penting. Kalau masalah terasa berat, kamu bisa mencari bantuan ketika sudah cukup istirahat."
+  },
+  {
+   "id": "night-238",
+   "title": "Sleep in Peace",
+   "body": "Keinginanmu untuk hidup lebih baik tetap penting, tapi tidur juga penting. Maafkan kekurangan hari ini dan niatkan untuk memperbaikinya besok."
+  },
+  {
+   "id": "night-239",
+   "title": "Sleep in Peace",
+   "body": "Keinginanmu untuk hidup lebih baik tetap penting, tapi tidur juga penting. Berhenti memeriksa target malam ini dan tidur sesuai waktumu."
+  },
+  {
+   "id": "night-240",
+   "title": "Sleep in Peace",
+   "body": "Keinginanmu untuk hidup lebih baik tetap penting, tapi tidur juga penting. Semoga Allah memberi kesehatan, ketenangan, dan kesempatan untuk berusaha lagi."
+  },
+  {
+   "id": "night-241",
+   "title": "Sleep in Peace",
+   "body": "Ada urusan yang memang belum bisa diselesaikan malam ini. Sampaikan kekhawatiranmu kepada Allah dalam doa."
+  },
+  {
+   "id": "night-242",
+   "title": "Sleep in Peace",
+   "body": "Ada urusan yang memang belum bisa diselesaikan malam ini. Semoga Allah menenangkan pikiranmu dan menjaga orang yang kamu sayangi."
+  },
+  {
+   "id": "night-243",
+   "title": "Sleep in Peace",
+   "body": "Ada urusan yang memang belum bisa diselesaikan malam ini. Kalau perlu, tulis hal yang mengganggu pikiran untuk dibahas besok."
+  },
+  {
+   "id": "night-244",
+   "title": "Sleep in Peace",
+   "body": "Ada urusan yang memang belum bisa diselesaikan malam ini. Berdoa sebelum tidur, lalu beri diri waktu untuk beristirahat."
+  },
+  {
+   "id": "night-245",
+   "title": "Sleep in Peace",
+   "body": "Ada urusan yang memang belum bisa diselesaikan malam ini. Jangan terus melihat layar kalau itu membuatmu semakin gelisah."
+  },
+  {
+   "id": "night-246",
+   "title": "Sleep in Peace",
+   "body": "Ada urusan yang memang belum bisa diselesaikan malam ini. Semoga besok kamu mendapat kemudahan dalam urusan yang sedang dihadapi."
+  },
+  {
+   "id": "night-247",
+   "title": "Sleep in Peace",
+   "body": "Ada urusan yang memang belum bisa diselesaikan malam ini. Kalau masalah terasa berat, kamu bisa mencari bantuan ketika sudah cukup istirahat."
+  },
+  {
+   "id": "night-248",
+   "title": "Sleep in Peace",
+   "body": "Ada urusan yang memang belum bisa diselesaikan malam ini. Maafkan kekurangan hari ini dan niatkan untuk memperbaikinya besok."
+  },
+  {
+   "id": "night-249",
+   "title": "Sleep in Peace",
+   "body": "Ada urusan yang memang belum bisa diselesaikan malam ini. Berhenti memeriksa target malam ini dan tidur sesuai waktumu."
+  },
+  {
+   "id": "night-250",
+   "title": "Sleep in Peace",
+   "body": "Ada urusan yang memang belum bisa diselesaikan malam ini. Semoga Allah memberi kesehatan, ketenangan, dan kesempatan untuk berusaha lagi."
+  }
+ ]
+};
 const DAY=86400000, WIB=7*3600000;
 const EPOCH=Math.floor(Date.parse("2026-12-09T00:00:00Z")/DAY);
 const SLOTS=[["dawn",240],["seven",420],["morning",480,719],["noon",720],["afternoon",780,1080],["night",1260]];
