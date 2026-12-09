@@ -173,7 +173,7 @@ function pushDue(workspace,now=Date.now()){
    const reminders=kind==="Shooting"?[[900,"15 jam"]]:[[300,"5 jam"],[10,"10 menit"]];
    for(const [minutes,interval] of reminders){
     const reminderAt=at-minutes*60000;
-    if(now>=reminderAt&&now-reminderAt<5*60000&&now<at){
+    if(now>=reminderAt&&now-reminderAt<Math.min(30,minutes)*60000&&now<at){
      out.push({key:item.id+"|"+kind+"|"+date+"|"+time+"|before-"+minutes,at,reminderAt,title:String(item.title||"Konten").slice(0,90),kind,time,interval});
     }
    }
@@ -212,8 +212,12 @@ async function sendSchedulePush(key,subscription,payload,subject){
  const unsigned=b64(pushText.encode(JSON.stringify({typ:"JWT",alg:"ES256"})))+"."+b64(pushText.encode(JSON.stringify({aud:new URL(subscription.endpoint).origin,exp:Math.floor(Date.now()/1000)+12*3600,sub:subject})));
  const signKey=await crypto.subtle.importKey("jwk",key.privateJwk,{name:"ECDSA",namedCurve:"P-256"},false,["sign"]);
  const sig=b64(new Uint8Array(await crypto.subtle.sign({name:"ECDSA",hash:"SHA-256"},signKey,pushText.encode(unsigned))));
- return (await fetch(subscription.endpoint,{method:"POST",redirect:"error",headers:{Authorization:"vapid t="+unsigned+"."+sig+", k="+key.publicKey,"Content-Encoding":"aes128gcm","Content-Type":"application/octet-stream",TTL:"300",Urgency:"high"},body:pushConcat(header,pub,encrypted)})).status;
+ const response=await fetch(subscription.endpoint,{method:"POST",redirect:"error",headers:{Authorization:"vapid t="+unsigned+"."+sig+", k="+key.publicKey,"Content-Encoding":"aes128gcm","Content-Type":"application/octet-stream",TTL:String(Math.max(60,Math.min(3600,Number(payload.ttl)||3600))),Urgency:"high"},body:pushConcat(header,pub,encrypted)});
+ let reason="";
+ if(!response.ok){try{const err=await response.json();const code=err.reason||err.error?.status||err.error?.code||err.code||"";if(typeof code==="string"&&/^[A-Za-z0-9_. -]{1,100}$/.test(code))reason=code;}catch{}}
+ return {status:response.status,reason};
 }
+function safePushResult(result){return {status:Number(result?.status)||0,reason:String(result?.reason||"").slice(0,100),at:new Date().toISOString()};}
 async function runSchedulePush(storage){
  const now=Date.now(),motivation=motivationDue(now),due=pushDue(normalizedWorkspace(await storage.get("workspace")),now);
  if(!due.length&&!motivation.length)return;
@@ -221,22 +225,27 @@ async function runSchedulePush(storage){
  const key=await pushKey(storage);
  for(const [id,row] of rows){
   const sent=Object.fromEntries(Object.entries(row.sent||{}).filter(([,at])=>now-at<2*86400000));
+  const attempts=Object.fromEntries(Object.entries(row.attempts||{}).filter(([,v])=>now-Number(v.at)<2*86400000));
   let invalid=false;
+  const available=k=>!sent[k]&&(!attempts[k]||now-attempts[k].at>=60000);
   async function deliver(payload,keys){
    if(invalid)return;
-   try{
-    const status=await sendSchedulePush(key,row.subscription,payload,row.subject);
-    if(status===404||status===410){invalid=true;await storage.delete(id);return;}
-    if(status>=200&&status<300){for(const k of keys)sent[k]=now;await storage.put(id,{...row,sent});}
-   }catch(e){console.warn("schedule_push_failed",String(e.message||e).slice(0,80));}
+   let result;
+   try{result=await sendSchedulePush(key,row.subscription,payload,row.subject);}
+   catch(e){result={status:0,reason:"transport_or_encryption_error"};console.warn("schedule_push_failed",String(e.message||e).slice(0,80));}
+   if(result.status===404||result.status===410){invalid=true;await storage.delete(id);return;}
+   for(const k of keys){attempts[k]={at:now,status:result.status};if(result.status>=200&&result.status<300)sent[k]=now;}
+   const current=await storage.get(id);
+   if(current)await storage.put(id,{...current,sent,attempts,lastDelivery:safePushResult(result)});
   }
-  const pending=due.filter(d=>!sent[d.key]).slice(0,4);
+  const pending=due.filter(d=>available(d.key)).slice(0,4);
   if(pending.length){
-   const payload=pending.length===1?{title:pending[0].kind+" dalam "+pending[0].interval,body:pending[0].title+" · "+pending[0].time+" WIB",tag:"ikoy-"+await pushHash(pending[0].key)}:{title:"Pengingat "+pending.length+" jadwal konten",body:pending.map(d=>d.kind+" dalam "+d.interval+" ("+d.time+" WIB) · "+d.title.slice(0,55)).join("\n"),tag:"ikoy-"+await pushHash(pending.map(d=>d.key).join("|"))};
+   const payload=pending.length===1?{title:pending[0].kind+" dalam "+pending[0].interval,body:pending[0].title+" · "+pending[0].time+" WIB",tag:"ikoy-"+await pushHash(pending[0].key)}:{title:"Pengingat "+pending.length+" jadwal konten",body:pending.map(d=>d.kind+" "+d.time+" WIB · "+d.title.slice(0,55)).join("\n"),tag:"ikoy-"+await pushHash(pending.map(d=>d.key).join("|"))};
+   payload.ttl=Math.max(60,Math.floor((Math.min(...pending.map(d=>d.at))-now)/1000));
    await deliver(payload,pending.map(d=>d.key));
   }
   for(const msg of motivation){
-   if(!sent[msg.key]&&!invalid)await deliver({title:msg.title,body:msg.body,tag:"rh-"+await pushHash(msg.key)},[msg.key]);
+   if(available(msg.key)&&!invalid)await deliver({title:msg.title,body:msg.body,tag:"rh-"+await pushHash(msg.key),ttl:Math.max(60,Math.floor((msg.at+3600000-now)/1000))},[msg.key]);
   }
  }
 }
@@ -411,9 +420,23 @@ export class TikTokStore {
         let subject;try{subject=new URL(body.origin).origin;if(!subject.startsWith("https://"))throw Error();}catch{return json({error:"invalid_origin"},400);}
         const id="schedule-push-sub:"+await pushHash(sub.endpoint),old=await s.get(id);
         if(!old&&(await s.list({prefix:"schedule-push-sub:",limit:8})).size>=8)return json({error:"device_limit",message:"Maksimal 8 perangkat."},409);
-        await s.put(id,{subscription:{endpoint:sub.endpoint,keys:{p256dh:sub.keys.p256dh,auth:sub.keys.auth}},subject,sent:old?.sent||{}});return json({ok:true});
+        await s.put(id,{subscription:{endpoint:sub.endpoint,keys:{p256dh:sub.keys.p256dh,auth:sub.keys.auth}},subject,sent:old?.sent||{},attempts:old?.attempts||{},lastDelivery:old?.lastDelivery||null,lastTestAt:old?.lastTestAt||0});return json({ok:true});
       }
       if(path==="/internal/push/subscription"&&req.method==="DELETE"){const body=await readBody(req);if(typeof body.endpoint==="string")await s.delete("schedule-push-sub:"+await pushHash(body.endpoint));return json({ok:true});}
+      if(path==="/internal/push/test"&&req.method==="POST"){
+        const body=await readBody(req);
+        if(typeof body.endpoint!=="string"||!pushEndpoint(body.endpoint))return json({error:"invalid_push_subscription"},400);
+        const id="schedule-push-sub:"+await pushHash(body.endpoint),row=await s.get(id);
+        if(!row)return json({error:"subscription_missing",message:"Perangkat belum terdaftar di Cloudflare. Aktifkan notifikasi kembali."},409);
+        if(Date.now()-Number(row.lastTestAt||0)<15000)return json({error:"test_throttled",message:"Tunggu 15 detik sebelum mencoba tes lagi."},429);
+        await s.put(id,{...row,lastTestAt:Date.now()});
+        let result;
+        try{result=await sendSchedulePush(await pushKey(s),row.subscription,{title:"Notification Test",body:"Notifikasi tes Rizky Hidayat dari Cloudflare.",tag:"rh-test-"+Date.now(),ttl:300},row.subject);}
+        catch(e){console.warn("push_test_failed",String(e.message||e).slice(0,100));result={status:0,reason:"transport_or_encryption_error"};}
+        if(result.status===404||result.status===410)await s.delete(id);
+        const current=await s.get(id);if(current)await s.put(id,{...current,lastDelivery:safePushResult(result)});
+        return json({ok:true,accepted:result.status>=200&&result.status<300,status:result.status,reason:result.reason||"",expired:[404,410].includes(result.status)});
+      }
       if(path==="/internal/push/tick"&&req.method==="POST"){if(!this.pushing)this.pushing=runSchedulePush(s).finally(()=>this.pushing=null);await this.pushing;return json({ok:true});}
       if(path==="/internal/workspace"&&req.method==="GET"){
         const savedAt=await s.get("workspace-saved-at")||null;
@@ -624,7 +647,7 @@ export default {
       });
       return new Response(upstream.body,{status:upstream.status,headers:upstream.headers});
     }
-    if((path==="/api/push/key"&&req.method==="GET")||(path==="/api/push/subscription"&&["POST","DELETE"].includes(req.method))){
+    if((path==="/api/push/key"&&req.method==="GET")||(path==="/api/push/subscription"&&["POST","DELETE"].includes(req.method))||(path==="/api/push/test"&&req.method==="POST")){
       if(!await isOwner(req,env)||!originAllowed(req))return json({error:"owner_authorization_required"},401);
       let body;if(req.method!=="GET"){if(Number(req.headers.get("content-length")||0)>12000)return json({error:"request_too_large"},413);const raw=await req.text();if(raw.length>12000)return json({error:"request_too_large"},413);try{body={...JSON.parse(raw),origin:url.origin};}catch{return json({error:"invalid_json"},400);}}
       const r=await proxy(env,path.replace("/api/","/internal/"),{method:req.method,headers:{"content-type":"application/json"},...(body?{body:JSON.stringify(body)}:{})});return new Response(r.body,{status:r.status,headers:HEADER});

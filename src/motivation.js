@@ -34,5 +34,5 @@ export function motivationPlan(now=Date.now()){
  });
 }
 export function motivationDue(now=Date.now()){
- return motivationPlan(now).filter(x=>now>=x.at&&now-x.at<5*60000);
+ return motivationPlan(now).filter(x=>now>=x.at&&now-x.at<60*60000).slice(-1);
 }

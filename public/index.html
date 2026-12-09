@@ -2184,6 +2184,8 @@ document.addEventListener("click",function(e){
  if(a==="go-production"){rhArchiveOpen=false;setpage("production");return;}
  if(a==="toggle-content-archive"){rhArchiveOpen=!rhArchiveOpen;render();return;}
  if(a==="enable-schedule-push"){rhTogglePush();return;}
+ if(a==="test-schedule-push"){rhTestPush();return;}
+ if(a==="disable-schedule-push"){close();rhTogglePush(true);return;}
  if(a==="prev-month"){calendarOffset--;render();return;}
  if(a==="next-month"){calendarOffset++;render();return;}
  if(a==="calendar-add-content"||a==="calendar-add-idea"){const date=el.dataset.date;close();if(a==="calendar-add-idea")ideaForm(null,date);else contentForm(null,date);return;}
@@ -2533,7 +2535,7 @@ function initMusic(){
 }
 
 let rhPushReg=null,rhPushEnabled=false,rhPushBusy=false;
-function rhPushPaint(){const el=document.getElementById("rh-push-label");if(!el)return;el.textContent=rhPushEnabled?"Notifikasi aktif":"Notifikasi";const button=el.closest("button");if(button){button.setAttribute("aria-pressed",String(rhPushEnabled));button.setAttribute("aria-label",rhPushEnabled?"Notifikasi aktif — nonaktifkan":"Aktifkan notifikasi");button.title=(rhPushEnabled?"Notifikasi aktif":"Notifikasi belum aktif")+" · Motivasi 6 kali sehari · Shooting H-15 jam · Posting H-5 jam dan H-10 menit";}}
+function rhPushPaint(){const el=document.getElementById("rh-push-label");if(!el)return;el.textContent=rhPushEnabled?"Notifikasi aktif":"Notifikasi";const button=el.closest("button");if(button){button.setAttribute("aria-pressed",String(rhPushEnabled));button.setAttribute("aria-label",rhPushEnabled?"Notifikasi aktif — pengaturan dan tes":"Aktifkan notifikasi");button.title=(rhPushEnabled?"Notifikasi aktif":"Notifikasi belum aktif")+" · Motivasi 6 kali sehari · Shooting H-15 jam · Posting H-5 jam dan H-10 menit";}}
 async function rhInitPush(){
  if(!("serviceWorker" in navigator)||!("PushManager" in window)||!("Notification" in window))return;
  try{await navigator.serviceWorker.register("/sw.js",{scope:"/"});rhPushReg=await navigator.serviceWorker.ready;const sub=await rhPushReg.pushManager.getSubscription();if(sub&&Notification.permission==="granted"){await rhPushAPI("subscription","POST",{subscription:sub.toJSON()});rhPushEnabled=true;}rhPushPaint();}catch(e){console.warn("Notifikasi belum siap",e);}
@@ -2544,11 +2546,12 @@ async function rhPushAPI(path,method="GET",body){
  if(r.status===401)throw Error("Hubungkan akun TikTok pemilik agar jadwal tersinkron ke cloud.");
  const j=await r.json();if(!r.ok||!j.ok)throw Error(j.message||j.error||"Notifikasi gagal");return j;
 }
-async function rhTogglePush(){
+async function rhTogglePush(disable=false){
  if(rhPushBusy)return;rhPushBusy=true;
  try{
   if(!("Notification" in window)||!("PushManager" in window)||!("serviceWorker" in navigator))throw Error("Di iPhone/iPad, buka Safari → Bagikan → Tambahkan ke Layar Utama, lalu buka dashboard dari ikon tersebut.");
-  if(rhPushEnabled&&rhPushReg){if(!window.confirm("Notifikasi sedang aktif di perangkat ini. Nonaktifkan semua pengingat dan pesan motivasi di perangkat ini?"))return;const sub=await rhPushReg.pushManager.getSubscription();if(sub){await rhPushAPI("subscription","DELETE",{endpoint:sub.endpoint});await sub.unsubscribe();}rhPushEnabled=false;rhPushPaint();notice("Notifikasi jadwal dinonaktifkan.","ok");return;}
+  if(rhPushEnabled&&rhPushReg&&!disable){modal("Notifikasi",'<div style="display:grid;gap:12px;padding:8px 0"><p>Notifikasi aktif di perangkat ini. Tes pengiriman langsung dari Cloudflare.</p>'+btn("Tes notifikasi sekarang","test-schedule-push","primary")+btn("Nonaktifkan","disable-schedule-push","ghost")+'</div>');return;}
+  if(rhPushEnabled&&rhPushReg&&disable){if(!window.confirm("Notifikasi sedang aktif di perangkat ini. Nonaktifkan semua pengingat dan pesan motivasi di perangkat ini?"))return;const sub=await rhPushReg.pushManager.getSubscription();if(sub){await rhPushAPI("subscription","DELETE",{endpoint:sub.endpoint});await sub.unsubscribe();}rhPushEnabled=false;rhPushPaint();notice("Notifikasi jadwal dinonaktifkan.","ok");return;}
   if(await Notification.requestPermission()!=="granted")throw Error("Izin notifikasi belum diberikan. Periksa pengaturan perangkat.");
   if(!rhPushReg){await navigator.serviceWorker.register("/sw.js",{scope:"/"});rhPushReg=await navigator.serviceWorker.ready;}
   const key=await rhPushAPI("key"),want=rhPushBytes(key.publicKey);
@@ -2558,6 +2561,18 @@ async function rhTogglePush(){
   await rhPushAPI("subscription","POST",{subscription:sub.toJSON()});
   if(cloudAccess==="ok"||cloudAccess==="saving")await syncCloudWorkspace();
   rhPushEnabled=true;rhPushPaint();notice("Notifikasi aktif: motivasi 6 kali sehari, shooting H-15 jam, posting H-5 jam dan H-10 menit (WIB).","ok");
+ }catch(e){alert(e.message);}finally{rhPushBusy=false;}
+}
+async function rhTestPush(){
+ if(rhPushBusy)return;rhPushBusy=true;
+ try{
+  const sub=await rhPushReg?.pushManager.getSubscription();
+  if(!sub)throw Error("Notifikasi belum aktif. Aktifkan kembali ikon lonceng.");
+  await rhPushAPI("subscription","POST",{subscription:sub.toJSON()});
+  const result=await rhPushAPI("test","POST",{endpoint:sub.endpoint});
+  if(result.expired){await sub.unsubscribe();rhPushEnabled=false;rhPushPaint();throw Error("Langganan perangkat sudah kedaluwarsa. Aktifkan kembali notifikasi.");}
+  if(!result.accepted)throw Error("Layanan push menolak pengiriman: HTTP "+result.status+(result.reason?" · "+result.reason:"")+".");
+  close();notice("Tes diterima layanan push (HTTP "+result.status+"). Cek banner atau Pusat Notifikasi.","ok");
  }catch(e){alert(e.message);}finally{rhPushBusy=false;}
 }
 function rhArchiveTick(){
