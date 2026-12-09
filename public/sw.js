@@ -1,0 +1,4 @@
+self.addEventListener("install",()=>self.skipWaiting());
+self.addEventListener("activate",event=>event.waitUntil(self.clients.claim()));
+self.addEventListener("push",event=>{let data={title:"Ikoy — Jadwal konten",body:"Buka dashboard untuk melihat jadwal.",tag:"ikoy-schedule"};try{if(event.data)data={...data,...event.data.json()};}catch{}event.waitUntil(self.registration.showNotification(String(data.title).slice(0,120),{body:String(data.body).slice(0,800),tag:String(data.tag).slice(0,100),icon:"/ikoy-icon.svg",data:{url:"/"}}));});
+self.addEventListener("notificationclick",event=>{event.notification.close();event.waitUntil((async()=>{for(const c of await self.clients.matchAll({type:"window",includeUncontrolled:true})){if(new URL(c.url).origin===self.location.origin){await c.focus();return;}}await self.clients.openWindow("/");})());});

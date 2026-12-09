@@ -1,0 +1,18 @@
+{
+  "id": "/",
+  "name": "Rizky Hidayat — Creator Dashboard",
+  "short_name": "Ikoy",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#0b141c",
+  "theme_color": "#0b141c",
+  "icons": [
+    {
+      "src": "/ikoy-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

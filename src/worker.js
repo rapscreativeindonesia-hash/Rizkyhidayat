@@ -41,7 +41,7 @@ async function getUser(token){const fields="open_id,display_name,avatar_url,user
 async function recentVideos(token){const fields="id,title,create_time,cover_image_url,share_url,view_count,like_count,comment_count,share_count";const r=await fetch(TIKTOK_VIDEO+"?fields="+fields,{method:"POST",headers:{"content-type":"application/json","authorization":"Bearer "+token},body:JSON.stringify({max_count:20})});const j=await r.json();if(!r.ok||j.error?.code!=="ok")throw Error("TikTok video list: "+(j.error?.code||r.status));return (j.data?.videos||[]).map(v=>({id:v.id,title:v.title||"",view_count:v.view_count??null,like_count:v.like_count??null,comment_count:v.comment_count??null,share_count:v.share_count??null,create_time:v.create_time??null,share_url:v.share_url||""}));}
 
 const WORKSPACE_FIELDS={
- ideas:["id","title","hook","pillar","platform","stage","notes","date","content_type","goal","shoot_date","brand_id","campaign","script","shots","checklist","references","caption","hashtags","published_url","folder_url","workspace_kind","deadline_checks","updated_at"],
+ ideas:["id","title","hook","pillar","platform","stage","notes","date","content_type","goal","shoot_date","shoot_time","post_time","brand_id","campaign","script","shots","checklist","references","caption","hashtags","published_url","folder_url","workspace_kind","deadline_checks","updated_at"],
  assets:["id","title","url","kind","updated_at"],
  brands:["id","name","contact","value","deadline","status","deliverables","notes","industry","website","social","pic","phone","email","campaign","goal","collaboration_type","compensation_type","barter","rate_card","rate_notes","dp","paid","post_date","brief_must","brief_avoid","brief_text","brief_pdf_id","brief_pdf_name","brief_pdf_size","brief_pdf_cloud","brief_pdf_date","references","files","final_links","deliverables_checklist","deadline_checks","updated_at"]
 };
@@ -97,6 +97,7 @@ function normalizedWorkspace(input){
        const val=ent[field];
        if(field==="updated_at"){row.updated_at=Number.isFinite(Number(val))?Math.max(0,Number(val)):0;continue;}
        if(WORKSPACE_NESTED[field]){row[field]=workspaceRows(val,field);continue;}
+       if(field==="shoot_time"||field==="post_time"){row[field]=typeof val==="string"&&/^(?:[01]\d|2[0-3]):[0-5]\d$/.test(val)?val:"";continue;}
        if(typeof val==="string")row[field]=val.slice(0,["notes","deliverables","caption","brief_must","brief_avoid","brief_text"].includes(field)?12000:2000);
        if(typeof val==="number"&&Number.isFinite(val))row[field]=val;
      }
@@ -126,6 +127,87 @@ function mergeWorkspace(base,incoming){
    merged.deleted[group]=deletions;
  }
  return merged;
+}
+
+
+function rhScheduleTime(date,time,end=false){
+ if(!/^\d{4}-\d{2}-\d{2}$/.test(date||""))return NaN;
+ return Date.parse(date+"T"+(/^(?:[01]\d|2[0-3]):[0-5]\d$/.test(time||"")?time+":00":end?"23:59:59.999":"00:00:00")+"+07:00");
+}
+function rhScheduleDone(item,kind){
+ const label=item.brand_id?"Collaboration":"Content",date=kind==="Shooting"?item.shoot_date:item.date;
+ const saved=(item.deadline_checks||[]).find(x=>x.id===label+" · "+kind+"|"+date);
+ if(kind==="Posting")return !!item.published_url||saved?.checked===true;
+ return !!(item.shots?.length&&item.shots.every(x=>x.checked===true))||saved?.checked===true||rhScheduleDone(item,"Posting");
+}
+function rhArchiveReason(item,now=Date.now()){
+ if(item.workspace_kind==="idea"&&!item.brand_id)return "";
+ const post=rhScheduleTime(item.date,item.post_time,true);
+ if(Number.isFinite(post)&&now>post)return rhScheduleDone(item,"Posting")?"Posting selesai":"Jadwal posting lewat";
+ const shoot=rhScheduleTime(item.shoot_date,item.shoot_time,true);
+ if(Number.isFinite(shoot)&&now>shoot&&!rhScheduleDone(item,"Shooting"))return "Jadwal shooting lewat";
+ return "";
+}
+
+
+function pushDue(workspace,now=Date.now()){
+ const out=[];
+ for(const item of workspace.ideas||[]){
+  if(item.workspace_kind==="idea"&&!item.brand_id)continue;
+  if(!item.brand_id&&item.workspace_kind!=="content"&&!item.content_type&&!item.shoot_date&&!item.script?.length)continue;
+  for(const [kind,date,time] of [["Shooting",item.shoot_date,item.shoot_time],["Posting",item.date,item.post_time]]){
+   if(!/^(?:[01]\d|2[0-3]):[0-5]\d$/.test(time||"")||rhScheduleDone(item,kind))continue;
+   const at=rhScheduleTime(date,time);if(!Number.isFinite(at))continue;
+   const early=at-30*60000;
+   const phase=now>=at&&now-at<5*60000?"now":now>=early&&now-early<5*60000?"early":"";
+   if(phase)out.push({key:item.id+"|"+kind+"|"+date+"|"+time+"|"+phase,at,title:String(item.title||"Konten").slice(0,90),kind,time,phase});
+  }
+ }
+ return out.sort((a,b)=>a.at-b.at);
+}
+
+
+const pushText=new TextEncoder();
+function pushDecode(s){return Uint8Array.from(atob(s.replace(/-/g,"+").replace(/_/g,"/")+"=".repeat((4-s.length%4)%4)),c=>c.charCodeAt(0));}
+function pushConcat(...parts){const out=new Uint8Array(parts.reduce((n,p)=>n+p.length,0));let at=0;for(const p of parts){out.set(p,at);at+=p.length;}return out;}
+function pushEndpoint(endpoint){try{const u=new URL(endpoint),h=u.hostname;return u.protocol==="https:"&&!u.username&&!u.password&&(!u.port||u.port==="443")&&(h==="fcm.googleapis.com"||h==="web.push.apple.com"||h.endsWith(".push.apple.com")||h==="updates.push.services.mozilla.com"||h.endsWith(".push.services.mozilla.com")||h==="wns.windows.com"||h.endsWith(".notify.windows.com"))&&endpoint.length<3000;}catch{return false;}}
+async function pushKey(storage){
+ let key=await storage.get("schedule-push-vapid");if(key)return key;
+ const pair=await crypto.subtle.generateKey({name:"ECDSA",namedCurve:"P-256"},true,["sign","verify"]);
+ const generated={privateJwk:await crypto.subtle.exportKey("jwk",pair.privateKey),publicKey:b64(new Uint8Array(await crypto.subtle.exportKey("raw",pair.publicKey)))};
+ return storage.transaction(async tx=>{const old=await tx.get("schedule-push-vapid");if(old)return old;await tx.put("schedule-push-vapid",generated);return generated;});
+}
+async function pushHash(value){return b64(new Uint8Array(await crypto.subtle.digest("SHA-256",pushText.encode(value))));}
+function pushValidSub(sub){if(!sub||typeof sub.endpoint!=="string"||!pushEndpoint(sub.endpoint))return false;try{return pushDecode(sub.keys.p256dh).length===65&&pushDecode(sub.keys.auth).length===16;}catch{return false;}}
+async function pushDerive(secret,salt,info,length){const key=await crypto.subtle.importKey("raw",secret,"HKDF",false,["deriveBits"]);return new Uint8Array(await crypto.subtle.deriveBits({name:"HKDF",hash:"SHA-256",salt,info},key,length*8));}
+async function sendSchedulePush(key,subscription,payload,subject){
+ const ua=pushDecode(subscription.keys.p256dh),auth=pushDecode(subscription.keys.auth);
+ const uaKey=await crypto.subtle.importKey("raw",ua,{name:"ECDH",namedCurve:"P-256"},false,[]);
+ const pair=await crypto.subtle.generateKey({name:"ECDH",namedCurve:"P-256"},true,["deriveBits"]);
+ const pub=new Uint8Array(await crypto.subtle.exportKey("raw",pair.publicKey));
+ const shared=new Uint8Array(await crypto.subtle.deriveBits({name:"ECDH",public:uaKey},pair.privateKey,256));
+ const ikm=await pushDerive(shared,auth,pushConcat(pushText.encode("WebPush: info\0"),ua,pub),32);
+ const salt=crypto.getRandomValues(new Uint8Array(16));
+ const cek=await pushDerive(ikm,salt,pushText.encode("Content-Encoding: aes128gcm\0"),16);
+ const iv=await pushDerive(ikm,salt,pushText.encode("Content-Encoding: nonce\0"),12);
+ const aes=await crypto.subtle.importKey("raw",cek,"AES-GCM",false,["encrypt"]);
+ const encrypted=new Uint8Array(await crypto.subtle.encrypt({name:"AES-GCM",iv,tagLength:128},aes,pushConcat(pushText.encode(JSON.stringify(payload)),new Uint8Array([2]))));
+ const header=new Uint8Array(21);header.set(salt);new DataView(header.buffer).setUint32(16,4096);header[20]=pub.length;
+ const unsigned=b64(pushText.encode(JSON.stringify({typ:"JWT",alg:"ES256"})))+"."+b64(pushText.encode(JSON.stringify({aud:new URL(subscription.endpoint).origin,exp:Math.floor(Date.now()/1000)+12*3600,sub:subject})));
+ const signKey=await crypto.subtle.importKey("jwk",key.privateJwk,{name:"ECDSA",namedCurve:"P-256"},false,["sign"]);
+ const sig=b64(new Uint8Array(await crypto.subtle.sign({name:"ECDSA",hash:"SHA-256"},signKey,pushText.encode(unsigned))));
+ return (await fetch(subscription.endpoint,{method:"POST",redirect:"error",headers:{Authorization:"vapid t="+unsigned+"."+sig+", k="+key.publicKey,"Content-Encoding":"aes128gcm","Content-Type":"application/octet-stream",TTL:"300",Urgency:"high"},body:pushConcat(header,pub,encrypted)})).status;
+}
+async function runSchedulePush(storage){
+ const now=Date.now(),due=pushDue(normalizedWorkspace(await storage.get("workspace")),now);if(!due.length)return;
+ const rows=await storage.list({prefix:"schedule-push-sub:",limit:8});if(!rows.size)return;
+ const key=await pushKey(storage);
+ for(const [id,row] of rows){
+  const sent=Object.fromEntries(Object.entries(row.sent||{}).filter(([,at])=>now-at<2*86400000));
+  const pending=due.filter(d=>!sent[d.key]).slice(0,4);if(!pending.length)continue;
+  const payload=pending.length===1?{title:pending[0].kind+(pending[0].phase==="early"?" dalam 30 menit":" sekarang"),body:pending[0].title+" · "+pending[0].time+" WIB",tag:"ikoy-"+await pushHash(pending[0].key)}:{title:"Pengingat "+pending.length+" jadwal konten",body:pending.map(d=>d.kind+" "+d.time+" · "+d.title.slice(0,55)).join("\n"),tag:"ikoy-"+await pushHash(pending.map(d=>d.key).join("|"))};
+  try{const status=await sendSchedulePush(key,row.subscription,payload,row.subject);if(status===404||status===410){await storage.delete(id);continue;}if(status>=200&&status<300){for(const d of pending)sent[d.key]=now;await storage.put(id,{...row,sent});}}catch(e){console.warn("schedule_push_failed",String(e.message||e).slice(0,80));}
+ }
 }
 
 export class TikTokStore {
@@ -279,6 +361,16 @@ export class TikTokStore {
           return json({ok:true});
         }
       }
+      if(path==="/internal/push/key"&&req.method==="GET"){const key=await pushKey(s);return json({ok:true,publicKey:key.publicKey});}
+      if(path==="/internal/push/subscription"&&req.method==="POST"){
+        const body=await readBody(req),sub=body.subscription;if(!pushValidSub(sub))return json({error:"invalid_push_subscription"},400);
+        let subject;try{subject=new URL(body.origin).origin;if(!subject.startsWith("https://"))throw Error();}catch{return json({error:"invalid_origin"},400);}
+        const id="schedule-push-sub:"+await pushHash(sub.endpoint),old=await s.get(id);
+        if(!old&&(await s.list({prefix:"schedule-push-sub:",limit:8})).size>=8)return json({error:"device_limit",message:"Maksimal 8 perangkat."},409);
+        await s.put(id,{subscription:{endpoint:sub.endpoint,keys:{p256dh:sub.keys.p256dh,auth:sub.keys.auth}},subject,sent:old?.sent||{}});return json({ok:true});
+      }
+      if(path==="/internal/push/subscription"&&req.method==="DELETE"){const body=await readBody(req);if(typeof body.endpoint==="string")await s.delete("schedule-push-sub:"+await pushHash(body.endpoint));return json({ok:true});}
+      if(path==="/internal/push/tick"&&req.method==="POST"){if(!this.pushing)this.pushing=runSchedulePush(s).finally(()=>this.pushing=null);await this.pushing;return json({ok:true});}
       if(path==="/internal/workspace"&&req.method==="GET"){
         const stored=await s.get("workspace");
         return json({ok:true,workspace:normalizedWorkspace(stored),saved_at:await s.get("workspace-saved-at")||null});
@@ -482,6 +574,11 @@ export default {
       });
       return new Response(upstream.body,{status:upstream.status,headers:upstream.headers});
     }
+    if((path==="/api/push/key"&&req.method==="GET")||(path==="/api/push/subscription"&&["POST","DELETE"].includes(req.method))){
+      if(!await isOwner(req,env)||!originAllowed(req))return json({error:"owner_authorization_required"},401);
+      let body;if(req.method!=="GET"){if(Number(req.headers.get("content-length")||0)>12000)return json({error:"request_too_large"},413);const raw=await req.text();if(raw.length>12000)return json({error:"request_too_large"},413);try{body={...JSON.parse(raw),origin:url.origin};}catch{return json({error:"invalid_json"},400);}}
+      const r=await proxy(env,path.replace("/api/","/internal/"),{method:req.method,headers:{"content-type":"application/json"},...(body?{body:JSON.stringify(body)}:{})});return new Response(r.body,{status:r.status,headers:HEADER});
+    }
     if(path==="/api/workspace"&&["GET","PUT"].includes(req.method)){
       if(!await isOwner(req,env))return json({error:"owner_authorization_required"},401);
       const r=await proxy(env,"/internal/workspace",{
@@ -497,6 +594,7 @@ export default {
     return json({error:"not_found"},404);
   },
   async scheduled(event,env,ctx){
+    ctx.waitUntil(proxy(env,"/internal/push/tick",{method:"POST"}).catch(e=>console.error("schedule_push_tick_failed",String(e))));
     ctx.waitUntil(proxy(env,"/internal/cleanup-production-references",{method:"POST"}).catch(e=>console.error("reference_cleanup_failed",String(e))));
     if(!env.TIKTOK_CLIENT_KEY||!env.TIKTOK_CLIENT_SECRET)return;
     ctx.waitUntil(proxy(env,"/internal/sync-if-stale",{method:"POST"}).catch(e=>console.error("scheduled_sync_failed",String(e))));
