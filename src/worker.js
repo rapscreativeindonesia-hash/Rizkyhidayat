@@ -1,3 +1,4 @@
+import { motivationDue } from "./motivation.js";
 
 const TIKTOK_AUTH = "https://www.tiktok.com/v2/auth/authorize/";
 const TIKTOK_TOKEN = "https://open.tiktokapis.com/v2/oauth/token/";
@@ -214,14 +215,29 @@ async function sendSchedulePush(key,subscription,payload,subject){
  return (await fetch(subscription.endpoint,{method:"POST",redirect:"error",headers:{Authorization:"vapid t="+unsigned+"."+sig+", k="+key.publicKey,"Content-Encoding":"aes128gcm","Content-Type":"application/octet-stream",TTL:"300",Urgency:"high"},body:pushConcat(header,pub,encrypted)})).status;
 }
 async function runSchedulePush(storage){
- const now=Date.now(),due=pushDue(normalizedWorkspace(await storage.get("workspace")),now);if(!due.length)return;
+ const now=Date.now(),motivation=motivationDue(now),due=pushDue(normalizedWorkspace(await storage.get("workspace")),now);
+ if(!due.length&&!motivation.length)return;
  const rows=await storage.list({prefix:"schedule-push-sub:",limit:8});if(!rows.size)return;
  const key=await pushKey(storage);
  for(const [id,row] of rows){
   const sent=Object.fromEntries(Object.entries(row.sent||{}).filter(([,at])=>now-at<2*86400000));
-  const pending=due.filter(d=>!sent[d.key]).slice(0,4);if(!pending.length)continue;
-  const payload=pending.length===1?{title:pending[0].kind+" dalam "+pending[0].interval,body:pending[0].title+" · "+pending[0].time+" WIB",tag:"ikoy-"+await pushHash(pending[0].key)}:{title:"Pengingat "+pending.length+" jadwal konten",body:pending.map(d=>d.kind+" dalam "+d.interval+" ("+d.time+" WIB) · "+d.title.slice(0,55)).join("\n"),tag:"ikoy-"+await pushHash(pending.map(d=>d.key).join("|"))};
-  try{const status=await sendSchedulePush(key,row.subscription,payload,row.subject);if(status===404||status===410){await storage.delete(id);continue;}if(status>=200&&status<300){for(const d of pending)sent[d.key]=now;await storage.put(id,{...row,sent});}}catch(e){console.warn("schedule_push_failed",String(e.message||e).slice(0,80));}
+  let invalid=false;
+  async function deliver(payload,keys){
+   if(invalid)return;
+   try{
+    const status=await sendSchedulePush(key,row.subscription,payload,row.subject);
+    if(status===404||status===410){invalid=true;await storage.delete(id);return;}
+    if(status>=200&&status<300){for(const k of keys)sent[k]=now;await storage.put(id,{...row,sent});}
+   }catch(e){console.warn("schedule_push_failed",String(e.message||e).slice(0,80));}
+  }
+  const pending=due.filter(d=>!sent[d.key]).slice(0,4);
+  if(pending.length){
+   const payload=pending.length===1?{title:pending[0].kind+" dalam "+pending[0].interval,body:pending[0].title+" · "+pending[0].time+" WIB",tag:"ikoy-"+await pushHash(pending[0].key)}:{title:"Pengingat "+pending.length+" jadwal konten",body:pending.map(d=>d.kind+" dalam "+d.interval+" ("+d.time+" WIB) · "+d.title.slice(0,55)).join("\n"),tag:"ikoy-"+await pushHash(pending.map(d=>d.key).join("|"))};
+   await deliver(payload,pending.map(d=>d.key));
+  }
+  for(const msg of motivation){
+   if(!sent[msg.key]&&!invalid)await deliver({title:msg.title,body:msg.body,tag:"rh-"+await pushHash(msg.key)},[msg.key]);
+  }
  }
 }
 
