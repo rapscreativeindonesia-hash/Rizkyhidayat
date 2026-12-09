@@ -260,14 +260,19 @@ export class TikTokStore {
         return json({ok:true});
       }
       if(path==="/internal/sync-if-stale"&&req.method==="POST"){
+        const active=url.searchParams.get("active")==="1";
+        if(active&&Date.now()-(this.lastActivePushCheck||0)>=2000&&!this.pushing){
+          this.lastActivePushCheck=Date.now();
+          this.pushing=runSchedulePush(s).catch(e=>console.error("active_push_tick_failed",String(e?.message||e))).finally(()=>{this.pushing=null;});
+          this.ctx.waitUntil(this.pushing);
+        }
         const account=await s.get("account");
         if(!account)return json({queued:false,reason:"not_connected"});
         const latest=await s.get("latest");
         const lastSuccess=Date.parse(latest?.synced_at||"")||0;
         const lastAttempt=Number(await s.get("last-sync-attempt")||0);
         const now=Date.now();
-        const active=url.searchParams.get("active")==="1";
-        const interval=active?4500:55000;
+        const interval=active?2000:55000;
         const lastError=await s.get("last-error");
         const errorAt=Date.parse(lastError?.at||"")||0;
         const errorDelay=/429|rate_limit/i.test(lastError?.message||"")?60000:30000;

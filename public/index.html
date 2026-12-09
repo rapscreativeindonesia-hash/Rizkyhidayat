@@ -2573,8 +2573,8 @@ musicImportInput?.addEventListener("change",async()=>{
 cleanupLocalReferences();setInterval(cleanupLocalReferences,60000);
 setInterval(updateLiveIndicator,1000);
 // Active device polling; the server deduplicates TikTok refreshes across devices.
-setInterval(()=>{if(document.visibilityState==="visible")loadTikTok();},5000);
-setInterval(()=>{cloudPoll();},3000);
+setInterval(()=>{if(document.visibilityState==="visible")loadTikTok();},2000);
+setInterval(()=>{cloudPoll();},2000);
 document.addEventListener("visibilitychange",()=>{
  if(document.visibilityState==="visible"){loadTikTok();cloudPoll(true);}
 });
@@ -2583,7 +2583,7 @@ window.addEventListener("online",()=>{cloudPoll(true);if(document.visibilityStat
 render();
 loadTikTok();
 loadCloudWorkspace();
-rhInitPush();rhArchiveTick();setInterval(rhArchiveTick,15000);document.addEventListener("visibilitychange",rhArchiveTick);
+rhInitPush();rhArchiveTick();setInterval(rhArchiveTick,2000);document.addEventListener("visibilitychange",rhArchiveTick);
 })();
 </script>
 </body>
