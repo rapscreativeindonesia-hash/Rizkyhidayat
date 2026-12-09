@@ -2548,7 +2548,7 @@ async function rhTogglePush(){
  if(rhPushBusy)return;rhPushBusy=true;
  try{
   if(!("Notification" in window)||!("PushManager" in window)||!("serviceWorker" in navigator))throw Error("Di iPhone/iPad, buka Safari → Bagikan → Tambahkan ke Layar Utama, lalu buka dashboard dari ikon tersebut.");
-  if(rhPushEnabled&&rhPushReg){const sub=await rhPushReg.pushManager.getSubscription();if(sub){await rhPushAPI("subscription","DELETE",{endpoint:sub.endpoint});await sub.unsubscribe();}rhPushEnabled=false;rhPushPaint();notice("Notifikasi jadwal dinonaktifkan.","ok");return;}
+  if(rhPushEnabled&&rhPushReg){if(!window.confirm("Notifikasi sedang aktif di perangkat ini. Nonaktifkan semua pengingat dan pesan motivasi di perangkat ini?"))return;const sub=await rhPushReg.pushManager.getSubscription();if(sub){await rhPushAPI("subscription","DELETE",{endpoint:sub.endpoint});await sub.unsubscribe();}rhPushEnabled=false;rhPushPaint();notice("Notifikasi jadwal dinonaktifkan.","ok");return;}
   if(await Notification.requestPermission()!=="granted")throw Error("Izin notifikasi belum diberikan. Periksa pengaturan perangkat.");
   if(!rhPushReg){await navigator.serviceWorker.register("/sw.js",{scope:"/"});rhPushReg=await navigator.serviceWorker.ready;}
   const key=await rhPushAPI("key"),want=rhPushBytes(key.publicKey);
