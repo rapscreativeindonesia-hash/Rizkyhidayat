@@ -1356,7 +1356,7 @@ function dashboard(){
  const oauthInfo=oauthErr&&oauthErr!=="connected"?'<div class="tt-disclaimer">'+txt(errorMessages[oauthErr]||"Terjadi kendala otorisasi.")+'</div>':"";
  return '<div class="tt-dashboard tt-fade"><section class="tt-panel" aria-label="TikTok Performance Center">'+
  '<div class="tt-profile-row tt-profile-header"><div class="tt-identity">'+pic+'<div class="tt-profile-copy"><h3>'+txt(username)+'</h3><a class="tt-profile-link" href="https://www.tiktok.com/@ikyhdyat" target="_blank" rel="noopener noreferrer">tiktok.com/@ikyhdyat</a></div></div>'+ 
- '<div class="tt-head-right"><button type="button" class="button rh-push-button" data-action="enable-schedule-push" aria-label="Aktifkan atau nonaktifkan notifikasi jadwal"><svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="1.7" fill="none" aria-hidden="true"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9M10 21h4"/></svg><span id="rh-push-label">Notifikasi</span></button><time class="tt-date" datetime="'+today()+'">'+new Date().toLocaleDateString("id-ID",{timeZone:"Asia/Jakarta",weekday:"long",day:"numeric",month:"short",year:"numeric"})+'</time><div class="tt-actions">'+actionMenu+'</div></div></div>'+ 
+ '<div class="tt-head-right"><button type="button" class="button rh-push-button" data-action="enable-schedule-push" aria-label="Aktifkan atau nonaktifkan notifikasi jadwal" title="Shooting: 15 jam sebelum. Posting: 5 jam dan 10 menit sebelum."><svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="1.7" fill="none" aria-hidden="true"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9M10 21h4"/></svg><span id="rh-push-label">Notifikasi</span></button><time class="tt-date" datetime="'+today()+'">'+new Date().toLocaleDateString("id-ID",{timeZone:"Asia/Jakarta",weekday:"long",day:"numeric",month:"short",year:"numeric"})+'</time><div class="tt-actions">'+actionMenu+'</div></div></div>'+ 
  '<div class="tt-metrics">'+
  '<div class="tt-metric"><div class="tt-metric-label">Followers</div><div class="tt-metric-value">'+follower+'</div><div class="tt-metric-note">'+(allZero?'Belum ada data valid':connected?'Statistik akun':'Belum tersedia')+'</div></div>'+
  '<div class="tt-metric"><div class="tt-metric-label">Total Likes</div><div class="tt-metric-value">'+likes+'</div><div class="tt-metric-note">'+(allZero?'Belum ada data valid':'Statistik akun TikTok')+'</div></div>'+
@@ -2332,7 +2332,7 @@ async function rhTogglePush(){
   if(!sub)sub=await rhPushReg.pushManager.subscribe({userVisibleOnly:true,applicationServerKey:want});
   await rhPushAPI("subscription","POST",{subscription:sub.toJSON()});
   if(cloudAccess==="ok"||cloudAccess==="saving")await syncCloudWorkspace();
-  rhPushEnabled=true;rhPushPaint();notice("Notifikasi aktif: 30 menit sebelum dan saat jadwal (WIB).","ok");
+  rhPushEnabled=true;rhPushPaint();notice("Notifikasi aktif: shooting H-15 jam; posting H-5 jam dan H-10 menit (WIB).","ok");
  }catch(e){alert(e.message);}finally{rhPushBusy=false;}
 }
 function rhArchiveTick(){

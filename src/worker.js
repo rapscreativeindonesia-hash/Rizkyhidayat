@@ -169,9 +169,13 @@ function pushDue(workspace,now=Date.now()){
   for(const [kind,date,time] of [["Shooting",item.shoot_date,item.shoot_time],["Posting",item.date,item.post_time]]){
    if(!/^(?:[01]\d|2[0-3]):[0-5]\d$/.test(time||"")||rhScheduleDone(item,kind))continue;
    const at=rhScheduleTime(date,time);if(!Number.isFinite(at))continue;
-   const early=at-30*60000;
-   const phase=now>=at&&now-at<5*60000?"now":now>=early&&now-early<5*60000?"early":"";
-   if(phase)out.push({key:item.id+"|"+kind+"|"+date+"|"+time+"|"+phase,at,title:String(item.title||"Konten").slice(0,90),kind,time,phase});
+   const reminders=kind==="Shooting"?[[900,"15 jam"]]:[[300,"5 jam"],[10,"10 menit"]];
+   for(const [minutes,interval] of reminders){
+    const reminderAt=at-minutes*60000;
+    if(now>=reminderAt&&now-reminderAt<5*60000&&now<at){
+     out.push({key:item.id+"|"+kind+"|"+date+"|"+time+"|before-"+minutes,at,reminderAt,title:String(item.title||"Konten").slice(0,90),kind,time,interval});
+    }
+   }
   }
  }
  return out.sort((a,b)=>a.at-b.at);
@@ -216,7 +220,7 @@ async function runSchedulePush(storage){
  for(const [id,row] of rows){
   const sent=Object.fromEntries(Object.entries(row.sent||{}).filter(([,at])=>now-at<2*86400000));
   const pending=due.filter(d=>!sent[d.key]).slice(0,4);if(!pending.length)continue;
-  const payload=pending.length===1?{title:pending[0].kind+(pending[0].phase==="early"?" dalam 30 menit":" sekarang"),body:pending[0].title+" · "+pending[0].time+" WIB",tag:"ikoy-"+await pushHash(pending[0].key)}:{title:"Pengingat "+pending.length+" jadwal konten",body:pending.map(d=>d.kind+" "+d.time+" · "+d.title.slice(0,55)).join("\n"),tag:"ikoy-"+await pushHash(pending.map(d=>d.key).join("|"))};
+  const payload=pending.length===1?{title:pending[0].kind+" dalam "+pending[0].interval,body:pending[0].title+" · "+pending[0].time+" WIB",tag:"ikoy-"+await pushHash(pending[0].key)}:{title:"Pengingat "+pending.length+" jadwal konten",body:pending.map(d=>d.kind+" dalam "+d.interval+" ("+d.time+" WIB) · "+d.title.slice(0,55)).join("\n"),tag:"ikoy-"+await pushHash(pending.map(d=>d.key).join("|"))};
   try{const status=await sendSchedulePush(key,row.subscription,payload,row.subject);if(status===404||status===410){await storage.delete(id);continue;}if(status>=200&&status<300){for(const d of pending)sent[d.key]=now;await storage.put(id,{...row,sent});}}catch(e){console.warn("schedule_push_failed",String(e.message||e).slice(0,80));}
  }
 }
