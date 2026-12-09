@@ -1,4 +1,4 @@
-import { createECDH, createHmac, createCipheriv, createPrivateKey, sign, randomBytes } from "node:crypto";
+import { createECDH, createHmac, createCipheriv, randomBytes } from "node:crypto";
 import { Buffer } from "node:buffer";
 
 function hkdf32(ikm,salt,info,len){
@@ -22,11 +22,23 @@ export function encryptWebPush(subscription,payload,ephemeralPrivateKey=null,sal
  const header=Buffer.alloc(21);salt.copy(header);header.writeUInt32BE(4096,16);header[20]=pub.length;
  return Buffer.concat([header,pub,encrypted]);
 }
-export function vapidAuthorization(key,endpoint,subject,now=Date.now()){
+export async function vapidAuthorization(key,endpoint,subject,now=Date.now()){
  const encode=value=>Buffer.from(JSON.stringify(value),"utf8").toString("base64url");
  const unsigned=encode({typ:"JWT",alg:"ES256"})+"."+encode({aud:new URL(endpoint).origin,exp:Math.floor(now/1000)+43200,sub:subject});
- const privateKey=createPrivateKey({key:{kty:"EC",crv:"P-256",x:key.privateJwk.x,y:key.privateJwk.y,d:key.privateJwk.d},format:"jwk"});
- const signature=sign("sha256",Buffer.from(unsigned,"ascii"),{key:privateKey,dsaEncoding:"ieee-p1363"});
+ const publicBytes=Buffer.from(key.publicKey,"base64url"),d=Buffer.from(key.privateJwk?.d||"","base64url");
+ if(publicBytes.length!==65||publicBytes[0]!==4||d.length!==32)throw Error("VAPID stored key has invalid length");
+ const x=publicBytes.subarray(1,33).toString("base64url"),y=publicBytes.subarray(33,65).toString("base64url");
+ const algorithm={name:"ECDSA",namedCurve:"P-256"},signatureAlgorithm={name:"ECDSA",hash:"SHA-256"};
+ let signingKey;
+ try{signingKey=await crypto.subtle.importKey("jwk",{kty:"EC",crv:"P-256",x,y,d:d.toString("base64url"),ext:true,key_ops:["sign"]},algorithm,false,["sign"]);}
+ catch{
+  const pkcs8=Buffer.concat([Buffer.from("308187020100301306072a8648ce3d020106082a8648ce3d030107046d306b0201010420","hex"),d,Buffer.from("a144034200","hex"),publicBytes]);
+  signingKey=await crypto.subtle.importKey("pkcs8",pkcs8,algorithm,false,["sign"]);
+ }
+ const bytes=new TextEncoder().encode(unsigned);
+ const signature=new Uint8Array(await crypto.subtle.sign(signatureAlgorithm,signingKey,bytes));
  if(signature.length!==64)throw Error("Invalid ES256 signature length");
- return "vapid t="+unsigned+"."+signature.toString("base64url")+", k="+key.publicKey;
+ const verifyingKey=await crypto.subtle.importKey("raw",publicBytes,algorithm,false,["verify"]);
+ if(!await crypto.subtle.verify(signatureAlgorithm,verifyingKey,signature,bytes))throw Error("VAPID public and private key mismatch");
+ return "vapid t="+unsigned+"."+Buffer.from(signature).toString("base64url")+", k="+key.publicKey;
 }

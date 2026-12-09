@@ -203,6 +203,8 @@ function pushStageError(stage,error){
  if(/network connection lost|fetch failed|connection reset|socket hang up/i.test(raw))detail="network_connection_lost";
  else if(/timeout|timed out|abort/i.test(raw))detail="timeout";
  else if(/not supported|not implemented|unsupported/i.test(raw))detail="unsupported_operation";
+ else if(/public and private key mismatch/i.test(raw))detail="stored_key_mismatch";
+ else if(/stored key has invalid length/i.test(raw))detail="stored_key_invalid_length";
  else if(/key|curve|point|signature/i.test(raw))detail="invalid_key_or_signature";
  else if(/redirect/i.test(raw))detail="unexpected_redirect";
  else if(/limit|quota|too many/i.test(raw))detail="runtime_limit";
@@ -212,7 +214,7 @@ async function sendSchedulePush(key,subscription,payload,subject){
  let encrypted,authorization;
  try{encrypted=encryptWebPush(subscription,{title:payload.title,body:payload.body,tag:payload.tag});}
  catch(e){const result=pushStageError("encryption",e);console.warn("push_stage",result.reason);return result;}
- try{authorization=vapidAuthorization(key,subscription.endpoint,subject);}
+ try{authorization=await vapidAuthorization(key,subscription.endpoint,subject);}
  catch(e){const result=pushStageError("vapid",e);console.warn("push_stage",result.reason);return result;}
  let response;
  try{
