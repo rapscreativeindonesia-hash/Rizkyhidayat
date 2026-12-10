@@ -7515,7 +7515,7 @@ const BANK={
 };
 const DAY=86400000, WIB=7*3600000;
 const EPOCH=Math.floor(Date.parse("2026-12-09T00:00:00Z")/DAY);
-const SLOTS=[["dawn",240],["seven",420],["morning",480,719],["noon",720],["afternoon",780,1080],["night",1260]];
+const SLOTS=[["dawn",240],["seven",420],["morning",540],["noon",720],["afternoon",1080],["night",1260]];
 function hash(value){let h=2166136261;for(const c of value){h=Math.imul(h^c.charCodeAt(0),16777619);}return h>>>0;}
 function mod(x,n){return ((x%n)+n)%n;}
 function order(category,cycle){
