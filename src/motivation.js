@@ -1,4 +1,4 @@
-// 1,500 casual, purpose-specific Indonesian messages.
+// 1,500 casual messages, with 07:00 dedicated to personal hopes and loved ones.
 const BANK={
  "dawn": [
   {
@@ -1255,1253 +1255,1253 @@ const BANK={
  "seven": [
   {
    "id": "seven-1",
-   "title": "Remember Your Why",
-   "body": "Semangat kerja hari ini. Masih banyak mimpi yang harus kamu wujudin dan seseorang yang pengin kamu bahagiain. Jangan kebanyakan nunda, tapi jangan lupa jaga kesehatan dan ibadah juga."
+   "title": "For Your Dreams",
+   "body": "Selamat pagi. Masih banyak mimpi yang pengin kamu wujudin. Semoga satu per satu bisa tercapai dengan usaha dan doa."
   },
   {
    "id": "seven-2",
-   "title": "Remember Your Why",
-   "body": "Semangat kerja hari ini. Masih banyak mimpi yang harus kamu wujudin dan seseorang yang pengin kamu bahagiain. Selesaikan kerjaan yang udah kamu rencanakan pagi ini."
+   "title": "For Your Dreams",
+   "body": "Selamat pagi. Masih banyak mimpi yang pengin kamu wujudin. Kamu layak memperjuangkan masa depan yang kamu inginkan."
   },
   {
    "id": "seven-3",
-   "title": "Remember Your Why",
-   "body": "Semangat kerja hari ini. Masih banyak mimpi yang harus kamu wujudin dan seseorang yang pengin kamu bahagiain. Jangan nunda kerjaan yang sebenarnya bisa kamu mulai sekarang."
+   "title": "For Your Dreams",
+   "body": "Selamat pagi. Masih banyak mimpi yang pengin kamu wujudin. Semoga nanti kamu bisa menikmati hasil dari semua usaha yang kamu jalanin sekarang."
   },
   {
    "id": "seven-4",
-   "title": "Remember Your Why",
-   "body": "Semangat kerja hari ini. Masih banyak mimpi yang harus kamu wujudin dan seseorang yang pengin kamu bahagiain. Usahakan ada progres yang bisa kamu lihat sebelum hari ini selesai."
+   "title": "For Your Dreams",
+   "body": "Selamat pagi. Masih banyak mimpi yang pengin kamu wujudin. Jangan menyerah cuma karena hasilnya belum kelihatan."
   },
   {
    "id": "seven-5",
-   "title": "Remember Your Why",
-   "body": "Semangat kerja hari ini. Masih banyak mimpi yang harus kamu wujudin dan seseorang yang pengin kamu bahagiain. Kalau belum tahu caranya, belajar dan coba satu cara yang masuk akal."
+   "title": "For Your Dreams",
+   "body": "Selamat pagi. Masih banyak mimpi yang pengin kamu wujudin. Semoga Allah kasih kamu kesehatan dan kesempatan buat terus berusaha."
   },
   {
    "id": "seven-6",
-   "title": "Remember Your Why",
-   "body": "Semangat kerja hari ini. Masih banyak mimpi yang harus kamu wujudin dan seseorang yang pengin kamu bahagiain. Jaga komitmen yang udah kamu buat untuk dirimu sendiri."
+   "title": "For Your Dreams",
+   "body": "Selamat pagi. Masih banyak mimpi yang pengin kamu wujudin. Jalanin hari ini dengan semangat, tapi tetap jaga diri baik-baik."
   },
   {
    "id": "seven-7",
-   "title": "Remember Your Why",
-   "body": "Semangat kerja hari ini. Masih banyak mimpi yang harus kamu wujudin dan seseorang yang pengin kamu bahagiain. Pakai waktu yang kamu punya untuk sesuatu yang mendekatkanmu pada tujuan."
+   "title": "For Your Dreams",
+   "body": "Selamat pagi. Masih banyak mimpi yang pengin kamu wujudin. Semoga hari ini ada hal baik yang bikin kamu makin yakin sama pilihanmu."
   },
   {
    "id": "seven-8",
-   "title": "Remember Your Why",
-   "body": "Semangat kerja hari ini. Masih banyak mimpi yang harus kamu wujudin dan seseorang yang pengin kamu bahagiain. Nggak perlu membuktikan apa pun ke orang lain. Fokus pada tujuanmu sendiri."
+   "title": "For Your Dreams",
+   "body": "Selamat pagi. Masih banyak mimpi yang pengin kamu wujudin. Kamu nggak perlu punya semuanya sekarang. Semoga nanti kamu bisa mendapatkan yang kamu perjuangkan."
   },
   {
    "id": "seven-9",
-   "title": "Remember Your Why",
-   "body": "Semangat kerja hari ini. Masih banyak mimpi yang harus kamu wujudin dan seseorang yang pengin kamu bahagiain. Semoga usaha hari ini bantu kamu mencapai kehidupan yang kamu inginkan."
+   "title": "For Your Dreams",
+   "body": "Selamat pagi. Masih banyak mimpi yang pengin kamu wujudin. Tetap percaya bahwa kamu bisa belajar dan jadi lebih baik."
   },
   {
    "id": "seven-10",
-   "title": "Remember Your Why",
-   "body": "Semangat kerja hari ini. Masih banyak mimpi yang harus kamu wujudin dan seseorang yang pengin kamu bahagiain. Jangan lupa, orang yang kamu sayang juga membutuhkan waktu dan perhatianmu."
+   "title": "For Your Dreams",
+   "body": "Selamat pagi. Masih banyak mimpi yang pengin kamu wujudin. Semoga kamu bisa hidup dengan lebih tenang dan bahagia suatu hari nanti."
   },
   {
    "id": "seven-11",
-   "title": "Remember Your Why",
-   "body": "Kamu pengin benerin hidupmu dan bantu orang-orang yang kamu sayang. Jangan kebanyakan nunda, tapi jangan lupa jaga kesehatan dan ibadah juga."
+   "title": "For Your Dreams",
+   "body": "Semangat hari ini, ya. Kamu punya cita-cita yang berarti buat hidupmu. Semoga satu per satu bisa tercapai dengan usaha dan doa."
   },
   {
    "id": "seven-12",
-   "title": "Remember Your Why",
-   "body": "Kamu pengin benerin hidupmu dan bantu orang-orang yang kamu sayang. Selesaikan kerjaan yang udah kamu rencanakan pagi ini."
+   "title": "For Your Dreams",
+   "body": "Semangat hari ini, ya. Kamu punya cita-cita yang berarti buat hidupmu. Kamu layak memperjuangkan masa depan yang kamu inginkan."
   },
   {
    "id": "seven-13",
-   "title": "Remember Your Why",
-   "body": "Kamu pengin benerin hidupmu dan bantu orang-orang yang kamu sayang. Jangan nunda kerjaan yang sebenarnya bisa kamu mulai sekarang."
+   "title": "For Your Dreams",
+   "body": "Semangat hari ini, ya. Kamu punya cita-cita yang berarti buat hidupmu. Semoga nanti kamu bisa menikmati hasil dari semua usaha yang kamu jalanin sekarang."
   },
   {
    "id": "seven-14",
-   "title": "Remember Your Why",
-   "body": "Kamu pengin benerin hidupmu dan bantu orang-orang yang kamu sayang. Usahakan ada progres yang bisa kamu lihat sebelum hari ini selesai."
+   "title": "For Your Dreams",
+   "body": "Semangat hari ini, ya. Kamu punya cita-cita yang berarti buat hidupmu. Jangan menyerah cuma karena hasilnya belum kelihatan."
   },
   {
    "id": "seven-15",
-   "title": "Remember Your Why",
-   "body": "Kamu pengin benerin hidupmu dan bantu orang-orang yang kamu sayang. Kalau belum tahu caranya, belajar dan coba satu cara yang masuk akal."
+   "title": "For Your Dreams",
+   "body": "Semangat hari ini, ya. Kamu punya cita-cita yang berarti buat hidupmu. Semoga Allah kasih kamu kesehatan dan kesempatan buat terus berusaha."
   },
   {
    "id": "seven-16",
-   "title": "Remember Your Why",
-   "body": "Kamu pengin benerin hidupmu dan bantu orang-orang yang kamu sayang. Jaga komitmen yang udah kamu buat untuk dirimu sendiri."
+   "title": "For Your Dreams",
+   "body": "Semangat hari ini, ya. Kamu punya cita-cita yang berarti buat hidupmu. Jalanin hari ini dengan semangat, tapi tetap jaga diri baik-baik."
   },
   {
    "id": "seven-17",
-   "title": "Remember Your Why",
-   "body": "Kamu pengin benerin hidupmu dan bantu orang-orang yang kamu sayang. Pakai waktu yang kamu punya untuk sesuatu yang mendekatkanmu pada tujuan."
+   "title": "For Your Dreams",
+   "body": "Semangat hari ini, ya. Kamu punya cita-cita yang berarti buat hidupmu. Semoga hari ini ada hal baik yang bikin kamu makin yakin sama pilihanmu."
   },
   {
    "id": "seven-18",
-   "title": "Remember Your Why",
-   "body": "Kamu pengin benerin hidupmu dan bantu orang-orang yang kamu sayang. Nggak perlu membuktikan apa pun ke orang lain. Fokus pada tujuanmu sendiri."
+   "title": "For Your Dreams",
+   "body": "Semangat hari ini, ya. Kamu punya cita-cita yang berarti buat hidupmu. Kamu nggak perlu punya semuanya sekarang. Semoga nanti kamu bisa mendapatkan yang kamu perjuangkan."
   },
   {
    "id": "seven-19",
-   "title": "Remember Your Why",
-   "body": "Kamu pengin benerin hidupmu dan bantu orang-orang yang kamu sayang. Semoga usaha hari ini bantu kamu mencapai kehidupan yang kamu inginkan."
+   "title": "For Your Dreams",
+   "body": "Semangat hari ini, ya. Kamu punya cita-cita yang berarti buat hidupmu. Tetap percaya bahwa kamu bisa belajar dan jadi lebih baik."
   },
   {
    "id": "seven-20",
-   "title": "Remember Your Why",
-   "body": "Kamu pengin benerin hidupmu dan bantu orang-orang yang kamu sayang. Jangan lupa, orang yang kamu sayang juga membutuhkan waktu dan perhatianmu."
+   "title": "For Your Dreams",
+   "body": "Semangat hari ini, ya. Kamu punya cita-cita yang berarti buat hidupmu. Semoga kamu bisa hidup dengan lebih tenang dan bahagia suatu hari nanti."
   },
   {
    "id": "seven-21",
-   "title": "Remember Your Why",
-   "body": "Ingat lagi alasan kamu pengin punya penghasilan yang lebih baik. Jangan kebanyakan nunda, tapi jangan lupa jaga kesehatan dan ibadah juga."
+   "title": "For Your Dreams",
+   "body": "Bangun pagi ini dengan ingat kehidupan yang pengin kamu punya nanti. Semoga satu per satu bisa tercapai dengan usaha dan doa."
   },
   {
    "id": "seven-22",
-   "title": "Remember Your Why",
-   "body": "Ingat lagi alasan kamu pengin punya penghasilan yang lebih baik. Selesaikan kerjaan yang udah kamu rencanakan pagi ini."
+   "title": "For Your Dreams",
+   "body": "Bangun pagi ini dengan ingat kehidupan yang pengin kamu punya nanti. Kamu layak memperjuangkan masa depan yang kamu inginkan."
   },
   {
    "id": "seven-23",
-   "title": "Remember Your Why",
-   "body": "Ingat lagi alasan kamu pengin punya penghasilan yang lebih baik. Jangan nunda kerjaan yang sebenarnya bisa kamu mulai sekarang."
+   "title": "For Your Dreams",
+   "body": "Bangun pagi ini dengan ingat kehidupan yang pengin kamu punya nanti. Semoga nanti kamu bisa menikmati hasil dari semua usaha yang kamu jalanin sekarang."
   },
   {
    "id": "seven-24",
-   "title": "Remember Your Why",
-   "body": "Ingat lagi alasan kamu pengin punya penghasilan yang lebih baik. Usahakan ada progres yang bisa kamu lihat sebelum hari ini selesai."
+   "title": "For Your Dreams",
+   "body": "Bangun pagi ini dengan ingat kehidupan yang pengin kamu punya nanti. Jangan menyerah cuma karena hasilnya belum kelihatan."
   },
   {
    "id": "seven-25",
-   "title": "Remember Your Why",
-   "body": "Ingat lagi alasan kamu pengin punya penghasilan yang lebih baik. Kalau belum tahu caranya, belajar dan coba satu cara yang masuk akal."
+   "title": "For Your Dreams",
+   "body": "Bangun pagi ini dengan ingat kehidupan yang pengin kamu punya nanti. Semoga Allah kasih kamu kesehatan dan kesempatan buat terus berusaha."
   },
   {
    "id": "seven-26",
-   "title": "Remember Your Why",
-   "body": "Ingat lagi alasan kamu pengin punya penghasilan yang lebih baik. Jaga komitmen yang udah kamu buat untuk dirimu sendiri."
+   "title": "For Your Dreams",
+   "body": "Bangun pagi ini dengan ingat kehidupan yang pengin kamu punya nanti. Jalanin hari ini dengan semangat, tapi tetap jaga diri baik-baik."
   },
   {
    "id": "seven-27",
-   "title": "Remember Your Why",
-   "body": "Ingat lagi alasan kamu pengin punya penghasilan yang lebih baik. Pakai waktu yang kamu punya untuk sesuatu yang mendekatkanmu pada tujuan."
+   "title": "For Your Dreams",
+   "body": "Bangun pagi ini dengan ingat kehidupan yang pengin kamu punya nanti. Semoga hari ini ada hal baik yang bikin kamu makin yakin sama pilihanmu."
   },
   {
    "id": "seven-28",
-   "title": "Remember Your Why",
-   "body": "Ingat lagi alasan kamu pengin punya penghasilan yang lebih baik. Nggak perlu membuktikan apa pun ke orang lain. Fokus pada tujuanmu sendiri."
+   "title": "For Your Dreams",
+   "body": "Bangun pagi ini dengan ingat kehidupan yang pengin kamu punya nanti. Kamu nggak perlu punya semuanya sekarang. Semoga nanti kamu bisa mendapatkan yang kamu perjuangkan."
   },
   {
    "id": "seven-29",
-   "title": "Remember Your Why",
-   "body": "Ingat lagi alasan kamu pengin punya penghasilan yang lebih baik. Semoga usaha hari ini bantu kamu mencapai kehidupan yang kamu inginkan."
+   "title": "For Your Dreams",
+   "body": "Bangun pagi ini dengan ingat kehidupan yang pengin kamu punya nanti. Tetap percaya bahwa kamu bisa belajar dan jadi lebih baik."
   },
   {
    "id": "seven-30",
-   "title": "Remember Your Why",
-   "body": "Ingat lagi alasan kamu pengin punya penghasilan yang lebih baik. Jangan lupa, orang yang kamu sayang juga membutuhkan waktu dan perhatianmu."
+   "title": "For Your Dreams",
+   "body": "Bangun pagi ini dengan ingat kehidupan yang pengin kamu punya nanti. Semoga kamu bisa hidup dengan lebih tenang dan bahagia suatu hari nanti."
   },
   {
    "id": "seven-31",
-   "title": "Remember Your Why",
-   "body": "Orang yang kamu sayang juga menjadi salah satu alasan kamu pengin berhasil. Jangan kebanyakan nunda, tapi jangan lupa jaga kesehatan dan ibadah juga."
+   "title": "For Your Dreams",
+   "body": "Kamu pernah punya banyak harapan buat masa depanmu. Jangan lupa sama harapan itu. Semoga satu per satu bisa tercapai dengan usaha dan doa."
   },
   {
    "id": "seven-32",
-   "title": "Remember Your Why",
-   "body": "Orang yang kamu sayang juga menjadi salah satu alasan kamu pengin berhasil. Selesaikan kerjaan yang udah kamu rencanakan pagi ini."
+   "title": "For Your Dreams",
+   "body": "Kamu pernah punya banyak harapan buat masa depanmu. Jangan lupa sama harapan itu. Kamu layak memperjuangkan masa depan yang kamu inginkan."
   },
   {
    "id": "seven-33",
-   "title": "Remember Your Why",
-   "body": "Orang yang kamu sayang juga menjadi salah satu alasan kamu pengin berhasil. Jangan nunda kerjaan yang sebenarnya bisa kamu mulai sekarang."
+   "title": "For Your Dreams",
+   "body": "Kamu pernah punya banyak harapan buat masa depanmu. Jangan lupa sama harapan itu. Semoga nanti kamu bisa menikmati hasil dari semua usaha yang kamu jalanin sekarang."
   },
   {
    "id": "seven-34",
-   "title": "Remember Your Why",
-   "body": "Orang yang kamu sayang juga menjadi salah satu alasan kamu pengin berhasil. Usahakan ada progres yang bisa kamu lihat sebelum hari ini selesai."
+   "title": "For Your Dreams",
+   "body": "Kamu pernah punya banyak harapan buat masa depanmu. Jangan lupa sama harapan itu. Jangan menyerah cuma karena hasilnya belum kelihatan."
   },
   {
    "id": "seven-35",
-   "title": "Remember Your Why",
-   "body": "Orang yang kamu sayang juga menjadi salah satu alasan kamu pengin berhasil. Kalau belum tahu caranya, belajar dan coba satu cara yang masuk akal."
+   "title": "For Your Dreams",
+   "body": "Kamu pernah punya banyak harapan buat masa depanmu. Jangan lupa sama harapan itu. Semoga Allah kasih kamu kesehatan dan kesempatan buat terus berusaha."
   },
   {
    "id": "seven-36",
-   "title": "Remember Your Why",
-   "body": "Orang yang kamu sayang juga menjadi salah satu alasan kamu pengin berhasil. Jaga komitmen yang udah kamu buat untuk dirimu sendiri."
+   "title": "For Your Dreams",
+   "body": "Kamu pernah punya banyak harapan buat masa depanmu. Jangan lupa sama harapan itu. Jalanin hari ini dengan semangat, tapi tetap jaga diri baik-baik."
   },
   {
    "id": "seven-37",
-   "title": "Remember Your Why",
-   "body": "Orang yang kamu sayang juga menjadi salah satu alasan kamu pengin berhasil. Pakai waktu yang kamu punya untuk sesuatu yang mendekatkanmu pada tujuan."
+   "title": "For Your Dreams",
+   "body": "Kamu pernah punya banyak harapan buat masa depanmu. Jangan lupa sama harapan itu. Semoga hari ini ada hal baik yang bikin kamu makin yakin sama pilihanmu."
   },
   {
    "id": "seven-38",
-   "title": "Remember Your Why",
-   "body": "Orang yang kamu sayang juga menjadi salah satu alasan kamu pengin berhasil. Nggak perlu membuktikan apa pun ke orang lain. Fokus pada tujuanmu sendiri."
+   "title": "For Your Dreams",
+   "body": "Kamu pernah punya banyak harapan buat masa depanmu. Jangan lupa sama harapan itu. Kamu nggak perlu punya semuanya sekarang. Semoga nanti kamu bisa mendapatkan yang kamu perjuangkan."
   },
   {
    "id": "seven-39",
-   "title": "Remember Your Why",
-   "body": "Orang yang kamu sayang juga menjadi salah satu alasan kamu pengin berhasil. Semoga usaha hari ini bantu kamu mencapai kehidupan yang kamu inginkan."
+   "title": "For Your Dreams",
+   "body": "Kamu pernah punya banyak harapan buat masa depanmu. Jangan lupa sama harapan itu. Tetap percaya bahwa kamu bisa belajar dan jadi lebih baik."
   },
   {
    "id": "seven-40",
-   "title": "Remember Your Why",
-   "body": "Orang yang kamu sayang juga menjadi salah satu alasan kamu pengin berhasil. Jangan lupa, orang yang kamu sayang juga membutuhkan waktu dan perhatianmu."
+   "title": "For Your Dreams",
+   "body": "Kamu pernah punya banyak harapan buat masa depanmu. Jangan lupa sama harapan itu. Semoga kamu bisa hidup dengan lebih tenang dan bahagia suatu hari nanti."
   },
   {
    "id": "seven-41",
-   "title": "Remember Your Why",
-   "body": "Kamu punya tujuan yang penting, bukan sekadar pengin terlihat sukses. Jangan kebanyakan nunda, tapi jangan lupa jaga kesehatan dan ibadah juga."
+   "title": "For Your Dreams",
+   "body": "Semoga pagi ini kamu masih punya semangat buat memperjuangkan mimpi-mimpimu. Semoga satu per satu bisa tercapai dengan usaha dan doa."
   },
   {
    "id": "seven-42",
-   "title": "Remember Your Why",
-   "body": "Kamu punya tujuan yang penting, bukan sekadar pengin terlihat sukses. Selesaikan kerjaan yang udah kamu rencanakan pagi ini."
+   "title": "For Your Dreams",
+   "body": "Semoga pagi ini kamu masih punya semangat buat memperjuangkan mimpi-mimpimu. Kamu layak memperjuangkan masa depan yang kamu inginkan."
   },
   {
    "id": "seven-43",
-   "title": "Remember Your Why",
-   "body": "Kamu punya tujuan yang penting, bukan sekadar pengin terlihat sukses. Jangan nunda kerjaan yang sebenarnya bisa kamu mulai sekarang."
+   "title": "For Your Dreams",
+   "body": "Semoga pagi ini kamu masih punya semangat buat memperjuangkan mimpi-mimpimu. Semoga nanti kamu bisa menikmati hasil dari semua usaha yang kamu jalanin sekarang."
   },
   {
    "id": "seven-44",
-   "title": "Remember Your Why",
-   "body": "Kamu punya tujuan yang penting, bukan sekadar pengin terlihat sukses. Usahakan ada progres yang bisa kamu lihat sebelum hari ini selesai."
+   "title": "For Your Dreams",
+   "body": "Semoga pagi ini kamu masih punya semangat buat memperjuangkan mimpi-mimpimu. Jangan menyerah cuma karena hasilnya belum kelihatan."
   },
   {
    "id": "seven-45",
-   "title": "Remember Your Why",
-   "body": "Kamu punya tujuan yang penting, bukan sekadar pengin terlihat sukses. Kalau belum tahu caranya, belajar dan coba satu cara yang masuk akal."
+   "title": "For Your Dreams",
+   "body": "Semoga pagi ini kamu masih punya semangat buat memperjuangkan mimpi-mimpimu. Semoga Allah kasih kamu kesehatan dan kesempatan buat terus berusaha."
   },
   {
    "id": "seven-46",
-   "title": "Remember Your Why",
-   "body": "Kamu punya tujuan yang penting, bukan sekadar pengin terlihat sukses. Jaga komitmen yang udah kamu buat untuk dirimu sendiri."
+   "title": "For Your Dreams",
+   "body": "Semoga pagi ini kamu masih punya semangat buat memperjuangkan mimpi-mimpimu. Jalanin hari ini dengan semangat, tapi tetap jaga diri baik-baik."
   },
   {
    "id": "seven-47",
-   "title": "Remember Your Why",
-   "body": "Kamu punya tujuan yang penting, bukan sekadar pengin terlihat sukses. Pakai waktu yang kamu punya untuk sesuatu yang mendekatkanmu pada tujuan."
+   "title": "For Your Dreams",
+   "body": "Semoga pagi ini kamu masih punya semangat buat memperjuangkan mimpi-mimpimu. Semoga hari ini ada hal baik yang bikin kamu makin yakin sama pilihanmu."
   },
   {
    "id": "seven-48",
-   "title": "Remember Your Why",
-   "body": "Kamu punya tujuan yang penting, bukan sekadar pengin terlihat sukses. Nggak perlu membuktikan apa pun ke orang lain. Fokus pada tujuanmu sendiri."
+   "title": "For Your Dreams",
+   "body": "Semoga pagi ini kamu masih punya semangat buat memperjuangkan mimpi-mimpimu. Kamu nggak perlu punya semuanya sekarang. Semoga nanti kamu bisa mendapatkan yang kamu perjuangkan."
   },
   {
    "id": "seven-49",
-   "title": "Remember Your Why",
-   "body": "Kamu punya tujuan yang penting, bukan sekadar pengin terlihat sukses. Semoga usaha hari ini bantu kamu mencapai kehidupan yang kamu inginkan."
+   "title": "For Your Dreams",
+   "body": "Semoga pagi ini kamu masih punya semangat buat memperjuangkan mimpi-mimpimu. Tetap percaya bahwa kamu bisa belajar dan jadi lebih baik."
   },
   {
    "id": "seven-50",
-   "title": "Remember Your Why",
-   "body": "Kamu punya tujuan yang penting, bukan sekadar pengin terlihat sukses. Jangan lupa, orang yang kamu sayang juga membutuhkan waktu dan perhatianmu."
+   "title": "For Your Dreams",
+   "body": "Semoga pagi ini kamu masih punya semangat buat memperjuangkan mimpi-mimpimu. Semoga kamu bisa hidup dengan lebih tenang dan bahagia suatu hari nanti."
   },
   {
    "id": "seven-51",
-   "title": "Keep Your Promise",
-   "body": "Ingat nggak, kamu pernah bilang mau lebih konsisten? Hari ini, mulai dengan satu kerjaan yang selama ini kamu tunda."
+   "title": "For Someone You Love",
+   "body": "Ingat, ada seseorang yang pengin kamu bahagiain. Semoga Allah mudahkan semua usaha baikmu."
   },
   {
    "id": "seven-52",
-   "title": "Keep Your Promise",
-   "body": "Ingat nggak, kamu pernah bilang mau lebih konsisten? Catat apa yang pengin kamu selesaikan dan cek hasilnya nanti malam."
+   "title": "For Someone You Love",
+   "body": "Ingat, ada seseorang yang pengin kamu bahagiain. Semoga kalian selalu diberi kesehatan, kebahagiaan, dan rezeki yang cukup."
   },
   {
    "id": "seven-53",
-   "title": "Keep Your Promise",
-   "body": "Ingat nggak, kamu pernah bilang mau lebih konsisten? Kurangi waktu yang habis untuk hal yang nggak penting."
+   "title": "For Someone You Love",
+   "body": "Ingat, ada seseorang yang pengin kamu bahagiain. Jangan lupa doain dia juga hari ini."
   },
   {
    "id": "seven-54",
-   "title": "Keep Your Promise",
-   "body": "Ingat nggak, kamu pernah bilang mau lebih konsisten? Coba tunjukin ke diri sendiri kalau kamu bisa nyelesaiin yang udah kamu mulai."
+   "title": "For Someone You Love",
+   "body": "Ingat, ada seseorang yang pengin kamu bahagiain. Semoga kalian bisa menikmati hidup yang kalian impikan nanti."
   },
   {
    "id": "seven-55",
-   "title": "Keep Your Promise",
-   "body": "Ingat nggak, kamu pernah bilang mau lebih konsisten? Mulai tepat waktu tanpa nunggu motivasi datang."
+   "title": "For Someone You Love",
+   "body": "Ingat, ada seseorang yang pengin kamu bahagiain. Jangan lupa, perhatian dan waktu juga penting buat orang yang kamu sayang."
   },
   {
    "id": "seven-56",
-   "title": "Keep Your Promise",
-   "body": "Ingat nggak, kamu pernah bilang mau lebih konsisten? Kalau rencanamu terlalu berat, sesuaikan dan tetap kerjain."
+   "title": "For Someone You Love",
+   "body": "Ingat, ada seseorang yang pengin kamu bahagiain. Semoga niat baikmu buat bahagiain dia bisa terwujud."
   },
   {
    "id": "seven-57",
-   "title": "Keep Your Promise",
-   "body": "Ingat nggak, kamu pernah bilang mau lebih konsisten? Jangan batalkan seluruh rencana cuma karena satu hal meleset."
+   "title": "For Someone You Love",
+   "body": "Ingat, ada seseorang yang pengin kamu bahagiain. Semoga kalian bisa terus saling mendukung dalam keadaan apa pun."
   },
   {
    "id": "seven-58",
-   "title": "Keep Your Promise",
-   "body": "Ingat nggak, kamu pernah bilang mau lebih konsisten? Kerjain tugas utama sebelum sibuk dengan hal lain."
+   "title": "For Someone You Love",
+   "body": "Ingat, ada seseorang yang pengin kamu bahagiain. Tetap semangat ya, dan jaga kesehatanmu juga."
   },
   {
    "id": "seven-59",
-   "title": "Keep Your Promise",
-   "body": "Ingat nggak, kamu pernah bilang mau lebih konsisten? Berikan waktu yang cukup buat belajar dan benerin kualitas kerjaan."
+   "title": "For Someone You Love",
+   "body": "Ingat, ada seseorang yang pengin kamu bahagiain. Semoga Allah jaga kalian dan mudahkan urusan kalian."
   },
   {
    "id": "seven-60",
-   "title": "Keep Your Promise",
-   "body": "Ingat nggak, kamu pernah bilang mau lebih konsisten? Nggak perlu nunggu semangat dulu. Biasain kerjain yang udah kamu rencanain."
+   "title": "For Someone You Love",
+   "body": "Ingat, ada seseorang yang pengin kamu bahagiain. Semoga suatu hari kamu bisa memberi kehidupan yang lebih nyaman buat kalian."
   },
   {
    "id": "seven-61",
-   "title": "Keep Your Promise",
-   "body": "Targetmu nggak akan tercapai kalau cuma dipikirkan setiap pagi. Hari ini, mulai dengan satu kerjaan yang selama ini kamu tunda."
+   "title": "For Someone You Love",
+   "body": "Semoga hari ini kamu tetap semangat buat orang yang kamu sayang. Semoga Allah mudahkan semua usaha baikmu."
   },
   {
    "id": "seven-62",
-   "title": "Keep Your Promise",
-   "body": "Targetmu nggak akan tercapai kalau cuma dipikirkan setiap pagi. Catat apa yang pengin kamu selesaikan dan cek hasilnya nanti malam."
+   "title": "For Someone You Love",
+   "body": "Semoga hari ini kamu tetap semangat buat orang yang kamu sayang. Semoga kalian selalu diberi kesehatan, kebahagiaan, dan rezeki yang cukup."
   },
   {
    "id": "seven-63",
-   "title": "Keep Your Promise",
-   "body": "Targetmu nggak akan tercapai kalau cuma dipikirkan setiap pagi. Kurangi waktu yang habis untuk hal yang nggak penting."
+   "title": "For Someone You Love",
+   "body": "Semoga hari ini kamu tetap semangat buat orang yang kamu sayang. Jangan lupa doain dia juga hari ini."
   },
   {
    "id": "seven-64",
-   "title": "Keep Your Promise",
-   "body": "Targetmu nggak akan tercapai kalau cuma dipikirkan setiap pagi. Coba tunjukin ke diri sendiri kalau kamu bisa nyelesaiin yang udah kamu mulai."
+   "title": "For Someone You Love",
+   "body": "Semoga hari ini kamu tetap semangat buat orang yang kamu sayang. Semoga kalian bisa menikmati hidup yang kalian impikan nanti."
   },
   {
    "id": "seven-65",
-   "title": "Keep Your Promise",
-   "body": "Targetmu nggak akan tercapai kalau cuma dipikirkan setiap pagi. Mulai tepat waktu tanpa nunggu motivasi datang."
+   "title": "For Someone You Love",
+   "body": "Semoga hari ini kamu tetap semangat buat orang yang kamu sayang. Jangan lupa, perhatian dan waktu juga penting buat orang yang kamu sayang."
   },
   {
    "id": "seven-66",
-   "title": "Keep Your Promise",
-   "body": "Targetmu nggak akan tercapai kalau cuma dipikirkan setiap pagi. Kalau rencanamu terlalu berat, sesuaikan dan tetap kerjain."
+   "title": "For Someone You Love",
+   "body": "Semoga hari ini kamu tetap semangat buat orang yang kamu sayang. Semoga niat baikmu buat bahagiain dia bisa terwujud."
   },
   {
    "id": "seven-67",
-   "title": "Keep Your Promise",
-   "body": "Targetmu nggak akan tercapai kalau cuma dipikirkan setiap pagi. Jangan batalkan seluruh rencana cuma karena satu hal meleset."
+   "title": "For Someone You Love",
+   "body": "Semoga hari ini kamu tetap semangat buat orang yang kamu sayang. Semoga kalian bisa terus saling mendukung dalam keadaan apa pun."
   },
   {
    "id": "seven-68",
-   "title": "Keep Your Promise",
-   "body": "Targetmu nggak akan tercapai kalau cuma dipikirkan setiap pagi. Kerjain tugas utama sebelum sibuk dengan hal lain."
+   "title": "For Someone You Love",
+   "body": "Semoga hari ini kamu tetap semangat buat orang yang kamu sayang. Tetap semangat ya, dan jaga kesehatanmu juga."
   },
   {
    "id": "seven-69",
-   "title": "Keep Your Promise",
-   "body": "Targetmu nggak akan tercapai kalau cuma dipikirkan setiap pagi. Berikan waktu yang cukup buat belajar dan benerin kualitas kerjaan."
+   "title": "For Someone You Love",
+   "body": "Semoga hari ini kamu tetap semangat buat orang yang kamu sayang. Semoga Allah jaga kalian dan mudahkan urusan kalian."
   },
   {
    "id": "seven-70",
-   "title": "Keep Your Promise",
-   "body": "Targetmu nggak akan tercapai kalau cuma dipikirkan setiap pagi. Nggak perlu nunggu semangat dulu. Biasain kerjain yang udah kamu rencanain."
+   "title": "For Someone You Love",
+   "body": "Semoga hari ini kamu tetap semangat buat orang yang kamu sayang. Semoga suatu hari kamu bisa memberi kehidupan yang lebih nyaman buat kalian."
   },
   {
    "id": "seven-71",
-   "title": "Keep Your Promise",
-   "body": "Kalau pengin hidup lebih baik, kebiasaan sehari-harinya juga harus dibenerin. Hari ini, mulai dengan satu kerjaan yang selama ini kamu tunda."
+   "title": "For Someone You Love",
+   "body": "Kamu pengin punya masa depan yang baik bareng orang yang kamu sayang, kan? Semoga Allah mudahkan semua usaha baikmu."
   },
   {
    "id": "seven-72",
-   "title": "Keep Your Promise",
-   "body": "Kalau pengin hidup lebih baik, kebiasaan sehari-harinya juga harus dibenerin. Catat apa yang pengin kamu selesaikan dan cek hasilnya nanti malam."
+   "title": "For Someone You Love",
+   "body": "Kamu pengin punya masa depan yang baik bareng orang yang kamu sayang, kan? Semoga kalian selalu diberi kesehatan, kebahagiaan, dan rezeki yang cukup."
   },
   {
    "id": "seven-73",
-   "title": "Keep Your Promise",
-   "body": "Kalau pengin hidup lebih baik, kebiasaan sehari-harinya juga harus dibenerin. Kurangi waktu yang habis untuk hal yang nggak penting."
+   "title": "For Someone You Love",
+   "body": "Kamu pengin punya masa depan yang baik bareng orang yang kamu sayang, kan? Jangan lupa doain dia juga hari ini."
   },
   {
    "id": "seven-74",
-   "title": "Keep Your Promise",
-   "body": "Kalau pengin hidup lebih baik, kebiasaan sehari-harinya juga harus dibenerin. Coba tunjukin ke diri sendiri kalau kamu bisa nyelesaiin yang udah kamu mulai."
+   "title": "For Someone You Love",
+   "body": "Kamu pengin punya masa depan yang baik bareng orang yang kamu sayang, kan? Semoga kalian bisa menikmati hidup yang kalian impikan nanti."
   },
   {
    "id": "seven-75",
-   "title": "Keep Your Promise",
-   "body": "Kalau pengin hidup lebih baik, kebiasaan sehari-harinya juga harus dibenerin. Mulai tepat waktu tanpa nunggu motivasi datang."
+   "title": "For Someone You Love",
+   "body": "Kamu pengin punya masa depan yang baik bareng orang yang kamu sayang, kan? Jangan lupa, perhatian dan waktu juga penting buat orang yang kamu sayang."
   },
   {
    "id": "seven-76",
-   "title": "Keep Your Promise",
-   "body": "Kalau pengin hidup lebih baik, kebiasaan sehari-harinya juga harus dibenerin. Kalau rencanamu terlalu berat, sesuaikan dan tetap kerjain."
+   "title": "For Someone You Love",
+   "body": "Kamu pengin punya masa depan yang baik bareng orang yang kamu sayang, kan? Semoga niat baikmu buat bahagiain dia bisa terwujud."
   },
   {
    "id": "seven-77",
-   "title": "Keep Your Promise",
-   "body": "Kalau pengin hidup lebih baik, kebiasaan sehari-harinya juga harus dibenerin. Jangan batalkan seluruh rencana cuma karena satu hal meleset."
+   "title": "For Someone You Love",
+   "body": "Kamu pengin punya masa depan yang baik bareng orang yang kamu sayang, kan? Semoga kalian bisa terus saling mendukung dalam keadaan apa pun."
   },
   {
    "id": "seven-78",
-   "title": "Keep Your Promise",
-   "body": "Kalau pengin hidup lebih baik, kebiasaan sehari-harinya juga harus dibenerin. Kerjain tugas utama sebelum sibuk dengan hal lain."
+   "title": "For Someone You Love",
+   "body": "Kamu pengin punya masa depan yang baik bareng orang yang kamu sayang, kan? Tetap semangat ya, dan jaga kesehatanmu juga."
   },
   {
    "id": "seven-79",
-   "title": "Keep Your Promise",
-   "body": "Kalau pengin hidup lebih baik, kebiasaan sehari-harinya juga harus dibenerin. Berikan waktu yang cukup buat belajar dan benerin kualitas kerjaan."
+   "title": "For Someone You Love",
+   "body": "Kamu pengin punya masa depan yang baik bareng orang yang kamu sayang, kan? Semoga Allah jaga kalian dan mudahkan urusan kalian."
   },
   {
    "id": "seven-80",
-   "title": "Keep Your Promise",
-   "body": "Kalau pengin hidup lebih baik, kebiasaan sehari-harinya juga harus dibenerin. Nggak perlu nunggu semangat dulu. Biasain kerjain yang udah kamu rencanain."
+   "title": "For Someone You Love",
+   "body": "Kamu pengin punya masa depan yang baik bareng orang yang kamu sayang, kan? Semoga suatu hari kamu bisa memberi kehidupan yang lebih nyaman buat kalian."
   },
   {
    "id": "seven-81",
-   "title": "Keep Your Promise",
-   "body": "Jangan buat target baru kalau target lama belum pernah benar-benar dikerjakan. Hari ini, mulai dengan satu kerjaan yang selama ini kamu tunda."
+   "title": "For Someone You Love",
+   "body": "Selamat pagi. Semoga kamu dan orang yang kamu sayang selalu sehat. Semoga Allah mudahkan semua usaha baikmu."
   },
   {
    "id": "seven-82",
-   "title": "Keep Your Promise",
-   "body": "Jangan buat target baru kalau target lama belum pernah benar-benar dikerjakan. Catat apa yang pengin kamu selesaikan dan cek hasilnya nanti malam."
+   "title": "For Someone You Love",
+   "body": "Selamat pagi. Semoga kamu dan orang yang kamu sayang selalu sehat. Semoga kalian selalu diberi kesehatan, kebahagiaan, dan rezeki yang cukup."
   },
   {
    "id": "seven-83",
-   "title": "Keep Your Promise",
-   "body": "Jangan buat target baru kalau target lama belum pernah benar-benar dikerjakan. Kurangi waktu yang habis untuk hal yang nggak penting."
+   "title": "For Someone You Love",
+   "body": "Selamat pagi. Semoga kamu dan orang yang kamu sayang selalu sehat. Jangan lupa doain dia juga hari ini."
   },
   {
    "id": "seven-84",
-   "title": "Keep Your Promise",
-   "body": "Jangan buat target baru kalau target lama belum pernah benar-benar dikerjakan. Coba tunjukin ke diri sendiri kalau kamu bisa nyelesaiin yang udah kamu mulai."
+   "title": "For Someone You Love",
+   "body": "Selamat pagi. Semoga kamu dan orang yang kamu sayang selalu sehat. Semoga kalian bisa menikmati hidup yang kalian impikan nanti."
   },
   {
    "id": "seven-85",
-   "title": "Keep Your Promise",
-   "body": "Jangan buat target baru kalau target lama belum pernah benar-benar dikerjakan. Mulai tepat waktu tanpa nunggu motivasi datang."
+   "title": "For Someone You Love",
+   "body": "Selamat pagi. Semoga kamu dan orang yang kamu sayang selalu sehat. Jangan lupa, perhatian dan waktu juga penting buat orang yang kamu sayang."
   },
   {
    "id": "seven-86",
-   "title": "Keep Your Promise",
-   "body": "Jangan buat target baru kalau target lama belum pernah benar-benar dikerjakan. Kalau rencanamu terlalu berat, sesuaikan dan tetap kerjain."
+   "title": "For Someone You Love",
+   "body": "Selamat pagi. Semoga kamu dan orang yang kamu sayang selalu sehat. Semoga niat baikmu buat bahagiain dia bisa terwujud."
   },
   {
    "id": "seven-87",
-   "title": "Keep Your Promise",
-   "body": "Jangan buat target baru kalau target lama belum pernah benar-benar dikerjakan. Jangan batalkan seluruh rencana cuma karena satu hal meleset."
+   "title": "For Someone You Love",
+   "body": "Selamat pagi. Semoga kamu dan orang yang kamu sayang selalu sehat. Semoga kalian bisa terus saling mendukung dalam keadaan apa pun."
   },
   {
    "id": "seven-88",
-   "title": "Keep Your Promise",
-   "body": "Jangan buat target baru kalau target lama belum pernah benar-benar dikerjakan. Kerjain tugas utama sebelum sibuk dengan hal lain."
+   "title": "For Someone You Love",
+   "body": "Selamat pagi. Semoga kamu dan orang yang kamu sayang selalu sehat. Tetap semangat ya, dan jaga kesehatanmu juga."
   },
   {
    "id": "seven-89",
-   "title": "Keep Your Promise",
-   "body": "Jangan buat target baru kalau target lama belum pernah benar-benar dikerjakan. Berikan waktu yang cukup buat belajar dan benerin kualitas kerjaan."
+   "title": "For Someone You Love",
+   "body": "Selamat pagi. Semoga kamu dan orang yang kamu sayang selalu sehat. Semoga Allah jaga kalian dan mudahkan urusan kalian."
   },
   {
    "id": "seven-90",
-   "title": "Keep Your Promise",
-   "body": "Jangan buat target baru kalau target lama belum pernah benar-benar dikerjakan. Nggak perlu nunggu semangat dulu. Biasain kerjain yang udah kamu rencanain."
+   "title": "For Someone You Love",
+   "body": "Selamat pagi. Semoga kamu dan orang yang kamu sayang selalu sehat. Semoga suatu hari kamu bisa memberi kehidupan yang lebih nyaman buat kalian."
   },
   {
    "id": "seven-91",
-   "title": "Keep Your Promise",
-   "body": "Kamu udah tahu beberapa kebiasaan yang perlu diperbaiki. Hari ini, mulai dengan satu kerjaan yang selama ini kamu tunda."
+   "title": "For Someone You Love",
+   "body": "Semoga suatu hari kamu bisa mewujudkan banyak hal yang selama ini kamu harapkan bersama orang yang kamu sayang. Semoga Allah mudahkan semua usaha baikmu."
   },
   {
    "id": "seven-92",
-   "title": "Keep Your Promise",
-   "body": "Kamu udah tahu beberapa kebiasaan yang perlu diperbaiki. Catat apa yang pengin kamu selesaikan dan cek hasilnya nanti malam."
+   "title": "For Someone You Love",
+   "body": "Semoga suatu hari kamu bisa mewujudkan banyak hal yang selama ini kamu harapkan bersama orang yang kamu sayang. Semoga kalian selalu diberi kesehatan, kebahagiaan, dan rezeki yang cukup."
   },
   {
    "id": "seven-93",
-   "title": "Keep Your Promise",
-   "body": "Kamu udah tahu beberapa kebiasaan yang perlu diperbaiki. Kurangi waktu yang habis untuk hal yang nggak penting."
+   "title": "For Someone You Love",
+   "body": "Semoga suatu hari kamu bisa mewujudkan banyak hal yang selama ini kamu harapkan bersama orang yang kamu sayang. Jangan lupa doain dia juga hari ini."
   },
   {
    "id": "seven-94",
-   "title": "Keep Your Promise",
-   "body": "Kamu udah tahu beberapa kebiasaan yang perlu diperbaiki. Coba tunjukin ke diri sendiri kalau kamu bisa nyelesaiin yang udah kamu mulai."
+   "title": "For Someone You Love",
+   "body": "Semoga suatu hari kamu bisa mewujudkan banyak hal yang selama ini kamu harapkan bersama orang yang kamu sayang. Semoga kalian bisa menikmati hidup yang kalian impikan nanti."
   },
   {
    "id": "seven-95",
-   "title": "Keep Your Promise",
-   "body": "Kamu udah tahu beberapa kebiasaan yang perlu diperbaiki. Mulai tepat waktu tanpa nunggu motivasi datang."
+   "title": "For Someone You Love",
+   "body": "Semoga suatu hari kamu bisa mewujudkan banyak hal yang selama ini kamu harapkan bersama orang yang kamu sayang. Jangan lupa, perhatian dan waktu juga penting buat orang yang kamu sayang."
   },
   {
    "id": "seven-96",
-   "title": "Keep Your Promise",
-   "body": "Kamu udah tahu beberapa kebiasaan yang perlu diperbaiki. Kalau rencanamu terlalu berat, sesuaikan dan tetap kerjain."
+   "title": "For Someone You Love",
+   "body": "Semoga suatu hari kamu bisa mewujudkan banyak hal yang selama ini kamu harapkan bersama orang yang kamu sayang. Semoga niat baikmu buat bahagiain dia bisa terwujud."
   },
   {
    "id": "seven-97",
-   "title": "Keep Your Promise",
-   "body": "Kamu udah tahu beberapa kebiasaan yang perlu diperbaiki. Jangan batalkan seluruh rencana cuma karena satu hal meleset."
+   "title": "For Someone You Love",
+   "body": "Semoga suatu hari kamu bisa mewujudkan banyak hal yang selama ini kamu harapkan bersama orang yang kamu sayang. Semoga kalian bisa terus saling mendukung dalam keadaan apa pun."
   },
   {
    "id": "seven-98",
-   "title": "Keep Your Promise",
-   "body": "Kamu udah tahu beberapa kebiasaan yang perlu diperbaiki. Kerjain tugas utama sebelum sibuk dengan hal lain."
+   "title": "For Someone You Love",
+   "body": "Semoga suatu hari kamu bisa mewujudkan banyak hal yang selama ini kamu harapkan bersama orang yang kamu sayang. Tetap semangat ya, dan jaga kesehatanmu juga."
   },
   {
    "id": "seven-99",
-   "title": "Keep Your Promise",
-   "body": "Kamu udah tahu beberapa kebiasaan yang perlu diperbaiki. Berikan waktu yang cukup buat belajar dan benerin kualitas kerjaan."
+   "title": "For Someone You Love",
+   "body": "Semoga suatu hari kamu bisa mewujudkan banyak hal yang selama ini kamu harapkan bersama orang yang kamu sayang. Semoga Allah jaga kalian dan mudahkan urusan kalian."
   },
   {
    "id": "seven-100",
-   "title": "Keep Your Promise",
-   "body": "Kamu udah tahu beberapa kebiasaan yang perlu diperbaiki. Nggak perlu nunggu semangat dulu. Biasain kerjain yang udah kamu rencanain."
+   "title": "For Someone You Love",
+   "body": "Semoga suatu hari kamu bisa mewujudkan banyak hal yang selama ini kamu harapkan bersama orang yang kamu sayang. Semoga suatu hari kamu bisa memberi kehidupan yang lebih nyaman buat kalian."
   },
   {
    "id": "seven-101",
-   "title": "For Your Loved Ones",
-   "body": "Kalau kamu pengin bahagiain keluarga, usahakan juga untuk hadir dan mendengarkan mereka. Kerjain tanggung jawabmu hari ini dengan sungguh-sungguh."
+   "title": "For Your Family",
+   "body": "Kamu pengin suatu hari bisa bantu keluarga lebih banyak, kan? Semoga Allah mudahkan kamu mencari rezeki yang halal."
   },
   {
    "id": "seven-102",
-   "title": "For Your Loved Ones",
-   "body": "Kalau kamu pengin bahagiain keluarga, usahakan juga untuk hadir dan mendengarkan mereka. Tepati janji yang kamu buat, baik dalam kerjaan maupun kehidupan pribadi."
+   "title": "For Your Family",
+   "body": "Kamu pengin suatu hari bisa bantu keluarga lebih banyak, kan? Jangan lupa luangin waktu buat mereka, sesibuk apa pun kamu."
   },
   {
    "id": "seven-103",
-   "title": "For Your Loved Ones",
-   "body": "Kalau kamu pengin bahagiain keluarga, usahakan juga untuk hadir dan mendengarkan mereka. Atur waktu, jangan sampai sibuk kerja terus lupa sama orang terdekat."
+   "title": "For Your Family",
+   "body": "Kamu pengin suatu hari bisa bantu keluarga lebih banyak, kan? Semoga mereka selalu sehat dan kamu punya kesempatan buat bahagiain mereka."
   },
   {
    "id": "seven-104",
-   "title": "For Your Loved Ones",
-   "body": "Kalau kamu pengin bahagiain keluarga, usahakan juga untuk hadir dan mendengarkan mereka. Doakan mereka dan lakuin hal yang bisa kamu bantu sekarang."
+   "title": "For Your Family",
+   "body": "Kamu pengin suatu hari bisa bantu keluarga lebih banyak, kan? Semoga kamu bisa membantu mereka dengan kemampuan yang kamu punya."
   },
   {
    "id": "seven-105",
-   "title": "For Your Loved Ones",
-   "body": "Kalau kamu pengin bahagiain keluarga, usahakan juga untuk hadir dan mendengarkan mereka. Usahakan penghasilan yang halal dan pengeluaran yang terencana."
+   "title": "For Your Family",
+   "body": "Kamu pengin suatu hari bisa bantu keluarga lebih banyak, kan? Doain mereka hari ini, ya."
   },
   {
    "id": "seven-106",
-   "title": "For Your Loved Ones",
-   "body": "Kalau kamu pengin bahagiain keluarga, usahakan juga untuk hadir dan mendengarkan mereka. Jangan abaikan kesehatan demi mengejar target keuangan."
+   "title": "For Your Family",
+   "body": "Kamu pengin suatu hari bisa bantu keluarga lebih banyak, kan? Semoga semua usaha baikmu bisa bermanfaat buat orang-orang di sekitarmu."
   },
   {
    "id": "seven-107",
-   "title": "For Your Loved Ones",
-   "body": "Kalau kamu pengin bahagiain keluarga, usahakan juga untuk hadir dan mendengarkan mereka. Kalau lagi sibuk, tetap sempatkan memberi kabar."
+   "title": "For Your Family",
+   "body": "Kamu pengin suatu hari bisa bantu keluarga lebih banyak, kan? Jaga dirimu juga, kesehatanmu penting buat mereka."
   },
   {
    "id": "seven-108",
-   "title": "For Your Loved Ones",
-   "body": "Kalau kamu pengin bahagiain keluarga, usahakan juga untuk hadir dan mendengarkan mereka. Terus tingkatkan kemampuanmu biar bisa memberi manfaat lebih banyak."
+   "title": "For Your Family",
+   "body": "Kamu pengin suatu hari bisa bantu keluarga lebih banyak, kan? Semoga hari ini kamu dan keluarga diberi banyak kemudahan."
   },
   {
    "id": "seven-109",
-   "title": "For Your Loved Ones",
-   "body": "Kalau kamu pengin bahagiain keluarga, usahakan juga untuk hadir dan mendengarkan mereka. Jangan jadikan tekanan kerjaan alasan untuk memperlakukan mereka dengan buruk."
+   "title": "For Your Family",
+   "body": "Kamu pengin suatu hari bisa bantu keluarga lebih banyak, kan? Semoga nanti kamu punya lebih banyak waktu buat menikmati kebersamaan dengan mereka."
   },
   {
    "id": "seven-110",
-   "title": "For Your Loved Ones",
-   "body": "Kalau kamu pengin bahagiain keluarga, usahakan juga untuk hadir dan mendengarkan mereka. Semoga usaha yang kamu lakuin hari ini membawa kebaikan untuk kalian."
+   "title": "For Your Family",
+   "body": "Kamu pengin suatu hari bisa bantu keluarga lebih banyak, kan? Semoga kalian selalu punya cukup rezeki dan rasa syukur."
   },
   {
    "id": "seven-111",
-   "title": "For Your Loved Ones",
-   "body": "Ingat, ada orang yang pengin kamu bantu kalau nanti penghasilanmu lebih baik. Kerjain tanggung jawabmu hari ini dengan sungguh-sungguh."
+   "title": "For Your Family",
+   "body": "Semoga pagi ini keluarga dan orang-orang terdekatmu dalam keadaan baik. Semoga Allah mudahkan kamu mencari rezeki yang halal."
   },
   {
    "id": "seven-112",
-   "title": "For Your Loved Ones",
-   "body": "Ingat, ada orang yang pengin kamu bantu kalau nanti penghasilanmu lebih baik. Tepati janji yang kamu buat, baik dalam kerjaan maupun kehidupan pribadi."
+   "title": "For Your Family",
+   "body": "Semoga pagi ini keluarga dan orang-orang terdekatmu dalam keadaan baik. Jangan lupa luangin waktu buat mereka, sesibuk apa pun kamu."
   },
   {
    "id": "seven-113",
-   "title": "For Your Loved Ones",
-   "body": "Ingat, ada orang yang pengin kamu bantu kalau nanti penghasilanmu lebih baik. Atur waktu, jangan sampai sibuk kerja terus lupa sama orang terdekat."
+   "title": "For Your Family",
+   "body": "Semoga pagi ini keluarga dan orang-orang terdekatmu dalam keadaan baik. Semoga mereka selalu sehat dan kamu punya kesempatan buat bahagiain mereka."
   },
   {
    "id": "seven-114",
-   "title": "For Your Loved Ones",
-   "body": "Ingat, ada orang yang pengin kamu bantu kalau nanti penghasilanmu lebih baik. Doakan mereka dan lakuin hal yang bisa kamu bantu sekarang."
+   "title": "For Your Family",
+   "body": "Semoga pagi ini keluarga dan orang-orang terdekatmu dalam keadaan baik. Semoga kamu bisa membantu mereka dengan kemampuan yang kamu punya."
   },
   {
    "id": "seven-115",
-   "title": "For Your Loved Ones",
-   "body": "Ingat, ada orang yang pengin kamu bantu kalau nanti penghasilanmu lebih baik. Usahakan penghasilan yang halal dan pengeluaran yang terencana."
+   "title": "For Your Family",
+   "body": "Semoga pagi ini keluarga dan orang-orang terdekatmu dalam keadaan baik. Doain mereka hari ini, ya."
   },
   {
    "id": "seven-116",
-   "title": "For Your Loved Ones",
-   "body": "Ingat, ada orang yang pengin kamu bantu kalau nanti penghasilanmu lebih baik. Jangan abaikan kesehatan demi mengejar target keuangan."
+   "title": "For Your Family",
+   "body": "Semoga pagi ini keluarga dan orang-orang terdekatmu dalam keadaan baik. Semoga semua usaha baikmu bisa bermanfaat buat orang-orang di sekitarmu."
   },
   {
    "id": "seven-117",
-   "title": "For Your Loved Ones",
-   "body": "Ingat, ada orang yang pengin kamu bantu kalau nanti penghasilanmu lebih baik. Kalau lagi sibuk, tetap sempatkan memberi kabar."
+   "title": "For Your Family",
+   "body": "Semoga pagi ini keluarga dan orang-orang terdekatmu dalam keadaan baik. Jaga dirimu juga, kesehatanmu penting buat mereka."
   },
   {
    "id": "seven-118",
-   "title": "For Your Loved Ones",
-   "body": "Ingat, ada orang yang pengin kamu bantu kalau nanti penghasilanmu lebih baik. Terus tingkatkan kemampuanmu biar bisa memberi manfaat lebih banyak."
+   "title": "For Your Family",
+   "body": "Semoga pagi ini keluarga dan orang-orang terdekatmu dalam keadaan baik. Semoga hari ini kamu dan keluarga diberi banyak kemudahan."
   },
   {
    "id": "seven-119",
-   "title": "For Your Loved Ones",
-   "body": "Ingat, ada orang yang pengin kamu bantu kalau nanti penghasilanmu lebih baik. Jangan jadikan tekanan kerjaan alasan untuk memperlakukan mereka dengan buruk."
+   "title": "For Your Family",
+   "body": "Semoga pagi ini keluarga dan orang-orang terdekatmu dalam keadaan baik. Semoga nanti kamu punya lebih banyak waktu buat menikmati kebersamaan dengan mereka."
   },
   {
    "id": "seven-120",
-   "title": "For Your Loved Ones",
-   "body": "Ingat, ada orang yang pengin kamu bantu kalau nanti penghasilanmu lebih baik. Semoga usaha yang kamu lakuin hari ini membawa kebaikan untuk kalian."
+   "title": "For Your Family",
+   "body": "Semoga pagi ini keluarga dan orang-orang terdekatmu dalam keadaan baik. Semoga kalian selalu punya cukup rezeki dan rasa syukur."
   },
   {
    "id": "seven-121",
-   "title": "For Your Loved Ones",
-   "body": "Kamu pengin suatu hari bisa memenuhi kebutuhan orang yang kamu sayang. Kerjain tanggung jawabmu hari ini dengan sungguh-sungguh."
+   "title": "For Your Family",
+   "body": "Selamat pagi. Ingat keluarga yang kamu sayang dan semua hal baik yang pengin kamu lakuin buat mereka. Semoga Allah mudahkan kamu mencari rezeki yang halal."
   },
   {
    "id": "seven-122",
-   "title": "For Your Loved Ones",
-   "body": "Kamu pengin suatu hari bisa memenuhi kebutuhan orang yang kamu sayang. Tepati janji yang kamu buat, baik dalam kerjaan maupun kehidupan pribadi."
+   "title": "For Your Family",
+   "body": "Selamat pagi. Ingat keluarga yang kamu sayang dan semua hal baik yang pengin kamu lakuin buat mereka. Jangan lupa luangin waktu buat mereka, sesibuk apa pun kamu."
   },
   {
    "id": "seven-123",
-   "title": "For Your Loved Ones",
-   "body": "Kamu pengin suatu hari bisa memenuhi kebutuhan orang yang kamu sayang. Atur waktu, jangan sampai sibuk kerja terus lupa sama orang terdekat."
+   "title": "For Your Family",
+   "body": "Selamat pagi. Ingat keluarga yang kamu sayang dan semua hal baik yang pengin kamu lakuin buat mereka. Semoga mereka selalu sehat dan kamu punya kesempatan buat bahagiain mereka."
   },
   {
    "id": "seven-124",
-   "title": "For Your Loved Ones",
-   "body": "Kamu pengin suatu hari bisa memenuhi kebutuhan orang yang kamu sayang. Doakan mereka dan lakuin hal yang bisa kamu bantu sekarang."
+   "title": "For Your Family",
+   "body": "Selamat pagi. Ingat keluarga yang kamu sayang dan semua hal baik yang pengin kamu lakuin buat mereka. Semoga kamu bisa membantu mereka dengan kemampuan yang kamu punya."
   },
   {
    "id": "seven-125",
-   "title": "For Your Loved Ones",
-   "body": "Kamu pengin suatu hari bisa memenuhi kebutuhan orang yang kamu sayang. Usahakan penghasilan yang halal dan pengeluaran yang terencana."
+   "title": "For Your Family",
+   "body": "Selamat pagi. Ingat keluarga yang kamu sayang dan semua hal baik yang pengin kamu lakuin buat mereka. Doain mereka hari ini, ya."
   },
   {
    "id": "seven-126",
-   "title": "For Your Loved Ones",
-   "body": "Kamu pengin suatu hari bisa memenuhi kebutuhan orang yang kamu sayang. Jangan abaikan kesehatan demi mengejar target keuangan."
+   "title": "For Your Family",
+   "body": "Selamat pagi. Ingat keluarga yang kamu sayang dan semua hal baik yang pengin kamu lakuin buat mereka. Semoga semua usaha baikmu bisa bermanfaat buat orang-orang di sekitarmu."
   },
   {
    "id": "seven-127",
-   "title": "For Your Loved Ones",
-   "body": "Kamu pengin suatu hari bisa memenuhi kebutuhan orang yang kamu sayang. Kalau lagi sibuk, tetap sempatkan memberi kabar."
+   "title": "For Your Family",
+   "body": "Selamat pagi. Ingat keluarga yang kamu sayang dan semua hal baik yang pengin kamu lakuin buat mereka. Jaga dirimu juga, kesehatanmu penting buat mereka."
   },
   {
    "id": "seven-128",
-   "title": "For Your Loved Ones",
-   "body": "Kamu pengin suatu hari bisa memenuhi kebutuhan orang yang kamu sayang. Terus tingkatkan kemampuanmu biar bisa memberi manfaat lebih banyak."
+   "title": "For Your Family",
+   "body": "Selamat pagi. Ingat keluarga yang kamu sayang dan semua hal baik yang pengin kamu lakuin buat mereka. Semoga hari ini kamu dan keluarga diberi banyak kemudahan."
   },
   {
    "id": "seven-129",
-   "title": "For Your Loved Ones",
-   "body": "Kamu pengin suatu hari bisa memenuhi kebutuhan orang yang kamu sayang. Jangan jadikan tekanan kerjaan alasan untuk memperlakukan mereka dengan buruk."
+   "title": "For Your Family",
+   "body": "Selamat pagi. Ingat keluarga yang kamu sayang dan semua hal baik yang pengin kamu lakuin buat mereka. Semoga nanti kamu punya lebih banyak waktu buat menikmati kebersamaan dengan mereka."
   },
   {
    "id": "seven-130",
-   "title": "For Your Loved Ones",
-   "body": "Kamu pengin suatu hari bisa memenuhi kebutuhan orang yang kamu sayang. Semoga usaha yang kamu lakuin hari ini membawa kebaikan untuk kalian."
+   "title": "For Your Family",
+   "body": "Selamat pagi. Ingat keluarga yang kamu sayang dan semua hal baik yang pengin kamu lakuin buat mereka. Semoga kalian selalu punya cukup rezeki dan rasa syukur."
   },
   {
    "id": "seven-131",
-   "title": "For Your Loved Ones",
-   "body": "Wajar kalau kamu pengin kerja keras buat orang yang kamu sayang. Kerjain tanggung jawabmu hari ini dengan sungguh-sungguh."
+   "title": "For Your Family",
+   "body": "Semoga usaha kamu hari ini bisa membawa kebaikan buat keluargamu. Semoga Allah mudahkan kamu mencari rezeki yang halal."
   },
   {
    "id": "seven-132",
-   "title": "For Your Loved Ones",
-   "body": "Wajar kalau kamu pengin kerja keras buat orang yang kamu sayang. Tepati janji yang kamu buat, baik dalam kerjaan maupun kehidupan pribadi."
+   "title": "For Your Family",
+   "body": "Semoga usaha kamu hari ini bisa membawa kebaikan buat keluargamu. Jangan lupa luangin waktu buat mereka, sesibuk apa pun kamu."
   },
   {
    "id": "seven-133",
-   "title": "For Your Loved Ones",
-   "body": "Wajar kalau kamu pengin kerja keras buat orang yang kamu sayang. Atur waktu, jangan sampai sibuk kerja terus lupa sama orang terdekat."
+   "title": "For Your Family",
+   "body": "Semoga usaha kamu hari ini bisa membawa kebaikan buat keluargamu. Semoga mereka selalu sehat dan kamu punya kesempatan buat bahagiain mereka."
   },
   {
    "id": "seven-134",
-   "title": "For Your Loved Ones",
-   "body": "Wajar kalau kamu pengin kerja keras buat orang yang kamu sayang. Doakan mereka dan lakuin hal yang bisa kamu bantu sekarang."
+   "title": "For Your Family",
+   "body": "Semoga usaha kamu hari ini bisa membawa kebaikan buat keluargamu. Semoga kamu bisa membantu mereka dengan kemampuan yang kamu punya."
   },
   {
    "id": "seven-135",
-   "title": "For Your Loved Ones",
-   "body": "Wajar kalau kamu pengin kerja keras buat orang yang kamu sayang. Usahakan penghasilan yang halal dan pengeluaran yang terencana."
+   "title": "For Your Family",
+   "body": "Semoga usaha kamu hari ini bisa membawa kebaikan buat keluargamu. Doain mereka hari ini, ya."
   },
   {
    "id": "seven-136",
-   "title": "For Your Loved Ones",
-   "body": "Wajar kalau kamu pengin kerja keras buat orang yang kamu sayang. Jangan abaikan kesehatan demi mengejar target keuangan."
+   "title": "For Your Family",
+   "body": "Semoga usaha kamu hari ini bisa membawa kebaikan buat keluargamu. Semoga semua usaha baikmu bisa bermanfaat buat orang-orang di sekitarmu."
   },
   {
    "id": "seven-137",
-   "title": "For Your Loved Ones",
-   "body": "Wajar kalau kamu pengin kerja keras buat orang yang kamu sayang. Kalau lagi sibuk, tetap sempatkan memberi kabar."
+   "title": "For Your Family",
+   "body": "Semoga usaha kamu hari ini bisa membawa kebaikan buat keluargamu. Jaga dirimu juga, kesehatanmu penting buat mereka."
   },
   {
    "id": "seven-138",
-   "title": "For Your Loved Ones",
-   "body": "Wajar kalau kamu pengin kerja keras buat orang yang kamu sayang. Terus tingkatkan kemampuanmu biar bisa memberi manfaat lebih banyak."
+   "title": "For Your Family",
+   "body": "Semoga usaha kamu hari ini bisa membawa kebaikan buat keluargamu. Semoga hari ini kamu dan keluarga diberi banyak kemudahan."
   },
   {
    "id": "seven-139",
-   "title": "For Your Loved Ones",
-   "body": "Wajar kalau kamu pengin kerja keras buat orang yang kamu sayang. Jangan jadikan tekanan kerjaan alasan untuk memperlakukan mereka dengan buruk."
+   "title": "For Your Family",
+   "body": "Semoga usaha kamu hari ini bisa membawa kebaikan buat keluargamu. Semoga nanti kamu punya lebih banyak waktu buat menikmati kebersamaan dengan mereka."
   },
   {
    "id": "seven-140",
-   "title": "For Your Loved Ones",
-   "body": "Wajar kalau kamu pengin kerja keras buat orang yang kamu sayang. Semoga usaha yang kamu lakuin hari ini membawa kebaikan untuk kalian."
+   "title": "For Your Family",
+   "body": "Semoga usaha kamu hari ini bisa membawa kebaikan buat keluargamu. Semoga kalian selalu punya cukup rezeki dan rasa syukur."
   },
   {
    "id": "seven-141",
-   "title": "For Your Loved Ones",
-   "body": "Kamu nggak harus nunggu sukses untuk memperlakukan orang tersayang dengan baik. Kerjain tanggung jawabmu hari ini dengan sungguh-sungguh."
+   "title": "For Your Family",
+   "body": "Semoga suatu hari kamu bisa memenuhi kebutuhan keluarga tanpa harus terlalu khawatir soal uang. Semoga Allah mudahkan kamu mencari rezeki yang halal."
   },
   {
    "id": "seven-142",
-   "title": "For Your Loved Ones",
-   "body": "Kamu nggak harus nunggu sukses untuk memperlakukan orang tersayang dengan baik. Tepati janji yang kamu buat, baik dalam kerjaan maupun kehidupan pribadi."
+   "title": "For Your Family",
+   "body": "Semoga suatu hari kamu bisa memenuhi kebutuhan keluarga tanpa harus terlalu khawatir soal uang. Jangan lupa luangin waktu buat mereka, sesibuk apa pun kamu."
   },
   {
    "id": "seven-143",
-   "title": "For Your Loved Ones",
-   "body": "Kamu nggak harus nunggu sukses untuk memperlakukan orang tersayang dengan baik. Atur waktu, jangan sampai sibuk kerja terus lupa sama orang terdekat."
+   "title": "For Your Family",
+   "body": "Semoga suatu hari kamu bisa memenuhi kebutuhan keluarga tanpa harus terlalu khawatir soal uang. Semoga mereka selalu sehat dan kamu punya kesempatan buat bahagiain mereka."
   },
   {
    "id": "seven-144",
-   "title": "For Your Loved Ones",
-   "body": "Kamu nggak harus nunggu sukses untuk memperlakukan orang tersayang dengan baik. Doakan mereka dan lakuin hal yang bisa kamu bantu sekarang."
+   "title": "For Your Family",
+   "body": "Semoga suatu hari kamu bisa memenuhi kebutuhan keluarga tanpa harus terlalu khawatir soal uang. Semoga kamu bisa membantu mereka dengan kemampuan yang kamu punya."
   },
   {
    "id": "seven-145",
-   "title": "For Your Loved Ones",
-   "body": "Kamu nggak harus nunggu sukses untuk memperlakukan orang tersayang dengan baik. Usahakan penghasilan yang halal dan pengeluaran yang terencana."
+   "title": "For Your Family",
+   "body": "Semoga suatu hari kamu bisa memenuhi kebutuhan keluarga tanpa harus terlalu khawatir soal uang. Doain mereka hari ini, ya."
   },
   {
    "id": "seven-146",
-   "title": "For Your Loved Ones",
-   "body": "Kamu nggak harus nunggu sukses untuk memperlakukan orang tersayang dengan baik. Jangan abaikan kesehatan demi mengejar target keuangan."
+   "title": "For Your Family",
+   "body": "Semoga suatu hari kamu bisa memenuhi kebutuhan keluarga tanpa harus terlalu khawatir soal uang. Semoga semua usaha baikmu bisa bermanfaat buat orang-orang di sekitarmu."
   },
   {
    "id": "seven-147",
-   "title": "For Your Loved Ones",
-   "body": "Kamu nggak harus nunggu sukses untuk memperlakukan orang tersayang dengan baik. Kalau lagi sibuk, tetap sempatkan memberi kabar."
+   "title": "For Your Family",
+   "body": "Semoga suatu hari kamu bisa memenuhi kebutuhan keluarga tanpa harus terlalu khawatir soal uang. Jaga dirimu juga, kesehatanmu penting buat mereka."
   },
   {
    "id": "seven-148",
-   "title": "For Your Loved Ones",
-   "body": "Kamu nggak harus nunggu sukses untuk memperlakukan orang tersayang dengan baik. Terus tingkatkan kemampuanmu biar bisa memberi manfaat lebih banyak."
+   "title": "For Your Family",
+   "body": "Semoga suatu hari kamu bisa memenuhi kebutuhan keluarga tanpa harus terlalu khawatir soal uang. Semoga hari ini kamu dan keluarga diberi banyak kemudahan."
   },
   {
    "id": "seven-149",
-   "title": "For Your Loved Ones",
-   "body": "Kamu nggak harus nunggu sukses untuk memperlakukan orang tersayang dengan baik. Jangan jadikan tekanan kerjaan alasan untuk memperlakukan mereka dengan buruk."
+   "title": "For Your Family",
+   "body": "Semoga suatu hari kamu bisa memenuhi kebutuhan keluarga tanpa harus terlalu khawatir soal uang. Semoga nanti kamu punya lebih banyak waktu buat menikmati kebersamaan dengan mereka."
   },
   {
    "id": "seven-150",
-   "title": "For Your Loved Ones",
-   "body": "Kamu nggak harus nunggu sukses untuk memperlakukan orang tersayang dengan baik. Semoga usaha yang kamu lakuin hari ini membawa kebaikan untuk kalian."
+   "title": "For Your Family",
+   "body": "Semoga suatu hari kamu bisa memenuhi kebutuhan keluarga tanpa harus terlalu khawatir soal uang. Semoga kalian selalu punya cukup rezeki dan rasa syukur."
   },
   {
    "id": "seven-151",
-   "title": "Build Your Future",
-   "body": "Kamu pengin punya lebih banyak pilihan dalam hidup beberapa tahun ke depan. Pilih satu kemampuan yang perlu kamu latih lebih serius."
+   "title": "Believe in Yourself",
+   "body": "Selamat pagi. Percaya sama dirimu sendiri, ya. Semoga kamu nggak kehilangan semangat hanya karena pernah gagal."
   },
   {
    "id": "seven-152",
-   "title": "Build Your Future",
-   "body": "Kamu pengin punya lebih banyak pilihan dalam hidup beberapa tahun ke depan. Kerjain proyek yang bisa menambah pengalaman dan portofolio."
+   "title": "Believe in Yourself",
+   "body": "Selamat pagi. Percaya sama dirimu sendiri, ya. Kamu boleh punya harapan besar tanpa harus membandingkan diri sama orang lain."
   },
   {
    "id": "seven-153",
-   "title": "Build Your Future",
-   "body": "Kamu pengin punya lebih banyak pilihan dalam hidup beberapa tahun ke depan. Jangan malu nawarin jasa yang memang udah mampu kamu kerjain."
+   "title": "Believe in Yourself",
+   "body": "Selamat pagi. Percaya sama dirimu sendiri, ya. Semoga Allah mudahkan kamu menemukan hal baik yang sesuai dengan tujuanmu."
   },
   {
    "id": "seven-154",
-   "title": "Build Your Future",
-   "body": "Kamu pengin punya lebih banyak pilihan dalam hidup beberapa tahun ke depan. Catat pemasukan dan pengeluaran biar kamu tahu kondisi keuanganmu."
+   "title": "Believe in Yourself",
+   "body": "Selamat pagi. Percaya sama dirimu sendiri, ya. Jaga kesehatan dan jangan lupa nikmatin hari ini juga."
   },
   {
    "id": "seven-155",
-   "title": "Build Your Future",
-   "body": "Kamu pengin punya lebih banyak pilihan dalam hidup beberapa tahun ke depan. Pakai waktu luang buat belajar hal yang sesuai kebutuhan dengan tujuanmu."
+   "title": "Believe in Yourself",
+   "body": "Selamat pagi. Percaya sama dirimu sendiri, ya. Kamu masih bisa belajar banyak hal dan memperbaiki hidupmu."
   },
   {
    "id": "seven-156",
-   "title": "Build Your Future",
-   "body": "Kamu pengin punya lebih banyak pilihan dalam hidup beberapa tahun ke depan. Ambil keputusan berdasarkan kebutuhan, bukan karena pengin mengikuti orang lain."
+   "title": "Believe in Yourself",
+   "body": "Selamat pagi. Percaya sama dirimu sendiri, ya. Semoga kamu diberi keberanian buat mencoba hal yang selama ini kamu takuti."
   },
   {
    "id": "seven-157",
-   "title": "Build Your Future",
-   "body": "Kamu pengin punya lebih banyak pilihan dalam hidup beberapa tahun ke depan. Fokus pada kualitas kerjaan dan kepercayaan klien."
+   "title": "Believe in Yourself",
+   "body": "Selamat pagi. Percaya sama dirimu sendiri, ya. Semoga nanti kamu bisa bangga sama keputusan baik yang kamu ambil sekarang."
   },
   {
    "id": "seven-158",
-   "title": "Build Your Future",
-   "body": "Kamu pengin punya lebih banyak pilihan dalam hidup beberapa tahun ke depan. Tentuin target yang jelas untuk hari ini, lalu cek hasilnya."
+   "title": "Believe in Yourself",
+   "body": "Selamat pagi. Percaya sama dirimu sendiri, ya. Semoga kamu dikelilingi orang-orang yang mendukungmu."
   },
   {
    "id": "seven-159",
-   "title": "Build Your Future",
-   "body": "Kamu pengin punya lebih banyak pilihan dalam hidup beberapa tahun ke depan. Cari uang penting, tapi jangan lupa belajar juga."
+   "title": "Believe in Yourself",
+   "body": "Selamat pagi. Percaya sama dirimu sendiri, ya. Semoga kamu selalu punya alasan buat tetap berusaha."
   },
   {
    "id": "seven-160",
-   "title": "Build Your Future",
-   "body": "Kamu pengin punya lebih banyak pilihan dalam hidup beberapa tahun ke depan. Semoga kamu bisa mencapai tujuanmu dengan cara yang baik."
+   "title": "Believe in Yourself",
+   "body": "Selamat pagi. Percaya sama dirimu sendiri, ya. Semoga hari ini berjalan baik buat kamu."
   },
   {
    "id": "seven-161",
-   "title": "Build Your Future",
-   "body": "Kalau pengin penghasilan meningkat, kemampuanmu juga perlu terus ditingkatkan. Pilih satu kemampuan yang perlu kamu latih lebih serius."
+   "title": "Believe in Yourself",
+   "body": "Kamu masih punya kesempatan buat meraih hal-hal yang kamu inginkan. Semoga kamu nggak kehilangan semangat hanya karena pernah gagal."
   },
   {
    "id": "seven-162",
-   "title": "Build Your Future",
-   "body": "Kalau pengin penghasilan meningkat, kemampuanmu juga perlu terus ditingkatkan. Kerjain proyek yang bisa menambah pengalaman dan portofolio."
+   "title": "Believe in Yourself",
+   "body": "Kamu masih punya kesempatan buat meraih hal-hal yang kamu inginkan. Kamu boleh punya harapan besar tanpa harus membandingkan diri sama orang lain."
   },
   {
    "id": "seven-163",
-   "title": "Build Your Future",
-   "body": "Kalau pengin penghasilan meningkat, kemampuanmu juga perlu terus ditingkatkan. Jangan malu nawarin jasa yang memang udah mampu kamu kerjain."
+   "title": "Believe in Yourself",
+   "body": "Kamu masih punya kesempatan buat meraih hal-hal yang kamu inginkan. Semoga Allah mudahkan kamu menemukan hal baik yang sesuai dengan tujuanmu."
   },
   {
    "id": "seven-164",
-   "title": "Build Your Future",
-   "body": "Kalau pengin penghasilan meningkat, kemampuanmu juga perlu terus ditingkatkan. Catat pemasukan dan pengeluaran biar kamu tahu kondisi keuanganmu."
+   "title": "Believe in Yourself",
+   "body": "Kamu masih punya kesempatan buat meraih hal-hal yang kamu inginkan. Jaga kesehatan dan jangan lupa nikmatin hari ini juga."
   },
   {
    "id": "seven-165",
-   "title": "Build Your Future",
-   "body": "Kalau pengin penghasilan meningkat, kemampuanmu juga perlu terus ditingkatkan. Pakai waktu luang buat belajar hal yang sesuai kebutuhan dengan tujuanmu."
+   "title": "Believe in Yourself",
+   "body": "Kamu masih punya kesempatan buat meraih hal-hal yang kamu inginkan. Kamu masih bisa belajar banyak hal dan memperbaiki hidupmu."
   },
   {
    "id": "seven-166",
-   "title": "Build Your Future",
-   "body": "Kalau pengin penghasilan meningkat, kemampuanmu juga perlu terus ditingkatkan. Ambil keputusan berdasarkan kebutuhan, bukan karena pengin mengikuti orang lain."
+   "title": "Believe in Yourself",
+   "body": "Kamu masih punya kesempatan buat meraih hal-hal yang kamu inginkan. Semoga kamu diberi keberanian buat mencoba hal yang selama ini kamu takuti."
   },
   {
    "id": "seven-167",
-   "title": "Build Your Future",
-   "body": "Kalau pengin penghasilan meningkat, kemampuanmu juga perlu terus ditingkatkan. Fokus pada kualitas kerjaan dan kepercayaan klien."
+   "title": "Believe in Yourself",
+   "body": "Kamu masih punya kesempatan buat meraih hal-hal yang kamu inginkan. Semoga nanti kamu bisa bangga sama keputusan baik yang kamu ambil sekarang."
   },
   {
    "id": "seven-168",
-   "title": "Build Your Future",
-   "body": "Kalau pengin penghasilan meningkat, kemampuanmu juga perlu terus ditingkatkan. Tentuin target yang jelas untuk hari ini, lalu cek hasilnya."
+   "title": "Believe in Yourself",
+   "body": "Kamu masih punya kesempatan buat meraih hal-hal yang kamu inginkan. Semoga kamu dikelilingi orang-orang yang mendukungmu."
   },
   {
    "id": "seven-169",
-   "title": "Build Your Future",
-   "body": "Kalau pengin penghasilan meningkat, kemampuanmu juga perlu terus ditingkatkan. Cari uang penting, tapi jangan lupa belajar juga."
+   "title": "Believe in Yourself",
+   "body": "Kamu masih punya kesempatan buat meraih hal-hal yang kamu inginkan. Semoga kamu selalu punya alasan buat tetap berusaha."
   },
   {
    "id": "seven-170",
-   "title": "Build Your Future",
-   "body": "Kalau pengin penghasilan meningkat, kemampuanmu juga perlu terus ditingkatkan. Semoga kamu bisa mencapai tujuanmu dengan cara yang baik."
+   "title": "Believe in Yourself",
+   "body": "Kamu masih punya kesempatan buat meraih hal-hal yang kamu inginkan. Semoga hari ini berjalan baik buat kamu."
   },
   {
    "id": "seven-171",
-   "title": "Build Your Future",
-   "body": "Kamu lagi belajar menjadi content creator dan membangun usaha sendiri. Pilih satu kemampuan yang perlu kamu latih lebih serius."
+   "title": "Believe in Yourself",
+   "body": "Jangan lupa sama alasan kenapa kamu pengin punya hidup yang lebih baik. Semoga kamu nggak kehilangan semangat hanya karena pernah gagal."
   },
   {
    "id": "seven-172",
-   "title": "Build Your Future",
-   "body": "Kamu lagi belajar menjadi content creator dan membangun usaha sendiri. Kerjain proyek yang bisa menambah pengalaman dan portofolio."
+   "title": "Believe in Yourself",
+   "body": "Jangan lupa sama alasan kenapa kamu pengin punya hidup yang lebih baik. Kamu boleh punya harapan besar tanpa harus membandingkan diri sama orang lain."
   },
   {
    "id": "seven-173",
-   "title": "Build Your Future",
-   "body": "Kamu lagi belajar menjadi content creator dan membangun usaha sendiri. Jangan malu nawarin jasa yang memang udah mampu kamu kerjain."
+   "title": "Believe in Yourself",
+   "body": "Jangan lupa sama alasan kenapa kamu pengin punya hidup yang lebih baik. Semoga Allah mudahkan kamu menemukan hal baik yang sesuai dengan tujuanmu."
   },
   {
    "id": "seven-174",
-   "title": "Build Your Future",
-   "body": "Kamu lagi belajar menjadi content creator dan membangun usaha sendiri. Catat pemasukan dan pengeluaran biar kamu tahu kondisi keuanganmu."
+   "title": "Believe in Yourself",
+   "body": "Jangan lupa sama alasan kenapa kamu pengin punya hidup yang lebih baik. Jaga kesehatan dan jangan lupa nikmatin hari ini juga."
   },
   {
    "id": "seven-175",
-   "title": "Build Your Future",
-   "body": "Kamu lagi belajar menjadi content creator dan membangun usaha sendiri. Pakai waktu luang buat belajar hal yang sesuai kebutuhan dengan tujuanmu."
+   "title": "Believe in Yourself",
+   "body": "Jangan lupa sama alasan kenapa kamu pengin punya hidup yang lebih baik. Kamu masih bisa belajar banyak hal dan memperbaiki hidupmu."
   },
   {
    "id": "seven-176",
-   "title": "Build Your Future",
-   "body": "Kamu lagi belajar menjadi content creator dan membangun usaha sendiri. Ambil keputusan berdasarkan kebutuhan, bukan karena pengin mengikuti orang lain."
+   "title": "Believe in Yourself",
+   "body": "Jangan lupa sama alasan kenapa kamu pengin punya hidup yang lebih baik. Semoga kamu diberi keberanian buat mencoba hal yang selama ini kamu takuti."
   },
   {
    "id": "seven-177",
-   "title": "Build Your Future",
-   "body": "Kamu lagi belajar menjadi content creator dan membangun usaha sendiri. Fokus pada kualitas kerjaan dan kepercayaan klien."
+   "title": "Believe in Yourself",
+   "body": "Jangan lupa sama alasan kenapa kamu pengin punya hidup yang lebih baik. Semoga nanti kamu bisa bangga sama keputusan baik yang kamu ambil sekarang."
   },
   {
    "id": "seven-178",
-   "title": "Build Your Future",
-   "body": "Kamu lagi belajar menjadi content creator dan membangun usaha sendiri. Tentuin target yang jelas untuk hari ini, lalu cek hasilnya."
+   "title": "Believe in Yourself",
+   "body": "Jangan lupa sama alasan kenapa kamu pengin punya hidup yang lebih baik. Semoga kamu dikelilingi orang-orang yang mendukungmu."
   },
   {
    "id": "seven-179",
-   "title": "Build Your Future",
-   "body": "Kamu lagi belajar menjadi content creator dan membangun usaha sendiri. Cari uang penting, tapi jangan lupa belajar juga."
+   "title": "Believe in Yourself",
+   "body": "Jangan lupa sama alasan kenapa kamu pengin punya hidup yang lebih baik. Semoga kamu selalu punya alasan buat tetap berusaha."
   },
   {
    "id": "seven-180",
-   "title": "Build Your Future",
-   "body": "Kamu lagi belajar menjadi content creator dan membangun usaha sendiri. Semoga kamu bisa mencapai tujuanmu dengan cara yang baik."
+   "title": "Believe in Yourself",
+   "body": "Jangan lupa sama alasan kenapa kamu pengin punya hidup yang lebih baik. Semoga hari ini berjalan baik buat kamu."
   },
   {
    "id": "seven-181",
-   "title": "Build Your Future",
-   "body": "Masa depan yang kamu inginkan membutuhkan keputusan yang baik mulai sekarang. Pilih satu kemampuan yang perlu kamu latih lebih serius."
+   "title": "Believe in Yourself",
+   "body": "Semoga hari ini kamu lebih percaya diri buat menjalani pilihanmu. Semoga kamu nggak kehilangan semangat hanya karena pernah gagal."
   },
   {
    "id": "seven-182",
-   "title": "Build Your Future",
-   "body": "Masa depan yang kamu inginkan membutuhkan keputusan yang baik mulai sekarang. Kerjain proyek yang bisa menambah pengalaman dan portofolio."
+   "title": "Believe in Yourself",
+   "body": "Semoga hari ini kamu lebih percaya diri buat menjalani pilihanmu. Kamu boleh punya harapan besar tanpa harus membandingkan diri sama orang lain."
   },
   {
    "id": "seven-183",
-   "title": "Build Your Future",
-   "body": "Masa depan yang kamu inginkan membutuhkan keputusan yang baik mulai sekarang. Jangan malu nawarin jasa yang memang udah mampu kamu kerjain."
+   "title": "Believe in Yourself",
+   "body": "Semoga hari ini kamu lebih percaya diri buat menjalani pilihanmu. Semoga Allah mudahkan kamu menemukan hal baik yang sesuai dengan tujuanmu."
   },
   {
    "id": "seven-184",
-   "title": "Build Your Future",
-   "body": "Masa depan yang kamu inginkan membutuhkan keputusan yang baik mulai sekarang. Catat pemasukan dan pengeluaran biar kamu tahu kondisi keuanganmu."
+   "title": "Believe in Yourself",
+   "body": "Semoga hari ini kamu lebih percaya diri buat menjalani pilihanmu. Jaga kesehatan dan jangan lupa nikmatin hari ini juga."
   },
   {
    "id": "seven-185",
-   "title": "Build Your Future",
-   "body": "Masa depan yang kamu inginkan membutuhkan keputusan yang baik mulai sekarang. Pakai waktu luang buat belajar hal yang sesuai kebutuhan dengan tujuanmu."
+   "title": "Believe in Yourself",
+   "body": "Semoga hari ini kamu lebih percaya diri buat menjalani pilihanmu. Kamu masih bisa belajar banyak hal dan memperbaiki hidupmu."
   },
   {
    "id": "seven-186",
-   "title": "Build Your Future",
-   "body": "Masa depan yang kamu inginkan membutuhkan keputusan yang baik mulai sekarang. Ambil keputusan berdasarkan kebutuhan, bukan karena pengin mengikuti orang lain."
+   "title": "Believe in Yourself",
+   "body": "Semoga hari ini kamu lebih percaya diri buat menjalani pilihanmu. Semoga kamu diberi keberanian buat mencoba hal yang selama ini kamu takuti."
   },
   {
    "id": "seven-187",
-   "title": "Build Your Future",
-   "body": "Masa depan yang kamu inginkan membutuhkan keputusan yang baik mulai sekarang. Fokus pada kualitas kerjaan dan kepercayaan klien."
+   "title": "Believe in Yourself",
+   "body": "Semoga hari ini kamu lebih percaya diri buat menjalani pilihanmu. Semoga nanti kamu bisa bangga sama keputusan baik yang kamu ambil sekarang."
   },
   {
    "id": "seven-188",
-   "title": "Build Your Future",
-   "body": "Masa depan yang kamu inginkan membutuhkan keputusan yang baik mulai sekarang. Tentuin target yang jelas untuk hari ini, lalu cek hasilnya."
+   "title": "Believe in Yourself",
+   "body": "Semoga hari ini kamu lebih percaya diri buat menjalani pilihanmu. Semoga kamu dikelilingi orang-orang yang mendukungmu."
   },
   {
    "id": "seven-189",
-   "title": "Build Your Future",
-   "body": "Masa depan yang kamu inginkan membutuhkan keputusan yang baik mulai sekarang. Cari uang penting, tapi jangan lupa belajar juga."
+   "title": "Believe in Yourself",
+   "body": "Semoga hari ini kamu lebih percaya diri buat menjalani pilihanmu. Semoga kamu selalu punya alasan buat tetap berusaha."
   },
   {
    "id": "seven-190",
-   "title": "Build Your Future",
-   "body": "Masa depan yang kamu inginkan membutuhkan keputusan yang baik mulai sekarang. Semoga kamu bisa mencapai tujuanmu dengan cara yang baik."
+   "title": "Believe in Yourself",
+   "body": "Semoga hari ini kamu lebih percaya diri buat menjalani pilihanmu. Semoga hari ini berjalan baik buat kamu."
   },
   {
    "id": "seven-191",
-   "title": "Build Your Future",
-   "body": "Mumpung masih punya waktu dan kesempatan, pakai buat belajar dan kerja. Pilih satu kemampuan yang perlu kamu latih lebih serius."
+   "title": "Believe in Yourself",
+   "body": "Belum semua mimpimu tercapai, tapi kamu masih punya kesempatan buat berusaha. Semoga kamu nggak kehilangan semangat hanya karena pernah gagal."
   },
   {
    "id": "seven-192",
-   "title": "Build Your Future",
-   "body": "Mumpung masih punya waktu dan kesempatan, pakai buat belajar dan kerja. Kerjain proyek yang bisa menambah pengalaman dan portofolio."
+   "title": "Believe in Yourself",
+   "body": "Belum semua mimpimu tercapai, tapi kamu masih punya kesempatan buat berusaha. Kamu boleh punya harapan besar tanpa harus membandingkan diri sama orang lain."
   },
   {
    "id": "seven-193",
-   "title": "Build Your Future",
-   "body": "Mumpung masih punya waktu dan kesempatan, pakai buat belajar dan kerja. Jangan malu nawarin jasa yang memang udah mampu kamu kerjain."
+   "title": "Believe in Yourself",
+   "body": "Belum semua mimpimu tercapai, tapi kamu masih punya kesempatan buat berusaha. Semoga Allah mudahkan kamu menemukan hal baik yang sesuai dengan tujuanmu."
   },
   {
    "id": "seven-194",
-   "title": "Build Your Future",
-   "body": "Mumpung masih punya waktu dan kesempatan, pakai buat belajar dan kerja. Catat pemasukan dan pengeluaran biar kamu tahu kondisi keuanganmu."
+   "title": "Believe in Yourself",
+   "body": "Belum semua mimpimu tercapai, tapi kamu masih punya kesempatan buat berusaha. Jaga kesehatan dan jangan lupa nikmatin hari ini juga."
   },
   {
    "id": "seven-195",
-   "title": "Build Your Future",
-   "body": "Mumpung masih punya waktu dan kesempatan, pakai buat belajar dan kerja. Pakai waktu luang buat belajar hal yang sesuai kebutuhan dengan tujuanmu."
+   "title": "Believe in Yourself",
+   "body": "Belum semua mimpimu tercapai, tapi kamu masih punya kesempatan buat berusaha. Kamu masih bisa belajar banyak hal dan memperbaiki hidupmu."
   },
   {
    "id": "seven-196",
-   "title": "Build Your Future",
-   "body": "Mumpung masih punya waktu dan kesempatan, pakai buat belajar dan kerja. Ambil keputusan berdasarkan kebutuhan, bukan karena pengin mengikuti orang lain."
+   "title": "Believe in Yourself",
+   "body": "Belum semua mimpimu tercapai, tapi kamu masih punya kesempatan buat berusaha. Semoga kamu diberi keberanian buat mencoba hal yang selama ini kamu takuti."
   },
   {
    "id": "seven-197",
-   "title": "Build Your Future",
-   "body": "Mumpung masih punya waktu dan kesempatan, pakai buat belajar dan kerja. Fokus pada kualitas kerjaan dan kepercayaan klien."
+   "title": "Believe in Yourself",
+   "body": "Belum semua mimpimu tercapai, tapi kamu masih punya kesempatan buat berusaha. Semoga nanti kamu bisa bangga sama keputusan baik yang kamu ambil sekarang."
   },
   {
    "id": "seven-198",
-   "title": "Build Your Future",
-   "body": "Mumpung masih punya waktu dan kesempatan, pakai buat belajar dan kerja. Tentuin target yang jelas untuk hari ini, lalu cek hasilnya."
+   "title": "Believe in Yourself",
+   "body": "Belum semua mimpimu tercapai, tapi kamu masih punya kesempatan buat berusaha. Semoga kamu dikelilingi orang-orang yang mendukungmu."
   },
   {
    "id": "seven-199",
-   "title": "Build Your Future",
-   "body": "Mumpung masih punya waktu dan kesempatan, pakai buat belajar dan kerja. Cari uang penting, tapi jangan lupa belajar juga."
+   "title": "Believe in Yourself",
+   "body": "Belum semua mimpimu tercapai, tapi kamu masih punya kesempatan buat berusaha. Semoga kamu selalu punya alasan buat tetap berusaha."
   },
   {
    "id": "seven-200",
-   "title": "Build Your Future",
-   "body": "Mumpung masih punya waktu dan kesempatan, pakai buat belajar dan kerja. Semoga kamu bisa mencapai tujuanmu dengan cara yang baik."
+   "title": "Believe in Yourself",
+   "body": "Belum semua mimpimu tercapai, tapi kamu masih punya kesempatan buat berusaha. Semoga hari ini berjalan baik buat kamu."
   },
   {
    "id": "seven-201",
-   "title": "Keep Trying",
-   "body": "Kalau kemarin belum berhasil, bukan berarti hari ini juga akan gagal. Cek yang kurang di mana, terus coba cara lain."
+   "title": "A Better Life",
+   "body": "Semoga suatu hari kamu punya kehidupan yang lebih nyaman dan tenang. Semoga Allah mudahkan prosesnya dan berkahi rezekimu."
   },
   {
    "id": "seven-202",
-   "title": "Keep Trying",
-   "body": "Kalau kemarin belum berhasil, bukan berarti hari ini juga akan gagal. Kalau ada masukan dari klien, pakai buat benerin kerjaan."
+   "title": "A Better Life",
+   "body": "Semoga suatu hari kamu punya kehidupan yang lebih nyaman dan tenang. Kamu nggak harus mengorbankan kesehatan buat meraih semua itu."
   },
   {
    "id": "seven-203",
-   "title": "Keep Trying",
-   "body": "Kalau kemarin belum berhasil, bukan berarti hari ini juga akan gagal. Mulai pagi ini dengan target yang realistis dan jelas ukurannya."
+   "title": "A Better Life",
+   "body": "Semoga suatu hari kamu punya kehidupan yang lebih nyaman dan tenang. Semoga kamu punya banyak kesempatan buat melakukan hal yang kamu suka."
   },
   {
    "id": "seven-204",
-   "title": "Keep Trying",
-   "body": "Kalau kemarin belum berhasil, bukan berarti hari ini juga akan gagal. Jangan terus mikirin kesalahan yang udah bisa kamu perbaiki."
+   "title": "A Better Life",
+   "body": "Semoga suatu hari kamu punya kehidupan yang lebih nyaman dan tenang. Semoga kamu tetap ingat orang-orang yang mendukungmu sejak awal."
   },
   {
    "id": "seven-205",
-   "title": "Keep Trying",
-   "body": "Kalau kemarin belum berhasil, bukan berarti hari ini juga akan gagal. Kalau ada yang belum ngerti, tanya aja."
+   "title": "A Better Life",
+   "body": "Semoga suatu hari kamu punya kehidupan yang lebih nyaman dan tenang. Semoga hari ini kamu bisa menikmati waktu bersama orang yang kamu sayang."
   },
   {
    "id": "seven-206",
-   "title": "Keep Trying",
-   "body": "Kalau kemarin belum berhasil, bukan berarti hari ini juga akan gagal. Pakai pengalaman sebelumnya untuk menentukan hal yang bisa kamu lakuin hari ini."
+   "title": "A Better Life",
+   "body": "Semoga suatu hari kamu punya kehidupan yang lebih nyaman dan tenang. Jangan lupa bersyukur atas hal baik yang udah kamu punya."
   },
   {
    "id": "seven-207",
-   "title": "Keep Trying",
-   "body": "Kalau kemarin belum berhasil, bukan berarti hari ini juga akan gagal. Jangan bandingkan prosesmu dengan hasil akhir orang lain."
+   "title": "A Better Life",
+   "body": "Semoga suatu hari kamu punya kehidupan yang lebih nyaman dan tenang. Semoga kamu bisa mencapai semuanya dengan cara yang jujur dan halal."
   },
   {
    "id": "seven-208",
-   "title": "Keep Trying",
-   "body": "Kalau kemarin belum berhasil, bukan berarti hari ini juga akan gagal. Kalau capek, istirahat seperlunya lalu lanjut sesuai kemampuan."
+   "title": "A Better Life",
+   "body": "Semoga suatu hari kamu punya kehidupan yang lebih nyaman dan tenang. Semoga kamu selalu punya cukup waktu buat ibadah dan istirahat."
   },
   {
    "id": "seven-209",
-   "title": "Keep Trying",
-   "body": "Kalau kemarin belum berhasil, bukan berarti hari ini juga akan gagal. Selama masih bisa mencoba, jangan abaikan kesempatan yang ada."
+   "title": "A Better Life",
+   "body": "Semoga suatu hari kamu punya kehidupan yang lebih nyaman dan tenang. Semoga kamu dan orang terdekatmu bisa hidup lebih bahagia."
   },
   {
    "id": "seven-210",
-   "title": "Keep Trying",
-   "body": "Kalau kemarin belum berhasil, bukan berarti hari ini juga akan gagal. Semoga Allah memudahkan usahamu dan memberi hasil yang baik."
+   "title": "A Better Life",
+   "body": "Semoga suatu hari kamu punya kehidupan yang lebih nyaman dan tenang. Semangat ya, semoga hari ini banyak hal baik terjadi."
   },
   {
    "id": "seven-211",
-   "title": "Keep Trying",
-   "body": "Jangan berhenti cuma karena belum dapetin respons yang kamu harapkan. Cek yang kurang di mana, terus coba cara lain."
+   "title": "A Better Life",
+   "body": "Kamu pengin hidup mandiri dan punya lebih banyak waktu buat orang yang kamu sayang. Semoga Allah mudahkan prosesnya dan berkahi rezekimu."
   },
   {
    "id": "seven-212",
-   "title": "Keep Trying",
-   "body": "Jangan berhenti cuma karena belum dapetin respons yang kamu harapkan. Kalau ada masukan dari klien, pakai buat benerin kerjaan."
+   "title": "A Better Life",
+   "body": "Kamu pengin hidup mandiri dan punya lebih banyak waktu buat orang yang kamu sayang. Kamu nggak harus mengorbankan kesehatan buat meraih semua itu."
   },
   {
    "id": "seven-213",
-   "title": "Keep Trying",
-   "body": "Jangan berhenti cuma karena belum dapetin respons yang kamu harapkan. Mulai pagi ini dengan target yang realistis dan jelas ukurannya."
+   "title": "A Better Life",
+   "body": "Kamu pengin hidup mandiri dan punya lebih banyak waktu buat orang yang kamu sayang. Semoga kamu punya banyak kesempatan buat melakukan hal yang kamu suka."
   },
   {
    "id": "seven-214",
-   "title": "Keep Trying",
-   "body": "Jangan berhenti cuma karena belum dapetin respons yang kamu harapkan. Jangan terus mikirin kesalahan yang udah bisa kamu perbaiki."
+   "title": "A Better Life",
+   "body": "Kamu pengin hidup mandiri dan punya lebih banyak waktu buat orang yang kamu sayang. Semoga kamu tetap ingat orang-orang yang mendukungmu sejak awal."
   },
   {
    "id": "seven-215",
-   "title": "Keep Trying",
-   "body": "Jangan berhenti cuma karena belum dapetin respons yang kamu harapkan. Kalau ada yang belum ngerti, tanya aja."
+   "title": "A Better Life",
+   "body": "Kamu pengin hidup mandiri dan punya lebih banyak waktu buat orang yang kamu sayang. Semoga hari ini kamu bisa menikmati waktu bersama orang yang kamu sayang."
   },
   {
    "id": "seven-216",
-   "title": "Keep Trying",
-   "body": "Jangan berhenti cuma karena belum dapetin respons yang kamu harapkan. Pakai pengalaman sebelumnya untuk menentukan hal yang bisa kamu lakuin hari ini."
+   "title": "A Better Life",
+   "body": "Kamu pengin hidup mandiri dan punya lebih banyak waktu buat orang yang kamu sayang. Jangan lupa bersyukur atas hal baik yang udah kamu punya."
   },
   {
    "id": "seven-217",
-   "title": "Keep Trying",
-   "body": "Jangan berhenti cuma karena belum dapetin respons yang kamu harapkan. Jangan bandingkan prosesmu dengan hasil akhir orang lain."
+   "title": "A Better Life",
+   "body": "Kamu pengin hidup mandiri dan punya lebih banyak waktu buat orang yang kamu sayang. Semoga kamu bisa mencapai semuanya dengan cara yang jujur dan halal."
   },
   {
    "id": "seven-218",
-   "title": "Keep Trying",
-   "body": "Jangan berhenti cuma karena belum dapetin respons yang kamu harapkan. Kalau capek, istirahat seperlunya lalu lanjut sesuai kemampuan."
+   "title": "A Better Life",
+   "body": "Kamu pengin hidup mandiri dan punya lebih banyak waktu buat orang yang kamu sayang. Semoga kamu selalu punya cukup waktu buat ibadah dan istirahat."
   },
   {
    "id": "seven-219",
-   "title": "Keep Trying",
-   "body": "Jangan berhenti cuma karena belum dapetin respons yang kamu harapkan. Selama masih bisa mencoba, jangan abaikan kesempatan yang ada."
+   "title": "A Better Life",
+   "body": "Kamu pengin hidup mandiri dan punya lebih banyak waktu buat orang yang kamu sayang. Semoga kamu dan orang terdekatmu bisa hidup lebih bahagia."
   },
   {
    "id": "seven-220",
-   "title": "Keep Trying",
-   "body": "Jangan berhenti cuma karena belum dapetin respons yang kamu harapkan. Semoga Allah memudahkan usahamu dan memberi hasil yang baik."
+   "title": "A Better Life",
+   "body": "Kamu pengin hidup mandiri dan punya lebih banyak waktu buat orang yang kamu sayang. Semangat ya, semoga hari ini banyak hal baik terjadi."
   },
   {
    "id": "seven-221",
-   "title": "Keep Trying",
-   "body": "Kalau masih ada kesempatan buat benerin cara kerja, manfaatkan. Cek yang kurang di mana, terus coba cara lain."
+   "title": "A Better Life",
+   "body": "Selamat pagi. Semoga semua hal baik yang kamu harapkan bisa terwujud. Semoga Allah mudahkan prosesnya dan berkahi rezekimu."
   },
   {
    "id": "seven-222",
-   "title": "Keep Trying",
-   "body": "Kalau masih ada kesempatan buat benerin cara kerja, manfaatkan. Kalau ada masukan dari klien, pakai buat benerin kerjaan."
+   "title": "A Better Life",
+   "body": "Selamat pagi. Semoga semua hal baik yang kamu harapkan bisa terwujud. Kamu nggak harus mengorbankan kesehatan buat meraih semua itu."
   },
   {
    "id": "seven-223",
-   "title": "Keep Trying",
-   "body": "Kalau masih ada kesempatan buat benerin cara kerja, manfaatkan. Mulai pagi ini dengan target yang realistis dan jelas ukurannya."
+   "title": "A Better Life",
+   "body": "Selamat pagi. Semoga semua hal baik yang kamu harapkan bisa terwujud. Semoga kamu punya banyak kesempatan buat melakukan hal yang kamu suka."
   },
   {
    "id": "seven-224",
-   "title": "Keep Trying",
-   "body": "Kalau masih ada kesempatan buat benerin cara kerja, manfaatkan. Jangan terus mikirin kesalahan yang udah bisa kamu perbaiki."
+   "title": "A Better Life",
+   "body": "Selamat pagi. Semoga semua hal baik yang kamu harapkan bisa terwujud. Semoga kamu tetap ingat orang-orang yang mendukungmu sejak awal."
   },
   {
    "id": "seven-225",
-   "title": "Keep Trying",
-   "body": "Kalau masih ada kesempatan buat benerin cara kerja, manfaatkan. Kalau ada yang belum ngerti, tanya aja."
+   "title": "A Better Life",
+   "body": "Selamat pagi. Semoga semua hal baik yang kamu harapkan bisa terwujud. Semoga hari ini kamu bisa menikmati waktu bersama orang yang kamu sayang."
   },
   {
    "id": "seven-226",
-   "title": "Keep Trying",
-   "body": "Kalau masih ada kesempatan buat benerin cara kerja, manfaatkan. Pakai pengalaman sebelumnya untuk menentukan hal yang bisa kamu lakuin hari ini."
+   "title": "A Better Life",
+   "body": "Selamat pagi. Semoga semua hal baik yang kamu harapkan bisa terwujud. Jangan lupa bersyukur atas hal baik yang udah kamu punya."
   },
   {
    "id": "seven-227",
-   "title": "Keep Trying",
-   "body": "Kalau masih ada kesempatan buat benerin cara kerja, manfaatkan. Jangan bandingkan prosesmu dengan hasil akhir orang lain."
+   "title": "A Better Life",
+   "body": "Selamat pagi. Semoga semua hal baik yang kamu harapkan bisa terwujud. Semoga kamu bisa mencapai semuanya dengan cara yang jujur dan halal."
   },
   {
    "id": "seven-228",
-   "title": "Keep Trying",
-   "body": "Kalau masih ada kesempatan buat benerin cara kerja, manfaatkan. Kalau capek, istirahat seperlunya lalu lanjut sesuai kemampuan."
+   "title": "A Better Life",
+   "body": "Selamat pagi. Semoga semua hal baik yang kamu harapkan bisa terwujud. Semoga kamu selalu punya cukup waktu buat ibadah dan istirahat."
   },
   {
    "id": "seven-229",
-   "title": "Keep Trying",
-   "body": "Kalau masih ada kesempatan buat benerin cara kerja, manfaatkan. Selama masih bisa mencoba, jangan abaikan kesempatan yang ada."
+   "title": "A Better Life",
+   "body": "Selamat pagi. Semoga semua hal baik yang kamu harapkan bisa terwujud. Semoga kamu dan orang terdekatmu bisa hidup lebih bahagia."
   },
   {
    "id": "seven-230",
-   "title": "Keep Trying",
-   "body": "Kalau masih ada kesempatan buat benerin cara kerja, manfaatkan. Semoga Allah memudahkan usahamu dan memberi hasil yang baik."
+   "title": "A Better Life",
+   "body": "Selamat pagi. Semoga semua hal baik yang kamu harapkan bisa terwujud. Semangat ya, semoga hari ini banyak hal baik terjadi."
   },
   {
    "id": "seven-231",
-   "title": "Keep Trying",
-   "body": "Nggak semua kerjaan langsung menghasilkan uang atau perhatian. Cek yang kurang di mana, terus coba cara lain."
+   "title": "A Better Life",
+   "body": "Semoga nanti kamu bisa punya penghasilan yang cukup tanpa kehilangan waktu buat keluarga. Semoga Allah mudahkan prosesnya dan berkahi rezekimu."
   },
   {
    "id": "seven-232",
-   "title": "Keep Trying",
-   "body": "Nggak semua kerjaan langsung menghasilkan uang atau perhatian. Kalau ada masukan dari klien, pakai buat benerin kerjaan."
+   "title": "A Better Life",
+   "body": "Semoga nanti kamu bisa punya penghasilan yang cukup tanpa kehilangan waktu buat keluarga. Kamu nggak harus mengorbankan kesehatan buat meraih semua itu."
   },
   {
    "id": "seven-233",
-   "title": "Keep Trying",
-   "body": "Nggak semua kerjaan langsung menghasilkan uang atau perhatian. Mulai pagi ini dengan target yang realistis dan jelas ukurannya."
+   "title": "A Better Life",
+   "body": "Semoga nanti kamu bisa punya penghasilan yang cukup tanpa kehilangan waktu buat keluarga. Semoga kamu punya banyak kesempatan buat melakukan hal yang kamu suka."
   },
   {
    "id": "seven-234",
-   "title": "Keep Trying",
-   "body": "Nggak semua kerjaan langsung menghasilkan uang atau perhatian. Jangan terus mikirin kesalahan yang udah bisa kamu perbaiki."
+   "title": "A Better Life",
+   "body": "Semoga nanti kamu bisa punya penghasilan yang cukup tanpa kehilangan waktu buat keluarga. Semoga kamu tetap ingat orang-orang yang mendukungmu sejak awal."
   },
   {
    "id": "seven-235",
-   "title": "Keep Trying",
-   "body": "Nggak semua kerjaan langsung menghasilkan uang atau perhatian. Kalau ada yang belum ngerti, tanya aja."
+   "title": "A Better Life",
+   "body": "Semoga nanti kamu bisa punya penghasilan yang cukup tanpa kehilangan waktu buat keluarga. Semoga hari ini kamu bisa menikmati waktu bersama orang yang kamu sayang."
   },
   {
    "id": "seven-236",
-   "title": "Keep Trying",
-   "body": "Nggak semua kerjaan langsung menghasilkan uang atau perhatian. Pakai pengalaman sebelumnya untuk menentukan hal yang bisa kamu lakuin hari ini."
+   "title": "A Better Life",
+   "body": "Semoga nanti kamu bisa punya penghasilan yang cukup tanpa kehilangan waktu buat keluarga. Jangan lupa bersyukur atas hal baik yang udah kamu punya."
   },
   {
    "id": "seven-237",
-   "title": "Keep Trying",
-   "body": "Nggak semua kerjaan langsung menghasilkan uang atau perhatian. Jangan bandingkan prosesmu dengan hasil akhir orang lain."
+   "title": "A Better Life",
+   "body": "Semoga nanti kamu bisa punya penghasilan yang cukup tanpa kehilangan waktu buat keluarga. Semoga kamu bisa mencapai semuanya dengan cara yang jujur dan halal."
   },
   {
    "id": "seven-238",
-   "title": "Keep Trying",
-   "body": "Nggak semua kerjaan langsung menghasilkan uang atau perhatian. Kalau capek, istirahat seperlunya lalu lanjut sesuai kemampuan."
+   "title": "A Better Life",
+   "body": "Semoga nanti kamu bisa punya penghasilan yang cukup tanpa kehilangan waktu buat keluarga. Semoga kamu selalu punya cukup waktu buat ibadah dan istirahat."
   },
   {
    "id": "seven-239",
-   "title": "Keep Trying",
-   "body": "Nggak semua kerjaan langsung menghasilkan uang atau perhatian. Selama masih bisa mencoba, jangan abaikan kesempatan yang ada."
+   "title": "A Better Life",
+   "body": "Semoga nanti kamu bisa punya penghasilan yang cukup tanpa kehilangan waktu buat keluarga. Semoga kamu dan orang terdekatmu bisa hidup lebih bahagia."
   },
   {
    "id": "seven-240",
-   "title": "Keep Trying",
-   "body": "Nggak semua kerjaan langsung menghasilkan uang atau perhatian. Semoga Allah memudahkan usahamu dan memberi hasil yang baik."
+   "title": "A Better Life",
+   "body": "Semoga nanti kamu bisa punya penghasilan yang cukup tanpa kehilangan waktu buat keluarga. Semangat ya, semoga hari ini banyak hal baik terjadi."
   },
   {
    "id": "seven-241",
-   "title": "Keep Trying",
-   "body": "Kalau kamu merasa tertinggal, fokus dulu pada hal yang bisa diperbaiki. Cek yang kurang di mana, terus coba cara lain."
+   "title": "A Better Life",
+   "body": "Semoga kamu bisa mencapai tujuanmu sambil tetap jadi orang yang baik. Semoga Allah mudahkan prosesnya dan berkahi rezekimu."
   },
   {
    "id": "seven-242",
-   "title": "Keep Trying",
-   "body": "Kalau kamu merasa tertinggal, fokus dulu pada hal yang bisa diperbaiki. Kalau ada masukan dari klien, pakai buat benerin kerjaan."
+   "title": "A Better Life",
+   "body": "Semoga kamu bisa mencapai tujuanmu sambil tetap jadi orang yang baik. Kamu nggak harus mengorbankan kesehatan buat meraih semua itu."
   },
   {
    "id": "seven-243",
-   "title": "Keep Trying",
-   "body": "Kalau kamu merasa tertinggal, fokus dulu pada hal yang bisa diperbaiki. Mulai pagi ini dengan target yang realistis dan jelas ukurannya."
+   "title": "A Better Life",
+   "body": "Semoga kamu bisa mencapai tujuanmu sambil tetap jadi orang yang baik. Semoga kamu punya banyak kesempatan buat melakukan hal yang kamu suka."
   },
   {
    "id": "seven-244",
-   "title": "Keep Trying",
-   "body": "Kalau kamu merasa tertinggal, fokus dulu pada hal yang bisa diperbaiki. Jangan terus mikirin kesalahan yang udah bisa kamu perbaiki."
+   "title": "A Better Life",
+   "body": "Semoga kamu bisa mencapai tujuanmu sambil tetap jadi orang yang baik. Semoga kamu tetap ingat orang-orang yang mendukungmu sejak awal."
   },
   {
    "id": "seven-245",
-   "title": "Keep Trying",
-   "body": "Kalau kamu merasa tertinggal, fokus dulu pada hal yang bisa diperbaiki. Kalau ada yang belum ngerti, tanya aja."
+   "title": "A Better Life",
+   "body": "Semoga kamu bisa mencapai tujuanmu sambil tetap jadi orang yang baik. Semoga hari ini kamu bisa menikmati waktu bersama orang yang kamu sayang."
   },
   {
    "id": "seven-246",
-   "title": "Keep Trying",
-   "body": "Kalau kamu merasa tertinggal, fokus dulu pada hal yang bisa diperbaiki. Pakai pengalaman sebelumnya untuk menentukan hal yang bisa kamu lakuin hari ini."
+   "title": "A Better Life",
+   "body": "Semoga kamu bisa mencapai tujuanmu sambil tetap jadi orang yang baik. Jangan lupa bersyukur atas hal baik yang udah kamu punya."
   },
   {
    "id": "seven-247",
-   "title": "Keep Trying",
-   "body": "Kalau kamu merasa tertinggal, fokus dulu pada hal yang bisa diperbaiki. Jangan bandingkan prosesmu dengan hasil akhir orang lain."
+   "title": "A Better Life",
+   "body": "Semoga kamu bisa mencapai tujuanmu sambil tetap jadi orang yang baik. Semoga kamu bisa mencapai semuanya dengan cara yang jujur dan halal."
   },
   {
    "id": "seven-248",
-   "title": "Keep Trying",
-   "body": "Kalau kamu merasa tertinggal, fokus dulu pada hal yang bisa diperbaiki. Kalau capek, istirahat seperlunya lalu lanjut sesuai kemampuan."
+   "title": "A Better Life",
+   "body": "Semoga kamu bisa mencapai tujuanmu sambil tetap jadi orang yang baik. Semoga kamu selalu punya cukup waktu buat ibadah dan istirahat."
   },
   {
    "id": "seven-249",
-   "title": "Keep Trying",
-   "body": "Kalau kamu merasa tertinggal, fokus dulu pada hal yang bisa diperbaiki. Selama masih bisa mencoba, jangan abaikan kesempatan yang ada."
+   "title": "A Better Life",
+   "body": "Semoga kamu bisa mencapai tujuanmu sambil tetap jadi orang yang baik. Semoga kamu dan orang terdekatmu bisa hidup lebih bahagia."
   },
   {
    "id": "seven-250",
-   "title": "Keep Trying",
-   "body": "Kalau kamu merasa tertinggal, fokus dulu pada hal yang bisa diperbaiki. Semoga Allah memudahkan usahamu dan memberi hasil yang baik."
+   "title": "A Better Life",
+   "body": "Semoga kamu bisa mencapai tujuanmu sambil tetap jadi orang yang baik. Semangat ya, semoga hari ini banyak hal baik terjadi."
   }
  ],
  "morning": [
@@ -7013,253 +7013,253 @@ const BANK={
   },
   {
    "id": "night-151",
-   "title": "Prepare for Tomorrow",
-   "body": "Besok ada jadwal shooting, posting, atau kerjaan penting? Catat tiga kerjaan penting buat besok. Habis itu tutup dashboard."
+   "title": "Keep Your Promise",
+   "body": "Hari ini udah sesuai sama rencana kamu belum? Catat yang belum beres, besok coba perbaiki. Jangan lupa doa sebelum tidur."
   },
   {
    "id": "night-152",
-   "title": "Prepare for Tomorrow",
-   "body": "Besok ada jadwal shooting, posting, atau kerjaan penting? Siapin alat dan file yang dibutuhkan tanpa mulai kerjaan baru."
+   "title": "Keep Your Promise",
+   "body": "Hari ini udah sesuai sama rencana kamu belum? Kalau masih ada yang kurang, besok coba atur waktunya lebih baik. Sekarang istirahat dulu."
   },
   {
    "id": "night-153",
-   "title": "Prepare for Tomorrow",
-   "body": "Besok ada jadwal shooting, posting, atau kerjaan penting? Cek alarm biar bisa bangun sesuai rencana."
+   "title": "Keep Your Promise",
+   "body": "Hari ini udah sesuai sama rencana kamu belum? Coba cari tahu kenapa ada yang belum tercapai, biar besok nggak ngulangin hal yang sama."
   },
   {
    "id": "night-154",
-   "title": "Prepare for Tomorrow",
-   "body": "Besok ada jadwal shooting, posting, atau kerjaan penting? Pastiin jadwal klien udah tercatat dengan benar."
+   "title": "Keep Your Promise",
+   "body": "Hari ini udah sesuai sama rencana kamu belum? Kalau udah berusaha dengan baik, hargai juga hasilnya. Tidur yang cukup ya."
   },
   {
    "id": "night-155",
-   "title": "Prepare for Tomorrow",
-   "body": "Besok ada jadwal shooting, posting, atau kerjaan penting? Catat tugas yang belum selesai, jangan dipikirkan terus."
+   "title": "Keep Your Promise",
+   "body": "Hari ini udah sesuai sama rencana kamu belum? Catat satu hal yang mau kamu benerin besok, habis itu nggak perlu dipikirin terus."
   },
   {
    "id": "night-156",
-   "title": "Prepare for Tomorrow",
-   "body": "Besok ada jadwal shooting, posting, atau kerjaan penting? Kalau jadwal terlalu padat, susun ulang sesuai kemampuan."
+   "title": "Keep Your Promise",
+   "body": "Hari ini udah sesuai sama rencana kamu belum? Jangan cuma lihat apa yang gagal, ingat juga apa yang udah berhasil kamu kerjain."
   },
   {
    "id": "night-157",
-   "title": "Prepare for Tomorrow",
-   "body": "Besok ada jadwal shooting, posting, atau kerjaan penting? Sisakan waktu untuk salat, makan, dan istirahat besok."
+   "title": "Keep Your Promise",
+   "body": "Hari ini udah sesuai sama rencana kamu belum? Kalau terlalu banyak nunda hari ini, besok mulai lebih awal. Malam ini istirahat dulu."
   },
   {
    "id": "night-158",
-   "title": "Prepare for Tomorrow",
-   "body": "Besok ada jadwal shooting, posting, atau kerjaan penting? Setelah persiapan cukup, berdoa dan tidur."
+   "title": "Keep Your Promise",
+   "body": "Hari ini udah sesuai sama rencana kamu belum? Kalau targetnya terlalu banyak, besok pilih yang memang penting. Jangan lupa berdoa."
   },
   {
    "id": "night-159",
-   "title": "Prepare for Tomorrow",
-   "body": "Besok ada jadwal shooting, posting, atau kerjaan penting? Jangan habiskan malam untuk membuat rencana yang terlalu rinci."
+   "title": "Keep Your Promise",
+   "body": "Hari ini udah sesuai sama rencana kamu belum? Semoga besok kamu bisa lebih konsisten dan tetap jaga kesehatan."
   },
   {
    "id": "night-160",
-   "title": "Prepare for Tomorrow",
-   "body": "Besok ada jadwal shooting, posting, atau kerjaan penting? Semoga besok Allah memudahkan semua urusanmu."
+   "title": "Keep Your Promise",
+   "body": "Hari ini udah sesuai sama rencana kamu belum? Jangan lupa bersyukur sama Allah atas apa yang udah kamu dapet hari ini."
   },
   {
    "id": "night-161",
-   "title": "Prepare for Tomorrow",
-   "body": "Sebelum tidur, cek sebentar apa yang perlu dilakukan besok. Catat tiga kerjaan penting buat besok. Habis itu tutup dashboard."
+   "title": "Keep Your Promise",
+   "body": "Coba ingat sebentar, apa aja yang udah kamu selesain hari ini? Catat yang belum beres, besok coba perbaiki. Jangan lupa doa sebelum tidur."
   },
   {
    "id": "night-162",
-   "title": "Prepare for Tomorrow",
-   "body": "Sebelum tidur, cek sebentar apa yang perlu dilakukan besok. Siapin alat dan file yang dibutuhkan tanpa mulai kerjaan baru."
+   "title": "Keep Your Promise",
+   "body": "Coba ingat sebentar, apa aja yang udah kamu selesain hari ini? Kalau masih ada yang kurang, besok coba atur waktunya lebih baik. Sekarang istirahat dulu."
   },
   {
    "id": "night-163",
-   "title": "Prepare for Tomorrow",
-   "body": "Sebelum tidur, cek sebentar apa yang perlu dilakukan besok. Cek alarm biar bisa bangun sesuai rencana."
+   "title": "Keep Your Promise",
+   "body": "Coba ingat sebentar, apa aja yang udah kamu selesain hari ini? Coba cari tahu kenapa ada yang belum tercapai, biar besok nggak ngulangin hal yang sama."
   },
   {
    "id": "night-164",
-   "title": "Prepare for Tomorrow",
-   "body": "Sebelum tidur, cek sebentar apa yang perlu dilakukan besok. Pastiin jadwal klien udah tercatat dengan benar."
+   "title": "Keep Your Promise",
+   "body": "Coba ingat sebentar, apa aja yang udah kamu selesain hari ini? Kalau udah berusaha dengan baik, hargai juga hasilnya. Tidur yang cukup ya."
   },
   {
    "id": "night-165",
-   "title": "Prepare for Tomorrow",
-   "body": "Sebelum tidur, cek sebentar apa yang perlu dilakukan besok. Catat tugas yang belum selesai, jangan dipikirkan terus."
+   "title": "Keep Your Promise",
+   "body": "Coba ingat sebentar, apa aja yang udah kamu selesain hari ini? Catat satu hal yang mau kamu benerin besok, habis itu nggak perlu dipikirin terus."
   },
   {
    "id": "night-166",
-   "title": "Prepare for Tomorrow",
-   "body": "Sebelum tidur, cek sebentar apa yang perlu dilakukan besok. Kalau jadwal terlalu padat, susun ulang sesuai kemampuan."
+   "title": "Keep Your Promise",
+   "body": "Coba ingat sebentar, apa aja yang udah kamu selesain hari ini? Jangan cuma lihat apa yang gagal, ingat juga apa yang udah berhasil kamu kerjain."
   },
   {
    "id": "night-167",
-   "title": "Prepare for Tomorrow",
-   "body": "Sebelum tidur, cek sebentar apa yang perlu dilakukan besok. Sisakan waktu untuk salat, makan, dan istirahat besok."
+   "title": "Keep Your Promise",
+   "body": "Coba ingat sebentar, apa aja yang udah kamu selesain hari ini? Kalau terlalu banyak nunda hari ini, besok mulai lebih awal. Malam ini istirahat dulu."
   },
   {
    "id": "night-168",
-   "title": "Prepare for Tomorrow",
-   "body": "Sebelum tidur, cek sebentar apa yang perlu dilakukan besok. Setelah persiapan cukup, berdoa dan tidur."
+   "title": "Keep Your Promise",
+   "body": "Coba ingat sebentar, apa aja yang udah kamu selesain hari ini? Kalau targetnya terlalu banyak, besok pilih yang memang penting. Jangan lupa berdoa."
   },
   {
    "id": "night-169",
-   "title": "Prepare for Tomorrow",
-   "body": "Sebelum tidur, cek sebentar apa yang perlu dilakukan besok. Jangan habiskan malam untuk membuat rencana yang terlalu rinci."
+   "title": "Keep Your Promise",
+   "body": "Coba ingat sebentar, apa aja yang udah kamu selesain hari ini? Semoga besok kamu bisa lebih konsisten dan tetap jaga kesehatan."
   },
   {
    "id": "night-170",
-   "title": "Prepare for Tomorrow",
-   "body": "Sebelum tidur, cek sebentar apa yang perlu dilakukan besok. Semoga besok Allah memudahkan semua urusanmu."
+   "title": "Keep Your Promise",
+   "body": "Coba ingat sebentar, apa aja yang udah kamu selesain hari ini? Jangan lupa bersyukur sama Allah atas apa yang udah kamu dapet hari ini."
   },
   {
    "id": "night-171",
-   "title": "Prepare for Tomorrow",
-   "body": "Kalau jadwal besok padat, cukup siapin kebutuhan yang penting malam ini. Catat tiga kerjaan penting buat besok. Habis itu tutup dashboard."
+   "title": "Keep Your Promise",
+   "body": "Target hari ini ada yang belum tercapai? Catat yang belum beres, besok coba perbaiki. Jangan lupa doa sebelum tidur."
   },
   {
    "id": "night-172",
-   "title": "Prepare for Tomorrow",
-   "body": "Kalau jadwal besok padat, cukup siapin kebutuhan yang penting malam ini. Siapin alat dan file yang dibutuhkan tanpa mulai kerjaan baru."
+   "title": "Keep Your Promise",
+   "body": "Target hari ini ada yang belum tercapai? Kalau masih ada yang kurang, besok coba atur waktunya lebih baik. Sekarang istirahat dulu."
   },
   {
    "id": "night-173",
-   "title": "Prepare for Tomorrow",
-   "body": "Kalau jadwal besok padat, cukup siapin kebutuhan yang penting malam ini. Cek alarm biar bisa bangun sesuai rencana."
+   "title": "Keep Your Promise",
+   "body": "Target hari ini ada yang belum tercapai? Coba cari tahu kenapa ada yang belum tercapai, biar besok nggak ngulangin hal yang sama."
   },
   {
    "id": "night-174",
-   "title": "Prepare for Tomorrow",
-   "body": "Kalau jadwal besok padat, cukup siapin kebutuhan yang penting malam ini. Pastiin jadwal klien udah tercatat dengan benar."
+   "title": "Keep Your Promise",
+   "body": "Target hari ini ada yang belum tercapai? Kalau udah berusaha dengan baik, hargai juga hasilnya. Tidur yang cukup ya."
   },
   {
    "id": "night-175",
-   "title": "Prepare for Tomorrow",
-   "body": "Kalau jadwal besok padat, cukup siapin kebutuhan yang penting malam ini. Catat tugas yang belum selesai, jangan dipikirkan terus."
+   "title": "Keep Your Promise",
+   "body": "Target hari ini ada yang belum tercapai? Catat satu hal yang mau kamu benerin besok, habis itu nggak perlu dipikirin terus."
   },
   {
    "id": "night-176",
-   "title": "Prepare for Tomorrow",
-   "body": "Kalau jadwal besok padat, cukup siapin kebutuhan yang penting malam ini. Kalau jadwal terlalu padat, susun ulang sesuai kemampuan."
+   "title": "Keep Your Promise",
+   "body": "Target hari ini ada yang belum tercapai? Jangan cuma lihat apa yang gagal, ingat juga apa yang udah berhasil kamu kerjain."
   },
   {
    "id": "night-177",
-   "title": "Prepare for Tomorrow",
-   "body": "Kalau jadwal besok padat, cukup siapin kebutuhan yang penting malam ini. Sisakan waktu untuk salat, makan, dan istirahat besok."
+   "title": "Keep Your Promise",
+   "body": "Target hari ini ada yang belum tercapai? Kalau terlalu banyak nunda hari ini, besok mulai lebih awal. Malam ini istirahat dulu."
   },
   {
    "id": "night-178",
-   "title": "Prepare for Tomorrow",
-   "body": "Kalau jadwal besok padat, cukup siapin kebutuhan yang penting malam ini. Setelah persiapan cukup, berdoa dan tidur."
+   "title": "Keep Your Promise",
+   "body": "Target hari ini ada yang belum tercapai? Kalau targetnya terlalu banyak, besok pilih yang memang penting. Jangan lupa berdoa."
   },
   {
    "id": "night-179",
-   "title": "Prepare for Tomorrow",
-   "body": "Kalau jadwal besok padat, cukup siapin kebutuhan yang penting malam ini. Jangan habiskan malam untuk membuat rencana yang terlalu rinci."
+   "title": "Keep Your Promise",
+   "body": "Target hari ini ada yang belum tercapai? Semoga besok kamu bisa lebih konsisten dan tetap jaga kesehatan."
   },
   {
    "id": "night-180",
-   "title": "Prepare for Tomorrow",
-   "body": "Kalau jadwal besok padat, cukup siapin kebutuhan yang penting malam ini. Semoga besok Allah memudahkan semua urusanmu."
+   "title": "Keep Your Promise",
+   "body": "Target hari ini ada yang belum tercapai? Jangan lupa bersyukur sama Allah atas apa yang udah kamu dapet hari ini."
   },
   {
    "id": "night-181",
-   "title": "Prepare for Tomorrow",
-   "body": "Ada kerjaan yang perlu dilanjutkan pagi besok? Catat tiga kerjaan penting buat besok. Habis itu tutup dashboard."
+   "title": "Keep Your Promise",
+   "body": "Udah malam. Coba cek apakah waktu hari ini udah kamu pakai dengan baik. Catat yang belum beres, besok coba perbaiki. Jangan lupa doa sebelum tidur."
   },
   {
    "id": "night-182",
-   "title": "Prepare for Tomorrow",
-   "body": "Ada kerjaan yang perlu dilanjutkan pagi besok? Siapin alat dan file yang dibutuhkan tanpa mulai kerjaan baru."
+   "title": "Keep Your Promise",
+   "body": "Udah malam. Coba cek apakah waktu hari ini udah kamu pakai dengan baik. Kalau masih ada yang kurang, besok coba atur waktunya lebih baik. Sekarang istirahat dulu."
   },
   {
    "id": "night-183",
-   "title": "Prepare for Tomorrow",
-   "body": "Ada kerjaan yang perlu dilanjutkan pagi besok? Cek alarm biar bisa bangun sesuai rencana."
+   "title": "Keep Your Promise",
+   "body": "Udah malam. Coba cek apakah waktu hari ini udah kamu pakai dengan baik. Coba cari tahu kenapa ada yang belum tercapai, biar besok nggak ngulangin hal yang sama."
   },
   {
    "id": "night-184",
-   "title": "Prepare for Tomorrow",
-   "body": "Ada kerjaan yang perlu dilanjutkan pagi besok? Pastiin jadwal klien udah tercatat dengan benar."
+   "title": "Keep Your Promise",
+   "body": "Udah malam. Coba cek apakah waktu hari ini udah kamu pakai dengan baik. Kalau udah berusaha dengan baik, hargai juga hasilnya. Tidur yang cukup ya."
   },
   {
    "id": "night-185",
-   "title": "Prepare for Tomorrow",
-   "body": "Ada kerjaan yang perlu dilanjutkan pagi besok? Catat tugas yang belum selesai, jangan dipikirkan terus."
+   "title": "Keep Your Promise",
+   "body": "Udah malam. Coba cek apakah waktu hari ini udah kamu pakai dengan baik. Catat satu hal yang mau kamu benerin besok, habis itu nggak perlu dipikirin terus."
   },
   {
    "id": "night-186",
-   "title": "Prepare for Tomorrow",
-   "body": "Ada kerjaan yang perlu dilanjutkan pagi besok? Kalau jadwal terlalu padat, susun ulang sesuai kemampuan."
+   "title": "Keep Your Promise",
+   "body": "Udah malam. Coba cek apakah waktu hari ini udah kamu pakai dengan baik. Jangan cuma lihat apa yang gagal, ingat juga apa yang udah berhasil kamu kerjain."
   },
   {
    "id": "night-187",
-   "title": "Prepare for Tomorrow",
-   "body": "Ada kerjaan yang perlu dilanjutkan pagi besok? Sisakan waktu untuk salat, makan, dan istirahat besok."
+   "title": "Keep Your Promise",
+   "body": "Udah malam. Coba cek apakah waktu hari ini udah kamu pakai dengan baik. Kalau terlalu banyak nunda hari ini, besok mulai lebih awal. Malam ini istirahat dulu."
   },
   {
    "id": "night-188",
-   "title": "Prepare for Tomorrow",
-   "body": "Ada kerjaan yang perlu dilanjutkan pagi besok? Setelah persiapan cukup, berdoa dan tidur."
+   "title": "Keep Your Promise",
+   "body": "Udah malam. Coba cek apakah waktu hari ini udah kamu pakai dengan baik. Kalau targetnya terlalu banyak, besok pilih yang memang penting. Jangan lupa berdoa."
   },
   {
    "id": "night-189",
-   "title": "Prepare for Tomorrow",
-   "body": "Ada kerjaan yang perlu dilanjutkan pagi besok? Jangan habiskan malam untuk membuat rencana yang terlalu rinci."
+   "title": "Keep Your Promise",
+   "body": "Udah malam. Coba cek apakah waktu hari ini udah kamu pakai dengan baik. Semoga besok kamu bisa lebih konsisten dan tetap jaga kesehatan."
   },
   {
    "id": "night-190",
-   "title": "Prepare for Tomorrow",
-   "body": "Ada kerjaan yang perlu dilanjutkan pagi besok? Semoga besok Allah memudahkan semua urusanmu."
+   "title": "Keep Your Promise",
+   "body": "Udah malam. Coba cek apakah waktu hari ini udah kamu pakai dengan baik. Jangan lupa bersyukur sama Allah atas apa yang udah kamu dapet hari ini."
   },
   {
    "id": "night-191",
-   "title": "Prepare for Tomorrow",
-   "body": "Jangan sampai kamu susah tidur cuma karena takut lupa jadwal. Catat tiga kerjaan penting buat besok. Habis itu tutup dashboard."
+   "title": "Keep Your Promise",
+   "body": "Ingat nggak, tadi pagi kamu punya beberapa hal yang pengin diselesain? Catat yang belum beres, besok coba perbaiki. Jangan lupa doa sebelum tidur."
   },
   {
    "id": "night-192",
-   "title": "Prepare for Tomorrow",
-   "body": "Jangan sampai kamu susah tidur cuma karena takut lupa jadwal. Siapin alat dan file yang dibutuhkan tanpa mulai kerjaan baru."
+   "title": "Keep Your Promise",
+   "body": "Ingat nggak, tadi pagi kamu punya beberapa hal yang pengin diselesain? Kalau masih ada yang kurang, besok coba atur waktunya lebih baik. Sekarang istirahat dulu."
   },
   {
    "id": "night-193",
-   "title": "Prepare for Tomorrow",
-   "body": "Jangan sampai kamu susah tidur cuma karena takut lupa jadwal. Cek alarm biar bisa bangun sesuai rencana."
+   "title": "Keep Your Promise",
+   "body": "Ingat nggak, tadi pagi kamu punya beberapa hal yang pengin diselesain? Coba cari tahu kenapa ada yang belum tercapai, biar besok nggak ngulangin hal yang sama."
   },
   {
    "id": "night-194",
-   "title": "Prepare for Tomorrow",
-   "body": "Jangan sampai kamu susah tidur cuma karena takut lupa jadwal. Pastiin jadwal klien udah tercatat dengan benar."
+   "title": "Keep Your Promise",
+   "body": "Ingat nggak, tadi pagi kamu punya beberapa hal yang pengin diselesain? Kalau udah berusaha dengan baik, hargai juga hasilnya. Tidur yang cukup ya."
   },
   {
    "id": "night-195",
-   "title": "Prepare for Tomorrow",
-   "body": "Jangan sampai kamu susah tidur cuma karena takut lupa jadwal. Catat tugas yang belum selesai, jangan dipikirkan terus."
+   "title": "Keep Your Promise",
+   "body": "Ingat nggak, tadi pagi kamu punya beberapa hal yang pengin diselesain? Catat satu hal yang mau kamu benerin besok, habis itu nggak perlu dipikirin terus."
   },
   {
    "id": "night-196",
-   "title": "Prepare for Tomorrow",
-   "body": "Jangan sampai kamu susah tidur cuma karena takut lupa jadwal. Kalau jadwal terlalu padat, susun ulang sesuai kemampuan."
+   "title": "Keep Your Promise",
+   "body": "Ingat nggak, tadi pagi kamu punya beberapa hal yang pengin diselesain? Jangan cuma lihat apa yang gagal, ingat juga apa yang udah berhasil kamu kerjain."
   },
   {
    "id": "night-197",
-   "title": "Prepare for Tomorrow",
-   "body": "Jangan sampai kamu susah tidur cuma karena takut lupa jadwal. Sisakan waktu untuk salat, makan, dan istirahat besok."
+   "title": "Keep Your Promise",
+   "body": "Ingat nggak, tadi pagi kamu punya beberapa hal yang pengin diselesain? Kalau terlalu banyak nunda hari ini, besok mulai lebih awal. Malam ini istirahat dulu."
   },
   {
    "id": "night-198",
-   "title": "Prepare for Tomorrow",
-   "body": "Jangan sampai kamu susah tidur cuma karena takut lupa jadwal. Setelah persiapan cukup, berdoa dan tidur."
+   "title": "Keep Your Promise",
+   "body": "Ingat nggak, tadi pagi kamu punya beberapa hal yang pengin diselesain? Kalau targetnya terlalu banyak, besok pilih yang memang penting. Jangan lupa berdoa."
   },
   {
    "id": "night-199",
-   "title": "Prepare for Tomorrow",
-   "body": "Jangan sampai kamu susah tidur cuma karena takut lupa jadwal. Jangan habiskan malam untuk membuat rencana yang terlalu rinci."
+   "title": "Keep Your Promise",
+   "body": "Ingat nggak, tadi pagi kamu punya beberapa hal yang pengin diselesain? Semoga besok kamu bisa lebih konsisten dan tetap jaga kesehatan."
   },
   {
    "id": "night-200",
-   "title": "Prepare for Tomorrow",
-   "body": "Jangan sampai kamu susah tidur cuma karena takut lupa jadwal. Semoga besok Allah memudahkan semua urusanmu."
+   "title": "Keep Your Promise",
+   "body": "Ingat nggak, tadi pagi kamu punya beberapa hal yang pengin diselesain? Jangan lupa bersyukur sama Allah atas apa yang udah kamu dapet hari ini."
   },
   {
    "id": "night-201",
