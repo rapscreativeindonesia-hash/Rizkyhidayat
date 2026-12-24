@@ -43,11 +43,13 @@ async function getUser(token){const fields="open_id,display_name,avatar_url,user
 async function recentVideos(token){const fields="id,title,create_time,cover_image_url,share_url,view_count,like_count,comment_count,share_count";const r=await fetch(TIKTOK_VIDEO+"?fields="+fields,{method:"POST",headers:{"content-type":"application/json","authorization":"Bearer "+token},body:JSON.stringify({max_count:20})});const j=await r.json();if(!r.ok||j.error?.code!=="ok")throw Error("TikTok video list: "+(j.error?.code||r.status));return (j.data?.videos||[]).map(v=>({id:v.id,title:v.title||"",view_count:v.view_count??null,like_count:v.like_count??null,comment_count:v.comment_count??null,share_count:v.share_count??null,create_time:v.create_time??null,share_url:v.share_url||""}));}
 
 const WORKSPACE_FIELDS={
+ wcc:["id","name","category","date","standby","start","end","location","contact","request","status","nominal","paid","deadline","references","outputs","updated_at"],
  ideas:["id","title","hook","pillar","platform","stage","notes","date","content_type","goal","shoot_date","shoot_time","post_time","brand_id","campaign","script","shots","checklist","references","caption","hashtags","published_url","folder_url","workspace_kind","deadline_checks","updated_at"],
  assets:["id","title","url","kind","updated_at"],
  brands:["id","name","contact","value","deadline","status","deliverables","notes","industry","website","social","pic","phone","email","campaign","goal","collaboration_type","compensation_type","barter","rate_card","rate_notes","dp","paid","post_date","brief_must","brief_avoid","brief_text","brief_pdf_id","brief_pdf_name","brief_pdf_size","brief_pdf_cloud","brief_pdf_date","references","files","final_links","deliverables_checklist","deadline_checks","updated_at"]
 };
 const WORKSPACE_NESTED={
+ outputs:{id:90,label:350,text:6000,duration:80,url:2000,checked:"boolean"},
  script:{id:90,type:40,delivery:2,text:6000},
  shots:{id:90,text:1600,angle:350,scriptId:90,checked:"boolean",media:"media"},
  checklist:{id:90,text:1600,checked:"boolean",phase:80,description:4000,deadline:10,media:"media"},
@@ -80,14 +82,14 @@ function workspaceRows(raw,kind){
  }
  return out;
 }
-function blankWorkspace(){return {profile:{handle:"@ikyhdyat",updated_at:0},ideas:[],assets:[],brands:[],deleted:{ideas:{},assets:{},brands:{}}};}
+function blankWorkspace(){return {profile:{handle:"@ikyhdyat",updated_at:0},ideas:[],assets:[],brands:[],wcc:[],deleted:{ideas:{},assets:{},brands:{},wcc:{}}};}
 function normalizedWorkspace(input){
  const src=input&&typeof input==="object"&&!Array.isArray(input)?input:{},out=blankWorkspace();
  if(src.profile&&typeof src.profile==="object"&&!Array.isArray(src.profile)){
    const keys=["handle","followers","views","likes","videos","updated_at"];
    for(const k of keys){const v=src.profile[k];if((typeof v==="string"||typeof v==="number")&&String(v).length<250)out.profile[k]=v;}
  }
- for(const group of ["ideas","assets","brands"]){
+ for(const group of ["ideas","assets","brands","wcc"]){
    const entries=Array.isArray(src[group])?src[group].slice(0,3000):[];
    const seen=new Set();
    for(const ent of entries){
@@ -116,7 +118,7 @@ function normalizedWorkspace(input){
 function mergeWorkspace(base,incoming){
  const a=normalizedWorkspace(base),b=normalizedWorkspace(incoming),merged=blankWorkspace();
  merged.profile=(Number(b.profile.updated_at)||0)>=(Number(a.profile.updated_at)||0)?b.profile:a.profile;
- for(const group of ["ideas","assets","brands"]){
+ for(const group of ["ideas","assets","brands","wcc"]){
    const deletions={...a.deleted[group]};
    for(const [id,at] of Object.entries(b.deleted[group]))deletions[id]=Math.max(Number(deletions[id])||0,Number(at)||0);
    const rows=new Map();
