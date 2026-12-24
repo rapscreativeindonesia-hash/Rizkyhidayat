@@ -1484,7 +1484,7 @@ function wccField(label,key,value,type="text",required=false){
 function wccText(label,key,value){return '<label class="field wide">'+esc(label)+'<textarea name="'+key+'" rows="3">'+esc(value||"")+'</textarea></label>';}
 function wccSelect(label,key,values,value){return '<label class="field">'+esc(label)+'<select name="'+key+'">'+values.map(v=>'<option value="'+esc(v)+'" '+(v===value?"selected":"")+'>'+esc(v)+'</option>').join("")+'</select></label>';}
 function wccOutput(o={}){
- const pcs=Math.max(1,Number(o.quantity)||1), options=Array.from({length:20},(_,i)=>i+1).map(n=>'<option value="'+n+'" '+(n===pcs?"selected":"")+'>'+n+' pcs</option>').join("");
+ const pcs=Math.max(1,Number(o.quantity)||1), options=Array.from({length:20},(_,i)=>i+1).map(n=>'<option value="'+n+'" '+(n===pcs?"selected":"")+'>'+n+'</option>').join("");
  return '<div data-wcc-output class="rh-builder-row rh-compact-row rh-wcc-output-row" data-row-id="'+esc(o.id||id())+'"><div class="rh-inline-main rh-wcc-output-fields"><input data-field="label" name="label" aria-label="Nama output client" value="'+esc(o.label||"")+'" placeholder="Video Reels, Story IG, Raw Footage"><select data-field="quantity" name="quantity" aria-label="Jumlah output">'+options+'</select></div><button type="button" class="button rh-wcc-remove" data-wcc-remove aria-label="Hapus output" title="Hapus output">×</button></div>';
 }
 function wccBuilderSection(kind,title,description,items,renderer,addAttr){
@@ -1495,7 +1495,7 @@ function wccEdit(key){
  const refs=Array.isArray(x.references)?x.references:[], outputs=Array.isArray(x.outputs)?x.outputs:[];
  const info='<div class="rh-form-section"><h4>Informasi Booking</h4><div class="form-grid">'+wccSelect("Kategori","category",["WCC","ECC","MCCC"],x.category||"WCC")+wccField("Nama acara / client","name",x.name,"text",true)+wccField("Tanggal acara","date",x.date,"date",true)+wccField("Jam standby","standby",x.standby,"time")+wccField("Jam mulai","start",x.start,"time")+wccField("Jam selesai","end",x.end,"time")+wccField("Lokasi / Maps","location",x.location)+wccField("Kontak client / owner","contact",x.contact)+wccField("Nominal booking (Rp)","nominal",x.nominal,"number")+wccField("Sudah diterima (Rp)","paid",x.paid,"number")+wccField("Deadline pengiriman","deadline",x.deadline,"date")+wccSelect("Status","status",["Upcoming","Shooting","Editing","Selesai"],x.status||"Upcoming")+wccText("Request client / owner","request",x.request)+'</div></div>';
  const refsHtml=rhBuilder("references","Referensi owner / client",refs,[{id:id(),label:"",url:""}]);
- const outputsHtml=wccBuilderSection("outputs","Output yang diberikan ke client","Satu baris untuk setiap jenis output. Pilih jumlah PCS di sampingnya.",outputs,wccOutput,'data-wcc-add-output');
+ const outputsHtml=wccBuilderSection("outputs","Output yang diberikan ke client","",outputs,wccOutput,'data-wcc-add-output');
  modal(key?"Detail booking":"Tambah booking",'<form id="wcc-form" class="rh-editor-form"><input type="hidden" name="id" value="'+esc(key)+'">'+info+refsHtml+outputsHtml+'<div class="form-actions"><button type="submit" class="button primary">Simpan booking</button>'+(key?'<button type="button" class="button" data-wcc-delete="'+esc(key)+'">Hapus booking</button>':'')+'</div></form>');
 }
 document.addEventListener("click",e=>{
