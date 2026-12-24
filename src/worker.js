@@ -49,7 +49,7 @@ const WORKSPACE_FIELDS={
  brands:["id","name","contact","value","deadline","status","deliverables","notes","industry","website","social","pic","phone","email","campaign","goal","collaboration_type","compensation_type","barter","rate_card","rate_notes","dp","paid","post_date","brief_must","brief_avoid","brief_text","brief_pdf_id","brief_pdf_name","brief_pdf_size","brief_pdf_cloud","brief_pdf_date","references","files","final_links","deliverables_checklist","deadline_checks","updated_at"]
 };
 const WORKSPACE_NESTED={
- outputs:{id:90,label:350,text:6000,duration:80,url:2000,checked:"boolean"},
+ outputs:{id:90,label:350,quantity:"number",format:200,text:6000,duration:80,url:2000,checked:"boolean"},
  script:{id:90,type:40,delivery:2,text:6000},
  shots:{id:90,text:1600,angle:350,scriptId:90,checked:"boolean",media:"media"},
  checklist:{id:90,text:1600,checked:"boolean",phase:80,description:4000,deadline:10,media:"media"},
