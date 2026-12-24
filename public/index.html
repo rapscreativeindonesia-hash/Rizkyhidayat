@@ -1048,12 +1048,13 @@ body.rh-modal-locked{position:fixed!important;width:100%!important;left:0;right:
  .sidebar .brand-copy{padding:0}
  .sidebar .brand-copy h1{font-size:16px;line-height:20px;white-space:normal}
  .sidebar .brand-copy p{font-size:10px;line-height:15px;max-width:none}
- .sidebar .nav{position:fixed;left:0;right:0;bottom:0;z-index:25;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:3px;align-items:stretch;overflow:visible;padding:5px max(7px,env(safe-area-inset-right)) calc(5px + env(safe-area-inset-bottom)) max(7px,env(safe-area-inset-left));margin:0;width:100%;background:#101f29f5;border-top:1px solid #3b5360;box-shadow:0 -8px 28px #050b1245;backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px)}
+ .sidebar .nav{position:fixed;left:0;right:0;bottom:0;z-index:25;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:3px;align-items:stretch;overflow:visible;padding:5px max(7px,env(safe-area-inset-right)) calc(5px + env(safe-area-inset-bottom)) max(7px,env(safe-area-inset-left));margin:0;width:100%;background:#101f29f5;border-top:1px solid #3b5360;box-shadow:0 -8px 28px #050b1245;backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px)}
  .sidebar .nav button{display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;gap:3px;min-width:0;max-width:100%;width:100%;min-height:54px;margin:0;padding:5px 1px;border-radius:10px;white-space:nowrap;font-size:0;line-height:0;box-shadow:none}
  .sidebar .nav button::after{font-size:10px;line-height:14px;letter-spacing:-.15px;font-weight:650}
  .sidebar .nav button[data-page="dashboard"]::after{content:"Dashboard"}
  .sidebar .nav button[data-page="production"]::after{content:"Content"}
  .sidebar .nav button[data-page="brand"]::after{content:"Collab"}
+ .sidebar .nav button[data-page="wcc"]::after{content:"WCC"}
  .sidebar .nav button[data-page="calendar"]::after{content:"Kalender"}
  .sidebar .nav button[data-page="ideas"]::after{content:"Ide"}
  .sidebar .nav button.active{color:#122b37;background:linear-gradient(110deg,#c1dce9,#96c3d5);border-color:#b0d6e5}
@@ -1242,6 +1243,7 @@ body.rh-modal-locked{position:fixed!important;width:100%!important;left:0;right:
 <button data-page="dashboard" class="active"><span class="nav-icon"><svg class="rh-vector-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="9" rx="1.5"/><rect x="14" y="3" width="7" height="5" rx="1.5"/><rect x="14" y="12" width="7" height="9" rx="1.5"/><rect x="3" y="16" width="7" height="5" rx="1.5"/></svg></span>Dashboard</button>
 <button data-page="production"><span class="nav-icon"><svg class="rh-vector-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="8" width="18" height="13" rx="2"/><path d="M3 8 6.5 3h4L7 8M12 8l3.5-5h4L16 8"/><path d="m10 11 5 3.5-5 3.5z"/></svg></span>Content</button>
 <button data-page="brand"><span class="nav-icon"><svg class="rh-vector-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3"/><path d="M3.5 20v-2a5.5 5.5 0 0 1 11 0v2M17 5a3 3 0 0 1 0 6M16 14a5 5 0 0 1 4.5 5v1"/></svg></span>Collaboration</button>
+<button data-page="wcc"><span class="nav-icon"><svg class="rh-vector-icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="13" height="14" rx="2"/><path d="m16 9 5-3v12l-5-3"/></svg></span>WCC</button>
 <button data-page="calendar"><span class="nav-icon"><svg class="rh-vector-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4M17 3v4M3 10h18"/><path d="M8 14h2M14 14h2M8 18h2"/></svg></span>Konten Kalender</button>
 <button data-page="ideas"><span class="nav-icon"><svg class="rh-vector-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6M10 22h4M9 14c-1.3-1.2-2.5-3-2.5-5a5.5 5.5 0 0 1 11 0c0 2-1.2 3.8-2.5 5l-1 2H10z"/></svg></span>Ide</button>
 </nav>
@@ -1260,7 +1262,7 @@ body.rh-modal-locked{position:fixed!important;width:100%!important;left:0;right:
 (function(){
 "use strict";
 var KEY="iky-creator-hub-local-v1";
-var initial={profile:{handle:"@ikyhdyat",followers:0,views:0,likes:0,videos:0},ideas:[],assets:[],brands:[]};
+var initial={profile:{handle:"@ikyhdyat",followers:0,views:0,likes:0,videos:0},ideas:[],assets:[],brands:[],wcc:[]};
 
 var tiktokSync=null,tiktokConfig=null;
 var tiktokFetchInProgress=false;
@@ -1312,7 +1314,7 @@ var cloudAccess="checking",cloudSaveTimer=null,cloudBusy=false,cloudLastSaved=nu
 let cloudDirty=false,cloudEditVersion=0,cloudRenderPending=false,cloudRetryAt=0;
 function cloudNeedsUpload(local,remote){
  if((Number(local.profile?.updated_at)||0)>(Number(remote.profile?.updated_at)||0))return true;
- for(const group of ["ideas","assets","brands"]){
+ for(const group of ["ideas","assets","brands","wcc"]){
   const rd=remote.deleted?.[group]||{},ld=local.deleted?.[group]||{};
   for(const [id,at] of Object.entries(ld))if(Number(at)>(Number(rd[id])||0))return true;
   const records=new Map((remote[group]||[]).map(x=>[x.id,x]));
@@ -1337,14 +1339,14 @@ function cloudMerge(remote){
 }
 function ensureDeleted(doc){
  if(!doc.deleted||typeof doc.deleted!=="object")doc.deleted={};
- for(const k of ["ideas","assets","brands"])if(!doc.deleted[k]||typeof doc.deleted[k]!=="object")doc.deleted[k]={};
+ for(const k of ["ideas","assets","brands","wcc"])if(!doc.deleted[k]||typeof doc.deleted[k]!=="object")doc.deleted[k]={};
  return doc;
 }
 ensureDeleted(state);
 function mergeClientWorkspace(local,remote){
  const src=ensureDeleted(local),other=ensureDeleted(remote||JSON.parse(JSON.stringify(initial)));
- const out={profile:(Number(other.profile?.updated_at)||0)>(Number(src.profile?.updated_at)||0)?other.profile:src.profile,ideas:[],assets:[],brands:[],deleted:{ideas:{},assets:{},brands:{}}};
- for(const group of ["ideas","assets","brands"]){
+ const out={profile:(Number(other.profile?.updated_at)||0)>(Number(src.profile?.updated_at)||0)?other.profile:src.profile,ideas:[],assets:[],brands:[],wcc:[],deleted:{ideas:{},assets:{},brands:{},wcc:{}}};
+ for(const group of ["ideas","assets","brands","wcc"]){
    const del={...(src.deleted[group]||{})};
    for(const [key,when] of Object.entries(other.deleted[group]||{}))del[key]=Math.max(Number(del[key])||0,Number(when)||0);
    const records=new Map();
@@ -1446,7 +1448,44 @@ function metric(label,value,description){return '<section class="panel"><div cla
 function empty(txt){return '<div class="empty">'+esc(txt)+'</div>';}
 function txt(t){return esc(t);}
 function setpage(p){const changed=page!==p;page=p;render();if(changed)window.scrollTo(0,0);}
-function render(){document.querySelectorAll("[data-page]").forEach(function(x){x.classList.toggle("active",x.dataset.page===page);});var titles={dashboard:["Dashboard","Ringkasan pertumbuhan akun dan progres pekerjaanmu."],ideas:["Ide","Bank ide, referensi, dan aset untuk produksi."],calendar:["Konten Kalender","Rencanakan jadwal konten di satu kalender."],production:["Content","Kelola proses konten dari ide sampai final."],brand:["Collaboration","Pantau prospek dan kolaborasi dengan brand."]};document.getElementById("page-title").textContent=titles[page][0];document.getElementById("page-subtitle").textContent=titles[page][1];document.querySelector(".top")?.classList.toggle("dashboard-top",page==="dashboard");const sh=document.getElementById("side-handle");if(sh)sh.textContent=state.profile.handle||"@ikyhdyat";document.getElementById("now").textContent=new Date().toLocaleDateString("id-ID",{timeZone:"Asia/Jakarta",weekday:"long",day:"numeric",month:"short",year:"numeric"});document.getElementById("app").innerHTML=({dashboard:dashboard,ideas:ideas,calendar:calendar,production:production,brand:brand}[page])();rhPushPaint();}
+function render(){document.querySelectorAll("[data-page]").forEach(function(x){x.classList.toggle("active",x.dataset.page===page);});var titles={dashboard:["Dashboard","Ringkasan pertumbuhan akun dan progres pekerjaanmu."],ideas:["Ide","Bank ide, referensi, dan aset untuk produksi."],calendar:["Konten Kalender","Rencanakan jadwal konten di satu kalender."],production:["Content","Kelola proses konten dari ide sampai final."],brand:["Collaboration","Pantau prospek dan kolaborasi dengan brand."],wcc:["WCC","Jadwal event, output video dan pendapatan."]};document.getElementById("page-title").textContent=titles[page][0];document.getElementById("page-subtitle").textContent=titles[page][1];document.querySelector(".top")?.classList.toggle("dashboard-top",page==="dashboard");const sh=document.getElementById("side-handle");if(sh)sh.textContent=state.profile.handle||"@ikyhdyat";document.getElementById("now").textContent=new Date().toLocaleDateString("id-ID",{timeZone:"Asia/Jakarta",weekday:"long",day:"numeric",month:"short",year:"numeric"});document.getElementById("app").innerHTML=({dashboard:dashboard,ideas:ideas,calendar:calendar,production:production,brand:brand,wcc:wccPage}[page])();rhPushPaint();}
+
+function wccPage(){
+ const rows=[...(state.wcc||[])].sort((a,b)=>(a.date||"").localeCompare(b.date||""));
+ const month=today().slice(0,7), current=rows.filter(x=>x.date?.startsWith(month));
+ const card=x=>'<article class="panel" style="margin-top:12px"><div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap">'+chip(x.category)+' '+chip(x.status||"Upcoming")+'<button class="button" data-wcc-edit="'+esc(x.id)+'">Detail / Edit</button></div><h3>'+esc(x.name)+'</h3><p>'+fmt(x.date)+' · Standby '+esc(x.standby||"—")+' WIB</p><p>'+esc(x.start||"—")+' – '+esc(x.end||"—")+' · '+wccHours(x)+' · '+esc(x.location||"")+'</p><p><strong>'+rp(x.nominal)+'</strong> · Sisa '+rp(Math.max(0,Number(x.nominal||0)-Number(x.paid||0)))+'</p><p>'+ (x.outputs||[]).filter(o=>o.checked).length+'/'+(x.outputs||[]).length+' output selesai</p></article>';
+ return '<div style="display:flex;justify-content:space-between;align-items:center;gap:8px"><h3>Booking</h3><button class="button primary" data-wcc-edit="">+ Booking</button></div><div class="form-grid">'+metric("Booking bulan ini",current.length,"Event")+metric("Nominal bulan ini",rp(current.reduce((s,x)=>s+Number(x.nominal||0),0)),"Total booking")+metric("Diterima",rp(current.reduce((s,x)=>s+Number(x.paid||0),0)),"Pembayaran booking bulan ini")+'</div><h3>Dalam pengerjaan</h3>'+(rows.filter(x=>x.status!=="Selesai").map(card).join("")||empty("Belum ada booking aktif"))+'<h3>Riwayat</h3>'+(rows.filter(x=>x.status==="Selesai").map(card).join("")||empty("Belum ada riwayat"));
+}
+function wccHours(x){if(!x.start||!x.end)return "Durasi belum diisi";const m=t=>Number(t.slice(0,2))*60+Number(t.slice(3));return ((m(x.end)-m(x.start)+1440)%1440/60).toLocaleString("id-ID")+" jam";}
+function wccField(label,key,value,type="text",required=false){return '<label style="display:grid;gap:5px">'+esc(label)+'<input name="'+key+'" type="'+type+'" value="'+esc(value||"")+'" '+(required?"required":"")+(type==="number"?' min="0" step="1"':'')+'></label>';}
+function wccText(label,key,value){return '<label style="display:grid;gap:5px">'+esc(label)+'<textarea name="'+key+'" rows="3">'+esc(value||"")+'</textarea></label>';}
+function wccSelect(label,key,values,value){return '<label>'+label+'<select name="'+key+'">'+values.map(v=>'<option '+(v===value?"selected":"")+'>'+v+'</option>').join("")+'</select></label>';}
+function wccRef(o={}){return '<div data-wcc-ref style="display:grid;gap:6px;margin:8px 0">'+wccField("Nama / sumber referensi","label",o.label)+wccField("Link","url",o.url)+'<button type="button" class="button" data-wcc-remove>Hapus referensi</button></div>';}
+function wccOutput(o={}){return '<div data-wcc-output class="panel" style="display:grid;gap:8px;margin:8px 0">'+wccField("Nama output","label",o.label)+wccField("Durasi video","duration",o.duration)+wccText("Konsep / shot list / editing","text",o.text)+wccField("Link referensi video","url",o.url)+'<label><input type="checkbox" name="checked" '+(o.checked?"checked":"")+'> Selesai</label><button type="button" class="button" data-wcc-remove>Hapus output</button></div>';}
+function wccEdit(key){
+ const x=(state.wcc||[]).find(a=>a.id===key)||{};
+ modal(key?"Detail booking":"Tambah booking",'<form id="wcc-form" class="rh-editor-form"><input type="hidden" name="id" value="'+esc(key)+'"><div class="form-grid">'+wccSelect("Kategori","category",["WCC","ECC","MCCC"],x.category)+wccField("Nama acara","name",x.name,"text",true)+wccField("Tanggal acara","date",x.date,"date",true)+wccField("Jam standby","standby",x.standby,"time")+wccField("Jam mulai","start",x.start,"time")+wccField("Jam selesai","end",x.end,"time")+wccField("Lokasi / Maps","location",x.location)+wccField("Kontak client / owner","contact",x.contact)+wccField("Nominal booking (Rp)","nominal",x.nominal,"number")+wccField("Sudah diterima (Rp)","paid",x.paid,"number")+wccField("Deadline pengiriman","deadline",x.deadline,"date")+wccSelect("Status","status",["Upcoming","Shooting","Editing","Selesai"],x.status)+'</div>'+wccText("Request client / owner","request",x.request)+'<h4>Referensi owner / client</h4><div id="wcc-refs">'+(x.references||[]).map(wccRef).join("")+'</div><button type="button" class="button" data-wcc-add-ref>+ Referensi</button><h4>Output video</h4><div id="wcc-outputs">'+(x.outputs||[]).map(wccOutput).join("")+'</div><button type="button" class="button" data-wcc-add-output>+ Output manual</button><div class="form-actions"><button type="submit" class="button primary">Simpan</button>'+(key?'<button type="button" class="button" data-wcc-delete="'+esc(key)+'">Hapus booking</button>':'')+'</div></form>');
+}
+document.addEventListener("click",e=>{
+ const edit=e.target.closest("[data-wcc-edit]");if(edit){wccEdit(edit.dataset.wccEdit);return;}
+ if(e.target.closest("[data-wcc-add-ref]"))document.getElementById("wcc-refs").insertAdjacentHTML("beforeend",wccRef());
+ if(e.target.closest("[data-wcc-add-output]"))document.getElementById("wcc-outputs").insertAdjacentHTML("beforeend",wccOutput());
+ if(e.target.closest("[data-wcc-remove]"))e.target.closest("[data-wcc-ref],[data-wcc-output]")?.remove();
+ const del=e.target.closest("[data-wcc-delete]");if(del&&confirm("Hapus booking ini?")){const key=del.dataset.wccDelete;ensureDeleted(state);state.deleted.wcc[key]=Date.now();state.wcc=(state.wcc||[]).filter(x=>x.id!==key);try{save();close();render();}catch(err){alert(err.message);}}
+});
+document.addEventListener("submit",e=>{
+ const f=e.target;if(f.id!=="wcc-form")return;e.preventDefault();
+ if(!f.reportValidity())return;
+ const fd=new FormData(f),get=k=>String(fd.get(k)||"").trim(),key=get("id")||id(),x={id:key,updated_at:Date.now()};
+ for(const k of ["category","name","date","standby","start","end","location","contact","request","deadline","status"])x[k]=get(k);
+ if(!x.name||!x.date){alert("Isi nama dan tanggal acara.");return;}
+ for(const k of ["nominal","paid"])x[k]=Math.max(0,Number(get(k))||0);
+ const read=(el,k)=>el.querySelector('[name="'+k+'"]')?.value.trim()||"";
+ x.references=[...f.querySelectorAll("[data-wcc-ref]")].map(el=>({id:id(),label:read(el,"label"),url:read(el,"url")})).filter(o=>o.label||o.url);
+ x.outputs=[...f.querySelectorAll("[data-wcc-output]")].map(el=>({id:id(),label:read(el,"label"),duration:read(el,"duration"),text:read(el,"text"),url:read(el,"url"),checked:el.querySelector('[name="checked"]').checked})).filter(o=>o.label||o.text||o.url);
+ state.wcc=[...(state.wcc||[]).filter(o=>o.id!==key),x];try{save();close();render();}catch(err){alert(err.message);}
+});
+
 function growthChart(history){
 if(!Array.isArray(history)||history.length<2)return '<div class="empty">Grafik pertumbuhan muncul setelah minimal dua sinkronisasi berhasil.</div>';
 const h=history.filter(x=>Number.isFinite(x.followers)).slice(-60);if(h.length<2)return '<div class="empty">Belum ada data pertumbuhan yang cukup.</div>';
