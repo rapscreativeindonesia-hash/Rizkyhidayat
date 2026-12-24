@@ -359,16 +359,16 @@ h1,h2,h3,h4,.tt-profile-copy h3,.tt-metric-value,.music-meta strong{font-family:
 .rh-builder-wide{grid-column:1/-1}
 .rh-check{display:flex;align-items:center;gap:10px;padding:10px 2px 0;font-size:12px;color:#d4e4e8;cursor:pointer}
 .rh-check input{width:19px;height:19px;min-width:19px;accent-color:#8fbbce}
-.wcc-page-head{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}.wcc-booking-card{margin-top:12px}.wcc-card-top,.wcc-section-head,.wcc-row-title{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}.wcc-section{margin-top:20px;padding-top:16px;border-top:1px solid #35505e}.wcc-section h4{margin:0 0 4px}.wcc-ref-row,.wcc-output-row{margin-top:10px;padding:13px;border:1px solid #35505e;border-radius:12px;background:#10202b}.wcc-form-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;min-width:0}.wcc-form-grid .wide{grid-column:1/-1}.wcc-check{display:flex;align-items:center;gap:8px;margin-top:10px}.wcc-check input{width:18px;min-width:18px}.wcc-section .button,.wcc-row-title .button{padding:8px 11px;font-size:12px}.rh-editor-form{min-width:0}
+.wcc-page-head{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}.wcc-output-row{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:10px;margin-top:8px;padding:8px 10px;border:1px solid #35505e;border-radius:9px;background:#10202b}.wcc-output-row .field{margin:0}.wcc-output-row input{padding:8px 10px}.wcc-output-bullet{font-size:20px;color:#a9d4e7}.wcc-booking-card{margin-top:12px}.wcc-card-top,.wcc-section-head,.wcc-row-title{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}.wcc-section{margin-top:20px;padding-top:16px;border-top:1px solid #35505e}.wcc-section h4{margin:0 0 4px}.wcc-ref-row{margin-top:10px;padding:10px;border:1px solid #35505e;border-radius:10px;background:#10202b}.wcc-form-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;min-width:0}.wcc-form-grid .wide{grid-column:1/-1}.wcc-check{display:flex;align-items:center;gap:8px;margin-top:10px}.wcc-check input{width:18px;min-width:18px}.wcc-section .button,.wcc-row-title .button{padding:8px 11px;font-size:12px}.rh-editor-form{min-width:0}
 .rh-editor-form>.form-actions{position:sticky;bottom:-24px;z-index:4;padding:12px 4px;background:linear-gradient(0deg,#162732 75%,#162732cf);border-top:1px solid #35505e;margin-top:12px}
 .rh-editor-form .field{min-width:0}
 .rh-editor-form .field input,.rh-editor-form .field textarea,.rh-editor-form .field select{background:#10212c;border-color:#455e6c}
 .rh-editor-form .field textarea{min-height:90px}
 .rh-helper{font-size:12px;line-height:1.65;color:#aecaD7;background:#1c313b;border-radius:10px;padding:12px;border:1px solid #375263}
-.modal:has(.rh-editor-form){max-width:900px;width:min(900px,100%)!important;background:#13232e!important;border:1px solid #466373!important;padding:22px!important}
+.modal:has(.rh-editor-form){max-width:900px;width:min(900px,100%)!important;background:#13232e!important;border:1px solid #466373!important;padding:22px!important;overflow-x:hidden}
 .modal:has(.rh-editor-form) .modal-head{margin-bottom:14px}
 @media(max-width:900px){.rh-collab-summary{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:600px){
+@media(max-width:1100px){.wcc-form-grid{grid-template-columns:1fr}.wcc-form-grid .wide{grid-column:1}}\n@media(max-width:600px){
  .rh-page-lead{padding:15px;align-items:flex-start}.rh-page-lead .button{width:100%}
  .rh-collab-summary{gap:7px}.rh-collab-summary>div{padding:12px;gap:6px}.rh-collab-summary strong{font-size:17px}
  .rh-collab-metrics{grid-template-columns:1fr 1fr}.rh-collab-metrics>div:last-child{grid-column:1/-1}
@@ -1464,7 +1464,7 @@ function wccRef(o={}){
  return '<div data-wcc-ref class="wcc-ref-row"><div class="wcc-row-title"><strong>Referensi</strong><button type="button" class="button" data-wcc-remove>Hapus</button></div><div class="wcc-form-grid">'+wccField("Nama / sumber","label",o.label)+wccField("Link referensi","url",o.url,"url")+'</div></div>';
 }
 function wccOutput(o={}){
- return '<div data-wcc-output class="wcc-output-row"><div class="wcc-row-title"><strong>Deliverable client</strong><button type="button" class="button" data-wcc-remove>Hapus</button></div><div class="wcc-form-grid">'+wccField("Nama deliverable","label",o.label||"Video Reels","text",true)+wccField("Jumlah","quantity",o.quantity||1,"number",true)+wccField("Format / detail","format",o.format)+wccField("Durasi video","duration",o.duration)+wccText("Catatan output / spesifikasi","text",o.text)+wccField("Link file hasil","url",o.url,"url")+'</div><label class="wcc-check"><input type="checkbox" name="checked" '+(o.checked?"checked":"")+'> Sudah diberikan ke client</label></div>';
+ return '<div data-wcc-output class="wcc-output-row"><span class="wcc-output-bullet">•</span>'+wccField("Output client","label",o.label||"","text",true)+'<button type="button" class="button" data-wcc-remove>Hapus</button></div>';
 }
 function wccEdit(key){
  const x=(state.wcc||[]).find(a=>a.id===key)||{};
@@ -1487,7 +1487,7 @@ document.addEventListener("submit",e=>{
  for(const k of ["nominal","paid"])x[k]=Math.max(0,Number(get(k))||0);
  const read=(el,k)=>el.querySelector('[name="'+k+'"]')?.value.trim()||"";
  x.references=[...f.querySelectorAll("[data-wcc-ref]")].map(el=>({id:id(),label:read(el,"label"),url:read(el,"url")})).filter(o=>o.label||o.url);
- x.outputs=[...f.querySelectorAll("[data-wcc-output]")].map(el=>({id:id(),label:read(el,"label"),quantity:Math.max(1,Number(read(el,"quantity"))||1),format:read(el,"format"),duration:read(el,"duration"),text:read(el,"text"),url:read(el,"url"),checked:el.querySelector('[name="checked"]').checked})).filter(o=>o.label||o.text||o.url);
+ x.outputs=[...f.querySelectorAll("[data-wcc-output]")].map(el=>({id:id(),label:read(el,"label")})).filter(o=>o.label);
  state.wcc=[...(state.wcc||[]).filter(o=>o.id!==key),x];try{save();close();render();}catch(err){alert(err.message);}
 });
 
