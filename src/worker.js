@@ -42,7 +42,7 @@ async function tokengrant(env,details){
 async function getUser(token){const fields="open_id,display_name,avatar_url,username,follower_count,following_count,likes_count,video_count";const r=await fetch(TIKTOK_USER+"?fields="+fields,{headers:{authorization:"Bearer "+token,"cache-control":"no-store"}});const j=await r.json();if(!r.ok||j.error?.code!=="ok"||!j.data?.user)throw Error("TikTok user info: "+(j.error?.code||r.status));return j.data.user;}
 async function recentVideos(token){const fields="id,title,create_time,cover_image_url,share_url,view_count,like_count,comment_count,share_count";const r=await fetch(TIKTOK_VIDEO+"?fields="+fields,{method:"POST",headers:{"content-type":"application/json","authorization":"Bearer "+token},body:JSON.stringify({max_count:20})});const j=await r.json();if(!r.ok||j.error?.code!=="ok")throw Error("TikTok video list: "+(j.error?.code||r.status));return (j.data?.videos||[]).map(v=>({id:v.id,title:v.title||"",view_count:v.view_count??null,like_count:v.like_count??null,comment_count:v.comment_count??null,share_count:v.share_count??null,create_time:v.create_time??null,share_url:v.share_url||""}));}
 
-const WCC_LAYOUT_VERSION="wcc-two-column-clean-v2";\nconst WORKSPACE_FIELDS={
+const WORKSPACE_FIELDS={
  wcc:["id","name","category","date","standby","start","end","location","contact","request","status","nominal","paid","deadline","references","outputs","updated_at"],
  ideas:["id","title","hook","pillar","platform","stage","notes","date","content_type","goal","shoot_date","shoot_time","post_time","brand_id","campaign","script","shots","checklist","references","caption","hashtags","published_url","folder_url","workspace_kind","deadline_checks","updated_at"],
  assets:["id","title","url","kind","updated_at"],
@@ -76,6 +76,7 @@ function workspaceRows(raw,kind){
      if(kind==="script"&&key==="delivery")item[key]=["VO","TH"].includes(r[key])?r[key]:"";
      else if(max==="media")item[key]=normalizeReferenceList(r[key]);
      else if(max==="boolean")item[key]=r[key]===true;
+     else if(max==="number")item[key]=Math.min(999,Math.max(1,Math.trunc(Number(r[key])||1)));
      else item[key]=typeof r[key]==="string"?r[key].slice(0,max):"";
    }
    out.push(item);
