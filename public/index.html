@@ -1354,6 +1354,58 @@ button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-vis
  }
  #modal-layer #wcc-form .rh-builder-section>.rh-builder-head h4{margin:0;max-width:100%}
 }
+
+/* Compact WCC booking editor: lists instead of stacked cards. */
+#modal-layer #wcc-form .rh-form-section,
+#modal-layer #wcc-form .rh-builder-section{margin-bottom:8px!important;padding:10px!important}
+#modal-layer #wcc-form .rh-builder-head{margin-bottom:6px!important}
+#modal-layer #wcc-form .rh-builder-list,
+#modal-layer #wcc-form .wcc-story-list,
+#modal-layer #wcc-form .wcc-story-shots{gap:4px!important}
+#modal-layer #wcc-form .rh-builder-row,
+#modal-layer #wcc-form .wcc-story-shot,
+#modal-layer #wcc-form .wcc-shoot-row,
+#modal-layer #wcc-form .wcc-trend-row{margin:0!important;padding:3px 5px!important;border-radius:7px!important}
+#modal-layer #wcc-form .rh-wcc-output-row{min-height:0!important}
+#modal-layer #wcc-form .rh-inline-main input,
+#modal-layer #wcc-form .rh-inline-main select,
+#modal-layer #wcc-form .wcc-shoot-row input[type=text],
+#modal-layer #wcc-form .wcc-trend-row input[type=text],
+#modal-layer #wcc-form .wcc-story-group input[type=text]{
+ height:36px!important;min-height:36px!important;max-height:36px!important;
+ padding:0 8px!important;font-size:14px!important;border-radius:7px!important
+}
+#modal-layer #wcc-form .rh-wcc-remove{
+ width:32px!important;min-width:32px!important;height:36px!important;min-height:36px!important;
+ flex-basis:32px!important;font-size:17px!important
+}
+#modal-layer #wcc-form .wcc-story-group{
+ padding:6px 0!important;border:0!important;border-top:1px solid #c7dae4!important;
+ border-radius:0!important;background:transparent!important
+}
+#modal-layer #wcc-form .wcc-story-group:first-child{border-top:0!important}
+#modal-layer #wcc-form .wcc-story-group-head{margin-bottom:5px!important;gap:5px!important;grid-template-columns:minmax(0,1fr) auto 32px!important}
+#modal-layer #wcc-form .wcc-story-group-head [data-wcc-add-story-shot]{
+ height:32px!important;min-height:32px!important;padding:0 7px!important;font-size:11px!important
+}
+#modal-layer #wcc-form .wcc-story-shot{
+ background:transparent!important;border:0!important;border-top:1px solid #e3edf2!important;
+ grid-template-columns:19px minmax(0,1fr) 32px!important;gap:5px!important
+}
+#modal-layer #wcc-form .wcc-story-shot:first-child{border-top:0!important}
+#modal-layer #wcc-form .wcc-shoot-row{grid-template-columns:19px minmax(0,1fr) 32px!important;gap:5px!important}
+#modal-layer #wcc-form .wcc-trend-row{gap:5px!important}
+#modal-layer #wcc-form .wcc-story-shot input[type=checkbox],
+#modal-layer #wcc-form .wcc-shoot-row input[type=checkbox],
+#modal-layer #wcc-form .wcc-trend-row input[type=checkbox]{width:17px!important;height:17px!important;margin:0}
+@media(max-width:600px){
+ #modal-layer #wcc-form .rh-builder-section{padding:8px!important}
+ #modal-layer #wcc-form .rh-builder-head .button{height:31px!important;min-height:31px!important}
+ #modal-layer #wcc-form .wcc-story-group-head [data-wcc-remove-story]{grid-column:3;grid-row:1}
+ #modal-layer #wcc-form .wcc-story-group-head input[data-field=title]{grid-column:1/-1;grid-row:2}
+ #modal-layer #wcc-form .wcc-trend-row{grid-template-columns:19px minmax(0,1fr) 32px!important}
+ #modal-layer #wcc-form .rh-wcc-output-fields{grid-template-columns:minmax(0,1fr) 52px!important}
+}
 </style>
 </head>
 <body>
