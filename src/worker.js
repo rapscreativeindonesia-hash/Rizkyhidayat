@@ -43,13 +43,15 @@ async function getUser(token){const fields="open_id,display_name,avatar_url,user
 async function recentVideos(token){const fields="id,title,create_time,cover_image_url,share_url,view_count,like_count,comment_count,share_count";const r=await fetch(TIKTOK_VIDEO+"?fields="+fields,{method:"POST",headers:{"content-type":"application/json","authorization":"Bearer "+token},body:JSON.stringify({max_count:20})});const j=await r.json();if(!r.ok||j.error?.code!=="ok")throw Error("TikTok video list: "+(j.error?.code||r.status));return (j.data?.videos||[]).map(v=>({id:v.id,title:v.title||"",view_count:v.view_count??null,like_count:v.like_count??null,comment_count:v.comment_count??null,share_count:v.share_count??null,create_time:v.create_time??null,share_url:v.share_url||""}));}
 
 const WORKSPACE_FIELDS={
- wcc:["id","name","category","date","standby","start","end","location","contact","request","status","nominal","paid","deadline","references","outputs","updated_at"],
+ wcc:["id","name","category","date","standby","start","end","location","contact","request","status","nominal","paid","deadline","references","outputs","shootList","trendShots","updated_at"],
  ideas:["id","title","hook","pillar","platform","stage","notes","date","content_type","goal","shoot_date","shoot_time","post_time","brand_id","campaign","script","shots","checklist","references","caption","hashtags","published_url","folder_url","workspace_kind","deadline_checks","updated_at"],
  assets:["id","title","url","kind","updated_at"],
  brands:["id","name","contact","value","deadline","status","deliverables","notes","industry","website","social","pic","phone","email","campaign","goal","collaboration_type","compensation_type","barter","rate_card","rate_notes","dp","paid","post_date","brief_must","brief_avoid","brief_text","brief_pdf_id","brief_pdf_name","brief_pdf_size","brief_pdf_cloud","brief_pdf_date","references","files","final_links","deliverables_checklist","deadline_checks","updated_at"]
 };
 const WORKSPACE_NESTED={
  outputs:{id:90,label:350,quantity:"number",format:200,text:6000,duration:80,url:2000,checked:"boolean"},
+ shootList:{id:90,text:1600,checked:"boolean"},
+ trendShots:{id:90,object:350,shot:1600,checked:"boolean"},
  script:{id:90,type:40,delivery:2,text:6000},
  shots:{id:90,text:1600,angle:350,scriptId:90,checked:"boolean",media:"media"},
  checklist:{id:90,text:1600,checked:"boolean",phase:80,description:4000,deadline:10,media:"media"},
@@ -181,6 +183,17 @@ function pushDue(workspace,now=Date.now()){
      out.push({key:item.id+"|"+kind+"|"+date+"|"+time+"|before-"+minutes,at,reminderAt,title:String(item.title||"Konten").slice(0,90),kind,time,interval});
     }
    }
+  }
+ }
+ for(const booking of workspace.wcc||[]){
+  if(!booking.id||!booking.date||booking.status==="Selesai")continue;
+  const time=/^(?:[01]\\d|2[0-3]):[0-5]\\d$/.test(booking.standby||"")?booking.standby:booking.start;
+  if(!/^(?:[01]\\d|2[0-3]):[0-5]\\d$/.test(time||""))continue;
+  const at=rhScheduleTime(booking.date,time);if(!Number.isFinite(at))continue;
+  for(const [minutes,interval] of [[1440,"1 hari"],[720,"12 jam"],[360,"6 jam"],[180,"3 jam"]]){
+   const reminderAt=at-minutes*60000;
+   if(now>=reminderAt&&now-reminderAt<30*60000&&now<at)
+    out.push({key:booking.id+"|WCC|"+booking.date+"|"+time+"|before-"+minutes,at,reminderAt,title:String(booking.name||"Booking WCC").slice(0,90),kind:"WCC",time,interval});
   }
  }
  return out.sort((a,b)=>a.at-b.at);
