@@ -1333,6 +1333,27 @@ button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-vis
  #modal-layer #wcc-form .rh-wcc-output-row{width:100%;box-sizing:border-box}
  #modal-layer #wcc-form .rh-wcc-output-fields{grid-template-columns:minmax(0,1fr) 54px;gap:5px}
 }
+
+/* Keep WCC list actions fully visible on phone widths. */
+@media(max-width:600px){
+ #modal-layer #wcc-form .rh-builder-section>.rh-builder-head{
+  display:grid!important;grid-template-columns:minmax(0,1fr) max-content!important;
+  align-items:start!important;gap:6px!important;width:100%;max-width:100%;box-sizing:border-box;
+ }
+ #modal-layer #wcc-form .rh-builder-section>.rh-builder-head>div:first-child{
+  min-width:0;overflow-wrap:anywhere;
+ }
+ #modal-layer #wcc-form .rh-builder-section>.rh-builder-head .rh-check-head-actions{
+  display:flex;min-width:max-content;max-width:none;flex-wrap:nowrap;justify-content:flex-end;
+ }
+ #modal-layer #wcc-form .rh-builder-section>.rh-builder-head .button{
+  display:inline-flex;align-items:center;justify-content:center;
+  width:max-content!important;min-width:max-content!important;max-width:none!important;
+  flex:0 0 auto!important;white-space:nowrap!important;overflow:visible!important;
+  padding:0 8px!important;font-size:11px!important;
+ }
+ #modal-layer #wcc-form .rh-builder-section>.rh-builder-head h4{margin:0;max-width:100%}
+}
 </style>
 </head>
 <body>
