@@ -1253,6 +1253,7 @@ body.rh-modal-locked{position:fixed!important;width:100%!important;left:0;right:
  #modal-layer #wcc-form .rh-wcc-output-fields{grid-template-columns:minmax(0,1fr) 58px;gap:5px}
 }
 .wcc-summary-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:16px 0}.wcc-summary-card{display:flex;flex-direction:column;align-items:flex-start;gap:12px;min-width:0;padding:22px 24px}.wcc-summary-card strong{font-size:clamp(2rem,4vw,3rem);line-height:1.1;overflow-wrap:anywhere}.wcc-summary-card small{color:#a8bbc5}@media(max-width:600px){.wcc-summary-grid{gap:8px}.wcc-summary-card{padding:14px;gap:8px}.wcc-summary-card strong{font-size:clamp(1.5rem,6vw,2.2rem)}}.wcc-calendar{margin:16px 0}.wcc-cal-head,.wcc-cal-head>div{display:flex;align-items:center;justify-content:space-between;gap:12px}.wcc-cal-head .button{padding:5px 10px}.wcc-cal-grid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px;margin-top:16px}.wcc-cal-grid>b{text-align:center;font-size:12px}.wcc-cal-day,.wcc-cal-blank{min-height:88px;min-width:0;border:1px solid #35505e;border-radius:8px;padding:6px;box-sizing:border-box}.wcc-cal-day.today{border-color:#a9d4e7}.wcc-cal-day button{display:block;width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;text-align:left;margin-top:4px;background:#294554;color:#e6f3f8;border:0;border-radius:5px;padding:3px 5px;cursor:pointer;font-size:11px;line-height:1.2}@media(max-width:600px){.wcc-cal-day,.wcc-cal-blank{min-height:60px;padding:3px}.wcc-cal-grid{gap:3px}.wcc-cal-day button{font-size:10px}.wcc-month-summary{gap:8px}}
+.wcc-shoot-row{display:grid;grid-template-columns:22px minmax(0,1fr) 36px;align-items:center;gap:8px;margin:6px 0;padding:5px 8px}.wcc-shoot-row input[type=checkbox]{width:18px;height:18px;accent-color:#a9d4e7}.wcc-shoot-row input[type=text]{min-width:0;height:38px}.wcc-shoot-row .rh-wcc-remove{width:36px;height:38px;min-height:38px;padding:0}
 </style>
 </head>
 <body>
@@ -1494,6 +1495,7 @@ function wccOutput(o={}){
  const pcs=Math.max(1,Number(o.quantity)||1), options=Array.from({length:20},(_,i)=>i+1).map(n=>'<option value="'+n+'" '+(n===pcs?"selected":"")+'>'+n+'</option>').join("");
  return '<div data-wcc-output class="rh-builder-row rh-compact-row rh-wcc-output-row" data-row-id="'+esc(o.id||id())+'"><div class="rh-inline-main rh-wcc-output-fields"><input data-field="label" name="label" aria-label="Nama output client" value="'+esc(o.label||"")+'" placeholder="Video Reels, Story IG, Raw Footage"><select data-field="quantity" name="quantity" aria-label="Jumlah output">'+options+'</select></div><button type="button" class="button rh-wcc-remove" data-wcc-remove aria-label="Hapus output" title="Hapus output">×</button></div>';
 }
+function wccShootRow(o={}){return '<div class="rh-builder-row wcc-shoot-row" data-wcc-shoot data-row-id="'+esc(o.id||id())+'"><input type="checkbox" data-field="checked" aria-label="Sudah di-shoot" '+(o.checked?"checked":"")+'> <input type="text" data-field="text" aria-label="Shot yang perlu diambil" placeholder="Tulis shot yang perlu diambil" value="'+esc(o.text||"")+'"><button type="button" class="button rh-wcc-remove" data-wcc-remove-shoot aria-label="Hapus shot">×</button></div>';}
 function wccBuilderSection(kind,title,description,items,renderer,addAttr){
  return '<section class="rh-builder-section rh-compact-section" data-group="'+kind+'"><div class="rh-builder-head"><div><h4>'+title+'</h4>'+(description?'<p>'+description+'</p>':'')+'</div><div class="rh-check-head-actions"><button type="button" class="button rh-mini-btn" '+addAttr+'>+ Tambah</button></div></div><div class="rh-builder-list" id="wcc-'+kind+'" data-kind="'+kind+'">'+(items.length?items:[{}]).map(renderer).join("")+'</div></section>';
 }
@@ -1503,12 +1505,15 @@ function wccEdit(key){
  const info='<div class="rh-form-section"><h4>Informasi Booking</h4><div class="form-grid">'+wccSelect("Kategori","category",["WCC","ECC","MCCC"],x.category||"WCC")+wccField("Nama acara / client","name",x.name,"text",true)+wccField("Tanggal acara","date",x.date,"date",true)+wccField("Jam standby","standby",x.standby,"time")+wccField("Jam mulai","start",x.start,"time")+wccField("Jam selesai","end",x.end,"time")+wccField("Lokasi / Maps","location",x.location)+wccField("Kontak client / owner","contact",x.contact)+wccField("Nominal booking (Rp)","nominal",x.nominal,"number")+wccField("Sudah diterima (Rp)","paid",x.paid,"number")+wccField("Deadline pengiriman","deadline",x.deadline,"date")+wccSelect("Status","status",["Upcoming","Shooting","Editing","Selesai"],x.status||"Upcoming")+wccText("Request client / owner","request",x.request)+'</div></div>';
  const refsHtml=rhBuilder("references","Referensi owner / client",refs,[{id:id(),label:"",url:""}]);
  const outputsHtml=wccBuilderSection("outputs","Output yang diberikan ke client","",outputs,wccOutput,'data-wcc-add-output');
- modal(key?"Detail booking":"Tambah booking",'<form id="wcc-form" class="rh-editor-form"><input type="hidden" name="id" value="'+esc(key)+'">'+info+refsHtml+outputsHtml+'<div class="form-actions"><button type="button" class="button primary" data-wcc-save>Simpan booking</button>'+(key?'<button type="button" class="button" data-wcc-delete="'+esc(key)+'">Hapus booking</button>':'')+'</div></form>');
+ const shootHtml=wccBuilderSection("shoot","List Shoot","",Array.isArray(x.shootList)?x.shootList:[],wccShootRow,'data-wcc-add-shoot');
+ modal(key?"Detail booking":"Tambah booking",'<form id="wcc-form" class="rh-editor-form"><input type="hidden" name="id" value="'+esc(key)+'">'+info+refsHtml+outputsHtml+shootHtml+'<div class="form-actions"><button type="button" class="button primary" data-wcc-save>Simpan booking</button>'+(key?'<button type="button" class="button" data-wcc-delete="'+esc(key)+'">Hapus booking</button>':'')+'</div></form>');
 }
 document.addEventListener("click",e=>{
  const monthButton=e.target.closest("[data-wcc-month]");if(monthButton){wccViewMonth=monthButton.dataset.wccMonth;render();return;} if(e.target.closest("[data-wcc-history]")){wccHistoryOpen=!wccHistoryOpen;render();return;} const edit=e.target.closest("[data-wcc-edit]");if(edit){wccEdit(edit.dataset.wccEdit);return;}
  if(e.target.closest("[data-wcc-add-output]"))document.getElementById("wcc-outputs").insertAdjacentHTML("beforeend",wccOutput());
  if(e.target.closest("[data-wcc-remove]"))e.target.closest("[data-wcc-output]")?.remove();
+ if(e.target.closest("[data-wcc-add-shoot]"))document.getElementById("wcc-shoot").insertAdjacentHTML("beforeend",wccShootRow());
+ if(e.target.closest("[data-wcc-remove-shoot]"))e.target.closest("[data-wcc-shoot]")?.remove();
  const del=e.target.closest("[data-wcc-delete]");if(del&&confirm("Hapus booking ini?")){const key=del.dataset.wccDelete;ensureDeleted(state);state.deleted.wcc[key]=Date.now();state.wcc=(state.wcc||[]).filter(x=>x.id!==key);try{save();close();render();}catch(err){alert(err.message);}}
 });
 document.addEventListener("click",e=>{
@@ -1521,6 +1526,7 @@ document.addEventListener("click",e=>{
  for(const k of ["nominal","paid"])x[k]=Math.max(0,Number(get(k))||0);
  x.references=rhCollectRows(f,"references");
  x.outputs=[...f.querySelectorAll("[data-wcc-output]")].map(el=>({id:el.dataset.rowId||id(),label:String(el.querySelector('[data-field="label"]')?.value||"").trim(),quantity:Math.max(1,Number(el.querySelector('[data-field="quantity"]')?.value)||1)})).filter(o=>o.label);
+ x.shootList=[...f.querySelectorAll("[data-wcc-shoot]")].map(el=>({id:el.dataset.rowId||id(),text:String(el.querySelector('[data-field="text"]')?.value||"").trim(),checked:!!el.querySelector('[data-field="checked"]')?.checked})).filter(o=>o.text);
  const previous=state.wcc;state.wcc=[...(state.wcc||[]).filter(o=>o.id!==key),x];try{save();wccViewMonth=x.date.slice(0,7);close();render();}catch(err){state.wcc=previous;alert(err.message);}
 });
 
