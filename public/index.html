@@ -1503,7 +1503,7 @@ function wccEdit(key){
  const info='<div class="rh-form-section"><h4>Informasi Booking</h4><div class="form-grid">'+wccSelect("Kategori","category",["WCC","ECC","MCCC"],x.category||"WCC")+wccField("Nama acara / client","name",x.name,"text",true)+wccField("Tanggal acara","date",x.date,"date",true)+wccField("Jam standby","standby",x.standby,"time")+wccField("Jam mulai","start",x.start,"time")+wccField("Jam selesai","end",x.end,"time")+wccField("Lokasi / Maps","location",x.location)+wccField("Kontak client / owner","contact",x.contact)+wccField("Nominal booking (Rp)","nominal",x.nominal,"number")+wccField("Sudah diterima (Rp)","paid",x.paid,"number")+wccField("Deadline pengiriman","deadline",x.deadline,"date")+wccSelect("Status","status",["Upcoming","Shooting","Editing","Selesai"],x.status||"Upcoming")+wccText("Request client / owner","request",x.request)+'</div></div>';
  const refsHtml=rhBuilder("references","Referensi owner / client",refs,[{id:id(),label:"",url:""}]);
  const outputsHtml=wccBuilderSection("outputs","Output yang diberikan ke client","",outputs,wccOutput,'data-wcc-add-output');
- modal(key?"Detail booking":"Tambah booking",'<form id="wcc-form" class="rh-editor-form"><input type="hidden" name="id" value="'+esc(key)+'">'+info+refsHtml+outputsHtml+'<div class="form-actions"><button type="submit" class="button primary">Simpan booking</button>'+(key?'<button type="button" class="button" data-wcc-delete="'+esc(key)+'">Hapus booking</button>':'')+'</div></form>');
+ modal(key?"Detail booking":"Tambah booking",'<form id="wcc-form" class="rh-editor-form"><input type="hidden" name="id" value="'+esc(key)+'">'+info+refsHtml+outputsHtml+'<div class="form-actions"><button type="button" class="button primary" data-wcc-save>Simpan booking</button>'+(key?'<button type="button" class="button" data-wcc-delete="'+esc(key)+'">Hapus booking</button>':'')+'</div></form>');
 }
 document.addEventListener("click",e=>{
  const monthButton=e.target.closest("[data-wcc-month]");if(monthButton){wccViewMonth=monthButton.dataset.wccMonth;render();return;} if(e.target.closest("[data-wcc-history]")){wccHistoryOpen=!wccHistoryOpen;render();return;} const edit=e.target.closest("[data-wcc-edit]");if(edit){wccEdit(edit.dataset.wccEdit);return;}
@@ -1511,8 +1511,9 @@ document.addEventListener("click",e=>{
  if(e.target.closest("[data-wcc-remove]"))e.target.closest("[data-wcc-output]")?.remove();
  const del=e.target.closest("[data-wcc-delete]");if(del&&confirm("Hapus booking ini?")){const key=del.dataset.wccDelete;ensureDeleted(state);state.deleted.wcc[key]=Date.now();state.wcc=(state.wcc||[]).filter(x=>x.id!==key);try{save();close();render();}catch(err){alert(err.message);}}
 });
-document.addEventListener("submit",e=>{
- const f=e.target;if(f.id!=="wcc-form")return;e.preventDefault();
+document.addEventListener("click",e=>{
+ const button=e.target.closest("[data-wcc-save]");if(!button)return;e.preventDefault();
+ const f=button.closest("#wcc-form");if(!f)return;
  if(!f.reportValidity())return;
  const fd=new FormData(f),get=k=>String(fd.get(k)||"").trim(),key=get("id")||id(),x={id:key,updated_at:Date.now()};
  for(const k of ["category","name","date","standby","start","end","location","contact","request","deadline","status"])x[k]=get(k);
@@ -1520,7 +1521,7 @@ document.addEventListener("submit",e=>{
  for(const k of ["nominal","paid"])x[k]=Math.max(0,Number(get(k))||0);
  x.references=rhCollectRows(f,"references");
  x.outputs=[...f.querySelectorAll("[data-wcc-output]")].map(el=>({id:el.dataset.rowId||id(),label:String(el.querySelector('[data-field="label"]')?.value||"").trim(),quantity:Math.max(1,Number(el.querySelector('[data-field="quantity"]')?.value)||1)})).filter(o=>o.label);
- state.wcc=[...(state.wcc||[]).filter(o=>o.id!==key),x];try{save();close();render();}catch(err){alert(err.message);}
+ const previous=state.wcc;state.wcc=[...(state.wcc||[]).filter(o=>o.id!==key),x];try{save();wccViewMonth=x.date.slice(0,7);close();render();}catch(err){state.wcc=previous;alert(err.message);}
 });
 
 function growthChart(history){
